@@ -1,0 +1,61 @@
+<svg viewBox="0 0 1600 925" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<rect x="0" y="0" width="1600" height="925" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1600" height="130" fill="#002F73"/>
+<text x="50" y="52" font-size="20" font-weight="700" fill="#FFFFFF" letter-spacing="1">COMUNIDADE CLOSE FRIENDS</text>
+<text x="1550" y="52" font-size="18" font-weight="600" fill="#9DB9DC" text-anchor="end" letter-spacing="1">TCE MARANHÃO · AUDITOR DE CONTROLE EXTERNO</text>
+<text x="50" y="100" font-size="34" font-weight="800" fill="#FFFFFF">Fiscalização da LRF</text>
+<text x="1550" y="102" font-size="19" font-weight="500" fill="#B9CBE6" text-anchor="end">fonte: cartilha oficial TCE-MA</text>
+<path d="M 430 499.5 C 475.0 499.5, 475.0 208.5, 520 208.5" stroke="#1968BC" stroke-width="3" fill="none" opacity="0.85"/>
+<path d="M 430 499.5 C 475.0 499.5, 475.0 341.0, 520 341.0" stroke="#1968BC" stroke-width="3" fill="none" opacity="0.85"/>
+<path d="M 430 499.5 C 475.0 499.5, 475.0 473.5, 520 473.5" stroke="#1968BC" stroke-width="3" fill="none" opacity="0.85"/>
+<path d="M 430 499.5 C 475.0 499.5, 475.0 584.5, 520 584.5" stroke="#1968BC" stroke-width="3" fill="none" opacity="0.85"/>
+<path d="M 430 499.5 C 475.0 499.5, 475.0 743.0, 520 743.0" stroke="#1968BC" stroke-width="3" fill="none" opacity="0.85"/>
+<rect x="50" y="454.5" width="380" height="90" rx="18" fill="#002F73"/>
+<text x="240.0" y="510.4" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF" text-anchor="middle">Fiscalização da LRF</text>
+<rect x="520" y="176.0" width="380" height="65" rx="14" fill="#1968BC"/>
+<text x="710.0" y="216.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="middle">Metas e orçamento</text>
+<rect x="960" y="170.0" width="590" height="77" rx="10" fill="#F1F7FD" stroke="#1968BC" stroke-width="1.5"/>
+<rect x="960" y="170.0" width="6" height="77" rx="3" fill="#1968BC"/>
+<text x="982" y="201.8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">Alcance das metas estabelecidas na Lei de</text>
+<text x="982" y="228.7" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">Diretrizes Orçamentárias (LDO)</text>
+<path d="M 900 208.5 C 930.0 208.5, 930.0 208.5, 960 208.5" stroke="#1968BC" stroke-width="2" fill="none" opacity="0.55"/>
+<rect x="520" y="308.5" width="380" height="65" rx="14" fill="#1968BC"/>
+<text x="710.0" y="348.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="middle">Crédito e restos a pagar</text>
+<rect x="960" y="281.0" width="590" height="51" rx="10" fill="#F1F7FD" stroke="#1968BC" stroke-width="1.5"/>
+<rect x="960" y="281.0" width="6" height="51" rx="3" fill="#1968BC"/>
+<text x="982" y="313.2" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">Limites e condições das operações de crédito</text>
+<path d="M 900 341.0 C 930.0 341.0, 930.0 306.5, 960 306.5" stroke="#1968BC" stroke-width="2" fill="none" opacity="0.55"/>
+<rect x="960" y="350.0" width="590" height="51" rx="10" fill="#F1F7FD" stroke="#1968BC" stroke-width="1.5"/>
+<rect x="960" y="350.0" width="6" height="51" rx="3" fill="#1968BC"/>
+<text x="982" y="382.2" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">Inscrição em restos a pagar</text>
+<path d="M 900 341.0 C 930.0 341.0, 930.0 375.5, 960 375.5" stroke="#1968BC" stroke-width="2" fill="none" opacity="0.55"/>
+<rect x="520" y="441.0" width="380" height="65" rx="14" fill="#1968BC"/>
+<text x="710.0" y="481.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="middle">Despesa com pessoal</text>
+<rect x="960" y="435.0" width="590" height="77" rx="10" fill="#F1F7FD" stroke="#1968BC" stroke-width="1.5"/>
+<rect x="960" y="435.0" width="6" height="77" rx="3" fill="#1968BC"/>
+<text x="982" y="466.8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">Medidas para o retorno da Despesa Total com</text>
+<text x="982" y="493.7" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">Pessoal (DTP) ao respectivo limite</text>
+<path d="M 900 473.5 C 930.0 473.5, 930.0 473.5, 960 473.5" stroke="#1968BC" stroke-width="2" fill="none" opacity="0.55"/>
+<rect x="520" y="552.0" width="380" height="65" rx="14" fill="#1968BC"/>
+<text x="710.0" y="592.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="middle">Dívida pública</text>
+<rect x="960" y="546.0" width="590" height="77" rx="10" fill="#F1F7FD" stroke="#1968BC" stroke-width="1.5"/>
+<rect x="960" y="546.0" width="6" height="77" rx="3" fill="#1968BC"/>
+<text x="982" y="577.8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">Recondução das dívidas consolidada e mobiliária</text>
+<text x="982" y="604.7" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">aos respectivos limites</text>
+<path d="M 900 584.5 C 930.0 584.5, 930.0 584.5, 960 584.5" stroke="#1968BC" stroke-width="2" fill="none" opacity="0.55"/>
+<rect x="520" y="710.5" width="380" height="65" rx="14" fill="#1968BC"/>
+<text x="710.0" y="750.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="middle">Ativos e Legislativo</text>
+<rect x="960" y="657.0" width="590" height="77" rx="10" fill="#F1F7FD" stroke="#1968BC" stroke-width="1.5"/>
+<rect x="960" y="657.0" width="6" height="77" rx="3" fill="#1968BC"/>
+<text x="982" y="688.8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">Destinação dos recursos da alienação de ativos</text>
+<text x="982" y="715.7" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">(restrições da CF e da LRF)</text>
+<path d="M 900 743.0 C 930.0 743.0, 930.0 695.5, 960 695.5" stroke="#1968BC" stroke-width="2" fill="none" opacity="0.55"/>
+<rect x="960" y="752.0" width="590" height="77" rx="10" fill="#F1F7FD" stroke="#1968BC" stroke-width="1.5"/>
+<rect x="960" y="752.0" width="6" height="77" rx="3" fill="#1968BC"/>
+<text x="982" y="783.8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">Cumprimento do limite dos gastos totais dos</text>
+<text x="982" y="810.7" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">legislativos municipais</text>
+<path d="M 900 743.0 C 930.0 743.0, 930.0 790.5, 960 790.5" stroke="#1968BC" stroke-width="2" fill="none" opacity="0.55"/>
+<rect x="0" y="869" width="1600" height="56" fill="#002F73"/>
+<text x="50" y="904" font-size="17" font-weight="500" fill="#FFFFFF">@diegosecchin</text>
+<text x="1550" y="904" font-size="17" font-weight="500" fill="#9DB9DC" text-anchor="end">prazosdareforma.com.br</text>
+</svg>

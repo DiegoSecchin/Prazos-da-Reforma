@@ -1,0 +1,49 @@
+{
+  "gerado_em": "2026-09-02T09:31:49.2403616-03:00",
+  "origem": "banco-2000-questoes.zip",
+  "total_questoes": 2000,
+  "total_materias": 20,
+  "ids_unicos": 2000,
+  "enunciados_unicos": 2000,
+  "campos_obrigatorios_ausentes": 0,
+  "gabaritos_invalidos": 0,
+  "niveis_invalidos": 0,
+  "materias": {
+    "Atualidades e Realidade Brasileira": 105,
+    "Conhecimentos Bancários e Mercado Financeiro": 79,
+    "Conhecimentos Pedagógicos": 113,
+    "Direito Administrativo": 105,
+    "Direito Constitucional": 105,
+    "Direito Penal": 129,
+    "Direito Previdenciário": 129,
+    "Direito Processual Penal": 131,
+    "Direitos Humanos": 79,
+    "Estatística Básica": 44,
+    "Ética, Integridade e Administração Pública Federal": 96,
+    "Geografia do Brasil": 48,
+    "Legislação Educacional": 87,
+    "Legislação Penal Especial": 70,
+    "Língua Portuguesa": 217,
+    "Matemática e Matemática Financeira": 79,
+    "Noções de Administração e Gestão": 105,
+    "Noções de Informática": 105,
+    "Políticas Públicas": 70,
+    "Raciocínio Lógico e Matemático": 104
+  },
+  "niveis": {
+    "1": 611,
+    "2": 919,
+    "3": 470
+  },
+  "formatos": {
+    "certo_errado": 56,
+    "multipla_escolha": 1944
+  },
+  "gabaritos": {
+    "A": 383,
+    "B": 394,
+    "C": 419,
+    "D": 386,
+    "E": 418
+  }
+}

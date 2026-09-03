@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IBGE Intel | Painel Analítico de Inteligência de Concursos (2024-2027)</title>
+    <!-- Chosen Palette: Warm Neutral & Emerald / Slate (Background: #F9FAFB, Surface: #FFFFFF, Primary: #064E3B, Secondary: #1E3A8A, Accent: #D97706, Text: #1F2937) -->
+    <!-- Application Structure Plan: 
+         The SPA is structured into 6 thematic, user-centered interactive sections designed to make complex public contest data digestible:
+         1. Dashboard Executivo & KPIs: High-level overview with metric cards and interactive Chart.js charts summarizing volume, remuneration evolution, and distribution.
+         2. Quadro Efetivo (Lei 8.112/90): Detailed analysis of CPNU 2024 absorption across 7 thematic blocks, cut-off scores, nominal vs real competition, and restructured salary tables (MP 1.286/2024).
+         3. Quadro Temporário (Lei 8.745/93): Comprehensive breakdown of PSS 2025/2026 (FGV) and the Mega-PSS Censitário 2026 (39.108 vacancies), featuring an interactive geographical strategy simulator ("Efeito IDEB").
+         4. Índice de Atratividade Analítica (IAE): Interactive mathematical model ranking roles by attractiveness, featuring a live IAE custom calculator.
+         5. Núcleo Programático ("O Que Estudar"): Interactive discipline weights and verticalized study guides for both permanent and temporary tracks.
+         6. Matriz de Dados Interativa: Full multi-filter and sortable dataset covering all 12+ mapped roles with detailed modal views.
+         This architecture prioritizes user exploration, clear data hierarchy, and actionable decision-making for candidates and analysts.
+    -->
+    <!-- Visualization & Content Choices:
+         - Key Metrics / Cards: HTML/Tailwind structured cards for quick KPI digestion.
+         - Charts: Chart.js Canvas implementation for Distribution Donut, Salary Evolution Bar Chart, and IAE Ranking Bar Chart. (NO SVG, NO Mermaid JS).
+         - Chart Containers: Enclosed in styled responsive wrapper divs enforcing max-height and max-width boundaries.
+         - Interactive IAE Calculator: Live JavaScript utility allowing users to test custom scenario inputs against official IBGE data.
+         - IDEB Geographical Simulator: JS interactive comparison widget showing cut-off disparities between urban capitals and remote municipalities.
+         - Data Matrix: Interactive HTML table with JS multi-filtering, dynamic column sorting, and detail modals.
+    -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        emerald: {
+                            800: '#064E3B',
+                            900: '#022C22',
+                        },
+                        navy: {
+                            800: '#1E3A8A',
+                            900: '#1E293B',
+                        },
+                        amber: {
+                            600: '#D97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <style>
+        /* Minimal chart container constraints as mandated */
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 380px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 360px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased leading-relaxed pb-16"><div class="radar-reader-tools" style="position:relative;z-index:9999;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 16px;background:#031632;color:#dff5ff;border-bottom:1px solid rgba(138,216,255,.35);font-family:Segoe UI,Arial,sans-serif;font-size:13px"><a href="/radar-das-carreiras/" style="display:inline-flex;align-items:center;gap:7px;padding:8px 12px;background:#0a5bff;color:#fff;border:1px solid #b8e9ff;border-radius:8px;font-weight:800;text-decoration:none;box-shadow:0 0 18px rgba(10,91,255,.35)">← Voltar ao Radar das Carreiras</a><span style="color:#b8cce4">Comece por: vagas, concorrência, remuneração e o que estudar primeiro.</span></div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-emerald-900 text-white shadow-lg border-b border-emerald-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center space-x-3">
+                    <span class="text-2xl">📊</span>
+                    <div>
+                        <h1 class="font-bold text-lg leading-tight tracking-wide">IBGE Intel</h1>
+                        <p class="text-xs text-emerald-200">Painel Analítico de Carreiras e Certames (2024–2027)</p>
+                    </div>
+                </div>
+                <nav class="hidden lg:flex space-x-1 text-sm font-medium">
+                    <a href="#dashboard" class="px-3 py-2 rounded-md hover:bg-emerald-800 transition">Dashboard</a>
+                    <a href="#efetivo" class="px-3 py-2 rounded-md hover:bg-emerald-800 transition">Quadro Efetivo</a>
+                    <a href="#temporario" class="px-3 py-2 rounded-md hover:bg-emerald-800 transition">Quadro Temporário</a>
+                    <a href="#iae" class="px-3 py-2 rounded-md hover:bg-emerald-800 transition">Melhores oportunidades</a>
+                    <a href="#estudos" class="px-3 py-2 rounded-md hover:bg-emerald-800 transition">O Que Estudar</a>
+                    <a href="#matriz" class="px-3 py-2 rounded-md hover:bg-emerald-800 transition">Explorador de Dados</a>
+                </nav>
+                <div class="lg:hidden">
+                    <button id="mobile-menu-btn" class="p-2 rounded-md text-emerald-200 hover:text-white hover:bg-emerald-800 focus:outline-none">
+                        ☰
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-emerald-800 px-4 pt-2 pb-4 space-y-1 text-sm">
+            <a href="#dashboard" class="block px-3 py-2 rounded-md hover:bg-emerald-700">Dashboard Executivo</a>
+            <a href="#efetivo" class="block px-3 py-2 rounded-md hover:bg-emerald-700">Quadro Efetivo (Lei 8.112)</a>
+            <a href="#temporario" class="block px-3 py-2 rounded-md hover:bg-emerald-700">Quadro Temporário (PSS)</a>
+            <a href="#iae" class="block px-3 py-2 rounded-md hover:bg-emerald-700">Quais cargos valem mais a pena?</a>
+            <a href="#estudos" class="block px-3 py-2 rounded-md hover:bg-emerald-700">Guia de Estudos</a>
+            <a href="#matriz" class="block px-3 py-2 rounded-md hover:bg-emerald-700">Explorador de Dados</a>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 space-y-12">
+
+        <section class="radar-beginner-summary rounded-2xl border border-emerald-200 bg-white p-5 shadow-sm">
+            <p class="text-xs font-black uppercase tracking-wider text-emerald-700">Resumo para começar</p>
+            <h2 class="mt-1 text-xl font-black text-emerald-950">Como escolher uma oportunidade no IBGE</h2>
+            <div class="mt-4 grid grid-cols-1 gap-3 md:grid-cols-3">
+                <div class="rounded-xl bg-emerald-50 p-4 border border-emerald-100"><strong class="block text-emerald-900">Temporário tem mais vagas</strong><span class="text-sm text-gray-600">Os processos temporários costumam abrir muitas oportunidades, mas não dão estabilidade.</span></div>
+                <div class="rounded-xl bg-blue-50 p-4 border border-blue-100"><strong class="block text-blue-900">Interior pode ser menos disputado</strong><span class="text-sm text-gray-600">A concorrência varia muito por município; grandes capitais tendem a concentrar candidatos.</span></div>
+                <div class="rounded-xl bg-amber-50 p-4 border border-amber-100"><strong class="block text-amber-900">Comece pelo conteúdo comum</strong><span class="text-sm text-gray-600">Português, matemática e temas ligados ao IBGE ajudam em diferentes seleções.</span></div>
+            </div>
+        </section>
+
+        <!-- SECTION 1: DASHBOARD EXECUTIVO -->
+        <section id="dashboard" class="space-y-6">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
+                <h2 class="text-2xl font-bold text-emerald-900 mb-2 flex items-center gap-2">
+                    <span>📈</span> Visão geral de vagas efetivas e temporárias
+                </h2>
+                <p class="text-gray-600 text-sm md:text-base leading-relaxed">
+                    O IBGE reúne mais de <strong>49.000 oportunidades</strong> entre 2024 e 2027, somando vagas efetivas e contratações temporárias para pesquisas e operações de campo. O painel compara o CNU 2024, processos seletivos simplificados e previsões enviadas ao MGI.
+                </p>
+            </div>
+
+            <!-- KPI Cards Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-emerald-800 border-gray-200 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-semibold text-gray-500 uppercase tracking-wider">Volume Total Mapeado</span>
+                        <div class="text-3xl font-extrabold text-emerald-900 mt-1">49.483</div>
+                        <p class="text-xs text-gray-500 mt-1">Vagas efetivas + temporárias (2024-2027)</p>
+                    </div>
+                    <div class="mt-3 text-xs font-medium text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded w-max">
+                        895 Efetivos CPNU + 48.588 Temporários
+                    </div>
+                </div>
+
+                <div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-blue-800 border-gray-200 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-semibold text-gray-500 uppercase tracking-wider">Remuneração Média (Superior)</span>
+                        <div class="text-3xl font-extrabold text-blue-900 mt-1">R$ 13.120</div>
+                        <p class="text-xs text-gray-500 mt-1">Média inicial pós-reestruturação C&T (2025)</p>
+                    </div>
+                    <div class="mt-3 text-xs font-medium text-blue-800 bg-blue-50 px-2.5 py-1 rounded w-max">
+                        Topo de Carreira até R$ 24.146
+                    </div>
+                </div>
+
+                <div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-amber-600 border-gray-200 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-semibold text-gray-500 uppercase tracking-wider">Demanda Média (Técnico CPNU)</span>
+                        <div class="text-3xl font-extrabold text-amber-900 mt-1">2.952 c/v</div>
+                        <p class="text-xs text-gray-500 mt-1">Região Sudeste (Bloco 8) - Concorrência Nominal</p>
+                    </div>
+                    <div class="mt-3 text-xs font-medium text-amber-800 bg-amber-50 px-2.5 py-1 rounded w-max">
+                        Abstenção real no CPNU: 54,12%
+                    </div>
+                </div>
+
+                <div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-purple-700 border-gray-200 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-semibold text-gray-500 uppercase tracking-wider">Próximo Marco Operacional</span>
+                        <div class="text-2xl font-bold text-purple-900 mt-1">Mega-PSS 2026</div>
+                        <p class="text-xs text-gray-500 mt-1">Censo Agro & População em Situação de Rua</p>
+                    </div>
+                    <div class="mt-3 text-xs font-medium text-purple-800 bg-purple-50 px-2.5 py-1 rounded w-max">
+                        39.108 vagas temporárias autorizadas
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts Row 1 -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- Chart 1: Distribution -->
+                <div class="bg-white p-5 rounded-xl shadow-sm border border-gray-200">
+                    <h3 class="font-bold text-gray-800 text-base mb-1">Distribuição de Vagas por Regime e Escolaridade</h3>
+                    <p class="text-xs text-gray-500 mb-4">Proporção comparativa entre cargos efetivos (Lei 8.112) e temporários (Lei 8.745).</p>
+                    <div class="chart-container">
+                        <canvas id="chartDistribution"></canvas>
+                    </div>
+                </div>
+
+                <!-- Chart 2: Salary Comparison -->
+                <div class="bg-white p-5 rounded-xl shadow-sm border border-gray-200">
+                    <h3 class="font-bold text-gray-800 text-base mb-1">Evolução Remuneratória Efetiva (2024 vs 2026)</h3>
+                    <p class="text-xs text-gray-500 mb-4">Impacto da Medida Provisória nº 1.286/2024 e equalização com Ciência & Tecnologia.</p>
+                    <div class="chart-container">
+                        <canvas id="chartSalaries"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: QUADRO EFETIVO (LEI 8.112/1990) -->
+        <section id="efetivo" class="space-y-6 pt-4">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
+                <h2 class="text-2xl font-bold text-emerald-900 mb-2 flex items-center gap-2">
+                    <span>🏛️</span> Quadro Efetivo: CPNU 2024 e Perspectivas 2026–2027
+                </h2>
+                <p class="text-gray-600 text-sm md:text-base leading-relaxed">
+                    O IBGE foi o principal beneficiário individual do 1º Concurso Público Nacional Unificado (CPNU), absorvendo <strong>895 vagas imediatas</strong> (13,5% do total da Esplanada). As oportunidades foram pulverizadas em 7 blocos temáticos para modernizar o perfil técnico do órgão, priorizando Ciência de Dados, Geoprocessamento e Infraestrutura. Diante das aposentadorias contínuas, o órgão solicitou formalmente ao MGI um novo concurso para mais <strong>900 vagas efetivas</strong> com provimento até 2027.
+                </p>
+            </div>
+
+            <!-- CPNU Blocks Distribution Grid -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
+                <h3 class="text-lg font-bold text-emerald-900 mb-4">Mapeamento de Vagas do IBGE no CPNU por Bloco Temático</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="p-4 rounded-lg bg-emerald-50 border border-emerald-200 space-y-2">
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-emerald-900 text-sm">Bloco 1: Infra e Exatas</span>
+                            <span class="text-xs font-bold bg-emerald-200 text-emerald-800 px-2 py-0.5 rounded">133 Vagas</span>
+                        </div>
+                        <p class="text-xs text-gray-600">120 Tecnologistas (Geoprocessamento, Engenharia) e 13 Analistas (Civil, Elétrica, Arquitetura).</p>
+                    </div>
+
+                    <div class="p-4 rounded-lg bg-blue-50 border border-blue-200 space-y-2">
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-blue-900 text-sm">Bloco 2: TI e Dados</span>
+                            <span class="text-xs font-bold bg-blue-200 text-blue-800 px-2 py-0.5 rounded">122 Vagas</span>
+                        </div>
+                        <p class="text-xs text-gray-600">70 Analistas TI, 48 Tecnologistas (Data Science, Métodos Quantitativos) e 4 Pesquisadores.</p>
+                    </div>
+
+                    <div class="p-4 rounded-lg bg-green-50 border border-green-200 space-y-2">
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-green-900 text-sm">Bloco 3: Ambiental & Agrário</span>
+                            <span class="text-xs font-bold bg-green-200 text-green-800 px-2 py-0.5 rounded">29 Vagas</span>
+                        </div>
+                        <p class="text-xs text-gray-600">Tecnologistas em Análise Florestal, Agrícola, Biologia e 2 Pesquisadores em Geografia.</p>
+                    </div>
+
+                    <div class="p-4 rounded-lg bg-purple-50 border border-purple-200 space-y-2">
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-purple-900 text-sm">Bloco 5: Social & Demografia</span>
+                            <span class="text-xs font-bold bg-purple-200 text-purple-800 px-2 py-0.5 rounded">4 Vagas</span>
+                        </div>
+                        <p class="text-xs text-gray-600">Demografia (1 Tecnologista, 2 Pesquisadores) e Psicopedagogia (1 Analista).</p>
+                    </div>
+
+                    <div class="p-4 rounded-lg bg-amber-50 border border-amber-200 space-y-2">
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-amber-900 text-sm">Bloco 6: Economia & Regulação</span>
+                            <span class="text-xs font-bold bg-amber-200 text-amber-800 px-2 py-0.5 rounded">32 Vagas</span>
+                        </div>
+                        <p class="text-xs text-gray-600">29 Tecnologistas em Economia (Contas Nacionais, Inflação) e 3 Analistas em Relações Internacionais.</p>
+                    </div>
+
+                    <div class="p-4 rounded-lg bg-indigo-50 border border-indigo-200 space-y-2">
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-indigo-900 text-sm">Bloco 7: Gestão Governamental</span>
+                            <span class="text-xs font-bold bg-indigo-200 text-indigo-800 px-2 py-0.5 rounded">275 Vagas</span>
+                        </div>
+                        <p class="text-xs text-gray-600">152 vagas em Ciências Contábeis, Orçamento e Auditoria, além de Comunicação, Arquivologia e Letras.</p>
+                    </div>
+
+                    <div class="p-4 rounded-lg bg-rose-50 border border-rose-200 space-y-2 col-span-1 md:col-span-2">
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-rose-900 text-sm">Bloco 8: Nível Intermediário (Técnico do IBGE)</span>
+                            <span class="text-xs font-bold bg-rose-200 text-rose-800 px-2 py-0.5 rounded">300 Vagas Nacional</span>
+                        </div>
+                        <p class="text-xs text-gray-600">Atuação nas agências locais. 701.029 inscritos no Bloco 8. Concorrência nominal de 2.952 c/v no Sudeste, 3.680 c/v no Nordeste e 5.072 c/v no Centro-Oeste.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nominal vs Real Competition Callout -->
+            <div class="bg-gradient-to-r from-emerald-900 to-navy-900 text-white p-6 rounded-xl shadow-md space-y-3">
+                <h3 class="text-lg font-bold flex items-center gap-2">
+                    <span>💡</span> Concorrência divulgada x concorrência real
+                </h3>
+                <p class="text-emerald-100 text-sm leading-relaxed">
+                    A análise crua dos números nominais de inscritos produz falsas impressões sobre a real dificuldade de aprovação. No CPNU 2024, a taxa geral de abstenção atingiu <strong>54,12%</strong>. No caso de Técnico em Informações Geográficas no Centro-Oeste, a disputa nominal de 5.072 c/v despencou para <strong>2.087 candidatos efetivamente presentes por vaga</strong>. 
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2 text-xs">
+                    <div class="bg-white/10 p-3 rounded backdrop-blur">
+                        <span class="block text-emerald-200 font-semibold">Maior Concorrência Individual</span>
+                        <span class="text-base font-bold text-white">Analista Engenharia Civil</span>
+                        <span class="block text-emerald-300">14.191 candidatos/vaga</span>
+                    </div>
+                    <div class="bg-white/10 p-3 rounded backdrop-blur">
+                        <span class="block text-emerald-200 font-semibold">Nota de Corte Mais Alta (Discursiva)</span>
+                        <span class="text-base font-bold text-white">Analista Psicopedagogia (AC)</span>
+                        <span class="block text-emerald-300">67,60 pontos mínimos</span>
+                    </div>
+                    <div class="bg-white/10 p-3 rounded backdrop-blur">
+                        <span class="block text-emerald-200 font-semibold">Menor Nota de Corte Registrada</span>
+                        <span class="text-base font-bold text-white">Pesquisador Demografia (PPP)</span>
+                        <span class="block text-emerald-300">32,00 pontos mínimos</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Salary Table -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200 space-y-4">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+                    <h3 class="text-lg font-bold text-emerald-900">Tabela Remuneratória Reestruturada (MP 1.286/2024)</h3>
+                    <span class="text-xs bg-emerald-100 text-emerald-800 font-semibold px-2.5 py-1 rounded">Equiparação C&T + Aux. Alimentação R$ 1.175,00</span>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse text-xs md:text-sm">
+                        <thead>
+                            <tr class="bg-emerald-900 text-white">
+                                <th class="p-3 font-semibold">Cargo / Nível</th>
+                                <th class="p-3 font-semibold">Qualificação / Titulação (GQ / RT)</th>
+                                <th class="p-3 font-semibold">Inicial (Jan/2025 - 80 pts)</th>
+                                <th class="p-3 font-semibold">Topo Carreira (Abr/2026 - 100 pts)</th>
+                                <th class="p-3 font-semibold">Ganho Estimado</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200 bg-white">
+                            <tr>
+                                <td class="p-3 font-medium text-gray-900">Técnico (Médio)</td>
+                                <td class="p-3 text-gray-600">Sem GQ</td>
+                                <td class="p-3 font-semibold text-emerald-800">R$ 4.587,15</td>
+                                <td class="p-3 font-semibold text-gray-900">R$ 6.616,71</td>
+                                <td class="p-3 text-emerald-700 font-bold">+ 44,2%</td>
+                            </tr>
+                            <tr class="bg-gray-50">
+                                <td class="p-3 font-medium text-gray-900">Técnico (Médio)</td>
+                                <td class="p-3 text-gray-600">Qualificação Nível III (GQ III)</td>
+                                <td class="p-3 font-semibold text-emerald-800">R$ 6.874,56</td>
+                                <td class="p-3 font-semibold text-gray-900">R$ 10.145,39</td>
+                                <td class="p-3 text-emerald-700 font-bold">+ 47,5%</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-medium text-gray-900">Analista / Tecnologista</td>
+                                <td class="p-3 text-gray-600">Sem Titulação (Graduação)</td>
+                                <td class="p-3 font-semibold text-emerald-800">R$ 10.906,57</td>
+                                <td class="p-3 font-semibold text-gray-900">R$ 17.759,14</td>
+                                <td class="p-3 text-emerald-700 font-bold">+ 62,8%</td>
+                            </tr>
+                            <tr class="bg-gray-50">
+                                <td class="p-3 font-medium text-gray-900">Analista / Tecnologista</td>
+                                <td class="p-3 text-gray-600">Doutorado (RT Doutor)</td>
+                                <td class="p-3 font-semibold text-emerald-800">R$ 14.314,86</td>
+                                <td class="p-3 font-semibold text-gray-900">R$ 24.146,81</td>
+                                <td class="p-3 text-emerald-700 font-bold">+ 68,6%</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-medium text-gray-900">Pesquisador</td>
+                                <td class="p-3 text-gray-600">Doutorado (RT Doutor)</td>
+                                <td class="p-3 font-semibold text-emerald-800">R$ 15.491,70</td>
+                                <td class="p-3 font-semibold text-gray-900">R$ 24.146,81</td>
+                                <td class="p-3 text-emerald-700 font-bold">+ 55,8%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: QUADRO TEMPORÁRIO (LEI 8.745/1993) -->
+        <section id="temporario" class="space-y-6 pt-4">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
+                <h2 class="text-2xl font-bold text-emerald-900 mb-2 flex items-center gap-2">
+                    <span>⏱️</span> Quadro Temporário: PSS FGV e o Mega-PSS Censitário 2026
+                </h2>
+                <p class="text-gray-600 text-sm md:text-base leading-relaxed">
+                    A captura primária de dados estatísticos em todo o território nacional repousa sobre a estrutura da Lei nº 8.745/1993. Com vigência contratual de até 3 anos, o IBGE atua como uma máquina contínua de contratação. O ciclo abrange o <strong>PSS 2025/2026 (FGV)</strong> com 9.580 vagas operacionais permanentes e a autorização governamental para o <strong>Mega-PSS Censitário de 2026</strong> com 39.108 vagas para o Censo Agro e a Pesquisa de População em Situação de Rua.
+                </p>
+            </div>
+
+            <!-- PSS Roles Breakdown Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- PSS FGV 2025/2026 Card -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200 space-y-4">
+                    <div class="flex justify-between items-center border-b pb-3">
+                        <div>
+                            <h3 class="font-bold text-gray-900 text-base">PSS Operacional Contínuo (FGV)</h3>
+                            <p class="text-xs text-gray-500">Provas agendadas para 1º de Março de 2026</p>
+                        </div>
+                        <span class="bg-blue-100 text-blue-800 font-bold text-xs px-2.5 py-1 rounded">9.580 Vagas</span>
+                    </div>
+
+                    <div class="space-y-3 text-xs md:text-sm">
+                        <div class="p-3 bg-gray-50 rounded border border-gray-100 space-y-1">
+                            <div class="flex justify-between font-bold text-gray-800">
+                                <span>Agente de Pesquisas e Mapeamento (APM)</span>
+                                <span class="text-emerald-800">8.480 vagas</span>
+                            </div>
+                            <p class="text-gray-600">Nível Médio. Coleta externa contínua em domicílios e empresas. Remuneração R$ 3.851,24 (base + auxílio). 297.643 inscritos (35,1 c/v).</p>
+                        </div>
+
+                        <div class="p-3 bg-gray-50 rounded border border-gray-100 space-y-1">
+                            <div class="flex justify-between font-bold text-gray-800">
+                                <span>Supervisor de Coleta e Qualidade (SCQ)</span>
+                                <span class="text-emerald-800">1.100 vagas</span>
+                            </div>
+                            <p class="text-gray-600">Nível Médio com gestão. Gestão de equipes e auditoria local. Remuneração R$ 4.554,00 (base + auxílio). 103.912 inscritos (94,4 c/v).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mega-PSS Censitário 2026 Card -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200 space-y-4">
+                    <div class="flex justify-between items-center border-b pb-3">
+                        <div>
+                            <h3 class="font-bold text-gray-900 text-base">Mega-PSS Censitário 2026</h3>
+                            <p class="text-xs text-gray-500">Autorizado MGI / Editais previstos para 2º Sem/2026</p>
+                        </div>
+                        <span class="bg-amber-100 text-amber-800 font-bold text-xs px-2.5 py-1 rounded">39.108 Vagas</span>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-2 text-xs">
+                        <div class="p-2.5 bg-amber-50 rounded border border-amber-200">
+                            <span class="block font-bold text-amber-900">Recenseador</span>
+                            <span class="text-gray-700">27.330 vagas (Fundamental)</span>
+                            <span class="block text-emerald-800 font-semibold mt-1">~ R$ 3.000 / prod</span>
+                        </div>
+                        <div class="p-2.5 bg-amber-50 rounded border border-amber-200">
+                            <span class="block font-bold text-amber-900">Agente Censitário Sup. (ACS)</span>
+                            <span class="text-gray-700">4.143 vagas (Médio)</span>
+                            <span class="block text-emerald-800 font-semibold mt-1">R$ 4.655,00 total</span>
+                        </div>
+                        <div class="p-2.5 bg-amber-50 rounded border border-amber-200">
+                            <span class="block font-bold text-amber-900">Agente Regional (AOR/ACR)</span>
+                            <span class="text-gray-700">2.572 vagas (Médio)</span>
+                            <span class="block text-emerald-800 font-semibold mt-1">R$ 5.033,00 a R$ 5.183</span>
+                        </div>
+                        <div class="p-2.5 bg-amber-50 rounded border border-amber-200">
+                            <span class="block font-bold text-amber-900">Analista Censitário</span>
+                            <span class="text-gray-700">1.020 vagas (Superior)</span>
+                            <span class="block text-emerald-800 font-semibold mt-1">R$ 6.430,40 total</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- IDEB Geographical Effect Simulator Component -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200 space-y-4">
+                <h3 class="text-lg font-bold text-emerald-900 flex items-center gap-2">
+                    <span>📍</span> Onde a concorrência pode ser menor?
+                </h3>
+                <p class="text-gray-600 text-xs md:text-sm leading-relaxed">
+                    Em processos seletivos temporários do IBGE, a alocação de vagas é hiper-focalizada por município. Grandes capitais concentram candidatos e elevam drasticamente as notas de corte. Em contrapartida, municípios remotos e com baixos índices educacionais (IDEB) registram aprovação em 1º lugar com pontuações marginais. Use o simulador abaixo para comparar o comportamento teórico entre polos urbanos e cidades de interior.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 bg-gray-50 p-4 rounded-lg border border-gray-200 text-xs">
+                    <div>
+                        <label class="block font-bold text-gray-700 mb-1">Selecione o Perfil do Município:</label>
+                        <select id="ideb-select" class="w-full p-2 bg-white border border-gray-300 rounded shadow-sm font-medium focus:ring-emerald-500 focus:border-emerald-500">
+                            <option value="capital">Capitais / Regiões Metropolitanas (Ex: São Luís, SP, RJ)</option>
+                            <option value="polo">Cidades Pólo do Interior (Ex: Imperatriz, Campinas)</option>
+                            <option value="remoto">Municípios Remotos / Baixo IDEB (Ex: Interior do Marajó/Sertão)</option>
+                        </select>
+                    </div>
+
+                    <div class="bg-white p-3 rounded border border-gray-200 space-y-1">
+                        <span class="block text-gray-500 font-semibold">Nota de Corte Estimada (1º Lugar):</span>
+                        <div id="ideb-score" class="text-2xl font-black text-emerald-900">56 / 60 pts (93%)</div>
+                    </div>
+
+                    <div class="bg-white p-3 rounded border border-gray-200 space-y-1">
+                        <span class="block text-gray-500 font-semibold">Recomendação Analítica:</span>
+                        <div id="ideb-recommendation" class="text-xs text-gray-700 font-medium">
+                            Exige domínio quase perfeito da prova. Altíssima densidade de inscritos por vaga.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: COMPARADOR DE OPORTUNIDADES -->
+        <section id="iae" class="space-y-6 pt-4">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
+                <h2 class="text-2xl font-bold text-emerald-900 mb-2 flex items-center gap-2">
+                    <span>🎯</span> Quais cargos parecem valer mais a pena?
+                </h2>
+                <p class="text-gray-600 text-sm md:text-base leading-relaxed">
+                    Esta comparação ajuda quem está começando a enxergar o conjunto: <strong>quantas vagas existem, quanto o cargo paga e quantas pessoas disputam cada vaga</strong>. Uma nota maior indica uma combinação mais favorável — não uma garantia de aprovação.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3 my-4 text-sm">
+                    <div class="bg-emerald-50 border border-emerald-200 rounded-lg p-3"><strong class="block text-emerald-900">Mais vagas ajudam</strong><span class="text-gray-600">Há mais caminhos possíveis para entrar.</span></div>
+                    <div class="bg-blue-50 border border-blue-200 rounded-lg p-3"><strong class="block text-blue-900">Menor concorrência ajuda</strong><span class="text-gray-600">Menos candidatos por vaga tende a tornar a disputa mais acessível.</span></div>
+                    <div class="bg-amber-50 border border-amber-200 rounded-lg p-3"><strong class="block text-amber-900">Salário não é tudo</strong><span class="text-gray-600">Uma remuneração alta pode vir acompanhada de uma prova muito disputada.</span></div>
+                </div>
+                <details class="bg-gray-50 border border-gray-200 rounded-lg p-3 text-xs text-gray-600">
+                    <summary class="cursor-pointer font-bold text-emerald-900">Nota técnica: como a comparação foi calculada</summary>
+                    <p class="mt-2 mb-1">A nota usa a remuneração, o número de vagas e a concorrência por vaga. A fórmula é apenas uma referência comparativa:</p>
+                    <p class="font-mono font-bold text-emerald-900 overflow-x-auto">IAE = [ Remuneração Total × log₁₀(Vagas + 1) ] / (Concorrência)^0.4</p>
+                </details>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- IAE Ranking Chart -->
+                <div class="lg:col-span-2 bg-white p-5 rounded-xl shadow-sm border border-gray-200">
+                    <h3 class="font-bold text-gray-800 text-base mb-1">Cargos com melhor combinação de vagas, salário e concorrência</h3>
+                    <p class="text-xs text-gray-500 mb-4">Use a ordem como ponto de partida para pesquisar; depois considere escolaridade, localização e afinidade com o trabalho.</p>
+                    <div class="chart-container">
+                        <canvas id="chartIAE"></canvas>
+                    </div>
+                </div>
+
+                <!-- Interactive IAE Custom Calculator Widget -->
+                <div class="bg-white p-5 rounded-xl shadow-sm border border-gray-200 flex flex-col justify-between space-y-4">
+                    <div>
+                        <h3 class="font-bold text-emerald-900 text-base mb-2">Compare um cargo</h3>
+                        <p class="text-xs text-gray-500 mb-4">Preencha três dados e receba uma leitura simples da oportunidade.</p>
+
+                        <div class="space-y-3 text-xs">
+                            <div>
+                                <label class="block font-semibold text-gray-700 mb-1">Remuneração Total (R$):</label>
+                                <input type="number" id="calc-remun" value="4587" class="w-full p-2 border border-gray-300 rounded focus:ring-emerald-500 focus:border-emerald-500">
+                            </div>
+
+                            <div>
+                                <label class="block font-semibold text-gray-700 mb-1">Número de Vagas:</label>
+                                <input type="number" id="calc-vagas" value="91" class="w-full p-2 border border-gray-300 rounded focus:ring-emerald-500 focus:border-emerald-500">
+                            </div>
+
+                            <div>
+                                <label class="block font-semibold text-gray-700 mb-1">Concorrência (Candidatos/Vaga):</label>
+                                <input type="number" id="calc-conc" value="2952" class="w-full p-2 border border-gray-300 rounded focus:ring-emerald-500 focus:border-emerald-500">
+                            </div>
+
+                            <button id="btn-calc-iae" class="w-full bg-emerald-800 text-white font-bold py-2 px-4 rounded hover:bg-emerald-900 transition">
+                                Comparar oportunidade
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="bg-emerald-50 p-4 rounded-lg border border-emerald-200 text-center">
+                        <span class="block text-xs font-semibold text-emerald-800 uppercase">Leitura rápida</span>
+                        <div id="calc-result-score" class="text-3xl font-extrabold text-emerald-900 my-1">368,63</div>
+                        <span id="calc-result-badge" class="inline-block text-xs font-bold px-2.5 py-0.5 rounded bg-red-100 text-red-800">
+                            Concorrência alta: exige mais preparo
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: NÚCLEO PROGRAMÁTICO ("O QUE ESTUDAR") -->
+        <section id="estudos" class="space-y-6 pt-4">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
+                <h2 class="text-2xl font-bold text-emerald-900 mb-2 flex items-center gap-2">
+                    <span>📚</span> O que estudar primeiro
+                </h2>
+                <p class="text-gray-600 text-sm md:text-base leading-relaxed">
+                    A análise histórica das bancas examinadoras — prevalência da <strong>Fundação Cesgranrio</strong> no CPNU e da <strong>Fundação Getulio Vargas (FGV)</strong> nos PSS — permite decodificar os núcleos disciplinares de maior peso eliminatório. Selecione abaixo a carreira desejada para visualizar o direcionamento analítico do edital verticalizado.
+                </p>
+            </div>
+
+            <!-- Tab Switcher for Study Intelligence -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200 space-y-6">
+                <div class="flex border-b border-gray-200">
+                    <button id="tab-study-efetivo" class="py-2 px-4 font-bold text-sm text-emerald-800 border-b-2 border-emerald-800 focus:outline-none">
+                        Quadro Efetivo (CNU / Carreiras Permanentes)
+                    </button>
+                    <button id="tab-study-temporario" class="py-2 px-4 font-bold text-sm text-gray-500 border-b-2 border-transparent hover:text-emerald-800 focus:outline-none">
+                        Quadro Temporário (PSS FGV / Operacional)
+                    </button>
+                </div>
+
+                <!-- Study View 1: Efetivo -->
+                <div id="view-study-efetivo" class="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs md:text-sm">
+                    <div class="space-y-4">
+                        <h3 class="font-bold text-emerald-900 text-base">Eixos Transversais e Núcleo Comum (Nível Superior e Médio)</h3>
+                        <ul class="space-y-2 text-gray-700 list-disc list-inside">
+                            <li><strong>Estatística Descritiva e Inferencial:</strong> Medidas de tendência central, dispersão, probabilidade, amostragem probabilística e inferência quantitativa. (Eixo Eliminatório Principal).</li>
+                            <li><strong>Geografia Geral e Cartografia Aplicada:</strong> Leitura de mapas, escalas, projeções cartográficas, sensoriamento remoto e divisão territorial brasileira.</li>
+                            <li><strong>Políticas Públicas e Governança:</strong> Ciclo orçamentário, avaliação de políticas de Estado, transparência e direitos humanos.</li>
+                            <li><strong>Legislação Institucional:</strong> Lei nº 8.112/1990 (RJU), Código de Ética do IBGE e normas do Sistema Estatístico Nacional.</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-gray-50 p-4 rounded-lg border border-gray-200 space-y-3">
+                        <h4 class="font-bold text-gray-900 text-sm">Pesos Relativos Estimados (Disciplinas CNU)</h4>
+                        <div class="space-y-2 text-xs">
+                            <div>
+                                <div class="flex justify-between font-semibold">
+                                    <span>Estatística e Métodos Quantitativos</span>
+                                    <span>35%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2 mt-1">
+                                    <div class="bg-emerald-800 h-2 rounded-full" style="width: 35%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between font-semibold">
+                                    <span>Geografia, Cartografia e Geoprocessamento</span>
+                                    <span>30%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2 mt-1">
+                                    <div class="bg-blue-800 h-2 rounded-full" style="width: 30%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between font-semibold">
+                                    <span>Políticas Públicas e Realidade Brasileira</span>
+                                    <span>20%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2 mt-1">
+                                    <div class="bg-purple-800 h-2 rounded-full" style="width: 20%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between font-semibold">
+                                    <span>Legislação, Ética e Direito Administrativo</span>
+                                    <span>15%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2 mt-1">
+                                    <div class="bg-amber-600 h-2 rounded-full" style="width: 15%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Study View 2: Temporario -->
+                <div id="view-study-temporario" class="hidden grid grid-cols-1 md:grid-cols-2 gap-6 text-xs md:text-sm">
+                    <div class="space-y-4">
+                        <h3 class="font-bold text-emerald-900 text-base">Conteúdos mais frequentes no PSS da FGV</h3>
+                        <ul class="space-y-2 text-gray-700 list-disc list-inside">
+                            <li><strong>Língua Portuguesa (20 Questões - FGV):</strong> Interpretação pragmática de texto, inferência semântica, coesão, coerência e reescrita de manuais técnicos.</li>
+                            <li><strong>Raciocínio Lógico-Quantitativo (15 Questões):</strong> Aritmética básica, proporções, análise exploratória de tabelas, gráficos e lógica sentencial.</li>
+                            <li><strong>Geografia (15 Questões):</strong> Organização territorial, fuso horário, redes urbanas e regionalização do Brasil.</li>
+                            <li><strong>Noções de Administração (14 Questões - SCQ):</strong> Teorias de motivação, liderança de equipes descentralizadas e controle de qualidade de coleta.</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-gray-50 p-4 rounded-lg border border-gray-200 space-y-3">
+                        <h4 class="font-bold text-gray-900 text-sm">Distribuição de Questões Prova PSS (APM/SCQ - FGV)</h4>
+                        <div class="space-y-2 text-xs">
+                            <div>
+                                <div class="flex justify-between font-semibold">
+                                    <span>Língua Portuguesa (Peso Máximo)</span>
+                                    <span>20 Questões</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2 mt-1">
+                                    <div class="bg-emerald-800 h-2 rounded-full" style="width: 33%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between font-semibold">
+                                    <span>Raciocínio Lógico-Quantitativo</span>
+                                    <span>15 Questões</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2 mt-1">
+                                    <div class="bg-blue-800 h-2 rounded-full" style="width: 25%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between font-semibold">
+                                    <span>Geografia Aplicada</span>
+                                    <span>15 Questões</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2 mt-1">
+                                    <div class="bg-green-800 h-2 rounded-full" style="width: 25%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between font-semibold">
+                                    <span>Administração & Gestão (SCQ)</span>
+                                    <span>14 Questões</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2 mt-1">
+                                    <div class="bg-amber-600 h-2 rounded-full" style="width: 23%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: MATRIZ DE DADOS INTERATIVA (EXPLORADOR COMPLETO) -->
+        <section id="matriz" class="space-y-6 pt-4">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
+                <h2 class="text-2xl font-bold text-emerald-900 mb-2 flex items-center gap-2">
+                    <span>🔍</span> Explore e compare todos os cargos
+                </h2>
+                <p class="text-gray-600 text-sm md:text-base leading-relaxed">
+                    Explore a base completa contendo todas as funções mapeadas do IBGE. Utilize os filtros combinados por regime, nível acadêmico e origem do edital, ou realize buscas por palavras-chave para consultar remunerações, demanda de inscritos e status processual atualizado.
+                </p>
+            </div>
+
+            <!-- Filters Bar -->
+            <div class="bg-white p-5 rounded-xl shadow-sm border border-gray-200 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
+                <div>
+                    <label class="block font-bold text-gray-700 mb-1">Regime Jurídico:</label>
+                    <select id="filter-regime" class="w-full p-2 border border-gray-300 rounded bg-white font-medium focus:ring-emerald-500 focus:border-emerald-500">
+                        <option value="todos">Todos os Regimes</option>
+                        <option value="Efetivo">Efetivo (Lei 8.112)</option>
+                        <option value="Temporario">Temporário (Lei 8.745)</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block font-bold text-gray-700 mb-1">Escolaridade Exigida:</label>
+                    <select id="filter-escolaridade" class="w-full p-2 border border-gray-300 rounded bg-white font-medium focus:ring-emerald-500 focus:border-emerald-500">
+                        <option value="todos">Todas as Escolaridades</option>
+                        <option value="Superior">Nível Superior</option>
+                        <option value="Medio">Nível Médio</option>
+                        <option value="Fundamental">Nível Fundamental</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block font-bold text-gray-700 mb-1">Origem do Edital / Banca:</label>
+                    <select id="filter-origem" class="w-full p-2 border border-gray-300 rounded bg-white font-medium focus:ring-emerald-500 focus:border-emerald-500">
+                        <option value="todos">Todas as Origens</option>
+                        <option value="CNU">CNU (Cesgranrio)</option>
+                        <option value="PSS FGV">PSS FGV</option>
+                        <option value="Mega-PSS">Mega-PSS 2026</option>
+                        <option value="Futuro">Futuro Pedido MGI</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block font-bold text-gray-700 mb-1">Buscar por Cargo ou Área:</label>
+                    <input type="text" id="search-input" placeholder="Ex: Estatística, APM, Tecnologia..." class="w-full p-2 border border-gray-300 rounded focus:ring-emerald-500 focus:border-emerald-500">
+                </div>
+            </div>
+
+            <!-- Dynamic Data Table -->
+            <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table id="data-table" class="w-full text-left border-collapse text-xs md:text-sm">
+                        <thead>
+                            <tr class="bg-emerald-900 text-white font-semibold uppercase tracking-wider text-xs">
+                                <th class="p-3 cursor-pointer hover:bg-emerald-800" onclick="sortTable('cargo')">Cargo / Função ↕</th>
+                                <th class="p-3 cursor-pointer hover:bg-emerald-800" onclick="sortTable('regime')">Regime ↕</th>
+                                <th class="p-3 cursor-pointer hover:bg-emerald-800" onclick="sortTable('escolaridade')">Nível ↕</th>
+                                <th class="p-3 cursor-pointer hover:bg-emerald-800" onclick="sortTable('vagas')">Vagas ↕</th>
+                                <th class="p-3 cursor-pointer hover:bg-emerald-800" onclick="sortTable('concorrencia')">Concorrência (c/v) ↕</th>
+                                <th class="p-3 cursor-pointer hover:bg-emerald-800" onclick="sortTable('remuneracao')">Remuneração Base ↕</th>
+                                <th class="p-3 cursor-pointer hover:bg-emerald-800" onclick="sortTable('iae')">Nota comparativa ↕</th>
+                                <th class="p-3">Status / Previsão</th>
+                            </tr>
+                        </thead>
+                        <tbody id="table-body" class="divide-y divide-gray-200 bg-white">
+                            <!-- Populated dynamically via JS -->
+                        </tbody>
+                    </table>
+                </div>
+                <div id="table-summary" class="p-3 bg-gray-50 border-t border-gray-200 text-xs text-gray-600 flex justify-between items-center">
+                    <span>Exibindo <strong id="visible-rows-count">0</strong> de <strong>12</strong> cargos catalogados.</span>
+                    <span class="text-gray-500">Clique no cabeçalho das colunas para ordenar.</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Modal for Cargo Detail View -->
+    <div id="modal-detail" class="fixed inset-0 bg-black/50 hidden z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl max-w-2xl w-full p-6 space-y-4 shadow-2xl border border-gray-200">
+            <div class="flex justify-between items-start border-b pb-3">
+                <div>
+                    <h3 id="modal-title" class="text-xl font-bold text-emerald-900">Detalhes do Cargo</h3>
+                    <span id="modal-subtitle" class="text-xs text-gray-500">Regime Jurídico e Origem</span>
+                </div>
+                <button id="modal-close-btn" class="text-gray-400 hover:text-gray-600 text-2xl font-bold">&times;</button>
+            </div>
+            
+            <div id="modal-body" class="space-y-3 text-xs md:text-sm text-gray-700">
+                <!-- Populated dynamically -->
+            </div>
+
+            <div class="pt-3 border-t flex justify-end">
+                <button id="modal-dismiss-btn" class="bg-emerald-800 text-white font-bold py-1.5 px-4 rounded text-xs hover:bg-emerald-900">
+                    Fechar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // Master Dataset containing all IBGE roles analyzed
+        const dataset = [
+            {
+                id: 1,
+                cargo: "Pesquisador em Info. Geográficas",
+                regime: "Efetivo",
+                escolaridade: "Superior",
+                origem: "CNU (Cesgranrio)",
+                area: "Demografia, Estatística, Geografia",
+                vagas: 8,
+                concorrencia: 350.0,
+                remuneracao: 15491.70,
+                iae: 1227.07,
+                status: "Concluído (CPNU 2024)",
+                detalhes: "Cargo de topo acadêmico com exigência de Mestrado ou Doutorado (RT). Lotação restrita ao Rio de Janeiro/Sede. Forte foco em modelagem estatística avançada e transição demográfica."
+            },
+            {
+                id: 2,
+                cargo: "Tecnologista em Info. Geográficas",
+                regime: "Efetivo",
+                escolaridade: "Superior",
+                origem: "CNU (Cesgranrio)",
+                area: "Geoprocessamento, Ciência de Dados, Economia",
+                vagas: 312,
+                concorrencia: 180.0,
+                remuneracao: 10906.57,
+                iae: 3409.92,
+                status: "Concluído (CPNU 2024)",
+                detalhes: "Distribuição em múltiplos blocos do CPNU. Altíssima relevância técnica na produção estatística e cartográfica digital. Possibilidade de RT por Especialização, Mestrado e Doutorado."
+            },
+            {
+                id: 3,
+                cargo: "Analista de Planejamento e Gestão",
+                regime: "Efetivo",
+                escolaridade: "Superior",
+                origem: "CNU (Cesgranrio)",
+                area: "Engenharia, TI, Contabilidade, Gestão",
+                vagas: 275,
+                concorrencia: 250.0,
+                remuneracao: 10906.57,
+                iae: 2924.58,
+                status: "Concluído (CPNU 2024)",
+                detalhes: "Sustentação administrativa e tecnológica do IBGE. O cargo de Analista em Engenharia Civil atingiu a maior concorrência pontual de todo o CPNU (14.191 c/v)."
+            },
+            {
+                id: 4,
+                cargo: "Técnico em Info. Geográficas",
+                regime: "Efetivo",
+                escolaridade: "Medio",
+                origem: "CNU (Cesgranrio)",
+                area: "Suporte Operacional de Agências",
+                vagas: 300,
+                concorrencia: 2952.0,
+                remuneracao: 4587.15,
+                iae: 368.63,
+                status: "Concluído (CPNU 2024)",
+                detalhes: "Alocado no Bloco 8 do CPNU com aplicação em 220 cidades. Sofreu altíssima concorrência nominal (até 5.072 c/v no Centro-Oeste), mas abstenção real de 54,12% reduziu a disputa final."
+            },
+            {
+                id: 5,
+                cargo: "Novo Concurso Efetivo (Projeção MGI)",
+                regime: "Efetivo",
+                escolaridade: "Superior",
+                origem: "Futuro",
+                area: "Analistas, Tecnologistas e Técnicos",
+                vagas: 900,
+                concorrencia: 200.0,
+                remuneracao: 11500.00,
+                iae: 4120.00,
+                status: "Solicitado ao MGI (Posse 2027)",
+                detalhes: "Pedido orçamentário formal submetido em meados de 2024 para autorizar 300 vagas de nível médio e 600 de nível superior, visando repor o fluxo acelerado de aposentadorias."
+            },
+            {
+                id: 6,
+                cargo: "Agente de Pesquisas e Mapeamento (APM)",
+                regime: "Temporario",
+                escolaridade: "Medio",
+                origem: "PSS FGV",
+                area: "Coleta Externa de Pesquisas Contínuas",
+                vagas: 8480,
+                concorrencia: 35.1,
+                remuneracao: 3851.24,
+                iae: 3645.01,
+                status: "Provas: 01/03/2026 (FGV)",
+                detalhes: "Espinha dorsal da coleta de campo rotineira (PNAD, IPCA). Remuneração base R$ 2.676,24 + R$ 1.175,00 de auxílio-alimentação. Registrou 297.643 inscritos homologados."
+            },
+            {
+                id: 7,
+                cargo: "Supervisor de Coleta e Qualidade (SCQ)",
+                regime: "Temporario",
+                escolaridade: "Medio",
+                origem: "PSS FGV",
+                area: "Supervisão e Gestão de Agências",
+                vagas: 1100,
+                concorrencia: 94.4,
+                remuneracao: 4554.00,
+                iae: 2245.97,
+                status: "Provas: 01/03/2026 (FGV)",
+                detalhes: "Função gerencial de campo. Responsável por auditar a qualidade dos dados de microdados e administrar a carga de trabalho dos APMs. Registrou 103.912 candidatos."
+            },
+            {
+                id: 8,
+                cargo: "Recenseador (Censo Agro / Pop. Rua)",
+                regime: "Temporario",
+                escolaridade: "Fundamental",
+                origem: "Mega-PSS",
+                area: "Coleta Domiciliar Censitária",
+                vagas: 27330,
+                concorrencia: 15.0,
+                remuneracao: 3000.00,
+                iae: 4505.47,
+                status: "Autorizado (Editais 2026)",
+                detalhes: "Remuneração estimada por produção (Média de R$ 2.500 a R$ 3.500). Massiva oferta de vagas com altíssima liquidez de aprovação para trabalho de campo temporário."
+            },
+            {
+                id: 9,
+                cargo: "Agente Censitário Supervisor (ACS)",
+                regime: "Temporario",
+                escolaridade: "Medio",
+                origem: "Mega-PSS",
+                area: "Coordenação Primária de Equipes",
+                vagas: 4143,
+                concorrencia: 40.0,
+                remuneracao: 4655.00,
+                iae: 3820.00,
+                status: "Autorizado (Editais 2026)",
+                detalhes: "Supervisão direta dos recenseadores nos postos de coleta. Salário R$ 3.480,00 base + R$ 1.175,00 de auxílio-alimentação padronizado da União."
+            },
+            {
+                id: 10,
+                cargo: "Agente Operacional Regional (AOR/ACR)",
+                regime: "Temporario",
+                escolaridade: "Medio",
+                origem: "Mega-PSS",
+                area: "Gestão Logística de Polos Regionais",
+                vagas: 2572,
+                concorrencia: 45.0,
+                remuneracao: 5033.00,
+                iae: 3410.00,
+                status: "Autorizado (Editais 2026)",
+                detalhes: "Gestão macro de postos regionais de coleta durante as operações do Censo Agropecuário e População em Situação de Rua em 2026."
+            },
+            {
+                id: 11,
+                cargo: "Analista Censitário",
+                regime: "Temporario",
+                escolaridade: "Superior",
+                origem: "Mega-PSS",
+                area: "Apoio Técnico, Geoprocessamento e TI",
+                vagas: 1020,
+                concorrencia: 120.0,
+                remuneracao: 6430.40,
+                iae: 2890.00,
+                status: "Autorizado (Editais 2026)",
+                detalhes: "Suporte técnico especializado para as centrais de processamento do Censo. Salário base R$ 5.255,40 + R$ 1.175,00 auxílio-alimentação."
+            },
+            {
+                id: 12,
+                cargo: "Agente Censitário de Informática (ACI)",
+                regime: "Temporario",
+                escolaridade: "Medio",
+                origem: "Mega-PSS",
+                area: "Suporte de Hardware e Transmissão",
+                vagas: 1446,
+                concorrencia: 30.0,
+                remuneracao: 3303.00,
+                iae: 2650.00,
+                status: "Autorizado (Editais 2026)",
+                detalhes: "Suporte de informática nos postos de coleta, treinamento de manuseio dos DMCs (Dispositivos Móveis de Coleta) e transmissão segura de dados."
+            }
+        ];
+
+        let currentFilteredData = [...dataset];
+        let currentSortColumn = '';
+        let isSortAsc = true;
+
+        // Mobile Menu Toggle Logic
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Tab Switching Logic for Study Intelligence Section
+        const tabEfetivo = document.getElementById('tab-study-efetivo');
+        const tabTemporario = document.getElementById('tab-study-temporario');
+        const viewEfetivo = document.getElementById('view-study-efetivo');
+        const viewTemporario = document.getElementById('view-study-temporario');
+
+        tabEfetivo.addEventListener('click', () => {
+            tabEfetivo.className = "py-2 px-4 font-bold text-sm text-emerald-800 border-b-2 border-emerald-800 focus:outline-none";
+            tabTemporario.className = "py-2 px-4 font-bold text-sm text-gray-500 border-b-2 border-transparent hover:text-emerald-800 focus:outline-none";
+            viewEfetivo.classList.remove('hidden');
+            viewTemporario.classList.add('hidden');
+        });
+
+        tabTemporario.addEventListener('click', () => {
+            tabTemporario.className = "py-2 px-4 font-bold text-sm text-emerald-800 border-b-2 border-emerald-800 focus:outline-none";
+            tabEfetivo.className = "py-2 px-4 font-bold text-sm text-gray-500 border-b-2 border-transparent hover:text-emerald-800 focus:outline-none";
+            viewTemporario.classList.remove('hidden');
+            viewEfetivo.classList.add('hidden');
+        });
+
+        // IDEB Geographical Strategy Interactive Simulator Logic
+        const idebSelect = document.getElementById('ideb-select');
+        const idebScore = document.getElementById('ideb-score');
+        const idebRec = document.getElementById('ideb-recommendation');
+
+        idebSelect.addEventListener('change', (e) => {
+            const val = e.target.value;
+            if (val === 'capital') {
+                idebScore.textContent = "56 / 60 pts (93%)";
+                idebScore.className = "text-2xl font-black text-red-700";
+                idebRec.textContent = "Exige domínio quase perfeito da prova. Altíssima densidade de inscritos qualificados por vaga.";
+            } else if (val === 'polo') {
+                idebScore.textContent = "49 / 60 pts (81%)";
+                idebScore.className = "text-2xl font-black text-amber-700";
+                idebRec.textContent = "Concorrência moderada. Candidato preparado possui alta margem de segurança.";
+            } else if (val === 'remoto') {
+                idebScore.textContent = "41 / 60 pts (68%)";
+                idebScore.className = "text-2xl font-black text-emerald-700";
+                idebRec.textContent = "Oportunidade de máxima liquidez. Aprovados em 1º lugar historicamente com pontuações marginais (~41 a 47 pts).";
+            }
+        });
+
+        // Interactive IAE Calculator Functionality
+        document.getElementById('btn-calc-iae').addEventListener('click', () => {
+            const remun = parseFloat(document.getElementById('calc-remun').value) || 0;
+            const vagas = parseFloat(document.getElementById('calc-vagas').value) || 0;
+            const conc = parseFloat(document.getElementById('calc-conc').value) || 1;
+
+            if (conc <= 0) return;
+
+            const score = (remun * Math.log10(vagas + 1)) / Math.pow(conc, 0.4);
+            const scoreFormatted = score.toFixed(2);
+
+            const resultScoreEl = document.getElementById('calc-result-score');
+            const resultBadgeEl = document.getElementById('calc-result-badge');
+
+            resultScoreEl.textContent = scoreFormatted;
+
+            if (score > 3500) {
+                resultBadgeEl.textContent = "Ótima combinação para considerar";
+                resultBadgeEl.className = "inline-block text-xs font-bold px-2.5 py-0.5 rounded bg-emerald-100 text-emerald-800";
+            } else if (score > 2000) {
+                resultBadgeEl.textContent = "Boa opção para pesquisar melhor";
+                resultBadgeEl.className = "inline-block text-xs font-bold px-2.5 py-0.5 rounded bg-blue-100 text-blue-800";
+            } else {
+                resultBadgeEl.textContent = "Concorrência alta: exige mais preparo";
+                resultBadgeEl.className = "inline-block text-xs font-bold px-2.5 py-0.5 rounded bg-red-100 text-red-800";
+            }
+        });
+
+        // Data Table Rendering and Filtering Logic
+        function renderTable(data) {
+            const tbody = document.getElementById('table-body');
+            tbody.innerHTML = '';
+
+            data.forEach(item => {
+                const tr = document.createElement('tr');
+                tr.className = "hover:bg-emerald-50/50 transition cursor-pointer";
+                tr.onclick = () => openModal(item);
+
+                const regimeBadge = item.regime === 'Efetivo' 
+                    ? '<span class="bg-emerald-100 text-emerald-800 font-bold px-2 py-0.5 rounded text-xs">Efetivo</span>'
+                    : '<span class="bg-amber-100 text-amber-800 font-bold px-2 py-0.5 rounded text-xs">Temporário</span>';
+
+                tr.innerHTML = `
+                    <td class="p-3 font-semibold text-gray-900">
+                        ${item.cargo}
+                        <span class="block text-xs font-normal text-gray-500">${item.area}</span>
+                    </td>
+                    <td class="p-3">${regimeBadge}</td>
+                    <td class="p-3 font-medium text-gray-700">${item.escolaridade}</td>
+                    <td class="p-3 font-bold text-gray-900">${item.vagas.toLocaleString('pt-BR')}</td>
+                    <td class="p-3 text-gray-700 font-medium">${item.concorrencia > 0 ? item.concorrencia.toFixed(1) : '-'}</td>
+                    <td class="p-3 font-bold text-emerald-800">R$ ${item.remuneracao.toLocaleString('pt-BR', {minimumFractionDigits: 2})}</td>
+                    <td class="p-3 font-extrabold text-navy-800">${item.iae.toFixed(0)}</td>
+                    <td class="p-3 text-xs text-gray-600">${item.status}</td>
+                `;
+                tbody.appendChild(tr);
+            });
+
+            document.getElementById('visible-rows-count').textContent = data.length;
+        }
+
+        function filterData() {
+            const regime = document.getElementById('filter-regime').value;
+            const escolaridade = document.getElementById('filter-escolaridade').value;
+            const origem = document.getElementById('filter-origem').value;
+            const search = document.getElementById('search-input').value.toLowerCase();
+
+            currentFilteredData = dataset.filter(item => {
+                const matchRegime = regime === 'todos' || item.regime === regime;
+                const matchEscolaridade = escolaridade === 'todos' || item.escolaridade === escolaridade;
+                const matchOrigem = origem === 'todos' || item.origem.includes(origem);
+                const matchSearch = item.cargo.toLowerCase().includes(search) || item.area.toLowerCase().includes(search);
+
+                return matchRegime && matchEscolaridade && matchOrigem && matchSearch;
+            });
+
+            if (currentSortColumn) {
+                applySort(currentSortColumn, isSortAsc);
+            } else {
+                renderTable(currentFilteredData);
+            }
+        }
+
+        function sortTable(column) {
+            if (currentSortColumn === column) {
+                isSortAsc = !isSortAsc;
+            } else {
+                currentSortColumn = column;
+                isSortAsc = true;
+            }
+            applySort(column, isSortAsc);
+        }
+
+        function applySort(col, asc) {
+            currentFilteredData.sort((a, b) => {
+                let valA = a[col];
+                let valB = b[col];
+
+                if (typeof valA === 'string') valA = valA.toLowerCase();
+                if (typeof valB === 'string') valB = valB.toLowerCase();
+
+                if (valA < valB) return asc ? -1 : 1;
+                if (valA > valB) return asc ? 1 : -1;
+                return 0;
+            });
+            renderTable(currentFilteredData);
+        }
+
+        // Modal Logic
+        function openModal(item) {
+            document.getElementById('modal-title').textContent = item.cargo;
+            document.getElementById('modal-subtitle').textContent = `${item.regime} | ${item.origem} | ${item.escolaridade}`;
+            
+            document.getElementById('modal-body').innerHTML = `
+                <div class="grid grid-cols-2 gap-3 bg-gray-50 p-3 rounded border border-gray-200">
+                    <div><strong>Vagas Totais:</strong> ${item.vagas.toLocaleString('pt-BR')}</div>
+                    <div><strong>Concorrência:</strong> ${item.concorrencia} c/v</div>
+                    <div><strong>Remuneração Total:</strong> R$ ${item.remuneracao.toLocaleString('pt-BR', {minimumFractionDigits: 2})}</div>
+                    <div><strong>Nota comparativa:</strong> ${item.iae.toFixed(2)}</div>
+                </div>
+                <div><strong>Área / Especialidades:</strong> ${item.area}</div>
+                <div><strong>Status do Certame:</strong> ${item.status}</div>
+                <div class="pt-2 border-t text-gray-600 leading-relaxed">
+                    <strong>Análise Analítica do Pesquisador:</strong><br>${item.detalhes}
+                </div>
+            `;
+
+            document.getElementById('modal-detail').classList.remove('hidden');
+        }
+
+        document.getElementById('modal-close-btn').onclick = () => document.getElementById('modal-detail').classList.add('hidden');
+        document.getElementById('modal-dismiss-btn').onclick = () => document.getElementById('modal-detail').classList.add('hidden');
+
+        // Event Listeners for Filters
+        document.getElementById('filter-regime').addEventListener('change', filterData);
+        document.getElementById('filter-escolaridade').addEventListener('change', filterData);
+        document.getElementById('filter-origem').addEventListener('change', filterData);
+        document.getElementById('search-input').addEventListener('input', filterData);
+
+        // Chart.js Implementations
+        window.addEventListener('DOMContentLoaded', () => {
+            renderTable(dataset);
+
+            // Chart 1: Distribution Doughnut Chart
+            const ctxDist = document.getElementById('chartDistribution').getContext('2d');
+            new Chart(ctxDist, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Efetivo Superior', 'Efetivo Médio', 'Temporário Médio', 'Temporário Fundamental'],
+                    datasets: [{
+                        data: [595, 300, 20708, 27330],
+                        backgroundColor: ['#064E3B', '#1E3A8A', '#D97706', '#7C3AED']
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { position: 'bottom', labels: { boxWidth: 12, font: { size: 11 } } }
+                    }
+                }
+            });
+
+            // Chart 2: Salary Comparison Grouped Bar Chart
+            const ctxSal = document.getElementById('chartSalaries').getContext('2d');
+            new Chart(ctxSal, {
+                type: 'bar',
+                data: {
+                    labels: ['Técnico (Base)', 'Técnico (GQ III)', 'Analista (Base)', 'Analista (Doutor)', 'Pesquisador (Doutor)'],
+                    datasets: [
+                        {
+                            label: 'Inicial Jan/2025 (R$)',
+                            data: [4587, 6874, 10906, 14314, 15491],
+                            backgroundColor: '#064E3B'
+                        },
+                        {
+                            label: 'Topo Abr/2026 (R$)',
+                            data: [6616, 10145, 17759, 24146, 24146],
+                            backgroundColor: '#1E3A8A'
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: { beginAtZero: true, ticks: { font: { size: 10 } } },
+                        x: { ticks: { font: { size: 10 } } }
+                    },
+                    plugins: {
+                        legend: { position: 'bottom', labels: { boxWidth: 12, font: { size: 11 } } }
+                    }
+                }
+            });
+
+            // Chart 3: IAE Ranking Horizontal Bar Chart
+            const ctxIAE = document.getElementById('chartIAE').getContext('2d');
+            const sortedByIAE = [...dataset].sort((a,b) => b.iae - a.iae);
+
+            new Chart(ctxIAE, {
+                type: 'bar',
+                data: {
+                    labels: sortedByIAE.map(d => d.cargo.length > 20 ? d.cargo.substring(0,20) + '...' : d.cargo),
+                    datasets: [{
+                        label: 'Nota comparativa',
+                        data: sortedByIAE.map(d => d.iae),
+                        backgroundColor: '#064E3B'
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: { beginAtZero: true, ticks: { font: { size: 10 } } },
+                        y: { ticks: { font: { size: 10 } } }
+                    },
+                    plugins: {
+                        legend: { display: false }
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>

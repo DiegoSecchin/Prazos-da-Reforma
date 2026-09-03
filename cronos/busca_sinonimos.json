@@ -1,0 +1,21 @@
+{
+  "_comentario": "Mapeamento de termos equivalentes para a busca. Cada chave e seus valores são tratados como equivalentes nos dois sentidos: buscar qualquer um deles busca todos. Edite livremente e publique — a busca lê este arquivo em tempo de execução, sem mexer no código.",
+  "split payment": ["fracionamento", "pagamento fracionado", "retenção na fonte"],
+  "cashback": ["devolução", "restituição progressiva", "crédito ao consumidor"],
+  "cclasstrib": ["classificação tributária", "código de classificação"],
+  "ibs": ["imposto sobre bens e serviços"],
+  "cbs": ["contribuição sobre bens e serviços"],
+  "is": ["imposto seletivo"],
+  "fcbf": ["fundo de compensação", "fundo de benefícios fiscais"],
+  "cgibs": ["comitê gestor", "comitê gestor do ibs"],
+  "cst": ["código de situação tributária"],
+  "cib": ["cadastro imobiliário brasileiro"],
+  "nfe": ["nf-e", "nota fiscal eletrônica"],
+  "nfse": ["nfs-e", "nota fiscal de serviços eletrônica", "dps"],
+  "cte": ["ct-e", "conhecimento de transporte eletrônico"],
+  "iva dual": ["iva", "imposto sobre valor agregado"],
+  "ec 132": ["emenda constitucional 132", "reforma tributária do consumo"],
+  "lc 214": ["lei complementar 214"],
+  "lc 227": ["lei complementar 227"],
+  "ccredpres": ["crédito presumido", "código de crédito presumido"]
+}

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#020711" />
+    <meta
+      name="description"
+      content="Banco com 2.000 questões para concursos, organizado por matéria, nível e progresso de estudo."
+    />
+    <title>Banco de Questões | Prazo para Aprovação</title>
+    <link rel="stylesheet" href="/questoes-de-concurso/styles.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="back-link" href="/material-para-concursos-publicos/" aria-label="Voltar para Material para Concursos Públicos">
+        <span aria-hidden="true">←</span> Material para Concursos
+      </a>
+      <a class="brand" href="/educacional/" aria-label="Página inicial de Prazo para Aprovação">
+        <span>PRAZOS PARA</span><strong>APROVAÇÃO</strong>
+      </a>
+      <button class="ghost-button" id="reset-progress" type="button">Zerar progresso</button>
+    </header>
+
+    <main>
+      <section class="hero" id="catalog-view">
+        <div class="eyebrow"><span></span> Seu centro de treinamento</div>
+        <h1>BANCO DE<br /><em>QUESTÕES</em></h1>
+        <p class="hero-copy">
+          Escolha uma matéria e avance como em uma prova: uma questão por vez, com nível,
+          correção comentada e progresso salvo neste aparelho.
+        </p>
+
+        <div class="stats" aria-label="Resumo do banco">
+          <article><strong id="total-questions">2.000</strong><span>questões distintas</span></article>
+          <article><strong id="total-subjects">20</strong><span>matérias</span></article>
+          <article><strong id="seen-total">0</strong><span>já respondidas</span></article>
+          <article><strong id="accuracy-total">—</strong><span>aproveitamento</span></article>
+        </div>
+
+        <section class="control-panel" aria-labelledby="training-title">
+          <div>
+            <span class="section-index">01</span>
+            <div>
+              <h2 id="training-title">MONTE SEU TREINO</h2>
+              <p>Você pode ajustar os filtros antes ou depois de escolher a matéria.</p>
+            </div>
+          </div>
+          <div class="filters">
+            <label>
+              <span>Nível</span>
+              <select id="level-filter">
+                <option value="all">Todos os níveis</option>
+                <option value="1">Básico</option>
+                <option value="2">Intermediário</option>
+                <option value="3">Avançado</option>
+              </select>
+            </label>
+            <label>
+              <span>Tamanho</span>
+              <select id="session-size">
+                <option value="10">10 questões</option>
+                <option value="20" selected>20 questões</option>
+                <option value="40">40 questões</option>
+                <option value="all">Todas disponíveis</option>
+              </select>
+            </label>
+            <label class="toggle-label">
+              <input id="unseen-only" type="checkbox" checked />
+              <span class="toggle" aria-hidden="true"></span>
+              Priorizar não vistas
+            </label>
+            <button class="primary-button" id="random-session" type="button">Simulado misto</button>
+          </div>
+        </section>
+
+        <section class="catalog" aria-labelledby="subjects-title">
+          <div class="section-heading">
+            <div><span class="section-index">02</span><h2 id="subjects-title">ESCOLHA A MATÉRIA</h2></div>
+            <label class="search-box">
+              <span class="sr-only">Buscar matéria</span>
+              <input id="subject-search" type="search" placeholder="Buscar matéria" autocomplete="off" />
+              <span aria-hidden="true">⌕</span>
+            </label>
+          </div>
+          <div class="loading" id="loading-state" role="status">Preparando seu banco de questões…</div>
+          <div class="subject-grid" id="subject-grid"></div>
+          <p class="empty-state" id="empty-state" hidden>Nenhuma matéria corresponde à busca.</p>
+        </section>
+
+        <aside class="legacy-note">
+          <div>
+            <span class="archive-mark" aria-hidden="true">+</span>
+            <div><strong>Acervo anterior preservado</strong><span>A página temática de Reforma Tributária continua disponível.</span></div>
+          </div>
+          <a href="/questoes-de-concurso/reforma-tributaria.html">Abrir acervo anterior <span aria-hidden="true">↗</span></a>
+        </aside>
+      </section>
+
+      <section class="quiz-view" id="quiz-view" hidden aria-live="polite">
+        <div class="quiz-shell">
+          <button class="quiz-back" id="quiz-back" type="button"><span aria-hidden="true">←</span> Voltar às matérias</button>
+          <div class="quiz-progress" aria-label="Progresso da sessão">
+            <div><span id="quiz-position">Questão 1 de 20</span><strong id="quiz-score">0 acertos</strong></div>
+            <div class="progress-track"><span id="quiz-progress-bar"></span></div>
+          </div>
+
+          <article class="question-card">
+            <header>
+              <div class="question-tags">
+                <span id="question-subject">Matéria</span>
+                <span id="question-level">Nível</span>
+                <span id="question-format">Formato</span>
+              </div>
+              <span class="question-id" id="question-id"></span>
+            </header>
+            <p class="question-topic" id="question-topic"></p>
+            <h2 id="question-statement"></h2>
+            <form id="answer-form">
+              <fieldset>
+                <legend class="sr-only">Escolha uma resposta</legend>
+                <div class="answers" id="answers"></div>
+              </fieldset>
+              <div class="quiz-actions">
+                <button class="secondary-button" id="skip-question" type="button">Pular</button>
+                <button class="primary-button" id="check-answer" type="submit" disabled>Confirmar resposta</button>
+              </div>
+            </form>
+            <section class="feedback" id="feedback" hidden>
+              <div class="feedback-title"><span id="feedback-icon"></span><strong id="feedback-heading"></strong></div>
+              <p id="feedback-copy"></p>
+              <p class="legal-source" id="legal-source" hidden></p>
+              <div class="glossary-links" id="glossary-links"></div>
+              <button class="primary-button" id="next-question" type="button">Próxima questão <span aria-hidden="true">→</span></button>
+            </section>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <div class="dialog-backdrop" id="finish-dialog" hidden>
+      <section class="finish-card" role="dialog" aria-modal="true" aria-labelledby="finish-title">
+        <span class="finish-glow" aria-hidden="true"></span>
+        <p class="eyebrow">Sessão concluída</p>
+        <h2 id="finish-title">TREINO<br /><em>FINALIZADO</em></h2>
+        <strong id="finish-score">0/0</strong>
+        <p id="finish-copy"></p>
+        <div><button class="secondary-button" id="finish-catalog" type="button">Escolher matéria</button><button class="primary-button" id="repeat-session" type="button">Novo treino</button></div>
+      </section>
+    </div>
+
+    <noscript>Ative o JavaScript para usar o banco de questões.</noscript>
+    <script src="/questoes-de-concurso/app.js" defer></script>
+  </body>
+</html>

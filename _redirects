@@ -1,0 +1,16 @@
+# Consolidação Educacional — TCE/MA
+/tce-ma /educacional/concursos/tce-ma/ 301
+/tce-ma/ /educacional/concursos/tce-ma/ 301
+/tce-ma/geografia /educacional/concursos/tce-ma/geografia/ 301
+/tce-ma/geografia/ /educacional/concursos/tce-ma/geografia/ 301
+/educacional/concursos/tribunal-de-contas-do-estado-do-maranhao /educacional/concursos/tce-ma/ 301
+/educacional/concursos/tribunal-de-contas-do-estado-do-maranhao/ /educacional/concursos/tce-ma/ 301
+
+# Preparatório Geral — Concursos
+/educacional/concursos/preparatorio-geral /educacional/concursos/preparatorio-geral/index.html 200
+/educacional/concursos/preparatorio-geral/ /educacional/concursos/preparatorio-geral/index.html 200
+/educacional/concursos/preparatorio-geral/questoes /educacional/concursos/preparatorio-geral/questoes/index.html 200
+/educacional/concursos/preparatorio-geral/questoes/ /educacional/concursos/preparatorio-geral/questoes/index.html 200
+
+# Rotas dinâmicas dos Guias Práticos
+/guias-praticos/* /guias-praticos/index.html 200

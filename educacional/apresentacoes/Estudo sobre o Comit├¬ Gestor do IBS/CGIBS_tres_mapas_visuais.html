@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A máquina do IBS — três mapas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600;9..144,700&family=Sora:wght@300;400;600&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --noite:#0d1030;
+  --noite-2:#141838;
+  --noite-3:#1c2148;
+  --linha:#2c3260;
+  --lua:#ecebf6;
+  --bruma:#9aa0c8;
+  --latao:#d9a93c;
+  --latao-claro:#f0cd7c;
+  --agua:#3fbfae;
+  --coral:#ec6a5c;
+  --lilas:#8e8fd4;
+  --display:'Fraunces',Georgia,serif;
+  --corpo:'Sora',system-ui,sans-serif;
+  --dado:'DM Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--noite);color:var(--lua);
+  font-family:var(--corpo);font-weight:300;line-height:1.62;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.55;
+  background:
+    radial-gradient(1100px 620px at 78% -8%, rgba(217,169,60,.13), transparent 62%),
+    radial-gradient(900px 700px at 8% 26%, rgba(63,191,174,.10), transparent 60%),
+    radial-gradient(1000px 800px at 50% 108%, rgba(142,143,212,.13), transparent 62%);
+}
+body::after{
+  content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.045;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/></filter><rect width='180' height='180' filter='url(%23n)'/></svg>");
+}
+.camada{position:relative;z-index:2}
+.faixa{max-width:1180px;margin:0 auto;padding:0 30px}
+
+/* ---------------- capa ---------------- */
+.abertura{min-height:92vh;display:grid;align-content:center;gap:30px;padding:90px 0 70px}
+.selo{
+  font-family:var(--dado);font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;
+  color:var(--latao);display:flex;align-items:center;gap:16px;
+}
+.selo::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,var(--latao),transparent)}
+.abertura h1{
+  font-family:var(--display);font-weight:300;font-size:clamp(3rem,8.4vw,6.6rem);
+  line-height:.94;letter-spacing:-.035em;margin:0;max-width:16ch;
+}
+.abertura h1 em{
+  font-style:italic;font-weight:600;
+  background:linear-gradient(96deg,var(--latao-claro),var(--agua) 74%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.abertura .sub{font-size:clamp(1.02rem,2vw,1.24rem);color:var(--bruma);max-width:56ch;margin:0}
+.indice{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:26px;border-top:1px solid var(--linha)}
+@media (max-width:760px){.indice{grid-template-columns:1fr}}
+.indice a{
+  text-decoration:none;color:inherit;padding:24px 22px 26px;display:grid;gap:9px;
+  border-right:1px solid var(--linha);transition:.4s cubic-bezier(.2,.7,.3,1);
+}
+.indice a:last-child{border-right:0}
+.indice a:hover{background:rgba(236,235,246,.045)}
+.indice .num{font-family:var(--dado);font-size:.74rem;color:var(--latao);letter-spacing:.2em}
+.indice .tit{font-family:var(--display);font-size:1.32rem;font-weight:400;line-height:1.18}
+.indice .des{font-size:.86rem;color:var(--bruma);line-height:1.55}
+.indice a:focus-visible{outline:2px solid var(--latao);outline-offset:-2px}
+
+/* ---------------- atos ---------------- */
+.ato{padding:110px 0 60px;border-top:1px solid var(--linha)}
+.ato-cab{display:grid;gap:16px;margin-bottom:46px;max-width:70ch}
+.ato-num{
+  font-family:var(--dado);font-size:.73rem;letter-spacing:.3em;text-transform:uppercase;color:var(--agua);
+}
+.ato h2{
+  font-family:var(--display);font-weight:300;font-size:clamp(2rem,4.6vw,3.35rem);
+  line-height:1.06;letter-spacing:-.028em;margin:0;
+}
+.ato h2 b{font-weight:600;font-style:italic;color:var(--latao-claro)}
+.ato .lede{color:var(--bruma);font-size:1.02rem;margin:0;max-width:62ch}
+.pista{
+  font-family:var(--dado);font-size:.75rem;color:var(--bruma);
+  border-left:2px solid var(--latao);padding:3px 0 3px 14px;
+}
+
+/* ---------------- ato 1: roda ---------------- */
+.roda-wrap{display:grid;grid-template-columns:1fr 372px;gap:44px;align-items:start}
+@media (max-width:1040px){.roda-wrap{grid-template-columns:1fr}}
+#roda{width:100%;height:auto;display:block;overflow:visible}
+#roda .aro{fill:none;stroke:var(--linha);stroke-width:1}
+#roda .corda{fill:none;stroke-width:1.6;opacity:.42;transition:opacity .35s ease,stroke-width .35s ease}
+#roda .corda.viva{opacity:1;stroke-width:2.6}
+#roda .corda.morta{opacity:.07}
+#roda .no{cursor:pointer}
+#roda .no circle{transition:.35s cubic-bezier(.2,.7,.3,1)}
+#roda .no text{
+  font-family:var(--corpo);font-size:12.5px;fill:var(--lua);font-weight:400;
+  transition:.35s ease;pointer-events:none;
+}
+#roda .no .marca{font-family:var(--dado);font-size:10px;fill:var(--bruma)}
+#roda .no.apaga circle{opacity:.22}
+#roda .no.apaga text{opacity:.2}
+#roda .no.foco text{fill:#fff;font-weight:600}
+#roda .no:focus-visible circle{stroke:var(--latao);stroke-width:3}
+#roda .miolo .nome{font-family:var(--display);font-size:30px;font-weight:600;fill:var(--lua);letter-spacing:-.5px}
+#roda .miolo .pe{font-family:var(--dado);font-size:9.5px;fill:var(--bruma);letter-spacing:.16em}
+.painel-lado{
+  border:1px solid var(--linha);background:linear-gradient(160deg,rgba(28,33,72,.75),rgba(13,16,48,.5));
+  padding:28px 26px;display:grid;gap:14px;position:sticky;top:26px;backdrop-filter:blur(6px);
+}
+.painel-lado .etiqueta{
+  font-family:var(--dado);font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--latao);
+}
+.painel-lado h3{font-family:var(--display);font-weight:400;font-size:1.5rem;line-height:1.16;margin:0}
+.painel-lado p{margin:0;font-size:.94rem;color:#d5d4e8}
+.painel-lado .fonte{
+  font-family:var(--dado);font-size:.76rem;color:var(--agua);
+  border-top:1px solid var(--linha);padding-top:13px;line-height:1.65;
+}
+.chaves{display:flex;flex-wrap:wrap;gap:20px;margin-top:30px;font-family:var(--dado);font-size:.74rem;color:var(--bruma)}
+.chaves i{display:inline-block;width:22px;height:2px;margin-right:9px;vertical-align:middle}
+
+/* ---------------- ato 2: sankey ---------------- */
+.rio-wrap{border:1px solid var(--linha);padding:34px 30px 26px;background:rgba(20,24,56,.42)}
+#rio{width:100%;height:auto;display:block;overflow:visible}
+#rio .fita{transition:opacity .4s ease}
+#rio .fita.apaga{opacity:.13}
+#rio .bloco{cursor:pointer}
+#rio .bloco rect{transition:.3s ease}
+#rio .bloco:hover rect{filter:brightness(1.28)}
+#rio text.rot{font-family:var(--corpo);font-size:12.5px;fill:var(--lua);font-weight:400}
+#rio text.val{font-family:var(--dado);font-size:12px;fill:var(--latao-claro)}
+#rio text.col{font-family:var(--dado);font-size:10px;fill:var(--bruma);letter-spacing:.2em;text-transform:uppercase}
+.leitura-rio{
+  margin-top:24px;border-left:2px solid var(--agua);padding:6px 0 6px 18px;min-height:64px;
+}
+.leitura-rio b{font-family:var(--display);font-weight:600;font-size:1.06rem;display:block;margin-bottom:5px}
+.leitura-rio span{color:var(--bruma);font-size:.94rem}
+.escada{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:44px;align-items:end}
+@media (max-width:760px){.escada{grid-template-columns:repeat(4,1fr)}}
+.degrau{display:grid;gap:9px;justify-items:center;text-align:center}
+.degrau .haste{
+  width:100%;background:linear-gradient(180deg,var(--latao),rgba(217,169,60,.18));
+  border-top:2px solid var(--latao-claro);transition:height .9s cubic-bezier(.2,.8,.25,1);
+}
+.degrau.fim .haste{background:linear-gradient(180deg,var(--agua),rgba(63,191,174,.18));border-top-color:var(--agua)}
+.degrau .pct{font-family:var(--dado);font-size:.88rem;color:var(--lua)}
+.degrau .ano{font-family:var(--dado);font-size:.72rem;color:var(--bruma)}
+
+/* ---------------- ato 3: tempo ---------------- */
+.peneira{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:34px}
+.peneira button{
+  font-family:var(--dado);font-size:.75rem;letter-spacing:.05em;padding:7px 16px;cursor:pointer;
+  border:1px solid var(--linha);background:transparent;color:var(--bruma);border-radius:100px;transition:.3s ease;
+}
+.peneira button:hover{color:var(--lua);border-color:var(--bruma)}
+.peneira button.on{color:var(--noite);background:var(--latao);border-color:var(--latao);font-weight:500}
+.peneira button:focus-visible{outline:2px solid var(--agua);outline-offset:3px}
+.tempo{position:relative;padding-left:46px}
+.tempo::before{
+  content:"";position:absolute;left:13px;top:10px;bottom:10px;width:1px;
+  background:linear-gradient(180deg,transparent,var(--linha) 8%,var(--linha) 92%,transparent);
+}
+.evento{
+  position:relative;border:0;background:none;text-align:left;width:100%;cursor:pointer;
+  padding:19px 20px 19px 0;color:inherit;font-family:inherit;display:grid;gap:5px;
+  border-bottom:1px solid rgba(44,50,96,.5);transition:.35s cubic-bezier(.2,.7,.3,1);
+}
+.evento::before{
+  content:"";position:absolute;left:-38px;top:27px;width:9px;height:9px;border-radius:50%;
+  background:var(--noite);border:1px solid var(--bruma);transition:.35s ease;
+}
+.evento:hover{padding-left:12px}
+.evento:hover::before{border-color:var(--latao);background:var(--latao)}
+.evento.on{padding-left:12px;background:linear-gradient(90deg,rgba(217,169,60,.09),transparent 70%)}
+.evento.on::before{
+  border-color:var(--latao);background:var(--latao);
+  box-shadow:0 0 0 5px rgba(217,169,60,.16),0 0 20px rgba(217,169,60,.5);
+}
+.evento:focus-visible{outline:1px solid var(--agua);outline-offset:2px}
+.evento .quando{font-family:var(--dado);font-size:.78rem;color:var(--latao);letter-spacing:.05em}
+.evento .oque{font-family:var(--display);font-size:1.22rem;font-weight:400;line-height:1.22}
+.evento .detalhe{
+  display:grid;gap:12px;max-height:0;opacity:0;overflow:hidden;
+  transition:max-height .55s cubic-bezier(.2,.8,.25,1),opacity .4s ease,margin .4s ease;
+}
+.evento.on .detalhe{max-height:400px;opacity:1;margin-top:8px}
+.evento .detalhe p{margin:0;font-size:.95rem;color:#d0cfe6;max-width:74ch}
+.evento .detalhe .rodape{font-family:var(--dado);font-size:.76rem;color:var(--bruma);line-height:1.7;max-width:74ch}
+.selos{display:flex;flex-wrap:wrap;gap:7px}
+.selos span{
+  font-family:var(--dado);font-size:.71rem;color:var(--agua);
+  border:1px solid rgba(63,191,174,.35);padding:2px 10px;border-radius:100px;
+}
+.evento.esconde{display:none}
+.evento.futuro::before{border-style:dashed;background:transparent}
+.evento.futuro .quando{color:var(--lilas)}
+
+/* ---------------- rodapé ---------------- */
+.fim{
+  border-top:1px solid var(--linha);margin-top:96px;padding:40px 0 70px;
+  font-family:var(--dado);font-size:.76rem;color:var(--bruma);line-height:1.85;
+}
+.fim b{color:var(--lua);font-weight:500}
+.reveal{opacity:0;transform:translateY(22px)}
+.reveal.vis{opacity:1;transform:none;transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.25,1)}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  .reveal{opacity:1!important;transform:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<div class="camada">
+
+<header class="faixa abertura">
+  <p class="selo">LC 227 / 2026 · arts. 25 a 53</p>
+  <h1>A máquina que <em>administra</em> o imposto de 5.570 entes</h1>
+  <p class="sub">Três mapas para ver o Comitê Gestor do IBS por dentro: de onde vem cada competência, por onde passa cada real, e como o órgão foi montado em sete meses.</p>
+  <nav class="indice">
+    <a href="#ato1"><span class="num">01</span><span class="tit">A roda das competências</span><span class="des">O que o art. 2º entrega a cada uma das nove diretorias</span></a>
+    <a href="#ato2"><span class="num">02</span><span class="tit">O rio do dinheiro</span><span class="des">Os R$ 5,15 bilhões de 2027, do fato gerador à última despesa</span></a>
+    <a href="#ato3"><span class="num">03</span><span class="tit">Sete meses</span><span class="des">Da sanção à posse dos diretores, marco a marco</span></a>
+  </nav>
+</header>
+
+<!-- ================= ATO 1 ================= -->
+<section class="faixa ato" id="ato1">
+  <div class="ato-cab reveal">
+    <p class="ato-num">Mapa 01 — competência e execução</p>
+    <h2>Nada chega a uma diretoria <b>sem passar pelo art. 2º</b></h2>
+    <p class="lede">O anel externo traz as competências que os entes só podem exercer por meio do Comitê. O anel interno, quem as executa lá dentro. Cada corda é uma atribuição descendo do art. 2º para o art. 30.</p>
+    <p class="pista">Toque em qualquer ponto para acender só as cordas dele.</p>
+  </div>
+
+  <div class="roda-wrap">
+    <div>
+      <svg id="roda" viewBox="0 0 900 900" role="img" aria-label="Diagrama de cordas ligando as competências do artigo 2º às diretorias dos artigos 31 a 39"></svg>
+      <p class="chaves">
+        <span><i style="background:var(--latao)"></i>Vínculo textual — as duas normas nomeiam a mesma atividade</span>
+        <span><i style="background:var(--lilas);opacity:.6"></i>Vínculo funcional — leitura, não literalidade</span>
+      </p>
+    </div>
+    <aside class="painel-lado" id="painel1"></aside>
+  </div>
+</section>
+
+<!-- ================= ATO 2 ================= -->
+<section class="faixa ato" id="ato2">
+  <div class="ato-cab reveal">
+    <p class="ato-num">Mapa 02 — o percurso do real</p>
+    <h2>Metade do imposto <b>não sai do Comitê</b> — por enquanto</h2>
+    <p class="lede">Em 2027 o IBS roda a 0,1%, alíquota de teste. A largura de cada fita é proporcional ao valor: os R$ 5,15 bilhões estimados entram à esquerda e terminam, à direita, como despesa fixada.</p>
+    <p class="pista">Passe por qualquer bloco para isolar o caminho dele.</p>
+  </div>
+
+  <div class="rio-wrap reveal">
+    <svg id="rio" viewBox="0 0 1040 560" role="img" aria-label="Fluxo do produto da arrecadação do IBS até a despesa do Comitê Gestor"></svg>
+    <div class="leitura-rio" id="leitura-rio">
+      <b>Dois patrimônios, um caixa</b>
+      <span>O art. 45, § 1º, separa o que é receita do órgão do que é imposto apenas custodiado. A retenção do art. 48 acontece no mesmo ato da distribuição — o valor já sai retido, sem repasse posterior dos entes.</span>
+    </div>
+  </div>
+
+  <div class="ato-cab reveal" style="margin-top:76px">
+    <p class="ato-num">e depois</p>
+    <h2>O percentual cai em degraus até <b>0,2%</b></h2>
+    <p class="lede">O art. 51 antecipou a desproporção da partida: percentual alto sobre base mínima, convergindo até o teto permanente do art. 47. Não é desproporção — é calendário.</p>
+  </div>
+  <div class="escada" id="escada"></div>
+</section>
+
+<!-- ================= ATO 3 ================= -->
+<section class="faixa ato" id="ato3">
+  <div class="ato-cab reveal">
+    <p class="ato-num">Mapa 03 — construção institucional</p>
+    <h2>Sete meses entre a sanção e a <b>estrutura completa</b></h2>
+    <p class="lede">Dezessete marcos, cada um com o ato que o formalizou e os artigos do bloco que ele aciona.</p>
+    <p class="pista">Filtre pela natureza do marco, ou abra qualquer um.</p>
+  </div>
+
+  <div class="peneira" id="peneira">
+    <button class="on" data-f="todos">Tudo</button>
+    <button data-f="norma">Norma</button>
+    <button data-f="governanca">Governança</button>
+    <button data-f="orcamento">Orçamento</button>
+    <button data-f="controle">Controle</button>
+  </div>
+  <div class="tempo" id="tempo"></div>
+</section>
+
+<footer class="faixa fim">
+  <b>Fontes.</b> LC 227/2026 e Mensagem de veto nº 36/2026, Planalto · Resoluções CGIBS nº 1 a 17 e Atos Conjuntos RFB/CGIBS, portal do CGIBS · Resolução CGSN nº 192/2026, DOU de 10/08/2026 · Atricon.<br>
+  <b>Corte.</b> Atos e fatos institucionais conferidos até 24 de agosto de 2026. A série de resoluções do CGIBS segue na nº 17, de 30 de julho.
+</footer>
+</div>
+
+<script>
+(function(){
+var NS='http://www.w3.org/2000/svg';
+function el(t,a){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);return e;}
+
+/* ===================== ATO 1 — roda ===================== */
+var COMP=[
+ {id:'c1',t:'Regulamento único e uniformização',m:'art. 2º, caput, I',liga:[['d3',1]]},
+ {id:'c2',t:'Arrecadar, compensar, reter, distribuir',m:'art. 2º, caput, II',liga:[['d2',1],['d9',1]]},
+ {id:'c3',t:'Decidir o contencioso administrativo',m:'art. 2º, caput, III',liga:[['d6',0]]},
+ {id:'c4',t:'Coordenar fiscalização e lançamento',m:'art. 2º, §1º, VI, "a"',liga:[['d1',1]]},
+ {id:'c5',t:'Cobrança judicial e dívida ativa',m:'art. 2º, §1º, VI e VII',liga:[['d8',1]]},
+ {id:'c6',t:'Dados e sistemas com a Receita',m:'art. 2º, §1º, II e III',liga:[['d4',0],['d5',0]]},
+ {id:'c7',t:'Orçamento, finanças e tesouraria',m:'art. 2º, §1º, XIV',liga:[['d9',1]]},
+ {id:'c8',t:'Pessoal, contratações e Escola',m:'art. 2º, §1º, XVI a XX',liga:[['d7',0]]},
+ {id:'c9',t:'Criar obrigações acessórias',m:'art. 2º, §8º',liga:[['d1',0],['d3',0]]}
+];
+var DIR=[
+ {id:'d1',t:'Fiscalização',m:'art. 31',papel:'coordena'},
+ {id:'d2',t:'Arrecadação e Cobrança',m:'art. 32',papel:'executa'},
+ {id:'d3',t:'Tributação',m:'art. 33',papel:'normatiza'},
+ {id:'d4',t:'Informações Econômico-Fiscais',m:'art. 34',papel:'apoio'},
+ {id:'d5',t:'Tecnologia da Informação',m:'art. 35',papel:'apoio'},
+ {id:'d6',t:'Revisão do Crédito Tributário',m:'art. 36',papel:'apoio'},
+ {id:'d7',t:'Administrativa',m:'art. 37',papel:'apoio'},
+ {id:'d8',t:'Procuradorias',m:'art. 38',papel:'apoio'},
+ {id:'d9',t:'Tesouraria',m:'art. 39',papel:'executa'}
+];
+var TEXTO={
+ c1:['Regulamento único','A competência-mãe da Diretoria de Tributação. O art. 33, I, lhe dá a proposta de regulamento único; o inciso III, a uniformização da interpretação. O regulamento em vigor é a Resolução CGIBS nº 6, de 30 de abril de 2026 — 252 páginas.','art. 2º, caput, I → art. 33, I e III'],
+ c2:['Arrecadar e distribuir','Desce para duas diretorias ao mesmo tempo. Arrecadação e Cobrança arrecada e controla retenções e compensações; Tesouraria guarda, distribui e aplica o que fica sob custódia.','art. 2º, caput, II → art. 32, I e II · art. 39, I e II'],
+ c3:['Contencioso administrativo','A Revisão do Crédito Tributário é a diretoria correspondente, mas o julgamento cabe aos órgãos do Título II, fora do bloco 25–53. Por isso a corda aparece como funcional.','art. 2º, caput, III → art. 36'],
+ c4:['Coordenar sem executar','A frase que organiza tudo: a fiscalização, o lançamento e a cobrança administrativa serão realizadas pelas administrações tributárias dos Estados, do Distrito Federal e dos Municípios. A diretoria coordena — não lavra no lugar do auditor do ente.','art. 2º, §1º, VI, "a" → art. 31'],
+ c5:['Dívida ativa','A cobrança judicial fica com as Procuradorias dos entes. O inciso VII permite ao Comitê promover a inscrição em dívida ativa em caso de delegação, preservada a titularidade do ente.','art. 2º, §1º, VI, "b" e "c", e VII → art. 38'],
+ c6:['Dados com a Receita','O compartilhamento recíproco com RFB e PGFN e a gestão do sistema de registro das fiscalizações sustentam as diretorias de Informações Econômico-Fiscais e de TIC. O art. 2º não as nomeia: a corda é de função.','art. 2º, §1º, II e III → arts. 34 e 35'],
+ c7:['Tesouraria','Único inciso do art. 2º em que a palavra tesouraria aparece. É o que autoriza a diretoria a operar caixa próprio, ao lado dos recursos de terceiros que apenas custodia.','art. 2º, §1º, XIV → art. 39'],
+ c8:['Estrutura interna','Cessão de servidores, plano de cargos, concurso para celetistas, terceirização, vantagens dos conselheiros e a Escola Nacional de Tributação — tudo converge para a Diretoria Administrativa.','art. 2º, §1º, XVI a XX → art. 37'],
+ c9:['Obrigações acessórias','O § 8º é curto e categórico: cabe exclusivamente ao CGIBS criar obrigação acessória do IBS. O desenho sai da Tributação; a conformidade é acompanhada pela Fiscalização.','art. 2º, §8º → arts. 31 e 33'],
+ d1:['Fiscalização','Coordena quem fiscaliza. Recebe do art. 2º a integração entre as três esferas e a agenda de conformidade e autorregularização. Titular empossado em 12 de agosto, vindo do Município de Porto Alegre.','art. 31 ← art. 2º, §1º, VI, "a", e §8º'],
+ d2:['Arrecadação e Cobrança','A única a quem a lei atribui o verbo arrecadar sem intermediário. Alimenta a Tesouraria com as informações de receita e produz as projeções que abrem o ciclo orçamentário do art. 47. Titular de Marabá.','art. 32 ← art. 2º, caput, II'],
+ d3:['Tributação','Escreve a norma: regulamento único, atos conjuntos com o Executivo federal, pareceres em soluções de consulta e notas técnicas sobre proposições em tramitação. Titular da SEFAZ de Minas Gerais.','art. 33 ← art. 2º, caput, I, e §8º'],
+ d4:['Informações Econômico-Fiscais','Trata do dado que sustenta estimativa, cruzamento e distribuição. O vínculo com o art. 2º é funcional — o §1º fala em compartilhamento com a RFB sem nomear a diretoria. Titular da SEFAZ do Amazonas.','art. 34 ← art. 2º, §1º, II e III'],
+ d5:['Tecnologia da Informação','Concentra a maior linha de investimento do orçamento de 2027: R$ 1,52 bilhão em infraestrutura tecnológica. Titular da SEFAZ do Rio Grande do Sul.','art. 35 ← art. 2º, §1º, III'],
+ d6:['Revisão do Crédito Tributário','Corresponde à competência de decidir o contencioso, mas o julgamento é matéria do Título II, fora deste recorte. Titular do Município de Japeri.','art. 36 ← art. 2º, caput, III'],
+ d7:['Administrativa','Pessoal, contratações e estrutura interna. É a única cuja atribuição de titular ficou pendente: a relação indica a SEFAZ de Pernambuco, mas a matéria oficial atribui a essa auditora a Secretaria de Gestão da Fazenda.','art. 37 ← art. 2º, §1º, XVI a XX'],
+ d8:['Procuradorias','Coordena a atuação das Procuradorias dos entes na cobrança judicial e na inscrição em dívida ativa. Titular do Município do Rio de Janeiro.','art. 38 ← art. 2º, §1º, VI, "b" e "c"'],
+ d9:['Tesouraria','Executa o dinheiro: guarda, distribui e aplica os recursos custodiados, que o art. 45, §1º, exclui da receita própria. É por aqui que passa a retenção do art. 48. Titular da SEFAZ da Bahia.','art. 39 ← art. 2º, caput, II, e §1º, XIV']
+};
+var svg=document.getElementById('roda'), CX=450, CY=450, R_OUT=352, R_IN=196;
+var pos={}, sel=null;
+function ang(i,n,off){return (i/n)*Math.PI*2 - Math.PI/2 + (off||0);}
+function pt(a,r){return {x:CX+Math.cos(a)*r, y:CY+Math.sin(a)*r};}
+
+var defs=el('defs');
+var g1=el('linearGradient',{id:'gLatao',x1:'0',y1:'0',x2:'1',y2:'1'});
+g1.appendChild(el('stop',{offset:'0','stop-color':'#f0cd7c'}));
+g1.appendChild(el('stop',{offset:'1','stop-color':'#d9a93c'}));
+defs.appendChild(g1);
+var g2=el('radialGradient',{id:'gMiolo'});
+g2.appendChild(el('stop',{offset:'0','stop-color':'#2a3068'}));
+g2.appendChild(el('stop',{offset:'1','stop-color':'#141838'}));
+defs.appendChild(g2);
+svg.appendChild(defs);
+
+svg.appendChild(el('circle',{cx:CX,cy:CY,r:R_OUT,'class':'aro'}));
+svg.appendChild(el('circle',{cx:CX,cy:CY,r:R_IN,'class':'aro'}));
+
+var gCordas=el('g'); svg.appendChild(gCordas);
+var gNos=el('g'); svg.appendChild(gNos);
+
+COMP.forEach(function(c,i){ pos[c.id]=pt(ang(i,COMP.length,-0.02), R_OUT); });
+DIR.forEach(function(d,i){ pos[d.id]=pt(ang(i,DIR.length,Math.PI/9), R_IN); });
+
+var CORDAS=[];
+COMP.forEach(function(c){
+  c.liga.forEach(function(l){
+    var a=pos[c.id], b=pos[l[0]];
+    var p=el('path',{
+      'class':'corda',
+      d:'M '+a.x+' '+a.y+' Q '+CX+' '+CY+' '+b.x+' '+b.y,
+      stroke: l[1] ? 'url(#gLatao)' : '#8e8fd4',
+      'stroke-dasharray': l[1] ? 'none' : '5 5'
+    });
+    gCordas.appendChild(p);
+    CORDAS.push({el:p, a:c.id, b:l[0]});
+  });
+});
+
+var miolo=el('g',{'class':'miolo'});
+miolo.appendChild(el('circle',{cx:CX,cy:CY,r:96,fill:'url(#gMiolo)',stroke:'#2c3260'}));
+var t1=el('text',{x:CX,y:CY-2,'text-anchor':'middle','class':'nome'}); t1.textContent='CGIBS';
+var t2=el('text',{x:CX,y:CY+22,'text-anchor':'middle','class':'pe'}); t2.textContent='ART. 2º, CAPUT';
+var t3=el('text',{x:CX,y:CY+38,'text-anchor':'middle','class':'pe'}); t3.textContent='EXCLUSIVAMENTE';
+miolo.appendChild(t1); miolo.appendChild(t2); miolo.appendChild(t3);
+svg.appendChild(miolo);
+
+function fazNo(item, r, raio, cor, externo, i, n, off){
+  var a=ang(i,n,off), p=pos[item.id];
+  var g=el('g',{'class':'no',tabindex:'0',role:'button'});
+  g.appendChild(el('circle',{cx:p.x,cy:p.y,r:r,fill:cor,stroke:'#0d1030','stroke-width':2}));
+  var esq = Math.cos(a) < -0.02;
+  var lx = p.x + Math.cos(a)*(externo?16:-16);
+  var ly = p.y + Math.sin(a)*(externo?16:-16);
+  var anc = externo ? (esq?'end':'start') : (esq?'start':'end');
+  var t=el('text',{x:lx,y:ly-1,'text-anchor':anc}); t.textContent=item.t;
+  var m=el('text',{x:lx,y:ly+14,'text-anchor':anc,'class':'marca'}); m.textContent=item.m;
+  g.appendChild(t); g.appendChild(m);
+  g.dataset.id=item.id;
+  function toca(){ sel = (sel===item.id)?null:item.id; pinta(); }
+  g.addEventListener('click',toca);
+  g.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){e.preventDefault();toca();} });
+  gNos.appendChild(g);
+  return g;
+}
+COMP.forEach(function(c,i){ fazNo(c,7,R_OUT,'#d9a93c',true,i,COMP.length,-0.02); });
+DIR.forEach(function(d,i){
+  var cor = (d.papel==='executa')?'#3fbfae':(d.papel==='apoio'?'#5a6098':'#8e8fd4');
+  fazNo(d,10,R_IN,cor,false,i,DIR.length,Math.PI/9);
+});
+
+function pinta(){
+  var viz={};
+  if(sel) CORDAS.forEach(function(c){ if(c.a===sel)viz[c.b]=1; if(c.b===sel)viz[c.a]=1; });
+  CORDAS.forEach(function(c){
+    c.el.classList.remove('viva','morta');
+    if(!sel) return;
+    if(c.a===sel||c.b===sel) c.el.classList.add('viva'); else c.el.classList.add('morta');
+  });
+  Array.prototype.forEach.call(gNos.children,function(g){
+    var id=g.dataset.id; g.classList.remove('apaga','foco');
+    if(!sel) return;
+    if(id===sel||viz[id]) g.classList.add('foco'); else g.classList.add('apaga');
+  });
+  var t=TEXTO[sel];
+  document.getElementById('painel1').innerHTML = t
+    ? '<span class="etiqueta">'+(sel[0]==='c'?'Competência':'Diretoria')+'</span><h3>'+t[0]+'</h3><p>'+t[1]+'</p><p class="fonte">'+t[2]+'</p>'
+    : '<span class="etiqueta">A roda inteira</span><h3>Duas frases que convivem</h3><p>A competência é exercida <em>exclusivamente por meio do CGIBS</em>. Mas a fiscalização, o lançamento e a cobrança administrativa <em>serão realizadas pelas administrações tributárias dos Estados, do Distrito Federal e dos Municípios</em>.</p><p>É dessa convivência que nasce a divisão entre as diretorias que executam e as que coordenam.</p><p class="fonte">art. 2º, caput, e §1º, VI, "a"</p>';
+}
+pinta();
+
+/* ===================== ATO 2 — rio ===================== */
+var rio=document.getElementById('rio');
+var ESC=86, TOPO=54, X=[70,300,560,830], LARG=64;
+function bloco(x,y,h,cor,rot,val,id){
+  var g=el('g',{'class':'bloco',tabindex:'0'}); g.dataset.id=id;
+  g.appendChild(el('rect',{x:x,y:y,width:LARG,height:Math.max(h,3),fill:cor,rx:2}));
+  var t=el('text',{x:x+LARG+11,y:y+Math.min(h,22)/1.6+4,'class':'rot'}); t.textContent=rot;
+  var v=el('text',{x:x+LARG+11,y:y+Math.min(h,22)/1.6+21,'class':'val'}); v.textContent=val;
+  g.appendChild(t); g.appendChild(v);
+  rio.appendChild(g);
+  return g;
+}
+function fita(x1,y1,h1,x2,y2,h2,cor,ids){
+  var mx=(x1+x2)/2;
+  var d='M '+x1+' '+y1+
+        ' C '+mx+' '+y1+', '+mx+' '+y2+', '+x2+' '+y2+
+        ' L '+x2+' '+(y2+h2)+
+        ' C '+mx+' '+(y2+h2)+', '+mx+' '+(y1+h1)+', '+x1+' '+(y1+h1)+' Z';
+  var p=el('path',{d:d,fill:cor,opacity:.30,'class':'fita'});
+  p.dataset.ids=ids.join(',');
+  rio.insertBefore(p, rio.firstChild);
+  return p;
+}
+['fonte','repartição','orçamento 2027','despesa fixada'].forEach(function(c,i){
+  var t=el('text',{x:X[i],y:30,'class':'col'}); t.textContent=c; rio.appendChild(t);
+});
+var hTot=5.153*ESC;
+bloco(X[0],TOPO,hTot,'#8e8fd4','Arrecadação estimada do IBS','R$ 5,15 bi · Res. 14, art. 2º','n0');
+var hEnt=2.577*ESC, yEnt=TOPO;
+bloco(X[1],yEnt,hEnt,'#5a6098','Distribuído aos entes','R$ 2,58 bi · art. 45, §1º','n1');
+var yRet=TOPO+hEnt+16, hRet=2.577*ESC;
+bloco(X[1],yRet,hRet,'#d9a93c','Retido para o Comitê','R$ 2,58 bi · 50% · art. 48, I','n2');
+var hUni=1.200*ESC, yUni=yRet+hRet+16;
+bloco(X[1],yUni,hUni,'#3fbfae','Crédito da União','R$ 1,20 bi · art. 52, §6º','n3');
+var hPat=0.108*ESC, yPat=yUni+hUni+16;
+bloco(X[1],yPat,hPat,'#3fbfae','Receita patrimonial','R$ 108 mi · art. 46','n4');
+var hOrc=3.885*ESC, yOrc=yRet;
+bloco(X[2],yOrc,hOrc,'#f0cd7c','Orçamento do CGIBS','R$ 3,88 bi · Res. 15, art. 3º','n5');
+var DESP=[['Reserva de contingência',1.200,'#ec6a5c'],['Investimentos',1.054,'#3fbfae'],['Outras despesas correntes',1.063,'#8e8fd4'],['Pessoal e encargos',0.568,'#d9a93c']];
+var yD=yOrc, blocosD=[];
+DESP.forEach(function(d,i){
+  var h=d[1]*ESC;
+  bloco(X[3],yD,h,d[2],d[0],'R$ '+d[1].toFixed(3).replace('.',',')+' bi','n6'+i);
+  blocosD.push({y:yD,h:h,cor:d[2]});
+  yD+=h+4;
+});
+fita(X[0]+LARG,TOPO,hEnt,X[1],yEnt,hEnt,'#5a6098',['n0','n1']);
+fita(X[0]+LARG,TOPO+hEnt,hRet,X[1],yRet,hRet,'#d9a93c',['n0','n2']);
+fita(X[1]+LARG,yRet,hRet,X[2],yOrc,hRet,'#d9a93c',['n2','n5']);
+fita(X[1]+LARG,yUni,hUni,X[2],yOrc+hRet,hUni,'#3fbfae',['n3','n5']);
+fita(X[1]+LARG,yPat,hPat,X[2],yOrc+hRet+hUni,hPat,'#3fbfae',['n4','n5']);
+var yFrom=yOrc;
+blocosD.forEach(function(b,i){
+  fita(X[2]+LARG,yFrom,b.h,X[3],b.y,b.h,b.cor,['n5','n6'+i]);
+  yFrom+=b.h;
+});
+var LEITURA={
+ n0:['Base artificialmente pequena','Em 2027 o IBS é cobrado a 0,1% — 0,05% estadual e 0,05% municipal, por força do art. 127 do ADCT. A estimativa foi construída de forma indireta, a partir do ICMS e do ISS observados em 2025, porque não existe série histórica do imposto.'],
+ n1:['Receita que só passa','O que vai aos entes nunca foi do Comitê. O art. 45, §1º, separa os dois patrimônios: o orçamento do órgão de um lado, o imposto custodiado de outro.'],
+ n2:['A retenção sai na fonte','Não há repasse posterior dos entes ao Comitê. A retenção do art. 48, I, ocorre no mesmo ato da distribuição, dentro do prazo de três dias contado do encerramento do período de determinação.'],
+ n3:['Sem a União, não fecha','A operação de crédito com custeio federal responde por quase um terço do orçamento. O art. 52, §6º, afasta as vedações do art. 167, III e X, da Constituição, permitindo que ela financie despesa corrente e de pessoal.'],
+ n4:['Remuneração de aplicações','Origem menor, mas prevista no art. 46 como receita própria do órgão, ao lado da repartição do IBS e das operações de crédito.'],
+ n5:['A retenção não cobre a despesa','O orçamento supera a retenção em R$ 1,31 bilhão. Toda a diferença vem de fora do IBS.'],
+ n60:['Quase um terço reservado','A reserva de contingência é de R$ 1,2 bilhão — 30,89% do orçamento, coincidindo com o valor do crédito da União.'],
+ n61:['Onde o dinheiro vira sistema','A maior parte do investimento é infraestrutura tecnológica: R$ 1,52 bilhão no programa de trabalho da Resolução nº 15.'],
+ n62:['Custeio da operação','Contratações, serviços e manutenção da estrutura em implantação.'],
+ n63:['Pessoal e encargos','R$ 567,5 milhões. O limite de despesa total com pessoal, porém, é matéria que o art. 42, §1º, entrega ao regimento interno — instrumento ainda pendente.']
+};
+var fitas=Array.prototype.slice.call(rio.querySelectorAll('.fita'));
+var blocos=Array.prototype.slice.call(rio.querySelectorAll('.bloco'));
+function focoRio(id){
+  fitas.forEach(function(f){
+    f.classList.toggle('apaga', !!id && f.dataset.ids.split(',').indexOf(id)===-1);
+  });
+  var l=LEITURA[id];
+  document.getElementById('leitura-rio').innerHTML = l
+    ? '<b>'+l[0]+'</b><span>'+l[1]+'</span>'
+    : '<b>Dois patrimônios, um caixa</b><span>O art. 45, §1º, separa o que é receita do órgão do que é imposto apenas custodiado. A retenção do art. 48 acontece no mesmo ato da distribuição — o valor já sai retido, sem repasse posterior dos entes.</span>';
+}
+blocos.forEach(function(b){
+  b.addEventListener('mouseenter',function(){focoRio(b.dataset.id);});
+  b.addEventListener('focus',function(){focoRio(b.dataset.id);});
+  b.addEventListener('click',function(){focoRio(b.dataset.id);});
+});
+rio.addEventListener('mouseleave',function(){focoRio(null);});
+
+var DEGRAUS=[['2026','até 100%',100],['2027','50%',50],['2028','50%',50],['2029','2%',12],['2030','1%',9],['2031-32','0,67% a 0,5%',7],['2033+','0,2%',5]];
+var esc=document.getElementById('escada');
+DEGRAUS.forEach(function(d,i){
+  var w=document.createElement('div');
+  w.className='degrau'+(i===DEGRAUS.length-1?' fim':'');
+  w.innerHTML='<span class="pct">'+d[1]+'</span><div class="haste" style="height:0"></div><span class="ano">'+d[0]+'</span>';
+  esc.appendChild(w);
+  setTimeout(function(){ w.querySelector('.haste').style.height=(d[2]*1.9+8)+'px'; }, 220+i*95);
+});
+
+/* ===================== ATO 3 — tempo ===================== */
+var MARCOS=[
+ {d:'13 jan 2026',t:'Sanção da LC 227/2026',c:'norma',p:'Sanção com veto parcial de 14 dispositivos, comunicado pela Mensagem nº 36. Nenhum dos vetos atinge o intervalo 25–53, que chegou íntegro à sanção.',a:['arts. 25 a 53','art. 182'],r:'DOU de 14 de janeiro · autuado no Congresso como VET 8/2026, ainda não apreciado.'},
+ {d:'27 jan 2026',t:'Conselho Superior completo',c:'governanca',p:'Confirmados os 54 representantes titulares — 27 estaduais e distritais indicados pelos governadores, 27 municipais indicados por CNM e FNP.',a:['art. 26','art. 53'],r:'O primeiro mandato dos representantes municipais vigora até 31 de março de 2027.'},
+ {d:'23 fev 2026',t:'Comissões de trabalho transitórias',c:'governanca',p:'Seis comissões — administrativa, jurídica, regimental, regulamentar, operacional e do tesouro — para operar até a instalação das diretorias permanentes.',a:['arts. 30 a 39'],r:'Resolução CGIBS nº 1. Regime encerrado apenas em 12 de agosto.'},
+ {d:'25 fev 2026',t:'Primeira reunião dos Tribunais de Contas',c:'controle',p:'Reunião técnica presencial em Brasília do que viria a ser o Colegiado Nacional de Controle Externo do CGIBS.',a:['art. 40'],r:'São 32 tribunais subnacionais. O TCU está fora, porque a União não tem competência sobre o IBS.'},
+ {d:'8 abr 2026',t:'Regimento Interno Procedimental',c:'norma',p:'A Resolução nº 4 disciplina o funcionamento do Conselho Superior e antecipa o funcionamento dos órgãos do art. 7º enquanto a estrutura definitiva não existe.',a:['art. 26, §3º','art. 27'],r:'Não se confunde com o regimento interno estrutural, que segue pendente até hoje.'},
+ {d:'30 abr 2026',t:'Regulamento do IBS',c:'norma',p:'A Resolução nº 6 aprova o regulamento único do imposto, com 252 páginas — realização direta da competência do art. 2º, caput, I.',a:['art. 33, I'],r:'Principal documento orientador para administrações tributárias e contribuintes.'},
+ {d:'10 jun 2026',t:'Eleição do Diretor-Executivo',c:'governanca',p:'O Conselho Superior elege por unanimidade o primeiro Diretor-Executivo, na 2ª Reunião Ordinária, na sede da CNM em Brasília. Auditor fiscal de município.',a:['art. 26, I','art. 28','art. 53'],r:'Como o art. 53 deu a primeira Presidência aos Estados e ao DF, a chefia executiva coube aos Municípios.'},
+ {d:'12 jun 2026',t:'Convocação para o colegiado de controle',c:'controle',p:'A Atricon oficia os tribunais pedindo a indicação de um conselheiro e um substituto, com critério específico de qualificação para os auditores.',a:['art. 40, §1º'],r:'O CGIBS emitiu Declaração de Ausência de Execução Orçamentária de 2025 — os relatórios dos arts. 41 e 42 saíram zerados.'},
+ {d:'30 jun 2026',t:'Disciplina provisória de contratações',c:'orcamento',p:'A Resolução nº 11 adota subsidiariamente o marco federal de licitações e registra em ato que a Diretoria Executiva ainda não estava plenamente estruturada.',a:['art. 25','art. 26','art. 49'],r:'Vigência atrelada ao 90º dia após a posse da totalidade dos titulares das diretorias.'},
+ {d:'17 jul 2026',t:'Diretrizes orçamentárias de 2027',c:'orcamento',p:'A Resolução nº 12 cria uma etapa de diretrizes que o art. 47 não previa — margem de autoconformação que o bloco deixa ao Conselho Superior.',a:['art. 39','art. 47','art. 51','art. 52'],r:'Na mesma reunião, a minuta de política remuneratória foi retirada de pauta após vazamento. Seguiu-se o PLP 211/2026.'},
+ {d:'29 jul 2026',t:'Percentual e orçamento de 2027',c:'orcamento',p:'As Resoluções nº 14 e 15 rodam pela primeira vez o ciclo do art. 47: estimativa de R$ 5,15 bilhões, retenção de 50% e orçamento de R$ 3,88 bilhões.',a:['art. 47','art. 48','art. 51','art. 52'],r:'DOU de 31 de julho, edição 143. A publicação abriu o prazo de 30 dias do art. 47, §2º.'},
+ {d:'30 jul 2026',t:'Regime de contingência das diretorias',c:'governanca',p:'A Resolução nº 17 atribui a aprovação de atos técnicos ao Diretor-Executivo em conjunto com os Diretores — e, enquanto não empossados, com os Coordenadores das comissões.',a:['art. 25','art. 30, §2º','arts. 31 a 39'],r:'Produz efeitos até a entrada em vigor do regimento interno estrutural.'},
+ {d:'10 ago 2026',t:'CGIBS entra na partilha do Simples',c:'norma',p:'Norma de outro comitê gestor insere o CGIBS entre os destinatários da partilha diária e dos dados analíticos da arrecadação do regime simplificado.',a:['art. 45, §1º','art. 48'],r:'Resolução CGSN nº 192, de 4 de agosto · DOU de 10 de agosto, edição extra.'},
+ {d:'12 ago 2026',t:'Posse das diretorias e do controle interno',c:'governanca',p:'Na 3ª Reunião Ordinária, em São Paulo, tomam posse os titulares das nove diretorias, a Auditoria Interna, a Corregedoria e a 2ª vice-presidência. Seis de origem estadual, cinco municipal.',a:['art. 26','art. 30','arts. 31 a 39'],r:'Data-charneira: atos anteriores foram assinados por estrutura provisória; a partir daqui, pelo titular legal.'},
+ {d:'13 ago 2026',t:'Programa Nacional de Conformidade',c:'norma',p:'Aprovado na reunião do dia 12 e formalizado por ato conjunto com a Receita Federal: adaptação assistida para 2026, com autorregularização até 31 de dezembro.',a:['art. 31, II','art. 2º, §8º'],r:'Ato Conjunto RFB/CGIBS nº 5 · DOU de 13 de agosto, seção 1 · base nos arts. 471-A a 471-C da LC 214/2025.'},
+ {d:'10 nov 2026',t:'Fim da disciplina provisória',c:'orcamento',f:1,p:'Nonagésimo dia após a posse dos diretores, termo final da Resolução nº 11. Depende de confirmação de que todas as nove diretorias foram efetivamente providas.',a:['art. 26','art. 49'],r:'A atribuição da Diretoria Administrativa do art. 30, VII, ainda precisa ser fechada na ata de 12 de agosto.'},
+ {d:'2027',t:'Primeiro exercício pleno',c:'orcamento',f:1,p:'Primeira retenção efetiva em março, dez meses de ingresso, e a execução do orçamento aprovado pelo rito do art. 47.',a:['art. 47','art. 48','art. 52'],r:'Pendente: o regimento interno estrutural, chamado pela lei em cinco pontos do bloco.'}
+];
+var tempo=document.getElementById('tempo'), aberto=13;
+MARCOS.forEach(function(m,i){
+  var b=document.createElement('button');
+  b.className='evento'+(m.f?' futuro':'');
+  b.dataset.cat=m.c;
+  b.innerHTML='<span class="quando">'+m.d+'</span><span class="oque">'+m.t+'</span>'+
+    '<span class="detalhe"><p>'+m.p+'</p><span class="selos">'+m.a.map(function(x){return '<span>'+x+'</span>';}).join('')+
+    '</span><span class="rodape">'+m.r+'</span></span>';
+  b.addEventListener('click',function(){
+    aberto = (aberto===i)?-1:i;
+    Array.prototype.forEach.call(tempo.children,function(c,j){c.classList.toggle('on',j===aberto);});
+  });
+  tempo.appendChild(b);
+});
+Array.prototype.forEach.call(tempo.children,function(c,j){c.classList.toggle('on',j===aberto);});
+document.querySelectorAll('#peneira button').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('#peneira button').forEach(function(x){x.classList.remove('on');});
+    b.classList.add('on');
+    var f=b.dataset.f;
+    Array.prototype.forEach.call(tempo.children,function(c){
+      c.classList.toggle('esconde', f!=='todos' && c.dataset.cat!==f);
+    });
+  });
+});
+
+/* ===================== reveal ===================== */
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target);} });
+  },{threshold:.16});
+  document.querySelectorAll('.reveal').forEach(function(e){io.observe(e);});
+}else{
+  document.querySelectorAll('.reveal').forEach(function(e){e.classList.add('vis');});
+}
+})();
+</script>
+</body>
+</html>

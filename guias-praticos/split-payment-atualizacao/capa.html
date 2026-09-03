@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Split Payment 2028</title>
+  <meta name="description" content="Guia prático em slides do novo marco do Split Payment na Reforma Tributária brasileira, com prazos, regras e referências normativas.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+
+  <style>
+    :root {
+      --paper:      #E9ECF1;
+      --paper-2:    #DFE3EA;
+      --card:       #FFFFFF;
+      --ink:        #14181F;
+      --ink-soft:   #3A414C;
+      --muted:      #626B78;
+      --hairline:   #D3D9E1;
+      --hairline-2: #E4E8ED;
+
+      --accent:      #1B4B82;
+      --accent-deep: #0F3153;
+      --accent-tint: #EAF0F7;
+
+      --critical:      #BE3218;
+      --critical-tint: #FBEDEA;
+      --positive:      #1C6B4E;
+      --positive-tint: #E9F3EE;
+      --transition:      #9C6B0E;
+      --transition-tint: #F7EFDD;
+      --neutral-tag:   #6B7280;
+
+      --shadow: 0 1px 2px rgba(20,24,31,.06), 0 12px 30px -18px rgba(20,24,31,.35);
+      --shadow-soft: 0 1px 2px rgba(20,24,31,.05);
+
+      --cat: var(--accent);
+      --cat-tint: var(--accent-tint);
+
+      --font-display: "Zilla Slab", Georgia, "Times New Roman", serif;
+      --font-body: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+    }
+
+    :root:not([data-theme="light"]) {
+      @media (prefers-color-scheme: dark) {
+        --paper:      #0C0F14;
+        --paper-2:    #10141B;
+        --card:       #161B23;
+        --ink:        #ECEEF2;
+        --ink-soft:   #C4CAD3;
+        --muted:      #929BA8;
+        --hairline:   #2A313B;
+        --hairline-2: #222933;
+
+        --accent:      #6AA7DE;
+        --accent-deep: #A9CBEC;
+        --accent-tint: #16202D;
+
+        --critical:      #EA7A63;
+        --critical-tint: #241413;
+        --positive:      #66BE97;
+        --positive-tint: #12211A;
+        --transition:      #D6A64A;
+        --transition-tint: #221B0E;
+        --neutral-tag:   #8A93A0;
+
+        --shadow: 0 1px 2px rgba(0,0,0,.4), 0 18px 40px -22px rgba(0,0,0,.8);
+        --shadow-soft: 0 1px 2px rgba(0,0,0,.35);
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --paper:      #0C0F14;
+      --paper-2:    #10141B;
+      --card:       #161B23;
+      --ink:        #ECEEF2;
+      --ink-soft:   #C4CAD3;
+      --muted:      #929BA8;
+      --hairline:   #2A313B;
+      --hairline-2: #222933;
+
+      --accent:      #6AA7DE;
+      --accent-deep: #A9CBEC;
+      --accent-tint: #16202D;
+
+      --critical:      #EA7A63;
+      --critical-tint: #241413;
+      --positive:      #66BE97;
+      --positive-tint: #12211A;
+      --transition:      #D6A64A;
+      --transition-tint: #221B0E;
+      --neutral-tag:   #8A93A0;
+
+      --shadow: 0 1px 2px rgba(0,0,0,.4), 0 18px 40px -22px rgba(0,0,0,.8);
+      --shadow-soft: 0 1px 2px rgba(0,0,0,.35);
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      color: var(--ink);
+      background:
+        radial-gradient(120% 80% at 50% -10%, var(--paper-2), transparent 60%),
+        var(--paper);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      display: flex;
+      flex-direction: column;
+      min-height: 100dvh;
+      overflow-x: hidden;
+    }
+
+    /* ---------- Masthead ---------- */
+    .masthead {
+      border-bottom: 1px solid var(--hairline);
+      background: color-mix(in srgb, var(--card) 72%, transparent);
+      backdrop-filter: blur(8px);
+      position: sticky; top: 0; z-index: 20;
+    }
+    .masthead-in {
+      max-width: 1120px; margin: 0 auto;
+      padding: 14px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .brand-mark {
+      width: 38px; height: 38px; flex: none;
+      display: grid; place-items: center;
+      font-family: var(--font-display); font-weight: 700; font-size: 15px; letter-spacing: .5px;
+      color: var(--card); background: var(--ink);
+      border: 2px solid var(--accent);
+    }
+    :root[data-theme="dark"] .brand-mark,
+    :root:not([data-theme="light"]) .brand-mark { }
+    .brand-text { min-width: 0; }
+    .brand-name {
+      font-family: var(--font-display); font-weight: 700; font-size: 17px;
+      letter-spacing: -.01em; line-height: 1.05; color: var(--ink);
+      white-space: nowrap;
+    }
+    .brand-sub {
+      font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .12em;
+      text-transform: uppercase; color: var(--muted); margin-top: 3px;
+    }
+    .mast-right { display: flex; align-items: center; gap: 10px; flex: none; }
+    .counter {
+      font-family: var(--font-mono); font-size: 12px; font-weight: 600;
+      color: var(--ink); border: 1px solid var(--hairline);
+      padding: 4px 9px; letter-spacing: .04em;
+      font-variant-numeric: tabular-nums; white-space: nowrap;
+    }
+    .icon-btn {
+      width: 34px; height: 34px; flex: none;
+      display: grid; place-items: center; cursor: pointer;
+      background: transparent; color: var(--muted);
+      border: 1px solid var(--hairline);
+      font-size: 15px; line-height: 1;
+      transition: color .18s, border-color .18s, background .18s;
+    }
+    .icon-btn:hover { color: var(--ink); border-color: var(--accent); }
+
+    /* progress */
+    .progress { height: 3px; background: var(--hairline-2); position: relative; overflow: hidden; }
+    .progress-fill {
+      position: absolute; inset: 0 auto 0 0; width: 8.33%;
+      background: linear-gradient(90deg, var(--accent), var(--accent-deep));
+      transition: width .45s cubic-bezier(.16,1,.3,1);
+    }
+
+    /* ---------- Stage ---------- */
+    .stage {
+      flex: 1 1 auto;
+      width: 100%; max-width: 1000px; margin: 0 auto;
+      padding: clamp(16px, 3vw, 32px) clamp(12px, 3vw, 24px);
+      display: flex; align-items: center;
+      overflow: hidden;
+    }
+    .viewport { width: 100%; overflow: hidden; }
+    .track {
+      display: flex;
+      transition: transform .5s cubic-bezier(.16,1,.3,1);
+      will-change: transform;
+    }
+    .slide { min-width: 100%; padding: 0 clamp(2px, 1vw, 8px); }
+
+    /* ---------- Sheet ---------- */
+    .sheet {
+      background: var(--card);
+      border: 1px solid var(--hairline);
+      box-shadow: var(--shadow);
+      border-radius: 3px;
+      position: relative;
+      min-height: 460px;
+      padding: clamp(22px, 3.4vw, 40px);
+      display: flex; flex-direction: column;
+      overflow: hidden;
+    }
+    .sheet::before {
+      content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+      background: var(--cat);
+    }
+    .sheet-top {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      margin-bottom: clamp(14px, 2.2vw, 22px);
+    }
+    .index {
+      font-family: var(--font-mono); font-size: 11px; letter-spacing: .16em;
+      color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap;
+    }
+    .index b { color: var(--cat); font-weight: 600; }
+
+    .tag {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-family: var(--font-mono); font-size: 10.5px; font-weight: 600;
+      text-transform: uppercase; letter-spacing: .1em;
+      padding: 5px 10px; border-radius: 2px;
+      background: var(--cat-tint); color: var(--cat);
+      border: 1px solid color-mix(in srgb, var(--cat) 24%, transparent);
+    }
+    .tag::before {
+      content: ""; width: 6px; height: 6px; border-radius: 50%;
+      background: var(--cat); flex: none;
+    }
+
+    .headline {
+      font-family: var(--font-display); font-weight: 700;
+      color: var(--ink); line-height: 1.08; letter-spacing: -.015em;
+      text-wrap: balance;
+      font-size: clamp(1.4rem, 1rem + 1.8vw, 2rem);
+      margin: 0 0 6px;
+    }
+    .sheet.lead .headline { font-size: clamp(1.7rem, 1rem + 3vw, 2.6rem); }
+
+    .body-flow { flex: 1 1 auto; }
+    .lede {
+      font-size: clamp(.95rem, .9rem + .3vw, 1.08rem);
+      line-height: 1.6; color: var(--ink-soft); max-width: 60ch;
+      margin: 10px 0 0;
+    }
+    .fine { font-size: .82rem; line-height: 1.55; color: var(--muted); margin-top: 12px; }
+
+    strong { color: var(--ink); font-weight: 700; }
+    .lede strong, .inset strong, .keyval strong { color: inherit; font-weight: 700; }
+
+    code, .mono { font-family: var(--font-mono); font-size: .82em; }
+    code {
+      background: var(--paper-2); color: var(--ink);
+      padding: 2px 6px; border-radius: 3px;
+      border: 1px solid var(--hairline-2);
+    }
+
+    /* insets */
+    .inset {
+      border-left: 4px solid var(--accent);
+      background: var(--accent-tint);
+      padding: 14px 16px; border-radius: 0 3px 3px 0;
+      margin: 16px 0; font-size: .92rem; line-height: 1.55; color: var(--ink-soft);
+    }
+    .inset.alert { border-left-color: var(--critical); background: var(--critical-tint); }
+    .inset .kicker {
+      display: block; font-family: var(--font-mono); font-weight: 600;
+      font-size: .78rem; letter-spacing: .04em; margin-bottom: 4px; color: var(--critical);
+    }
+
+    /* reason / list rows */
+    .rows { display: flex; flex-direction: column; gap: 12px; margin: 18px 0; }
+    .row {
+      background: var(--paper);
+      border: 1px solid var(--hairline-2);
+      border-left: 3px solid var(--accent);
+      padding: 13px 15px; border-radius: 0 3px 3px 0;
+    }
+    .row.g { border-left-color: var(--positive); }
+    .row.b { border-left-color: var(--accent); }
+    .row h3 {
+      margin: 0 0 3px; font-family: var(--font-body); font-weight: 700;
+      font-size: .92rem; color: var(--ink);
+    }
+    .row p { margin: 0; font-size: .84rem; line-height: 1.5; color: var(--muted); }
+
+    /* big keyfact */
+    .keyfact {
+      border: 1px solid var(--hairline);
+      border-left: 4px solid var(--cat);
+      background: var(--paper);
+      padding: 16px 18px; border-radius: 0 3px 3px 0; margin: 16px 0;
+    }
+    .keyfact .num {
+      font-family: var(--font-display); font-weight: 700;
+      font-size: clamp(1.5rem, 1rem + 2vw, 2rem); color: var(--cat);
+      line-height: 1; letter-spacing: -.01em; display: block;
+    }
+    .keyfact p { margin: 8px 0 0; font-size: .86rem; line-height: 1.5; color: var(--ink-soft); }
+
+    /* countdown (lead slide) */
+    .countdown {
+      display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 22px;
+      margin: 20px 0 4px;
+    }
+    .cd-date {
+      font-family: var(--font-display); font-weight: 700;
+      font-size: clamp(2.6rem, 1rem + 7vw, 4.4rem);
+      line-height: .9; letter-spacing: -.02em; color: var(--ink);
+    }
+    .cd-date span { color: var(--critical); }
+    .cd-meta { font-family: var(--font-mono); font-size: .8rem; letter-spacing: .1em; color: var(--muted); text-transform: uppercase; }
+    .cd-days {
+      font-family: var(--font-mono); font-weight: 600;
+      font-size: 1rem; color: var(--critical);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* key/value ref table */
+    .kvtable { display: flex; flex-direction: column; gap: 8px; margin: 16px 0; }
+    .keyval {
+      display: flex; justify-content: space-between; align-items: baseline; gap: 14px;
+      padding: 11px 14px; background: var(--paper);
+      border: 1px solid var(--hairline-2); border-radius: 3px;
+    }
+    .keyval .k { font-family: var(--font-mono); font-weight: 600; font-size: .82rem; color: var(--ink); }
+    .keyval .v { font-size: .82rem; color: var(--muted); text-align: right; }
+
+    /* checklist */
+    .check { display: flex; flex-direction: column; gap: 10px; margin: 16px 0; }
+    .check label {
+      display: flex; gap: 11px; align-items: flex-start;
+      padding: 12px 14px; background: var(--paper);
+      border: 1px solid var(--hairline-2); border-radius: 3px; cursor: pointer;
+      font-size: .88rem; line-height: 1.45; color: var(--ink-soft);
+      transition: border-color .18s, background .18s;
+    }
+    .check label:hover { border-color: var(--accent); }
+    .check input { appearance: none; -webkit-appearance: none; margin: 1px 0 0; }
+    .check .box {
+      width: 18px; height: 18px; flex: none; margin-top: 1px;
+      border: 1.5px solid var(--muted); border-radius: 3px;
+      display: grid; place-items: center; transition: all .15s;
+    }
+    .check .box::after {
+      content: "✓"; font-size: 12px; font-weight: 700; color: var(--card);
+      opacity: 0; transform: scale(.5); transition: all .15s;
+    }
+    .check input:checked + .box { background: var(--positive); border-color: var(--positive); }
+    .check input:checked + .box::after { opacity: 1; transform: scale(1); }
+    .check input:focus-visible + .box { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+    /* simulator inputs */
+    .sim-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 6px 0 14px; }
+    .field label {
+      display: block; font-family: var(--font-mono); font-size: .68rem;
+      text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-bottom: 5px;
+    }
+    .field input {
+      width: 100%; padding: 9px 11px; font-family: var(--font-mono); font-weight: 600;
+      font-size: .9rem; color: var(--ink); background: var(--paper);
+      border: 1px solid var(--hairline); border-radius: 3px;
+    }
+    .field input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
+
+    /* chart */
+    .chart-wrap { position: relative; width: 100%; max-width: 520px; margin: 4px auto 0; height: 220px; }
+    @media (min-width: 768px) { .chart-wrap { height: 236px; } }
+
+    /* citation footer */
+    .cite {
+      margin-top: auto; padding-top: 16px;
+      border-top: 1px solid var(--hairline-2);
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      font-family: var(--font-mono); font-size: .72rem; letter-spacing: .02em;
+      color: var(--muted); line-height: 1.4;
+    }
+    .cite .src { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .cite .src::before {
+      content: "§"; color: var(--cat); font-weight: 600; font-size: .9rem; flex: none;
+    }
+    .cite .hint { color: var(--accent); white-space: nowrap; }
+    .sim-out { color: var(--critical); font-weight: 600; font-variant-numeric: tabular-nums; }
+
+    /* ---------- Footer nav ---------- */
+    .nav {
+      border-top: 1px solid var(--hairline);
+      background: color-mix(in srgb, var(--card) 72%, transparent);
+      backdrop-filter: blur(8px);
+    }
+    .nav-in {
+      max-width: 1000px; margin: 0 auto; padding: 14px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    .nbtn {
+      font-family: var(--font-body); font-weight: 600; font-size: .82rem;
+      padding: 9px 16px; border-radius: 3px; cursor: pointer;
+      border: 1px solid var(--hairline); background: var(--card); color: var(--ink);
+      display: inline-flex; align-items: center; gap: 7px;
+      transition: border-color .18s, background .18s, color .18s, transform .1s;
+    }
+    .nbtn:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+    .nbtn:active:not(:disabled) { transform: translateY(1px); }
+    .nbtn:disabled { opacity: .38; cursor: default; }
+    .nbtn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    :root[data-theme="dark"] .nbtn.primary,
+    :root:not([data-theme="light"]) .nbtn.primary { color: #0C0F14; }
+    .nbtn.primary:hover:not(:disabled) { background: var(--accent-deep); border-color: var(--accent-deep); color: #fff; }
+    :root[data-theme="dark"] .nbtn.primary:hover,
+    :root:not([data-theme="light"]) .nbtn.primary:hover { color: #0C0F14; }
+    .nbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+    .dots { display: flex; align-items: center; gap: 7px; }
+    .dot {
+      width: 8px; height: 8px; border-radius: 999px; padding: 0;
+      background: var(--hairline); border: none; cursor: pointer;
+      transition: all .2s ease;
+    }
+    .dot:hover { background: var(--muted); }
+    .dot.active { width: 24px; background: var(--accent); }
+    .dot:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+    @media (max-width: 560px) {
+      .nav-in { flex-wrap: wrap; }
+      .dots { order: 3; width: 100%; justify-content: center; }
+      .nbtn { flex: 1; justify-content: center; }
+      .sim-grid { grid-template-columns: 1fr; }
+      .cite { flex-direction: column; align-items: flex-start; gap: 6px; }
+      .brand-sub { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .track, .progress-fill, .dot, .nbtn, .check .box, .check .box::after { transition: none !important; }
+    }
+
+    /* Modo capa: primeira lâmina isolada para a chamada da página principal. */
+    html, body {
+      height: auto !important;
+      min-height: 0 !important;
+      overflow: hidden !important;
+      background: var(--paper) !important;
+    }
+    .masthead, footer.nav { display: none !important; }
+    .stage {
+      display: block !important;
+      width: 100% !important;
+      max-width: none !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      overflow: hidden !important;
+    }
+    .viewport { width: 100% !important; overflow: hidden !important; }
+    .track { display: block !important; transform: none !important; transition: none !important; }
+    .slide { display: none !important; }
+    .slide:first-child {
+      display: block !important;
+      width: 100% !important;
+      min-width: 100% !important;
+      padding: 0 !important;
+    }
+    .slide:first-child .sheet {
+      min-height: 460px !important;
+      border: 0 !important;
+      border-radius: 0 !important;
+      box-shadow: none !important;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Masthead -->
+  <header class="masthead">
+    <div class="masthead-in">
+      <div class="brand">
+        <span class="brand-mark">BR</span>
+        <div class="brand-text">
+          <div class="brand-name">Prazos da Reforma</div>
+          <div class="brand-sub">Guia Prático &middot; Split Payment 2028</div>
+        </div>
+      </div>
+      <div class="mast-right">
+        <span class="counter" id="counter">01 / 12</span>
+        <button class="icon-btn" id="theme-btn" title="Alternar tema" aria-label="Alternar tema claro/escuro">◑</button>
+      </div>
+    </div>
+    <div class="progress"><div class="progress-fill" id="progress"></div></div>
+  </header>
+
+  <!-- Stage -->
+  <main class="stage">
+    <div class="viewport">
+      <div class="track" id="track">
+
+        <!-- 1 -->
+        <section class="slide">
+          <article class="sheet lead" style="--cat:var(--critical);--cat-tint:var(--critical-tint)">
+            <div class="sheet-top">
+              <span class="tag">Fato Gerador Principal</span>
+              <span class="index">SLIDE <b>01</b> / 12</span>
+            </div>
+            <h2 class="headline">Split Payment compulsório adiado para 1&ordm; de janeiro de 2028</h2>
+            <div class="body-flow">
+              <div class="countdown">
+                <div class="cd-date">01·01·<span>2028</span></div>
+                <div>
+                  <div class="cd-meta">Início da obrigatoriedade</div>
+                  <div class="cd-days" id="cd-days">&mdash;</div>
+                </div>
+              </div>
+              <p class="lede">A obrigatoriedade do recolhimento fracionado automático foi redefinida para <strong>1&ordm; de janeiro de 2028</strong>. O adiamento estende a janela de testes: as empresas ajustam ERPs e sistemas bancários sem risco de rejeição de notas fiscais em 2026 e 2027.</p>
+            </div>
+            <div class="cite">
+              <span class="src">Fundamento: EC n&ordm; 132/2023 &amp; diretrizes da LC 227/2026</span>
+              <span class="hint">Deslize &rarr;</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- 2 -->
+        <section class="slide">
+          <article class="sheet" style="--cat:var(--accent);--cat-tint:var(--accent-tint)">
+            <div class="sheet-top">
+              <span class="tag">Motivação Estratégica</span>
+              <span class="index">SLIDE <b>02</b> / 12</span>
+            </div>
+            <h2 class="headline">Por que a data-limite mudou para 2028?</h2>
+            <div class="body-flow">
+              <div class="rows">
+                <div class="row b">
+                  <h3>1. Integração dos arranjos bancários</h3>
+                  <p>Necessidade de conectar Pix, boletos e cartões aos campos de vinculação no XML da NF-e.</p>
+                </div>
+                <div class="row g">
+                  <h3>2. Mitigação de impacto no caixa B2B</h3>
+                  <p>Tempo adicional para adequação das tesourarias corporativas ao fim do &ldquo;float tributário&rdquo;.</p>
+                </div>
+              </div>
+            </div>
+            <div class="cite"><span class="src">Diagnóstico do CGIBS e das Secretarias da Fazenda</span></div>
+          </article>
+        </section>
+
+        <!-- 3 -->
+        <section class="slide">
+          <article class="sheet" style="--cat:var(--positive);--cat-tint:var(--positive-tint)">
+            <div class="sheet-top">
+              <span class="tag">Regra Didática 2026&ndash;2027</span>
+              <span class="index">SLIDE <b>03</b> / 12</span>
+            </div>
+            <h2 class="headline">Sem rejeição de notas fiscais em 2026 e 2027</h2>
+            <div class="body-flow">
+              <div class="inset">
+                <strong>Nota Técnica ENCAT/RFB n&ordm; 2026.001 (v1.01):</strong> o preenchimento do grupo <code>gPgtoVinc</code> no XML é <strong>opcional</strong> durante a transição.
+              </div>
+              <p class="lede">Notas fiscais emitidas em 2026 e 2027 <strong>não serão rejeitadas</strong> pelos Fiscos por ausência das tags de Split Payment. A validação compulsória só será ativada em <strong>01/01/2028</strong>.</p>
+            </div>
+            <div class="cite"><span class="src">Fonte: NT ENCAT/RFB 2026.001 v1.01</span></div>
+          </article>
+        </section>
+
+        <!-- 4 -->
+        <section class="slide">
+          <article class="sheet" style="--cat:var(--accent);--cat-tint:var(--accent-tint)">
+            <div class="sheet-top">
+              <span class="tag">Regra Bancária de 2028</span>
+              <span class="index">SLIDE <b>04</b> / 12</span>
+            </div>
+            <h2 class="headline">Liquidação financeira: repasse mandatório em D+1</h2>
+            <div class="body-flow">
+              <div class="keyfact">
+                <span class="num">Prazo: D+1 útil</span>
+                <p>A partir de 2028, credenciadoras e bancos devem repassar o imposto retido para a conta centralizadora do Fisco no <strong>dia útil subsequente (D+1)</strong> à transação.</p>
+              </div>
+              <p class="fine">* Nas vendas parceladas, a retenção é debitada proporcionalmente no vencimento de cada parcela.</p>
+            </div>
+            <div class="cite"><span class="src">Fundamento: Art. 34 da Lei Complementar n&ordm; 214/2025</span></div>
+          </article>
+        </section>
+
+        <!-- 5 -->
+        <section class="slide">
+          <article class="sheet" style="--cat:var(--positive);--cat-tint:var(--positive-tint)">
+            <div class="sheet-top">
+              <span class="tag">Garantia ao Contribuinte</span>
+              <span class="index">SLIDE <b>05</b> / 12</span>
+            </div>
+            <h2 class="headline">Contingência: restituição do excesso em D+3</h2>
+            <div class="body-flow">
+              <p class="lede">Havendo retenção bruta sem abatimento de créditos no momento da venda, o Fisco deve devolver o excesso via Pix em até <strong>3 dias úteis (D+3)</strong>.</p>
+              <div class="chart-wrap"><canvas id="chartPrazos"></canvas></div>
+            </div>
+            <div class="cite"><span class="src">Fundamento: Art. 47 §13 da LC 214/25 &amp; Decreto 12.955/2026</span></div>
+          </article>
+        </section>
+
+        <!-- 6 -->
+        <section class="slide">
+          <article class="sheet" style="--cat:var(--transition);--cat-tint:var(--transition-tint)">
+            <div class="sheet-top">
+              <span class="tag">Marco Vigente em 2026</span>
+              <span class="index">SLIDE <b>06</b> / 12</span>
+            </div>
+            <h2 class="headline">Regulamentação eFX e proibição de criptoativos</h2>
+            <div class="body-flow">
+              <div class="inset alert">
+                <span class="kicker">Data do marco: 01 de outubro de 2026</span>
+                Empresas de pagamento transfronteiriço (eFX) precisam de autorização prévia do Banco Central. Operações com criptoativos ficam <strong>sumariamente vedadas</strong>.
+              </div>
+              <p class="fine">Este prazo do Banco Central não foi adiado e exige adequação contratual imediata.</p>
+            </div>
+            <div class="cite"><span class="src">Fonte: Resolução BCB n&ordm; 561/2026</span></div>
+          </article>
+        </section>
+
+        <!-- 7 -->
+        <section class="slide">
+          <article class="sheet" style="--cat:var(--accent);--cat-tint:var(--accent-tint)">
+            <div class="sheet-top">
+              <span class="tag">Inovação Legislativa</span>
+              <span class="index">SLIDE <b>07</b> / 12</span>
+            </div>
+            <h2 class="headline">LC n&ordm; 227/2026 e o fato gerador antecipado</h2>
+            <div class="body-flow">
+              <div class="keyfact">
+                <span class="num" style="font-size:clamp(1rem,.8rem+1vw,1.25rem)">Regra de prevalência temporal</span>
+                <p>Nas antecipações de pagamento, a alíquota aplicável será fixada pela data de emissão do documento fiscal ou pelo pagamento, <strong>o que ocorrer primeiro</strong>.</p>
+              </div>
+              <p class="fine">Garante estabilidade para contratos assinados antes de 2028 com liquidação futura.</p>
+            </div>
+            <div class="cite"><span class="src">Fonte: Art. 10 da LC n&ordm; 227/2026 (altera a LC 214)</span></div>
+          </article>
+        </section>
+
+        <!-- 8 -->
+        <section class="slide">
+          <article class="sheet" style="--cat:var(--positive);--cat-tint:var(--positive-tint)">
+            <div class="sheet-top">
+              <span class="tag">Proteção 2026&ndash;2027</span>
+              <span class="index">SLIDE <b>08</b> / 12</span>
+            </div>
+            <h2 class="headline">Salvaguarda de créditos B2B até 2028</h2>
+            <div class="body-flow">
+              <div class="inset">
+                Até que o Split Payment se torne compulsório em 2028, o direito ao crédito de IBS/CBS pelo comprador é <strong>plenamente mantido</strong>, bastando o devido destaque na Nota Fiscal.
+              </div>
+              <p class="fine">Elimina o risco de perda de crédito durante os dois anos de transição didática.</p>
+            </div>
+            <div class="cite"><span class="src">Fundamento: Art. 48 da Lei Complementar n&ordm; 214/2025</span></div>
+          </article>
+        </section>
+
+        <!-- 9 -->
+        <section class="slide">
+          <article class="sheet" style="--cat:var(--critical);--cat-tint:var(--critical-tint)">
+            <div class="sheet-top">
+              <span class="tag">Simulador de Caixa 2028</span>
+              <span class="index">SLIDE <b>09</b> / 12</span>
+            </div>
+            <h2 class="headline">Quanto do seu caixa fica retido?</h2>
+            <div class="body-flow">
+              <div class="sim-grid">
+                <div class="field">
+                  <label for="sim-fat">Faturamento B2B (R$)</label>
+                  <input type="number" id="sim-fat" value="500000" step="50000" min="0">
+                </div>
+                <div class="field">
+                  <label for="sim-aliq">Alíquota projetada (%)</label>
+                  <input type="number" id="sim-aliq" value="27" step="0.5" min="0">
+                </div>
+              </div>
+              <div class="chart-wrap" style="height:200px"><canvas id="chartSim"></canvas></div>
+            </div>
+            <div class="cite">
+              <span class="src"><span class="sim-out" id="sim-out">Retenção: R$ 135.000,00</span></span>
+              <span>Reflexo em jan/2028</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- 10 -->
+        <section class="slide">
+          <article class="sheet" style="--cat:var(--neutral-tag);--cat-tint:var(--paper-2)">
+            <div class="sheet-top">
+              <span class="tag">Exceções Legais</span>
+              <span class="index">SLIDE <b>10</b> / 12</span>
+            </div>
+            <h2 class="headline">Simples Nacional e exportações</h2>
+            <div class="body-flow">
+              <div class="rows">
+                <div class="row b">
+                  <h3>Simples Nacional</h3>
+                  <p>Retenção no Split Payment ocorrerá apenas em 2028 para optantes que recolhem IBS/CBS fora do DAS.</p>
+                </div>
+                <div class="row g">
+                  <h3>Exportações e ZPE</h3>
+                  <p>Imunes ao Split Payment. Operações possuem suspensão total de retenção.</p>
+                </div>
+              </div>
+            </div>
+            <div class="cite"><span class="src">Fonte: Resolução CGIBS n&ordm; 6/2026 (Arts. 152&ndash;198)</span></div>
+          </article>
+        </section>
+
+        <!-- 11 -->
+        <section class="slide">
+          <article class="sheet" style="--cat:var(--positive);--cat-tint:var(--positive-tint)">
+            <div class="sheet-top">
+              <span class="tag">Checklist de Ação</span>
+              <span class="index">SLIDE <b>11</b> / 12</span>
+            </div>
+            <h2 class="headline">O que fazer até 2028?</h2>
+            <div class="body-flow">
+              <div class="check">
+                <label><input type="checkbox"><span class="box"></span><span><strong>TI:</strong> mapear meios de pagamento e preparar campos do XML (2026&ndash;2027).</span></label>
+                <label><input type="checkbox"><span class="box"></span><span><strong>Tesouraria:</strong> simular perda de float e preparar conciliação Pix D+3.</span></label>
+                <label><input type="checkbox"><span class="box"></span><span><strong>Jurídico:</strong> revisar contratos B2B com vencimento a partir de jan/2028.</span></label>
+              </div>
+            </div>
+            <div class="cite"><span class="src">Adequação gradual de compliance</span></div>
+          </article>
+        </section>
+
+        <!-- 12 -->
+        <section class="slide">
+          <article class="sheet" style="--cat:var(--ink);--cat-tint:var(--paper-2)">
+            <div class="sheet-top">
+              <span class="tag">Base Oficial</span>
+              <span class="index">SLIDE <b>12</b> / 12</span>
+            </div>
+            <h2 class="headline">Referências normativas fundamentais</h2>
+            <div class="body-flow">
+              <div class="kvtable">
+                <div class="keyval"><span class="k">LC n&ordm; 227/2026</span><span class="v">Fato gerador antecipado</span></div>
+                <div class="keyval"><span class="k">NT 2026.001 v1.01</span><span class="v">Sem rejeição em 2026&ndash;2027</span></div>
+                <div class="keyval"><span class="k">LC n&ordm; 214/2025</span><span class="v">Repasse D+1 &amp; devolução D+3</span></div>
+                <div class="keyval"><span class="k">Res. BCB 561/2026</span><span class="v">Autorização eFX (01/10/2026)</span></div>
+              </div>
+            </div>
+            <div class="cite"><span class="src">Fim da apresentação &middot; Prazos da Reforma 2028</span></div>
+          </article>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Nav -->
+  <footer class="nav">
+    <div class="nav-in">
+      <button class="nbtn" id="prev" onclick="prevSlide()">&larr; Anterior</button>
+      <div class="dots" id="dots" role="tablist" aria-label="Selecionar slide"></div>
+      <button class="nbtn primary" id="next" onclick="nextSlide()">Próximo &rarr;</button>
+    </div>
+  </footer>
+
+  <script>
+    const TOTAL = 12;
+    let current = 0;
+    let chartPrazos = null, chartSim = null;
+
+    const track = document.getElementById('track');
+    const dotsC = document.getElementById('dots');
+    const pad = n => String(n).padStart(2, '0');
+
+    // dots
+    for (let i = 0; i < TOTAL; i++) {
+      const b = document.createElement('button');
+      b.className = 'dot';
+      b.setAttribute('role', 'tab');
+      b.setAttribute('aria-label', 'Slide ' + (i + 1));
+      b.onclick = () => goTo(i);
+      dotsC.appendChild(b);
+    }
+    const dots = [...dotsC.children];
+
+    function render() {
+      track.style.transform = `translateX(-${current * 100}%)`;
+      document.getElementById('counter').textContent = `${pad(current + 1)} / ${TOTAL}`;
+      document.getElementById('progress').style.width = `${((current + 1) / TOTAL) * 100}%`;
+      dots.forEach((d, i) => {
+        d.classList.toggle('active', i === current);
+        if (i === current) d.setAttribute('aria-selected', 'true'); else d.removeAttribute('aria-selected');
+      });
+      document.getElementById('prev').disabled = current === 0;
+      document.getElementById('next').disabled = current === TOTAL - 1;
+    }
+    function nextSlide() { if (current < TOTAL - 1) { current++; render(); } }
+    function prevSlide() { if (current > 0) { current--; render(); } }
+    function goTo(i) { current = i; render(); }
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'ArrowRight') nextSlide();
+      if (e.key === 'ArrowLeft') prevSlide();
+    });
+
+    // swipe
+    let x0 = null;
+    const stage = document.querySelector('.stage');
+    stage.addEventListener('touchstart', e => { x0 = e.changedTouches[0].screenX; }, { passive: true });
+    stage.addEventListener('touchend', e => {
+      if (x0 === null) return;
+      const dx = e.changedTouches[0].screenX - x0;
+      if (dx < -45) nextSlide();
+      if (dx > 45) prevSlide();
+      x0 = null;
+    }, { passive: true });
+
+    // countdown
+    (function () {
+      const target = new Date(2028, 0, 1);
+      const now = new Date();
+      const days = Math.max(0, Math.ceil((target - now) / 86400000));
+      document.getElementById('cd-days').textContent = 'faltam ' + days.toLocaleString('pt-BR') + ' dias';
+    })();
+
+    // theme
+    const themeBtn = document.getElementById('theme-btn');
+    function currentTheme() {
+      const explicit = document.documentElement.getAttribute('data-theme');
+      if (explicit) return explicit;
+      return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    themeBtn.onclick = () => {
+      const next = currentTheme() === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      buildCharts();
+    };
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
+      if (!document.documentElement.getAttribute('data-theme')) buildCharts();
+    });
+
+    // charts
+    function tok(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+
+    function buildCharts() {
+      const ink = tok('--ink'), muted = tok('--muted'), grid = tok('--hairline-2');
+      const accent = tok('--accent'), critical = tok('--critical'), positive = tok('--positive');
+      Chart.defaults.font.family = "'IBM Plex Mono', monospace";
+      Chart.defaults.color = muted;
+
+      if (chartPrazos) chartPrazos.destroy();
+      chartPrazos = new Chart(document.getElementById('chartPrazos'), {
+        type: 'bar',
+        data: {
+          labels: ['D+1  Repasse ao Fisco', 'D+3  Devolução via Pix'],
+          datasets: [{ data: [1, 3], backgroundColor: [accent, positive], borderWidth: 0, barThickness: 26, borderRadius: 3 }]
+        },
+        options: {
+          indexAxis: 'y', responsive: true, maintainAspectRatio: false,
+          plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => c.parsed.x + ' dia(s) útil(eis)' } } },
+          scales: {
+            x: { max: 4, ticks: { stepSize: 1, color: muted }, grid: { color: grid }, title: { display: true, text: 'Dias úteis em 2028', color: muted } },
+            y: { ticks: { color: ink, font: { weight: 600 } }, grid: { display: false } }
+          }
+        }
+      });
+      updateSim();
+    }
+
+    function updateSim() {
+      const fat = parseFloat(document.getElementById('sim-fat').value) || 0;
+      const aliq = (parseFloat(document.getElementById('sim-aliq').value) || 0) / 100;
+      const retencao = fat * aliq;
+      const livre = Math.max(0, fat - retencao);
+      document.getElementById('sim-out').textContent = 'Retenção: R$ ' + retencao.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+      const ink = tok('--ink'), accent = tok('--accent'), critical = tok('--critical'), card = tok('--card');
+      if (chartSim) chartSim.destroy();
+      chartSim = new Chart(document.getElementById('chartSim'), {
+        type: 'doughnut',
+        data: {
+          labels: ['Caixa livre da empresa', 'Retenção Split 2028'],
+          datasets: [{ data: [livre, retencao], backgroundColor: [accent, critical], borderColor: card, borderWidth: 3, hoverOffset: 4 }]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false, cutout: '62%',
+          plugins: {
+            legend: { position: 'bottom', labels: { boxWidth: 10, boxHeight: 10, padding: 14, color: ink, font: { size: 11 } } },
+            tooltip: { callbacks: { label: c => c.label + ': R$ ' + c.parsed.toLocaleString('pt-BR', { minimumFractionDigits: 2 }) } }
+          }
+        }
+      });
+    }
+
+    document.getElementById('sim-fat').addEventListener('input', updateSim);
+    document.getElementById('sim-aliq').addEventListener('input', updateSim);
+
+    buildCharts();
+    render();
+  </script>
+</body>
+</html>

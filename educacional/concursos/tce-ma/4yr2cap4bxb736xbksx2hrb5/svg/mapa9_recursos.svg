@@ -1,0 +1,51 @@
+<svg viewBox="0 0 1600 825" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<rect x="0" y="0" width="1600" height="825" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1600" height="130" fill="#002F73"/>
+<text x="50" y="52" font-size="20" font-weight="700" fill="#FFFFFF" letter-spacing="1">COMUNIDADE CLOSE FRIENDS</text>
+<text x="1550" y="52" font-size="18" font-weight="600" fill="#9DB9DC" text-anchor="end" letter-spacing="1">TCE MARANHÃO · AUDITOR DE CONTROLE EXTERNO</text>
+<text x="50" y="100" font-size="34" font-weight="800" fill="#FFFFFF">Recursos públicos</text>
+<text x="1550" y="102" font-size="19" font-weight="500" fill="#B9CBE6" text-anchor="end">fonte: cartilha oficial TCE-MA · Código Civil art. 98</text>
+<path d="M 430 449.5 C 475.0 449.5, 475.0 256.5, 520 256.5" stroke="#1968BC" stroke-width="3" fill="none" opacity="0.85"/>
+<path d="M 430 449.5 C 475.0 449.5, 475.0 463.0, 520 463.0" stroke="#1968BC" stroke-width="3" fill="none" opacity="0.85"/>
+<path d="M 430 449.5 C 475.0 449.5, 475.0 656.0, 520 656.0" stroke="#1968BC" stroke-width="3" fill="none" opacity="0.85"/>
+<rect x="50" y="404.5" width="380" height="90" rx="18" fill="#002F73"/>
+<text x="240.0" y="460.4" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF" text-anchor="middle">Recursos públicos</text>
+<rect x="520" y="224.0" width="380" height="65" rx="14" fill="#1968BC"/>
+<text x="710.0" y="264.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="middle">Dinheiro público</text>
+<rect x="960" y="170.0" width="590" height="51" rx="10" fill="#F1F7FD" stroke="#1968BC" stroke-width="1.5"/>
+<rect x="960" y="170.0" width="6" height="51" rx="3" fill="#1968BC"/>
+<text x="982" y="202.2" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">Arrecadado na forma de tributos</text>
+<path d="M 900 256.5 C 930.0 256.5, 930.0 195.5, 960 195.5" stroke="#1968BC" stroke-width="2" fill="none" opacity="0.55"/>
+<rect x="960" y="239.0" width="590" height="104" rx="10" fill="#F1F7FD" stroke="#1968BC" stroke-width="1.5"/>
+<rect x="960" y="239.0" width="6" height="104" rx="3" fill="#1968BC"/>
+<text x="982" y="270.8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">Impostos, taxas, empréstimos compulsórios,</text>
+<text x="982" y="297.7" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">contribuições de melhoria e contribuições</text>
+<text x="982" y="324.6" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">especiais</text>
+<path d="M 900 256.5 C 930.0 256.5, 930.0 291.0, 960 291.0" stroke="#1968BC" stroke-width="2" fill="none" opacity="0.55"/>
+<rect x="520" y="430.5" width="380" height="65" rx="14" fill="#1968BC"/>
+<text x="710.0" y="470.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="middle">Bens públicos</text>
+<rect x="960" y="377.0" width="590" height="77" rx="10" fill="#F1F7FD" stroke="#1968BC" stroke-width="1.5"/>
+<rect x="960" y="377.0" width="6" height="77" rx="3" fill="#1968BC"/>
+<text x="982" y="408.8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">De domínio nacional, das pessoas jurídicas de</text>
+<text x="982" y="435.7" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">direito público interno (art. 98 do Código Civil)</text>
+<path d="M 900 463.0 C 930.0 463.0, 930.0 415.5, 960 415.5" stroke="#1968BC" stroke-width="2" fill="none" opacity="0.55"/>
+<rect x="960" y="472.0" width="590" height="77" rx="10" fill="#F1F7FD" stroke="#1968BC" stroke-width="1.5"/>
+<rect x="960" y="472.0" width="6" height="77" rx="3" fill="#1968BC"/>
+<text x="982" y="503.8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">Ex.: rios, mares, praias, estradas, praças,</text>
+<text x="982" y="530.7" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">escolas, hospitais, postos de saúde e terminais</text>
+<path d="M 900 463.0 C 930.0 463.0, 930.0 510.5, 960 510.5" stroke="#1968BC" stroke-width="2" fill="none" opacity="0.55"/>
+<rect x="520" y="623.5" width="380" height="65" rx="14" fill="#1968BC"/>
+<text x="710.0" y="663.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="middle">Valores públicos</text>
+<rect x="960" y="583.0" width="590" height="51" rx="10" fill="#F1F7FD" stroke="#1968BC" stroke-width="1.5"/>
+<rect x="960" y="583.0" width="6" height="51" rx="3" fill="#1968BC"/>
+<text x="982" y="615.2" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">Direitos pecuniariamente mensuráveis</text>
+<path d="M 900 656.0 C 930.0 656.0, 930.0 608.5, 960 608.5" stroke="#1968BC" stroke-width="2" fill="none" opacity="0.55"/>
+<rect x="960" y="652.0" width="590" height="77" rx="10" fill="#F1F7FD" stroke="#1968BC" stroke-width="1.5"/>
+<rect x="960" y="652.0" width="6" height="77" rx="3" fill="#1968BC"/>
+<text x="982" y="683.8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">Ex.: valores de concessões e permissões de</text>
+<text x="982" y="710.7" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#333333" text-anchor="start">serviços e de obras públicas</text>
+<path d="M 900 656.0 C 930.0 656.0, 930.0 690.5, 960 690.5" stroke="#1968BC" stroke-width="2" fill="none" opacity="0.55"/>
+<rect x="0" y="769" width="1600" height="56" fill="#002F73"/>
+<text x="50" y="804" font-size="17" font-weight="500" fill="#FFFFFF">@diegosecchin</text>
+<text x="1550" y="804" font-size="17" font-weight="500" fill="#9DB9DC" text-anchor="end">prazosdareforma.com.br</text>
+</svg>

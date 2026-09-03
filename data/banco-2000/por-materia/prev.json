@@ -1,0 +1,3622 @@
+[
+ {
+  "id": "prev-101",
+  "materia": "Direito Previdenciário",
+  "tema": "Seguridade social: princípios e organização",
+  "assunto": "Gestão quadripartite",
+  "enunciado": "A gestão da Seguridade Social é quadripartite, com participação de trabalhadores, empregadores, aposentados e Governo nos órgãos colegiados.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "É a composição prevista no art. 194, parágrafo único, VII, da Constituição.",
+  "nivel": 1,
+  "verbetes": [
+   "seguridade-principios"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 194, parágrafo único, VII"
+ },
+ {
+  "id": "prev-102",
+  "materia": "Direito Previdenciário",
+  "tema": "Seguridade social: princípios e organização",
+  "assunto": "Universalidade e caráter contributivo",
+  "enunciado": "A universalidade da cobertura torna desnecessária a contribuição para o acesso a benefícios do RGPS.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "A Previdência possui caráter contributivo; universalidade não elimina filiação e requisitos legais.",
+  "nivel": 2,
+  "verbetes": [
+   "seguridade-principios",
+   "filiacao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, arts. 194, parágrafo único, I, e 201, caput"
+ },
+ {
+  "id": "prev-103",
+  "materia": "Direito Previdenciário",
+  "tema": "Seguridade social: princípios e organização",
+  "assunto": "Uniformidade e equivalência urbano-rural",
+  "enunciado": "A equivalência entre benefícios urbanos e rurais impõe identidade absoluta de valor em toda e qualquer prestação.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "Equivalência refere-se ao padrão protetivo, não a identidade matemática universal.",
+  "nivel": 2,
+  "verbetes": [
+   "seguridade-principios"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 194, parágrafo único, II"
+ },
+ {
+  "id": "prev-104",
+  "materia": "Direito Previdenciário",
+  "tema": "Custeio e contribuições",
+  "assunto": "Regra da contrapartida",
+  "enunciado": "Nenhum benefício ou serviço da Seguridade Social pode ser criado, majorado ou estendido sem fonte de custeio total.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "Regra do art. 195, §5º, da Constituição.",
+  "nivel": 1,
+  "verbetes": [
+   "custeio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 195, §5º"
+ },
+ {
+  "id": "prev-105",
+  "materia": "Direito Previdenciário",
+  "tema": "Custeio e contribuições",
+  "assunto": "Imunidade de receitas de exportação",
+  "enunciado": "A imunidade das receitas decorrentes de exportação alcança automaticamente a contribuição previdenciária incidente sobre a folha de salários.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "A imunidade sobre receitas de exportação não se estende à contribuição sobre folha.",
+  "nivel": 3,
+  "verbetes": [
+   "custeio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 149, §2º, I; RE 564.413 e RE 627.815"
+ },
+ {
+  "id": "prev-106",
+  "materia": "Direito Previdenciário",
+  "tema": "Segurados e filiação",
+  "assunto": "Recolhimento do contribuinte individual",
+  "enunciado": "O contribuinte individual que presta serviço a empresa é sempre responsável por recolher pessoalmente toda a contribuição incidente sobre a remuneração.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "Em regra, a empresa desconta e recolhe a contribuição do contribuinte individual que lhe presta serviço.",
+  "nivel": 2,
+  "verbetes": [
+   "segurados"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.212/1991, art. 4º; Lei 10.666/2003, art. 4º"
+ },
+ {
+  "id": "prev-107",
+  "materia": "Direito Previdenciário",
+  "tema": "Segurados e filiação",
+  "assunto": "Empregado doméstico",
+  "enunciado": "O trabalho prestado a uma família, sem finalidade lucrativa e por três dias por semana, pode caracterizar emprego doméstico se presentes os demais requisitos.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "A LC 150 exige prestação por mais de dois dias por semana.",
+  "nivel": 1,
+  "verbetes": [
+   "segurados"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "LC 150/2015, art. 1º"
+ },
+ {
+  "id": "prev-108",
+  "materia": "Direito Previdenciário",
+  "tema": "Segurados e filiação",
+  "assunto": "Segurado especial e limite de contratação",
+  "enunciado": "A contratação temporária pelo segurado especial, dentro do limite de 120 pessoas-dia no ano civil e das demais condições legais, não o descaracteriza automaticamente.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "O limite é expresso em pessoas-dia, não em número fixo de empregados.",
+  "nivel": 2,
+  "verbetes": [
+   "segurados"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 11, §7º"
+ },
+ {
+  "id": "prev-109",
+  "materia": "Direito Previdenciário",
+  "tema": "Segurados e filiação",
+  "assunto": "Filiação obrigatória",
+  "enunciado": "A filiação do segurado facultativo decorre do mero exercício de atividade remunerada.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "Atividade remunerada abrangida pelo RGPS gera filiação obrigatória, não facultativa.",
+  "nivel": 1,
+  "verbetes": [
+   "segurados",
+   "filiacao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, arts. 11 e 13"
+ },
+ {
+  "id": "prev-110",
+  "materia": "Direito Previdenciário",
+  "tema": "Qualidade de segurado e carência",
+  "assunto": "Prorrogação do período de graça por desemprego",
+  "enunciado": "A prorrogação do período de graça por desemprego involuntário somente pode ser reconhecida mediante registro no SINE.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "A jurisprudência admite outros meios idôneos de prova do desemprego.",
+  "nivel": 2,
+  "verbetes": [
+   "qualidade-de-segurado"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 15, II e §2º; Súmula 27/TNU"
+ },
+ {
+  "id": "prev-111",
+  "materia": "Direito Previdenciário",
+  "tema": "Qualidade de segurado e carência",
+  "assunto": "Recuperação de carência do auxílio-reclusão",
+  "enunciado": "Após perder a qualidade de segurado, quem pretende auxílio-reclusão deve cumprir novamente doze contribuições, correspondentes à metade da carência original.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "A carência original é de 24 contribuições e o art. 27-A exige metade após a perda.",
+  "nivel": 3,
+  "verbetes": [
+   "carencia"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 27-A"
+ },
+ {
+  "id": "prev-112",
+  "materia": "Direito Previdenciário",
+  "tema": "Salário de benefício e cálculo",
+  "assunto": "Divisor mínimo de 108 contribuições",
+  "enunciado": "O divisor mínimo de 108 meses aplica-se a todo benefício previdenciário concedido após maio de 2022.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "Aplica-se a filiados até julho de 1994 no cálculo de aposentadorias, exceto incapacidade permanente.",
+  "nivel": 3,
+  "verbetes": [
+   "calculo-do-beneficio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 3º, §2º, da Lei 9.876/1999"
+ },
+ {
+  "id": "prev-113",
+  "materia": "Direito Previdenciário",
+  "tema": "Salário de benefício e cálculo",
+  "assunto": "Descarte de contribuições",
+  "enunciado": "O tempo de contribuição descartado para elevar a média pode ser posteriormente usado em contagem recíproca.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "A EC 103 veda a reutilização do tempo descartado.",
+  "nivel": 2,
+  "verbetes": [
+   "calculo-do-beneficio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "EC 103/2019, art. 26, §6º"
+ },
+ {
+  "id": "prev-114",
+  "materia": "Direito Previdenciário",
+  "tema": "Salário de benefício e cálculo",
+  "assunto": "Adicional de 25%",
+  "enunciado": "O auxílio-acidente pode ter valor inferior ao salário mínimo porque não substitui integralmente a renda do trabalho.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "Trata-se de benefício indenizatório e complementar.",
+  "nivel": 2,
+  "verbetes": [
+   "calculo-do-beneficio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 45"
+ },
+ {
+  "id": "prev-115",
+  "materia": "Direito Previdenciário",
+  "tema": "Benefícios por incapacidade",
+  "assunto": "Auxílio por incapacidade temporária: coeficiente e limite",
+  "enunciado": "O auxílio por incapacidade temporária corresponde, em regra, a 91% do salário de benefício, sujeito ao limite da média dos doze últimos salários de contribuição.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "Regra dos arts. 29, §10, e 61 da Lei 8.213/1991.",
+  "nivel": 2,
+  "verbetes": [
+   "beneficios-incapacidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, arts. 29, §10, e 61"
+ },
+ {
+  "id": "prev-116",
+  "materia": "Direito Previdenciário",
+  "tema": "Benefícios por incapacidade",
+  "assunto": "Aposentadoria por incapacidade permanente: cálculo",
+  "enunciado": "A aposentadoria por incapacidade permanente decorrente de doença comum é sempre calculada em 100% da média contributiva.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "A regra comum é 60% + 2%; 100% é reservado às hipóteses acidentárias laborais previstas na EC 103.",
+  "nivel": 3,
+  "verbetes": [
+   "beneficios-incapacidade",
+   "calculo-do-beneficio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "EC 103/2019, art. 26, §§2º e 3º"
+ },
+ {
+  "id": "prev-117",
+  "materia": "Direito Previdenciário",
+  "tema": "Benefícios por incapacidade",
+  "assunto": "Auxílio-acidente: categorias protegidas",
+  "enunciado": "O contribuinte individual e o segurado facultativo não integram o rol de beneficiários do auxílio-acidente.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "O art. 18, §1º, e o art. 86 delimitam as categorias protegidas.",
+  "nivel": 2,
+  "verbetes": [
+   "beneficios-incapacidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, arts. 18, §1º, e 86"
+ },
+ {
+  "id": "prev-118",
+  "materia": "Direito Previdenciário",
+  "tema": "Aposentadorias e regras de transição",
+  "assunto": "Conversão de tempo especial",
+  "enunciado": "É permitida a conversão em tempo comum do período especial trabalhado após 13 de novembro de 2019.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "A EC 103 veda a conversão do tempo especial posterior à reforma.",
+  "nivel": 3,
+  "verbetes": [
+   "aposentadorias"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "EC 103/2019, art. 25, §2º"
+ },
+ {
+  "id": "prev-119",
+  "materia": "Direito Previdenciário",
+  "tema": "Aposentadorias e regras de transição",
+  "assunto": "Regra de transição por pontos",
+  "enunciado": "Na transição por pontos, em 2026 são exigidos 93 pontos da mulher e 103 do homem, além dos tempos mínimos de contribuição.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "A pontuação aumenta um ponto por ano nos termos do art. 15 da EC 103.",
+  "nivel": 2,
+  "verbetes": [
+   "aposentadorias",
+   "regras-de-transicao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "EC 103/2019, art. 15"
+ },
+ {
+  "id": "prev-120",
+  "materia": "Direito Previdenciário",
+  "tema": "Aposentadorias e regras de transição",
+  "assunto": "Pedágio de 50%",
+  "enunciado": "O pedágio de 50% está disponível para qualquer segurado filiado antes da EC 103, independentemente do tempo que faltava em 13 de novembro de 2019.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "É restrito a quem estava a menos de dois anos do tempo mínimo.",
+  "nivel": 3,
+  "verbetes": [
+   "regras-de-transicao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "EC 103/2019, art. 17"
+ },
+ {
+  "id": "prev-121",
+  "materia": "Direito Previdenciário",
+  "tema": "Pensão por morte e dependentes",
+  "assunto": "Reversão de cotas",
+  "enunciado": "Na pensão por morte pós-reforma, a cota de dependente que perde essa condição é, em regra, revertida aos dependentes remanescentes.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "As cotas cessadas não são reversíveis, ressalvadas regras especiais.",
+  "nivel": 2,
+  "verbetes": [
+   "pensao-por-morte"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 77, §1º"
+ },
+ {
+  "id": "prev-122",
+  "materia": "Direito Previdenciário",
+  "tema": "Pensão por morte e dependentes",
+  "assunto": "Duração da pensão e exceção acidentária",
+  "enunciado": "A morte por acidente de qualquer natureza pode afastar, para a duração da pensão do cônjuge, as exigências de 18 contribuições e dois anos de casamento ou união estável.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "A Lei 8.213 prevê exceção acidentária à duração limitada de quatro meses.",
+  "nivel": 2,
+  "verbetes": [
+   "pensao-por-morte"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 77, §2º-A"
+ },
+ {
+  "id": "prev-123",
+  "materia": "Direito Previdenciário",
+  "tema": "Assistência social e BPC",
+  "assunto": "Auxílio-inclusão",
+  "enunciado": "O auxílio-inclusão somente pode ser concedido a quem esteja recebendo BPC no exato momento do ingresso no trabalho.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "A lei também alcança quem recebeu BPC nos cinco anos imediatamente anteriores, se preenchidos os requisitos.",
+  "nivel": 3,
+  "verbetes": [
+   "bpc-loas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.742/1993, art. 26 da Lei 14.176/2021"
+ },
+ {
+  "id": "prev-124",
+  "materia": "Direito Previdenciário",
+  "tema": "Assistência social e BPC",
+  "assunto": "Exclusão de benefício do cálculo da renda familiar",
+  "enunciado": "Benefício previdenciário de até um salário mínimo recebido por idoso ou pessoa com deficiência do grupo familiar pode ser excluído do cálculo da renda do BPC.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "É a regra do art. 20, §14, da LOAS.",
+  "nivel": 2,
+  "verbetes": [
+   "bpc-loas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.742/1993, art. 20, §14"
+ },
+ {
+  "id": "prev-125",
+  "materia": "Direito Previdenciário",
+  "tema": "Processo administrativo previdenciário",
+  "assunto": "Decadência e concessão inicial",
+  "enunciado": "O prazo decadencial de dez anos impede o segurado de requerer, pela primeira vez, benefício previdenciário nunca concedido.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "Não há decadência do fundo de direito à concessão inicial.",
+  "nivel": 2,
+  "verbetes": [
+   "processo-previdenciario"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 103; RE 626.489, Tema 313"
+ },
+ {
+  "id": "prev-126",
+  "materia": "Direito Previdenciário",
+  "tema": "Processo administrativo previdenciário",
+  "assunto": "Autotutela e prazo decadencial",
+  "enunciado": "Comprovada má-fé, o prazo de dez anos não impede o INSS de anular ato administrativo favorável ao beneficiário.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "Ressalva expressa do art. 103-A da Lei 8.213/1991.",
+  "nivel": 2,
+  "verbetes": [
+   "processo-previdenciario"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 103-A"
+ },
+ {
+  "id": "prev-127",
+  "materia": "Direito Previdenciário",
+  "tema": "Processo administrativo previdenciário",
+  "assunto": "Requerimento prévio",
+  "enunciado": "O Tema 350 do STF exige o esgotamento de todos os recursos no CRPS antes do ajuizamento da ação previdenciária.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "Exige-se requerimento prévio, não exaurimento da via administrativa.",
+  "nivel": 3,
+  "verbetes": [
+   "processo-previdenciario"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "RE 631.240, Tema 350"
+ },
+ {
+  "id": "prev-128",
+  "materia": "Direito Previdenciário",
+  "tema": "Processo administrativo previdenciário",
+  "assunto": "Estrutura do CRPS",
+  "enunciado": "Das decisões do INSS cabe recurso ordinário à Junta de Recursos e, em hipóteses regimentais, recurso especial à Câmara de Julgamento, observado o prazo geral de trinta dias.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "É a estrutura básica do contencioso administrativo previdenciário.",
+  "nivel": 1,
+  "verbetes": [
+   "processo-previdenciario"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 126; Regimento Interno do CRPS"
+ },
+ {
+  "id": "prev-129",
+  "materia": "Direito Previdenciário",
+  "tema": "Custeio: contribuições e obrigações",
+  "assunto": "Estrutura do financiamento da seguridade",
+  "enunciado": "A seguridade social é financiada:",
+  "alternativas": {
+   "A": "somente por dotações do orçamento da União",
+   "B": "por impostos de competência residual da União",
+   "C": "por taxas cobradas dos usuários dos serviços",
+   "D": "exclusivamente por contribuições dos segurados e das empresas",
+   "E": "por toda a sociedade, de forma direta e indireta, mediante recursos dos orçamentos da União, dos estados, do Distrito Federal e dos municípios e por contribuições sociais"
+  },
+  "gabarito": "E",
+  "justificativa": "O financiamento indireto ocorre por meio dos orçamentos fiscais; o direto, pelas contribuições sociais. A diversidade da base é princípio expresso da seguridade.",
+  "nivel": 1,
+  "verbetes": [
+   "custeio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 195, caput; CF, art. 194, parágrafo único, VI"
+ },
+ {
+  "id": "prev-130",
+  "materia": "Direito Previdenciário",
+  "tema": "Custeio: contribuições e obrigações",
+  "assunto": "Contribuição do segurado empregado",
+  "enunciado": "A contribuição previdenciária do segurado empregado, após a Emenda Constitucional 103/2019, é calculada mediante:",
+  "alternativas": {
+   "A": "alíquota única aplicada sobre o total do salário de contribuição",
+   "B": "alíquota fixa de vinte por cento sobre a remuneração",
+   "C": "percentual sobre o lucro do empregador, sem participação do empregado",
+   "D": "valor nominal fixo definido anualmente por portaria",
+   "E": "alíquotas progressivas aplicadas por faixas do salário de contribuição, incidindo cada alíquota apenas sobre a parcela correspondente"
+  },
+  "gabarito": "E",
+  "justificativa": "A progressividade por faixas substituiu o modelo anterior, em que uma única alíquota incidia sobre a totalidade do salário de contribuição.",
+  "nivel": 1,
+  "verbetes": [
+   "custeio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "EC 103/2019, art. 28; Lei 8.212/1991, art. 20"
+ },
+ {
+  "id": "prev-131",
+  "materia": "Direito Previdenciário",
+  "tema": "Custeio: contribuições e obrigações",
+  "assunto": "Contribuição do segurado especial",
+  "enunciado": "A contribuição do segurado especial incide, em regra, sobre:",
+  "alternativas": {
+   "A": "a receita bruta proveniente da comercialização da sua produção",
+   "B": "o faturamento anual declarado à Receita Federal",
+   "C": "o número de pessoas do grupo familiar em regime de economia familiar",
+   "D": "o salário mínimo vigente, mediante alíquota de vinte por cento",
+   "E": "o valor da terra utilizada na atividade rural"
+  },
+  "gabarito": "A",
+  "justificativa": "A base é a comercialização, e não a remuneração. O segurado especial pode contribuir facultativamente como contribuinte individual para obter benefícios de valor superior ao mínimo.",
+  "nivel": 1,
+  "verbetes": [
+   "custeio",
+   "segurados"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.212/1991, art. 25; Lei 8.213/1991, art. 39"
+ },
+ {
+  "id": "prev-132",
+  "materia": "Direito Previdenciário",
+  "tema": "Custeio: contribuições e obrigações",
+  "assunto": "Contribuição do contribuinte individual",
+  "enunciado": "O contribuinte individual que opta pelo plano simplificado de contribuição:",
+  "alternativas": {
+   "A": "contribui sobre o teto do salário de contribuição",
+   "B": "recolhe alíquota reduzida sobre o limite mínimo do salário de contribuição, renunciando à aposentadoria por tempo de contribuição e às regras de transição a ela vinculadas",
+   "C": "perde o direito a benefícios por incapacidade",
+   "D": "fica dispensado de qualquer recolhimento",
+   "E": "recolhe alíquota de vinte por cento e mantém todos os benefícios"
+  },
+  "gabarito": "B",
+  "justificativa": "A renúncia pode ser revertida mediante complementação da diferença de alíquota, com os acréscimos legais, o que permite recuperar o tempo para fins de contagem.",
+  "nivel": 2,
+  "verbetes": [
+   "custeio",
+   "segurados"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.212/1991, art. 21, §§2º e 3º"
+ },
+ {
+  "id": "prev-133",
+  "materia": "Direito Previdenciário",
+  "tema": "Custeio: contribuições e obrigações",
+  "assunto": "Contribuição da empresa sobre a folha",
+  "enunciado": "A contribuição patronal básica da empresa incide sobre:",
+  "alternativas": {
+   "A": "o lucro líquido apurado no exercício",
+   "B": "as remunerações pagas exclusivamente a dirigentes",
+   "C": "o valor da folha limitado ao teto do salário de contribuição",
+   "D": "o valor do faturamento mensal da empresa, apenas",
+   "E": "o total das remunerações pagas, devidas ou creditadas a segurados empregados e trabalhadores avulsos que lhe prestem serviços"
+  },
+  "gabarito": "E",
+  "justificativa": "Ao contrário da contribuição do segurado, a patronal não se sujeita ao teto do salário de contribuição, incidindo sobre a totalidade da remuneração paga.",
+  "nivel": 2,
+  "verbetes": [
+   "custeio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.212/1991, art. 22, I"
+ },
+ {
+  "id": "prev-134",
+  "materia": "Direito Previdenciário",
+  "tema": "Custeio: contribuições e obrigações",
+  "assunto": "Riscos ambientais do trabalho",
+  "enunciado": "A contribuição destinada ao financiamento dos benefícios concedidos em razão do grau de incidência de incapacidade laborativa:",
+  "alternativas": {
+   "A": "é devida apenas pelas empresas de construção civil",
+   "B": "varia conforme o risco da atividade preponderante da empresa, podendo ser ajustada por fator de acidentalidade que reduz ou majora a alíquota",
+   "C": "possui alíquota única para todas as empresas",
+   "D": "incide sobre o faturamento, e não sobre a folha",
+   "E": "foi extinta pela Emenda Constitucional 103/2019"
+  },
+  "gabarito": "B",
+  "justificativa": "O ajuste pelo fator de acidentalidade prevenção funciona como incentivo econômico: empresas com melhor desempenho em segurança do trabalho recolhem alíquota menor.",
+  "nivel": 2,
+  "verbetes": [
+   "custeio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.212/1991, art. 22, II; Lei 10.666/2003, art. 10"
+ },
+ {
+  "id": "prev-135",
+  "materia": "Direito Previdenciário",
+  "tema": "Custeio: contribuições e obrigações",
+  "assunto": "Retenção na cessão de mão de obra",
+  "enunciado": "Na contratação de serviços mediante cessão de mão de obra ou empreitada, a empresa contratante deve:",
+  "alternativas": {
+   "A": "reter percentual do valor bruto da nota fiscal ou fatura e recolher a importância retida em nome da empresa cedente",
+   "B": "recolher a contribuição patronal em dobro",
+   "C": "exigir da cedente caução equivalente às contribuições do período",
+   "D": "abster-se de qualquer providência, cabendo à cedente o recolhimento integral",
+   "E": "responder solidariamente pelo total das contribuições devidas pela cedente"
+  },
+  "gabarito": "A",
+  "justificativa": "A retenção substitui a responsabilidade solidária nessas hipóteses e opera como antecipação: os valores retidos são compensados pela cedente em seus recolhimentos.",
+  "nivel": 2,
+  "verbetes": [
+   "custeio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.212/1991, art. 31, caput e §3º"
+ },
+ {
+  "id": "prev-136",
+  "materia": "Direito Previdenciário",
+  "tema": "Custeio: contribuições e obrigações",
+  "assunto": "Obrigações acessórias",
+  "enunciado": "Constitui obrigação acessória da empresa perante a previdência social:",
+  "alternativas": {
+   "A": "recolher as contribuições devidas pelos segurados a seu serviço",
+   "B": "fiscalizar o cumprimento das obrigações de suas contratadas",
+   "C": "custear diretamente os benefícios concedidos a seus empregados",
+   "D": "prestar informações sobre fatos geradores, segurados e remunerações por meio do sistema oficial de escrituração digital, ainda que não haja contribuição a recolher",
+   "E": "conceder administrativamente os benefícios requeridos por seus empregados"
+  },
+  "gabarito": "D",
+  "justificativa": "A obrigação principal é o recolhimento; as acessórias são deveres instrumentais de fazer ou não fazer, e subsistem mesmo quando inexiste tributo a pagar.",
+  "nivel": 2,
+  "verbetes": [
+   "custeio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.212/1991, art. 32, IV; CTN, art. 113, §2º"
+ },
+ {
+  "id": "prev-137",
+  "materia": "Direito Previdenciário",
+  "tema": "Custeio: contribuições e obrigações",
+  "assunto": "Decadência e prescrição das contribuições",
+  "enunciado": "Quanto aos prazos de decadência e prescrição das contribuições previdenciárias:",
+  "alternativas": {
+   "A": "aplica-se prazo de três anos, contado do fato gerador",
+   "B": "aplica-se o prazo de dez anos, previsto na Lei 8.212/1991",
+   "C": "não há prazo, por se tratar de contribuição de natureza social",
+   "D": "aplica-se o prazo de cinco anos, tendo o Supremo Tribunal Federal declarado inconstitucionais os dispositivos que fixavam prazo decenal",
+   "E": "o prazo varia conforme o porte econômico da empresa devedora"
+  },
+  "gabarito": "D",
+  "justificativa": "A natureza tributária das contribuições atrai a reserva de lei complementar para prazos de decadência e prescrição, o que fundamentou a súmula vinculante sobre o tema.",
+  "nivel": 3,
+  "verbetes": [
+   "custeio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Súmula Vinculante 8/STF; CTN, arts. 150, §4º, 173 e 174"
+ },
+ {
+  "id": "prev-138",
+  "materia": "Direito Previdenciário",
+  "tema": "Custeio: contribuições e obrigações",
+  "assunto": "Imunidade das entidades beneficentes",
+  "enunciado": "A imunidade das entidades beneficentes de assistência social às contribuições para a seguridade social:",
+  "alternativas": {
+   "A": "alcança apenas as entidades de natureza confessional",
+   "B": "independe de qualquer requisito legal",
+   "C": "pode ser integralmente regulada por decreto do Poder Executivo",
+   "D": "depende do atendimento a requisitos cujo modo de comprovação pode ser disciplinado por lei ordinária, reservando-se à lei complementar a definição dos aspectos contrapostos à imunidade",
+   "E": "foi suprimida pela Emenda Constitucional 103/2019"
+  },
+  "gabarito": "D",
+  "justificativa": "A distinção entre aspectos contrapostos à imunidade, reservados à lei complementar, e mera comprovação, admitida em lei ordinária, foi firmada em repercussão geral.",
+  "nivel": 3,
+  "verbetes": [
+   "custeio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 195, §7º; RE 566.622, Tema 32"
+ },
+ {
+  "id": "prev-139",
+  "materia": "Direito Previdenciário",
+  "tema": "Segurados, filiação e inscrição",
+  "assunto": "Espécies de segurado obrigatório",
+  "enunciado": "São segurados obrigatórios do Regime Geral de Previdência Social:",
+  "alternativas": {
+   "A": "o empregado, o empregado doméstico, o contribuinte individual, o trabalhador avulso e o segurado especial",
+   "B": "o empregado, o servidor público estatutário e o militar",
+   "C": "o empregado e o empregador, exclusivamente",
+   "D": "o contribuinte individual e o facultativo, apenas",
+   "E": "todos os residentes no país, independentemente de atividade"
+  },
+  "gabarito": "A",
+  "justificativa": "Servidores com regime próprio e militares não integram o Regime Geral. O facultativo é segurado, mas não obrigatório: sua filiação depende de manifestação de vontade.",
+  "nivel": 1,
+  "verbetes": [
+   "segurados"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 11, I a VII"
+ },
+ {
+  "id": "prev-140",
+  "materia": "Direito Previdenciário",
+  "tema": "Segurados, filiação e inscrição",
+  "assunto": "Segurado facultativo",
+  "enunciado": "Pode filiar-se como segurado facultativo do Regime Geral:",
+  "alternativas": {
+   "A": "o menor de dezesseis anos, mediante autorização judicial",
+   "B": "o maior de dezesseis anos que não exerça atividade remunerada que o enquadre como segurado obrigatório",
+   "C": "qualquer pessoa, ainda que exerça atividade remunerada",
+   "D": "somente quem já tenha sido segurado obrigatório anteriormente",
+   "E": "o servidor público vinculado a regime próprio de previdência"
+  },
+  "gabarito": "B",
+  "justificativa": "A dona de casa, o estudante e o síndico não remunerado são exemplos típicos. O exercício de atividade remunerada afasta a facultatividade e impõe a filiação obrigatória.",
+  "nivel": 1,
+  "verbetes": [
+   "segurados",
+   "filiacao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 13; Decreto 3.048/1999, art. 11"
+ },
+ {
+  "id": "prev-141",
+  "materia": "Direito Previdenciário",
+  "tema": "Segurados, filiação e inscrição",
+  "assunto": "Distinção entre filiação e inscrição",
+  "enunciado": "A distinção entre filiação e inscrição no Regime Geral reside em que a filiação:",
+  "alternativas": {
+   "A": "equivale à inscrição, tratando-se de sinônimos",
+   "B": "é o vínculo jurídico que decorre automaticamente do exercício de atividade remunerada, ao passo que a inscrição é o ato de cadastramento do segurado",
+   "C": "depende sempre do cadastramento prévio do segurado",
+   "D": "só se aperfeiçoa com o primeiro recolhimento, para todos os segurados",
+   "E": "é ato voluntário praticado perante a autarquia previdenciária"
+  },
+  "gabarito": "B",
+  "justificativa": "Para o segurado facultativo a regra se inverte: a filiação depende de inscrição seguida do primeiro recolhimento em dia, por inexistir atividade que a gere automaticamente.",
+  "nivel": 1,
+  "verbetes": [
+   "filiacao",
+   "segurados"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Decreto 3.048/1999, arts. 20 e 18"
+ },
+ {
+  "id": "prev-142",
+  "materia": "Direito Previdenciário",
+  "tema": "Segurados, filiação e inscrição",
+  "assunto": "Aposentado que retorna à atividade",
+  "enunciado": "O aposentado pelo Regime Geral que permanece ou retorna à atividade abrangida pelo regime:",
+  "alternativas": {
+   "A": "perde a condição de segurado ao voltar a trabalhar",
+   "B": "tem direito a nova aposentadoria ao completar novo período de carência",
+   "C": "é segurado obrigatório e contribui, fazendo jus apenas ao salário-família e à reabilitação profissional, quando cabíveis",
+   "D": "adquire direito ao recálculo integral do benefício em manutenção",
+   "E": "fica isento de contribuir, por já ser beneficiário"
+  },
+  "gabarito": "C",
+  "justificativa": "A vedação à desaposentação foi firmada em repercussão geral, ressalvada a chamada reafirmação da data de entrada do requerimento, instituto distinto.",
+  "nivel": 2,
+  "verbetes": [
+   "segurados"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 18, §2º; RE 661.256, Tema 503"
+ },
+ {
+  "id": "prev-143",
+  "materia": "Direito Previdenciário",
+  "tema": "Segurados, filiação e inscrição",
+  "assunto": "Segurado especial e descaracterização",
+  "enunciado": "Descaracteriza a condição de segurado especial:",
+  "alternativas": {
+   "A": "a percepção de benefício previdenciário de valor mínimo",
+   "B": "a utilização de trabalhadores contratados além dos limites legais de dias por ano, ou o exercício de atividade incompatível prevista em lei",
+   "C": "a comercialização da produção rural em feiras livres",
+   "D": "a propriedade de imóvel rural de qualquer dimensão",
+   "E": "a participação do cônjuge e dos filhos na atividade familiar"
+  },
+  "gabarito": "B",
+  "justificativa": "A lei enumera hipóteses que não descaracterizam a condição, entre elas a outorga parcial do imóvel, a participação em plano de previdência complementar e o exercício de mandato eletivo de dirigente sindical rural.",
+  "nivel": 2,
+  "verbetes": [
+   "segurados"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 11, §§8º, 9º e 10"
+ },
+ {
+  "id": "prev-144",
+  "materia": "Direito Previdenciário",
+  "tema": "Segurados, filiação e inscrição",
+  "assunto": "Trabalhador avulso",
+  "enunciado": "O trabalhador avulso caracteriza-se por:",
+  "alternativas": {
+   "A": "exercer atividade por conta própria, sem qualquer intermediação",
+   "B": "prestar serviços a uma única empresa, com subordinação",
+   "C": "prestar serviços no âmbito residencial de pessoa ou família",
+   "D": "trabalhar em regime de economia familiar no meio rural",
+   "E": "prestar serviços a diversas empresas, sem vínculo empregatício, com intermediação obrigatória do órgão gestor de mão de obra ou do sindicato da categoria"
+  },
+  "gabarito": "E",
+  "justificativa": "A intermediação obrigatória é o traço distintivo em relação ao contribuinte individual, que atua por conta própria e sem essa mediação institucional.",
+  "nivel": 2,
+  "verbetes": [
+   "segurados"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 11, VI; Lei 12.815/2013, art. 32"
+ },
+ {
+  "id": "prev-145",
+  "materia": "Direito Previdenciário",
+  "tema": "Segurados, filiação e inscrição",
+  "assunto": "Comprovação do tempo de contribuição",
+  "enunciado": "Quanto à comprovação do tempo de serviço ou contribuição:",
+  "alternativas": {
+   "A": "não se admite prova exclusivamente testemunhal, salvo motivo de força maior ou caso fortuito, exigindo-se início de prova material",
+   "B": "a declaração do próprio segurado basta para a comprovação",
+   "C": "somente se admite prova documental, sem exceção",
+   "D": "o início de prova material é dispensado no caso do segurado especial",
+   "E": "a prova testemunhal é suficiente em qualquer hipótese"
+  },
+  "gabarito": "A",
+  "justificativa": "A exigência consta da lei e de súmula do STJ. Para o segurado especial, admite-se autodeclaração ratificada por entidade credenciada e confrontada com bases governamentais.",
+  "nivel": 3,
+  "verbetes": [
+   "segurados",
+   "processo-previdenciario"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, arts. 55, §3º, e 38-B; Súmula 149/STJ"
+ },
+ {
+  "id": "prev-146",
+  "materia": "Direito Previdenciário",
+  "tema": "Segurados, filiação e inscrição",
+  "assunto": "Inscrição post mortem",
+  "enunciado": "A inscrição do segurado especial e do contribuinte individual após o falecimento:",
+  "alternativas": {
+   "A": "é vedada em qualquer hipótese, por depender de ato pessoal do segurado",
+   "B": "somente se admite mediante autorização judicial específica",
+   "C": "aplica-se exclusivamente ao segurado facultativo",
+   "D": "gera automaticamente direito à pensão, independentemente de prova",
+   "E": "é admitida para viabilizar a habilitação de dependentes, desde que comprovado o exercício de atividade no período correspondente"
+  },
+  "gabarito": "E",
+  "justificativa": "A inscrição é ato de cadastramento, e não pressuposto da filiação, que já decorria do exercício da atividade. Daí a possibilidade de regularização posterior ao óbito.",
+  "nivel": 3,
+  "verbetes": [
+   "filiacao",
+   "segurados"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Decreto 3.048/1999, art. 18, §3º; Lei 8.213/1991, art. 11"
+ },
+ {
+  "id": "prev-147",
+  "materia": "Direito Previdenciário",
+  "tema": "Carência, qualidade de segurado e período de graça",
+  "assunto": "Conceito de carência",
+  "enunciado": "Período de carência é:",
+  "alternativas": {
+   "A": "o prazo decadencial para revisão do ato de concessão",
+   "B": "o número mínimo de contribuições mensais indispensáveis para que o beneficiário faça jus ao benefício, consideradas a partir do transcurso do primeiro dia dos meses de suas competências",
+   "C": "o prazo de espera entre o requerimento e a concessão do benefício",
+   "D": "o tempo de serviço prestado antes da filiação ao regime",
+   "E": "o intervalo em que o segurado mantém direitos após cessar as contribuições"
+  },
+  "gabarito": "B",
+  "justificativa": "O intervalo em que se mantêm os direitos após cessar as contribuições é o período de graça, instituto distinto e regido por dispositivo próprio.",
+  "nivel": 1,
+  "verbetes": [
+   "carencia"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 24, caput"
+ },
+ {
+  "id": "prev-148",
+  "materia": "Direito Previdenciário",
+  "tema": "Carência, qualidade de segurado e período de graça",
+  "assunto": "Benefícios independentes de carência",
+  "enunciado": "Independem de carência, entre outros benefícios:",
+  "alternativas": {
+   "A": "a aposentadoria por idade e a aposentadoria especial",
+   "B": "a aposentadoria programada e o salário-maternidade da empregada",
+   "C": "a pensão por morte, o auxílio-reclusão, o salário-família e o auxílio-acidente",
+   "D": "o auxílio por incapacidade temporária, em qualquer hipótese",
+   "E": "a aposentadoria por incapacidade permanente decorrente de doença comum"
+  },
+  "gabarito": "C",
+  "justificativa": "Os benefícios por incapacidade também dispensam carência quando decorrentes de acidente de qualquer natureza, de doença profissional ou do trabalho, ou de moléstias especificadas em lista.",
+  "nivel": 1,
+  "verbetes": [
+   "carencia"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 26, I a VII"
+ },
+ {
+  "id": "prev-149",
+  "materia": "Direito Previdenciário",
+  "tema": "Carência, qualidade de segurado e período de graça",
+  "assunto": "Carência dos benefícios programáveis",
+  "enunciado": "A carência exigida para a aposentadoria programada, para a aposentadoria por idade e para a aposentadoria especial é de:",
+  "alternativas": {
+   "A": "180 contribuições mensais",
+   "B": "240 contribuições mensais",
+   "C": "12 contribuições mensais",
+   "D": "60 contribuições mensais",
+   "E": "120 contribuições mensais"
+  },
+  "gabarito": "A",
+  "justificativa": "Os benefícios por incapacidade exigem, em regra, doze contribuições. A carência não se confunde com o tempo de contribuição, requisito autônomo das aposentadorias.",
+  "nivel": 2,
+  "verbetes": [
+   "carencia",
+   "aposentadorias"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 25, II"
+ },
+ {
+  "id": "prev-150",
+  "materia": "Direito Previdenciário",
+  "tema": "Carência, qualidade de segurado e período de graça",
+  "assunto": "Período de graça",
+  "enunciado": "Mantém a qualidade de segurado, independentemente de contribuições:",
+  "alternativas": {
+   "A": "por prazo indeterminado, enquanto não houver novo vínculo",
+   "B": "por até doze meses após a cessação das contribuições, o segurado que deixar de exercer atividade remunerada abrangida pela previdência social",
+   "C": "por até seis meses, em qualquer hipótese",
+   "D": "por até vinte e quatro meses, sem qualquer requisito adicional",
+   "E": "apenas enquanto durar o recebimento de benefício por incapacidade"
+  },
+  "gabarito": "B",
+  "justificativa": "O prazo é prorrogado por mais doze meses se o segurado já contava mais de cento e vinte contribuições sem interrupção que acarrete perda da qualidade, e por mais doze em caso de desemprego comprovado.",
+  "nivel": 2,
+  "verbetes": [
+   "qualidade-de-segurado"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 15, II e §§1º e 2º"
+ },
+ {
+  "id": "prev-151",
+  "materia": "Direito Previdenciário",
+  "tema": "Carência, qualidade de segurado e período de graça",
+  "assunto": "Momento da perda da qualidade de segurado",
+  "enunciado": "A perda da qualidade de segurado ocorre:",
+  "alternativas": {
+   "A": "no dia seguinte à cessação das contribuições",
+   "B": "na data do requerimento administrativo do benefício",
+   "C": "no dia seguinte ao do vencimento do prazo para recolhimento da contribuição referente ao mês imediatamente posterior ao término dos prazos de manutenção",
+   "D": "após cinco anos sem qualquer recolhimento",
+   "E": "no último dia do período de graça"
+  },
+  "gabarito": "C",
+  "justificativa": "A regra estende de fato a proteção para além do prazo nominal, detalhe frequentemente explorado em questões que apresentam datas concretas para cálculo.",
+  "nivel": 2,
+  "verbetes": [
+   "qualidade-de-segurado"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 15, §4º"
+ },
+ {
+  "id": "prev-152",
+  "materia": "Direito Previdenciário",
+  "tema": "Carência, qualidade de segurado e período de graça",
+  "assunto": "Efeitos da perda da qualidade de segurado",
+  "enunciado": "A perda da qualidade de segurado:",
+  "alternativas": {
+   "A": "não importa em perda do direito à aposentadoria para a qual o segurado já tenha implementado todos os requisitos",
+   "B": "acarreta a perda de todo o tempo de contribuição anterior",
+   "C": "impede o cômputo do tempo já contribuído para qualquer benefício",
+   "D": "somente produz efeitos após declaração administrativa expressa",
+   "E": "extingue o direito adquirido a benefício já implementado"
+  },
+  "gabarito": "A",
+  "justificativa": "O tempo de contribuição não se perde. A perda da qualidade repercute sobre benefícios que exigem a condição de segurado no momento do fato gerador, como a pensão por morte.",
+  "nivel": 2,
+  "verbetes": [
+   "qualidade-de-segurado",
+   "carencia"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 102, §1º"
+ },
+ {
+  "id": "prev-153",
+  "materia": "Direito Previdenciário",
+  "tema": "Carência, qualidade de segurado e período de graça",
+  "assunto": "Recuperação da carência após perda da qualidade",
+  "enunciado": "O segurado que perder a qualidade de segurado e voltar a contribuir, para efeito de carência de benefício por incapacidade, salário-maternidade ou auxílio-reclusão:",
+  "alternativas": {
+   "A": "deverá contar, a partir da nova filiação, com metade dos períodos de carência previstos para cada benefício",
+   "B": "deverá aguardar prazo de doze meses sem direito a benefício",
+   "C": "ficará dispensado de nova carência em qualquer hipótese",
+   "D": "deverá cumprir integralmente a carência exigida, desprezando-se o período anterior",
+   "E": "terá as contribuições anteriores aproveitadas integralmente"
+  },
+  "gabarito": "A",
+  "justificativa": "A regra atenua a exigência anterior, que impunha o cumprimento integral. Não se aplica às aposentadorias programáveis, cuja carência permanece integralmente exigível.",
+  "nivel": 3,
+  "verbetes": [
+   "carencia",
+   "qualidade-de-segurado"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 27-A, com redação da Lei 13.846/2019"
+ },
+ {
+  "id": "prev-154",
+  "materia": "Direito Previdenciário",
+  "tema": "Carência, qualidade de segurado e período de graça",
+  "assunto": "Carência do contribuinte individual",
+  "enunciado": "Para o contribuinte individual e o facultativo, o cômputo do período de carência:",
+  "alternativas": {
+   "A": "considera todas as contribuições, ainda que recolhidas em atraso",
+   "B": "inicia-se na data da inscrição, independentemente de recolhimento",
+   "C": "coincide com a data de início da atividade remunerada",
+   "D": "considera as contribuições realizadas a partir da data do efetivo pagamento da primeira contribuição sem atraso, não computadas as recolhidas com atraso referentes a competências anteriores",
+   "E": "depende de homologação prévia pela autarquia previdenciária"
+  },
+  "gabarito": "D",
+  "justificativa": "A regra evita a filiação oportunista, em que o interessado recolheria retroativamente às vésperas do fato gerador para completar a carência exigida.",
+  "nivel": 3,
+  "verbetes": [
+   "carencia",
+   "filiacao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 27, II"
+ },
+ {
+  "id": "prev-155",
+  "materia": "Direito Previdenciário",
+  "tema": "Salário de contribuição e salário de benefício",
+  "assunto": "Conceito de salário de contribuição",
+  "enunciado": "Para o segurado empregado, o salário de contribuição corresponde:",
+  "alternativas": {
+   "A": "à média das remunerações dos últimos doze meses trabalhados",
+   "B": "ao valor do salário mínimo vigente, para todos os segurados",
+   "C": "ao valor da última remuneração recebida antes do requerimento",
+   "D": "apenas ao salário-base fixado em contrato, excluídas as demais parcelas",
+   "E": "à remuneração auferida em uma ou mais empresas, assim entendida a totalidade dos rendimentos destinados a retribuir o trabalho, inclusive ganhos habituais sob a forma de utilidades"
+  },
+  "gabarito": "E",
+  "justificativa": "A habitualidade é o critério central: ganhos eventuais não integram a base. Utilidades habituais, como alimentação fora dos programas legais, compõem o salário de contribuição.",
+  "nivel": 1,
+  "verbetes": [
+   "salario-de-contribuicao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.212/1991, art. 28, I"
+ },
+ {
+  "id": "prev-156",
+  "materia": "Direito Previdenciário",
+  "tema": "Salário de contribuição e salário de benefício",
+  "assunto": "Limites do salário de contribuição",
+  "enunciado": "O salário de contribuição observa:",
+  "alternativas": {
+   "A": "limite mínimo correspondente ao salário mínimo e limite máximo fixado periodicamente e reajustado nas mesmas épocas e índices dos benefícios",
+   "B": "apenas limite mínimo, sem teto aplicável",
+   "C": "limites definidos livremente pelo segurado a cada competência",
+   "D": "valor único e invariável para todas as categorias de segurado",
+   "E": "apenas limite máximo, inexistindo piso legal"
+  },
+  "gabarito": "A",
+  "justificativa": "O teto limita a contribuição do segurado, mas não a contribuição patronal sobre a folha, que incide sobre a remuneração integral.",
+  "nivel": 1,
+  "verbetes": [
+   "salario-de-contribuicao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.212/1991, art. 28, §§3º e 5º"
+ },
+ {
+  "id": "prev-157",
+  "materia": "Direito Previdenciário",
+  "tema": "Salário de contribuição e salário de benefício",
+  "assunto": "Décimo terceiro salário",
+  "enunciado": "O décimo terceiro salário, para fins previdenciários:",
+  "alternativas": {
+   "A": "integra o salário de contribuição somando-se à remuneração do mês de dezembro",
+   "B": "integra o salário de contribuição, com incidência calculada em separado das demais parcelas do mês",
+   "C": "sujeita-se a alíquota reduzida pela metade",
+   "D": "compõe o salário de benefício, mas não o de contribuição",
+   "E": "não integra o salário de contribuição, por ter natureza indenizatória"
+  },
+  "gabarito": "B",
+  "justificativa": "O cálculo em separado impede que a soma com a remuneração mensal ultrapasse artificialmente o teto, o que prejudicaria o segurado. O valor não integra o salário de benefício.",
+  "nivel": 1,
+  "verbetes": [
+   "salario-de-contribuicao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.212/1991, art. 28, §7º; Lei 8.213/1991, art. 29, §3º"
+ },
+ {
+  "id": "prev-158",
+  "materia": "Direito Previdenciário",
+  "tema": "Salário de contribuição e salário de benefício",
+  "assunto": "Parcelas não integrantes",
+  "enunciado": "Não integram o salário de contribuição, entre outras parcelas:",
+  "alternativas": {
+   "A": "o salário-maternidade pago pela empresa",
+   "B": "as gorjetas e as comissões pagas habitualmente",
+   "C": "as férias indenizadas com o respectivo adicional, o vale-transporte e a participação nos lucros paga nos termos da lei específica",
+   "D": "as horas extras habituais e o adicional noturno",
+   "E": "as utilidades fornecidas com habitualidade ao empregado"
+  },
+  "gabarito": "C",
+  "justificativa": "O salário-maternidade é a única prestação previdenciária que integra o salário de contribuição. Parcelas de natureza salarial habitual, como horas extras, também integram.",
+  "nivel": 2,
+  "verbetes": [
+   "salario-de-contribuicao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.212/1991, art. 28, §9º, alíneas d, f e j; art. 28, §2º"
+ },
+ {
+  "id": "prev-159",
+  "materia": "Direito Previdenciário",
+  "tema": "Salário de contribuição e salário de benefício",
+  "assunto": "Cálculo do salário de benefício após a EC 103/2019",
+  "enunciado": "Após a Emenda Constitucional 103/2019, o salário de benefício corresponde:",
+  "alternativas": {
+   "A": "ao valor da última remuneração antes do requerimento",
+   "B": "à média aritmética simples da totalidade dos salários de contribuição, atualizados monetariamente, correspondentes a todo o período contributivo desde julho de 1994",
+   "C": "à média dos últimos trinta e seis salários de contribuição",
+   "D": "à média dos oitenta por cento maiores salários de contribuição do período",
+   "E": "ao maior salário de contribuição do período contributivo"
+  },
+  "gabarito": "B",
+  "justificativa": "A supressão do descarte dos vinte por cento menores foi uma das alterações de maior impacto da reforma, por incluir no cálculo contribuições de início de carreira.",
+  "nivel": 2,
+  "verbetes": [
+   "calculo-do-beneficio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "EC 103/2019, art. 26, caput"
+ },
+ {
+  "id": "prev-160",
+  "materia": "Direito Previdenciário",
+  "tema": "Salário de contribuição e salário de benefício",
+  "assunto": "Coeficiente de cálculo",
+  "enunciado": "O valor da aposentadoria programada corresponde a:",
+  "alternativas": {
+   "A": "valor do teto do salário de contribuição vigente",
+   "B": "70% da média, acrescidos de 1% por ano excedente",
+   "C": "100% da média apurada, independentemente do tempo de contribuição",
+   "D": "média apurada multiplicada pelo fator previdenciário",
+   "E": "60% da média apurada, acrescidos de 2% para cada ano de contribuição que exceder vinte anos de contribuição para o homem e quinze anos para a mulher"
+  },
+  "gabarito": "E",
+  "justificativa": "Pelo coeficiente, o homem alcança cem por cento com quarenta anos de contribuição e a mulher com trinta e cinco, observado sempre o teto do regime.",
+  "nivel": 2,
+  "verbetes": [
+   "calculo-do-beneficio",
+   "aposentadorias"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "EC 103/2019, art. 26, §2º, I"
+ },
+ {
+  "id": "prev-161",
+  "materia": "Direito Previdenciário",
+  "tema": "Salário de contribuição e salário de benefício",
+  "assunto": "Limites da renda mensal inicial",
+  "enunciado": "A renda mensal inicial dos benefícios que substituem o salário de contribuição ou o rendimento do trabalho:",
+  "alternativas": {
+   "A": "não observa limite máximo, por decorrer das contribuições vertidas",
+   "B": "corresponde sempre ao salário mínimo, salvo para o segurado empregado",
+   "C": "não pode ser inferior ao salário mínimo nem superior ao limite máximo do salário de contribuição",
+   "D": "é fixada discricionariamente pela autarquia previdenciária",
+   "E": "pode ser inferior ao salário mínimo quando a carência for parcial"
+  },
+  "gabarito": "C",
+  "justificativa": "O piso não se aplica a prestações de natureza indenizatória ou complementar, como o auxílio-acidente e o salário-família, que não substituem a remuneração.",
+  "nivel": 2,
+  "verbetes": [
+   "calculo-do-beneficio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 201, §2º; Lei 8.213/1991, art. 33"
+ },
+ {
+  "id": "prev-162",
+  "materia": "Direito Previdenciário",
+  "tema": "Salário de contribuição e salário de benefício",
+  "assunto": "Descarte de contribuições",
+  "enunciado": "A faculdade de excluir do cálculo do salário de benefício contribuições que reduzam a média:",
+  "alternativas": {
+   "A": "permite excluir contribuições e ainda assim computá-las como tempo de contribuição",
+   "B": "aplica-se automaticamente, independentemente de manifestação do segurado",
+   "C": "é admitida desde que mantido o tempo mínimo de contribuição exigido, não sendo o período descartado computado para nenhuma finalidade",
+   "D": "é vedada, devendo o cálculo considerar obrigatoriamente todo o período contributivo",
+   "E": "alcança no máximo vinte por cento das contribuições do período"
+  },
+  "gabarito": "C",
+  "justificativa": "A vantagem só existe para quem tem tempo de contribuição superior ao exigido: o descarte que comprometa o requisito temporal é inadmissível.",
+  "nivel": 3,
+  "verbetes": [
+   "calculo-do-beneficio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "EC 103/2019, art. 26, §6º"
+ },
+ {
+  "id": "prev-163",
+  "materia": "Direito Previdenciário",
+  "tema": "Salário de contribuição e salário de benefício",
+  "assunto": "Cálculo do auxílio por incapacidade temporária",
+  "enunciado": "O auxílio por incapacidade temporária corresponde a 91% do salário de benefício, observado que:",
+  "alternativas": {
+   "A": "sujeita-se ao coeficiente de sessenta por cento acrescido de dois por cento por ano",
+   "B": "corresponde sempre a cem por cento da última remuneração",
+   "C": "não observa qualquer limitação além do teto do regime",
+   "D": "não pode exceder a média aritmética simples dos doze últimos salários de contribuição, apurados em período não superior a quarenta e oito meses",
+   "E": "é limitado ao valor do salário mínimo"
+  },
+  "gabarito": "D",
+  "justificativa": "A trava impede que o benefício supere o padrão remuneratório recente do segurado, evitando distorções quando a média histórica é superior à remuneração atual.",
+  "nivel": 3,
+  "verbetes": [
+   "calculo-do-beneficio",
+   "beneficios-incapacidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, arts. 61 e 29, §10"
+ },
+ {
+  "id": "prev-164",
+  "materia": "Direito Previdenciário",
+  "tema": "Salário de contribuição e salário de benefício",
+  "assunto": "Preservação do valor real",
+  "enunciado": "Quanto ao reajustamento dos benefícios previdenciários:",
+  "alternativas": {
+   "A": "o reajuste é facultativo e depende de disponibilidade orçamentária",
+   "B": "é assegurado o reajuste para preservar-lhes, em caráter permanente, o valor real, conforme critérios definidos em lei",
+   "C": "aplica-se índice definido discricionariamente a cada exercício",
+   "D": "o reajuste segue obrigatoriamente a variação do salário mínimo",
+   "E": "os benefícios não são reajustados após a concessão"
+  },
+  "gabarito": "B",
+  "justificativa": "Preservação do valor real não equivale à vinculação ao salário mínimo: apenas os benefícios de valor equivalente ao piso acompanham necessariamente sua variação.",
+  "nivel": 3,
+  "verbetes": [
+   "calculo-do-beneficio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 201, §4º; Lei 8.213/1991, art. 41-A"
+ },
+ {
+  "id": "prev-165",
+  "materia": "Direito Previdenciário",
+  "tema": "Benefícios por incapacidade e reabilitação",
+  "assunto": "Auxílio por incapacidade temporária",
+  "enunciado": "O auxílio por incapacidade temporária é devido ao segurado que ficar incapacitado para seu trabalho ou atividade habitual por mais de:",
+  "alternativas": {
+   "A": "noventa dias consecutivos",
+   "B": "trinta dias consecutivos",
+   "C": "quinze dias consecutivos",
+   "D": "sessenta dias consecutivos",
+   "E": "sete dias consecutivos"
+  },
+  "gabarito": "C",
+  "justificativa": "Para o segurado empregado, os primeiros quinze dias são pagos pela empresa. Para as demais categorias, o benefício é devido desde o início da incapacidade.",
+  "nivel": 1,
+  "verbetes": [
+   "beneficios-incapacidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, arts. 59 e 60, §3º"
+ },
+ {
+  "id": "prev-166",
+  "materia": "Direito Previdenciário",
+  "tema": "Benefícios por incapacidade e reabilitação",
+  "assunto": "Aposentadoria por incapacidade permanente",
+  "enunciado": "A aposentadoria por incapacidade permanente é devida ao segurado que:",
+  "alternativas": {
+   "A": "for considerado incapaz e insuscetível de reabilitação para o exercício de atividade que lhe garanta a subsistência, sendo paga enquanto permanecer nessa condição",
+   "B": "for acometido de qualquer doença listada em regulamento",
+   "C": "estiver temporariamente afastado do trabalho por motivo de saúde",
+   "D": "sofrer redução da capacidade laborativa sem impedimento total",
+   "E": "completar sessenta e cinco anos de idade, independentemente de incapacidade"
+  },
+  "gabarito": "A",
+  "justificativa": "A insuscetibilidade de reabilitação é elemento do conceito: havendo possibilidade de readaptação, cabe o encaminhamento ao programa de reabilitação profissional.",
+  "nivel": 1,
+  "verbetes": [
+   "beneficios-incapacidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 42, caput"
+ },
+ {
+  "id": "prev-167",
+  "materia": "Direito Previdenciário",
+  "tema": "Benefícios por incapacidade e reabilitação",
+  "assunto": "Doença preexistente",
+  "enunciado": "A concessão de benefício por incapacidade ao segurado que já era portador da doença ao filiar-se ao Regime Geral:",
+  "alternativas": {
+   "A": "exige carência de trezentos e sessenta contribuições",
+   "B": "é admitida em qualquer hipótese, bastando a incapacidade atual",
+   "C": "é vedada em termos absolutos, sem exceção",
+   "D": "depende de autorização judicial específica",
+   "E": "é vedada, salvo quando a incapacidade sobrevier por motivo de progressão ou agravamento da doença ou lesão"
+  },
+  "gabarito": "E",
+  "justificativa": "A ressalva é relevante em doenças degenerativas: o que se veda é a filiação já incapacitado, não a proteção contra o agravamento posterior da condição.",
+  "nivel": 2,
+  "verbetes": [
+   "beneficios-incapacidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 42, §2º; art. 59, parágrafo único"
+ },
+ {
+  "id": "prev-168",
+  "materia": "Direito Previdenciário",
+  "tema": "Benefícios por incapacidade e reabilitação",
+  "assunto": "Auxílio-acidente",
+  "enunciado": "O auxílio-acidente é concedido:",
+  "alternativas": {
+   "A": "aos dependentes do segurado vítima de acidente fatal",
+   "B": "somente em acidentes ocorridos no ambiente de trabalho",
+   "C": "ao segurado totalmente incapacitado e insuscetível de reabilitação",
+   "D": "durante o período de incapacidade temporária para o trabalho",
+   "E": "como indenização ao segurado quando, após consolidação das lesões decorrentes de acidente de qualquer natureza, resultarem sequelas que impliquem redução da capacidade para o trabalho habitual"
+  },
+  "gabarito": "E",
+  "justificativa": "A natureza indenizatória permite a percepção cumulada com a remuneração da atividade. O benefício corresponde a cinquenta por cento do salário de benefício.",
+  "nivel": 2,
+  "verbetes": [
+   "beneficios-incapacidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 86, caput e §1º"
+ },
+ {
+  "id": "prev-169",
+  "materia": "Direito Previdenciário",
+  "tema": "Benefícios por incapacidade e reabilitação",
+  "assunto": "Cessação do benefício por prazo estimado",
+  "enunciado": "Quanto à fixação de prazo estimado para a duração do auxílio por incapacidade temporária:",
+  "alternativas": {
+   "A": "a cessação depende de decisão judicial em qualquer hipótese",
+   "B": "é vedada, devendo o benefício ser mantido até nova perícia de ofício",
+   "C": "a perícia pode fixar prazo, cessando o benefício ao seu término, facultado ao segurado pedir prorrogação antes da data prevista",
+   "D": "o prazo é sempre de cento e vinte dias, sem possibilidade de prorrogação",
+   "E": "o benefício é vitalício após a segunda prorrogação"
+  },
+  "gabarito": "C",
+  "justificativa": "Não fixado o prazo na decisão, o benefício cessa após cento e vinte dias, salvo se o segurado requerer prorrogação, hipótese em que se realiza nova avaliação.",
+  "nivel": 2,
+  "verbetes": [
+   "beneficios-incapacidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 60, §§8º e 9º"
+ },
+ {
+  "id": "prev-170",
+  "materia": "Direito Previdenciário",
+  "tema": "Benefícios por incapacidade e reabilitação",
+  "assunto": "Reabilitação profissional",
+  "enunciado": "A reabilitação profissional é prestação:",
+  "alternativas": {
+   "A": "condicionada ao cumprimento de carência de doze contribuições",
+   "B": "restrita aos segurados empregados com vínculo ativo",
+   "C": "facultativa para o beneficiário e para a autarquia",
+   "D": "devida a segurados e dependentes, independentemente de carência, destinada a proporcionar os meios de reeducação e readaptação profissional",
+   "E": "de natureza pecuniária, paga mensalmente ao beneficiário"
+  },
+  "gabarito": "D",
+  "justificativa": "Trata-se de serviço, e não de benefício em dinheiro. A recusa injustificada do segurado em submeter-se ao processo pode acarretar suspensão do benefício por incapacidade.",
+  "nivel": 2,
+  "verbetes": [
+   "beneficios-incapacidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, arts. 89 e 101"
+ },
+ {
+  "id": "prev-171",
+  "materia": "Direito Previdenciário",
+  "tema": "Benefícios por incapacidade e reabilitação",
+  "assunto": "Vedação de acumulação do auxílio-acidente",
+  "enunciado": "Quanto à acumulação do auxílio-acidente com aposentadoria:",
+  "alternativas": {
+   "A": "é vedada em termos absolutos, inclusive quanto a situações consolidadas",
+   "B": "é permitida em qualquer hipótese, por ter o auxílio natureza indenizatória",
+   "C": "é vedada, ressalvados os casos em que a lesão e a aposentadoria sejam anteriores à lei que instituiu a vedação",
+   "D": "depende de opção do segurado a cada competência",
+   "E": "é permitida apenas quando a aposentadoria for por incapacidade permanente"
+  },
+  "gabarito": "C",
+  "justificativa": "A ressalva protege o direito adquirido de quem preencheu ambos os requisitos antes da alteração legislativa, entendimento consolidado em julgamento repetitivo.",
+  "nivel": 3,
+  "verbetes": [
+   "beneficios-incapacidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 86, §§2º e 3º, com redação da Lei 9.528/1997; Súmula 507/STJ"
+ },
+ {
+  "id": "prev-172",
+  "materia": "Direito Previdenciário",
+  "tema": "Benefícios por incapacidade e reabilitação",
+  "assunto": "Aposentadoria por incapacidade decorrente de acidente do trabalho",
+  "enunciado": "O valor da aposentadoria por incapacidade permanente corresponde a cem por cento da média apurada quando:",
+  "alternativas": {
+   "A": "a doença constar da lista de moléstias que dispensam carência",
+   "B": "o segurado necessitar de assistência permanente de terceiros",
+   "C": "a incapacidade for total e definitiva, qualquer que seja a causa",
+   "D": "o segurado contar mais de vinte anos de contribuição",
+   "E": "a incapacidade decorrer de acidente do trabalho, de doença profissional ou de doença do trabalho"
+  },
+  "gabarito": "E",
+  "justificativa": "Nas demais causas aplica-se o coeficiente de sessenta por cento acrescido de dois por cento por ano excedente. O adicional de vinte e cinco por cento por necessidade de assistência permanente é instituto distinto.",
+  "nivel": 3,
+  "verbetes": [
+   "beneficios-incapacidade",
+   "calculo-do-beneficio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "EC 103/2019, art. 26, §3º, II; Lei 8.213/1991, art. 45"
+ },
+ {
+  "id": "prev-173",
+  "materia": "Direito Previdenciário",
+  "tema": "Aposentadorias e regras de transição",
+  "assunto": "Aposentadoria programada",
+  "enunciado": "Para o segurado que ingressou no Regime Geral após a Emenda Constitucional 103/2019, a aposentadoria programada exige idade mínima de:",
+  "alternativas": {
+   "A": "60 anos para a mulher e 65 anos para o homem, com 15 anos de contribuição para ambos",
+   "B": "65 anos para ambos os sexos, com 25 anos de contribuição",
+   "C": "62 anos para ambos os sexos, com 20 anos de contribuição",
+   "D": "62 anos para a mulher e 65 anos para o homem, com tempo mínimo de contribuição de 15 e 20 anos, respectivamente",
+   "E": "55 anos para a mulher e 60 anos para o homem, sem exigência de idade mínima"
+  },
+  "gabarito": "D",
+  "justificativa": "A idade mínima foi a principal inovação da reforma, que extinguiu a aposentadoria por tempo de contribuição sem idade para quem ingressou após sua vigência.",
+  "nivel": 1,
+  "verbetes": [
+   "aposentadorias"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "EC 103/2019, art. 19, caput e §1º, I"
+ },
+ {
+  "id": "prev-174",
+  "materia": "Direito Previdenciário",
+  "tema": "Aposentadorias e regras de transição",
+  "assunto": "Aposentadoria especial",
+  "enunciado": "A aposentadoria especial é devida ao segurado que:",
+  "alternativas": {
+   "A": "complete sessenta anos de idade em qualquer atividade profissional",
+   "B": "seja portador de deficiência de qualquer grau",
+   "C": "trabalhe em regime de tempo integral por vinte e cinco anos",
+   "D": "tenha trabalhado exposto de forma efetiva a agentes nocivos prejudiciais à saúde, cumpridos os requisitos de idade e de tempo de efetiva exposição fixados na Emenda Constitucional 103/2019",
+   "E": "exerça qualquer atividade considerada penosa, independentemente de exposição a agentes nocivos"
+  },
+  "gabarito": "D",
+  "justificativa": "A efetividade e a permanência da exposição são exigidas: contato eventual ou meramente potencial não caracteriza tempo especial para fins de concessão.",
+  "nivel": 1,
+  "verbetes": [
+   "aposentadorias"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "EC 103/2019, art. 19, §1º, II; Lei 8.213/1991, art. 57"
+ },
+ {
+  "id": "prev-175",
+  "materia": "Direito Previdenciário",
+  "tema": "Aposentadorias e regras de transição",
+  "assunto": "Aposentadoria da pessoa com deficiência",
+  "enunciado": "A aposentadoria da pessoa com deficiência no Regime Geral:",
+  "alternativas": {
+   "A": "foi extinta pela Emenda Constitucional 103/2019",
+   "B": "depende de incapacidade total para o trabalho",
+   "C": "aplica os mesmos requisitos da aposentadoria programada comum",
+   "D": "exige apenas a comprovação da deficiência, sem tempo mínimo de contribuição",
+   "E": "observa requisitos diferenciados de tempo de contribuição conforme o grau de deficiência, ou idade reduzida com tempo mínimo de contribuição na condição de pessoa com deficiência"
+  },
+  "gabarito": "E",
+  "justificativa": "Deficiência não se confunde com incapacidade: a pessoa com deficiência pode exercer plenamente sua atividade, e o benefício reconhece a maior dificuldade enfrentada ao longo da vida laboral.",
+  "nivel": 1,
+  "verbetes": [
+   "aposentadorias"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "LC 142/2013, arts. 3º e 5º; EC 103/2019, art. 22"
+ },
+ {
+  "id": "prev-176",
+  "materia": "Direito Previdenciário",
+  "tema": "Aposentadorias e regras de transição",
+  "assunto": "Transição por pontos",
+  "enunciado": "Na regra de transição que soma idade e tempo de contribuição:",
+  "alternativas": {
+   "A": "dispensa-se tempo mínimo de contribuição, bastando o somatório de pontos",
+   "B": "aplica-se apenas a quem ingressou no sistema após a reforma",
+   "C": "exige-se tempo mínimo de contribuição de trinta anos para a mulher e trinta e cinco para o homem, além do somatório de pontos que se eleva progressivamente a cada ano",
+   "D": "o somatório permanece fixo em oitenta e seis e noventa e seis pontos",
+   "E": "exige-se idade mínima de sessenta e dois e sessenta e cinco anos"
+  },
+  "gabarito": "C",
+  "justificativa": "A progressão anual dos pontos tem tetos de cem para a mulher e cento e cinco para o homem. A regra não exige idade mínima autônoma, apenas o somatório.",
+  "nivel": 2,
+  "verbetes": [
+   "regras-de-transicao",
+   "aposentadorias"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "EC 103/2019, art. 15"
+ },
+ {
+  "id": "prev-177",
+  "materia": "Direito Previdenciário",
+  "tema": "Aposentadorias e regras de transição",
+  "assunto": "Transição por idade mínima progressiva",
+  "enunciado": "Na regra de transição que combina tempo mínimo de contribuição com idade mínima progressiva:",
+  "alternativas": {
+   "A": "a idade permanece fixa durante todo o período de transição",
+   "B": "aplica-se exclusivamente aos servidores de regime próprio",
+   "C": "a progressão é de um ano a cada exercício financeiro",
+   "D": "a idade exigida eleva-se seis meses a cada ano, a partir de patamares iniciais distintos para homens e mulheres, mantido o tempo mínimo de trinta e trinta e cinco anos",
+   "E": "dispensa-se o tempo mínimo de contribuição"
+  },
+  "gabarito": "D",
+  "justificativa": "A progressão semestral prossegue até alcançar os patamares de sessenta e dois e sessenta e cinco anos, quando a regra de transição converge para a permanente.",
+  "nivel": 2,
+  "verbetes": [
+   "regras-de-transicao",
+   "aposentadorias"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "EC 103/2019, art. 16"
+ },
+ {
+  "id": "prev-178",
+  "materia": "Direito Previdenciário",
+  "tema": "Aposentadorias e regras de transição",
+  "assunto": "Pedágio de cinquenta por cento",
+  "enunciado": "A regra de transição do pedágio de cinquenta por cento destina-se ao segurado que:",
+  "alternativas": {
+   "A": "contava menos de vinte anos de contribuição na data da reforma",
+   "B": "já havia implementado todos os requisitos antes da emenda",
+   "C": "exerce atividade sujeita a agentes nocivos",
+   "D": "ingressou no sistema após a vigência da emenda",
+   "E": "contava, na data de entrada em vigor da emenda, mais de vinte e oito anos de contribuição se mulher e trinta e três se homem, exigindo-se período adicional de cinquenta por cento do tempo faltante"
+  },
+  "gabarito": "E",
+  "justificativa": "A regra beneficia quem estava próximo de aposentar-se e sujeita o benefício ao fator previdenciário, característica que a distingue das demais transições.",
+  "nivel": 2,
+  "verbetes": [
+   "regras-de-transicao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "EC 103/2019, art. 17"
+ },
+ {
+  "id": "prev-179",
+  "materia": "Direito Previdenciário",
+  "tema": "Aposentadorias e regras de transição",
+  "assunto": "Transição da aposentadoria por idade",
+  "enunciado": "Na regra de transição da aposentadoria por idade no Regime Geral:",
+  "alternativas": {
+   "A": "exigiu-se tempo mínimo de vinte anos de contribuição para ambos os sexos",
+   "B": "manteve-se a idade de sessenta e cinco anos para o homem e elevou-se progressivamente a da mulher a partir de sessenta anos, exigidos quinze anos de contribuição",
+   "C": "extinguiu-se a modalidade, substituída pela aposentadoria programada",
+   "D": "a idade da mulher foi elevada de uma só vez para sessenta e dois anos",
+   "E": "as idades foram equiparadas em sessenta e dois anos para ambos"
+  },
+  "gabarito": "B",
+  "justificativa": "A elevação semestral da idade da mulher converge para sessenta e dois anos. O tempo mínimo de quinze anos foi preservado para quem já era filiado na data da reforma.",
+  "nivel": 2,
+  "verbetes": [
+   "regras-de-transicao",
+   "aposentadorias"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "EC 103/2019, art. 18"
+ },
+ {
+  "id": "prev-180",
+  "materia": "Direito Previdenciário",
+  "tema": "Aposentadorias e regras de transição",
+  "assunto": "Conversão de tempo especial",
+  "enunciado": "Quanto à conversão de tempo especial em comum, após a Emenda Constitucional 103/2019:",
+  "alternativas": {
+   "A": "o tempo especial deixou de ser reconhecido para qualquer finalidade",
+   "B": "a conversão passou a ser admitida sem qualquer limitação temporal",
+   "C": "ficou vedada a conversão do tempo de exposição posterior à vigência da emenda, preservada a conversão do período anterior",
+   "D": "a conversão depende de autorização judicial em cada caso",
+   "E": "a conversão foi integralmente vedada, inclusive quanto a períodos anteriores"
+  },
+  "gabarito": "C",
+  "justificativa": "A preservação do período anterior decorre da proteção ao direito adquirido e ao tempo já trabalhado sob a legislação então vigente.",
+  "nivel": 3,
+  "verbetes": [
+   "aposentadorias"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "EC 103/2019, art. 25, §2º"
+ },
+ {
+  "id": "prev-181",
+  "materia": "Direito Previdenciário",
+  "tema": "Aposentadorias e regras de transição",
+  "assunto": "Direito adquirido",
+  "enunciado": "O segurado que implementou todos os requisitos para aposentadoria antes da vigência da Emenda Constitucional 103/2019:",
+  "alternativas": {
+   "A": "submete-se às novas regras se o requerimento for posterior à emenda",
+   "B": "tem assegurada a concessão do benefício segundo as regras então vigentes, a qualquer tempo",
+   "C": "deve requerer o benefício no prazo de cinco anos, sob pena de decadência do direito",
+   "D": "perde o direito caso continue trabalhando após a implementação",
+   "E": "pode optar pelas novas regras, vedado o retorno às anteriores"
+  },
+  "gabarito": "B",
+  "justificativa": "O direito adquirido não se sujeita a prazo para exercício. A decadência quinquenal alcança a revisão do ato de concessão, e não o direito de requerer o benefício.",
+  "nivel": 3,
+  "verbetes": [
+   "aposentadorias",
+   "regras-de-transicao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "EC 103/2019, art. 3º; CF, art. 5º, XXXVI"
+ },
+ {
+  "id": "prev-182",
+  "materia": "Direito Previdenciário",
+  "tema": "Aposentadorias e regras de transição",
+  "assunto": "Aposentadoria por idade do trabalhador rural",
+  "enunciado": "A aposentadoria por idade do trabalhador rural:",
+  "alternativas": {
+   "A": "observa idade reduzida em cinco anos em relação à do trabalhador urbano, exigida a comprovação do efetivo exercício de atividade rural pelo período correspondente à carência",
+   "B": "exige as mesmas idades aplicáveis ao trabalhador urbano",
+   "C": "exige contribuição individual mensal do segurado especial",
+   "D": "dispensa qualquer comprovação de atividade rural",
+   "E": "foi extinta pela Emenda Constitucional 103/2019"
+  },
+  "gabarito": "A",
+  "justificativa": "A comprovação deve referir-se a período imediatamente anterior ao requerimento, ainda que de forma descontínua, admitida a autodeclaração ratificada por entidade credenciada.",
+  "nivel": 3,
+  "verbetes": [
+   "aposentadorias",
+   "segurados"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 201, §7º, II; Lei 8.213/1991, arts. 48, §§1º e 2º, e 143"
+ },
+ {
+  "id": "prev-183",
+  "materia": "Direito Previdenciário",
+  "tema": "Prestações a dependentes e outras prestações",
+  "assunto": "Classes de dependentes",
+  "enunciado": "Integram a primeira classe de dependentes do segurado:",
+  "alternativas": {
+   "A": "os avós e netos do segurado",
+   "B": "o irmão não emancipado do segurado",
+   "C": "qualquer pessoa que comprove dependência econômica",
+   "D": "o cônjuge, a companheira, o companheiro e o filho não emancipado menor de vinte e um anos ou inválido ou que tenha deficiência intelectual, mental ou grave",
+   "E": "os pais do segurado"
+  },
+  "gabarito": "D",
+  "justificativa": "A existência de dependente de qualquer classe exclui as classes seguintes. Pais integram a segunda classe e irmãos, a terceira, ambas com dependência econômica a comprovar.",
+  "nivel": 1,
+  "verbetes": [
+   "dependentes",
+   "pensao-por-morte"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 16, I, e §1º"
+ },
+ {
+  "id": "prev-184",
+  "materia": "Direito Previdenciário",
+  "tema": "Prestações a dependentes e outras prestações",
+  "assunto": "Presunção de dependência econômica",
+  "enunciado": "A dependência econômica dos integrantes da primeira classe:",
+  "alternativas": {
+   "A": "é presumida, dispensando comprovação, ao contrário do que ocorre com as demais classes",
+   "B": "é presumida para todas as classes de dependentes",
+   "C": "depende de decisão judicial declaratória",
+   "D": "exige coabitação com o segurado ao tempo do óbito",
+   "E": "deve ser comprovada documentalmente em todos os casos"
+  },
+  "gabarito": "A",
+  "justificativa": "A presunção alcança a dependência econômica, não a própria condição de dependente: a união estável, por exemplo, permanece sujeita a comprovação por início de prova material.",
+  "nivel": 1,
+  "verbetes": [
+   "dependentes"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 16, §4º"
+ },
+ {
+  "id": "prev-185",
+  "materia": "Direito Previdenciário",
+  "tema": "Prestações a dependentes e outras prestações",
+  "assunto": "Cálculo da pensão por morte",
+  "enunciado": "O valor da pensão por morte, após a Emenda Constitucional 103/2019, corresponde a:",
+  "alternativas": {
+   "A": "setenta por cento do valor da aposentadoria, independentemente do número de dependentes",
+   "B": "valor fixo correspondente a um salário mínimo",
+   "C": "cinquenta por cento do valor da aposentadoria recebida ou a que teria direito o segurado, acrescido de dez por cento por dependente, até o máximo de cem por cento",
+   "D": "cem por cento do valor da aposentadoria, dividido igualmente entre os dependentes",
+   "E": "média das contribuições dos últimos doze meses do segurado"
+  },
+  "gabarito": "C",
+  "justificativa": "As cotas por dependente cessam com a perda dessa qualidade e não são reversíveis aos demais, o que reduz progressivamente o valor do benefício ao longo do tempo.",
+  "nivel": 2,
+  "verbetes": [
+   "pensao-por-morte",
+   "calculo-do-beneficio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "EC 103/2019, art. 23, caput e §1º"
+ },
+ {
+  "id": "prev-186",
+  "materia": "Direito Previdenciário",
+  "tema": "Prestações a dependentes e outras prestações",
+  "assunto": "Auxílio-reclusão",
+  "enunciado": "O auxílio-reclusão é devido aos dependentes do segurado:",
+  "alternativas": {
+   "A": "recolhido à prisão em qualquer regime, independentemente da renda",
+   "B": "de qualquer faixa de renda, desde que em regime fechado ou semiaberto",
+   "C": "em qualquer situação de privação de liberdade, inclusive prisão domiciliar",
+   "D": "de baixa renda, recolhido à prisão em regime fechado, que não receba remuneração da empresa nem esteja em gozo de auxílio por incapacidade, aposentadoria ou abono de permanência",
+   "E": "condenado por sentença transitada em julgado, exclusivamente"
+  },
+  "gabarito": "D",
+  "justificativa": "A restrição ao regime fechado decorre de alteração de 2019, que suprimiu o regime semiaberto do rol de hipóteses. O valor corresponde a um salário mínimo.",
+  "nivel": 2,
+  "verbetes": [
+   "dependentes"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 80, com redação da Lei 13.846/2019; EC 103/2019, art. 27"
+ },
+ {
+  "id": "prev-187",
+  "materia": "Direito Previdenciário",
+  "tema": "Prestações a dependentes e outras prestações",
+  "assunto": "Salário-família",
+  "enunciado": "O salário-família é devido:",
+  "alternativas": {
+   "A": "ao segurado empregado, exceto o doméstico, e ao trabalhador avulso de baixa renda, na proporção do número de filhos ou equiparados menores de quatorze anos ou inválidos",
+   "B": "a todos os segurados do Regime Geral, indistintamente",
+   "C": "aos dependentes do segurado falecido",
+   "D": "ao contribuinte individual e ao facultativo de baixa renda",
+   "E": "ao aposentado por incapacidade permanente, exclusivamente"
+  },
+  "gabarito": "A",
+  "justificativa": "O aposentado por invalidez e o aposentado por idade que retorne à atividade também podem fazer jus ao benefício, observados os requisitos de renda e de idade dos filhos.",
+  "nivel": 2,
+  "verbetes": [
+   "dependentes"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, arts. 65 e 66; CF, art. 7º, XII"
+ },
+ {
+  "id": "prev-188",
+  "materia": "Direito Previdenciário",
+  "tema": "Prestações a dependentes e outras prestações",
+  "assunto": "Perda do direito à pensão por morte",
+  "enunciado": "Perde o direito à pensão por morte:",
+  "alternativas": {
+   "A": "o dependente que residir em unidade federativa diversa da do segurado",
+   "B": "o dependente que não requerer o benefício em trinta dias do óbito",
+   "C": "o dependente que passar a exercer atividade remunerada",
+   "D": "o condenado criminalmente por sentença transitada em julgado como autor, coautor ou partícipe de homicídio doloso ou tentativa que tenha resultado na morte do segurado, ressalvados os absolutamente incapazes",
+   "E": "o dependente que constituir nova união estável ou casamento"
+  },
+  "gabarito": "D",
+  "justificativa": "A perda alcança ainda quem simulou casamento ou união estável para obter a prestação. Nova união não extingue o direito à pensão já concedida.",
+  "nivel": 3,
+  "verbetes": [
+   "pensao-por-morte",
+   "dependentes"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 74, §1º, com redação da Lei 13.846/2019"
+ },
+ {
+  "id": "prev-189",
+  "materia": "Direito Previdenciário",
+  "tema": "Saúde e assistência social na seguridade",
+  "assunto": "Tríade da seguridade social",
+  "enunciado": "A seguridade social compreende um conjunto integrado de ações destinadas a assegurar os direitos relativos:",
+  "alternativas": {
+   "A": "à assistência social, à cultura e ao lazer",
+   "B": "à previdência, à moradia e ao transporte",
+   "C": "à saúde, à educação e ao trabalho",
+   "D": "à saúde, à previdência e à assistência social",
+   "E": "à saúde, à segurança pública e à previdência"
+  },
+  "gabarito": "D",
+  "justificativa": "Saúde e assistência social são universais e não contributivas; a previdência exige filiação e contribuição, o que a distingue das outras duas no interior da seguridade.",
+  "nivel": 1,
+  "verbetes": [
+   "seguridade-principios"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 194, caput"
+ },
+ {
+  "id": "prev-190",
+  "materia": "Direito Previdenciário",
+  "tema": "Saúde e assistência social na seguridade",
+  "assunto": "Caráter não contributivo da assistência",
+  "enunciado": "A assistência social é prestada:",
+  "alternativas": {
+   "A": "apenas a quem tenha perdido a qualidade de segurado",
+   "B": "somente a quem tenha contribuído por período mínimo",
+   "C": "exclusivamente a segurados do Regime Geral",
+   "D": "a quem dela necessitar, independentemente de contribuição à seguridade social",
+   "E": "mediante contribuição facultativa do beneficiário"
+  },
+  "gabarito": "D",
+  "justificativa": "A ausência de contrapartida contributiva é o traço distintivo da assistência, financiada por toda a sociedade e dirigida à proteção de quem se encontra em situação de necessidade.",
+  "nivel": 1,
+  "verbetes": [
+   "bpc-loas",
+   "seguridade-principios"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 203, caput"
+ },
+ {
+  "id": "prev-191",
+  "materia": "Direito Previdenciário",
+  "tema": "Saúde e assistência social na seguridade",
+  "assunto": "Objetivos da assistência social",
+  "enunciado": "Constitui objetivo da assistência social:",
+  "alternativas": {
+   "A": "a fiscalização do recolhimento das contribuições sociais",
+   "B": "a prestação de serviços de saúde de média complexidade",
+   "C": "a concessão de auxílio por incapacidade temporária",
+   "D": "o pagamento de aposentadorias aos segurados contribuintes",
+   "E": "a proteção à família, à maternidade, à infância, à adolescência e à velhice, o amparo a crianças e adolescentes carentes e a promoção da integração ao mercado de trabalho"
+  },
+  "gabarito": "E",
+  "justificativa": "Os objetivos incluem ainda a habilitação e reabilitação das pessoas com deficiência e sua integração à vida comunitária, além da garantia de um salário mínimo mensal a quem preencha os requisitos legais.",
+  "nivel": 1,
+  "verbetes": [
+   "bpc-loas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 203, I a V"
+ },
+ {
+  "id": "prev-192",
+  "materia": "Direito Previdenciário",
+  "tema": "Saúde e assistência social na seguridade",
+  "assunto": "Benefício de prestação continuada",
+  "enunciado": "O benefício de prestação continuada consiste na garantia de:",
+  "alternativas": {
+   "A": "dois salários mínimos mensais à pessoa idosa em situação de rua",
+   "B": "auxílio temporário limitado a doze meses de duração",
+   "C": "um salário mínimo mensal à pessoa com deficiência e à pessoa idosa que comprovem não possuir meios de prover a própria manutenção nem de tê-la provida por sua família",
+   "D": "complementação de aposentadoria de valor inferior ao mínimo",
+   "E": "renda equivalente à média das contribuições vertidas pelo beneficiário"
+  },
+  "gabarito": "C",
+  "justificativa": "O benefício não gera direito a décimo terceiro nem a pensão por morte, por não ter natureza previdenciária. Sua concessão depende de revisão periódica das condições que a motivaram.",
+  "nivel": 2,
+  "verbetes": [
+   "bpc-loas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 203, V; Lei 8.742/1993, arts. 20 e 21"
+ },
+ {
+  "id": "prev-193",
+  "materia": "Direito Previdenciário",
+  "tema": "Saúde e assistência social na seguridade",
+  "assunto": "Critério de miserabilidade",
+  "enunciado": "Quanto ao critério de renda para concessão do benefício assistencial:",
+  "alternativas": {
+   "A": "o critério aplica-se apenas às pessoas com deficiência",
+   "B": "a aferição da renda é dispensada para maiores de sessenta anos",
+   "C": "o critério legal é absoluto e não comporta flexibilização",
+   "D": "a lei estabelece parâmetro objetivo de renda familiar per capita, admitindo a jurisprudência sua superação diante da comprovação, por outros meios, da situação de vulnerabilidade",
+   "E": "não há qualquer parâmetro de renda previsto em lei"
+  },
+  "gabarito": "D",
+  "justificativa": "O Supremo Tribunal Federal reconheceu a insuficiência do critério puramente aritmético para aferir a miserabilidade, orientação depois incorporada à legislação de regência.",
+  "nivel": 2,
+  "verbetes": [
+   "bpc-loas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.742/1993, art. 20, §3º; RE 567.985 e RE 580.963"
+ },
+ {
+  "id": "prev-194",
+  "materia": "Direito Previdenciário",
+  "tema": "Saúde e assistência social na seguridade",
+  "assunto": "Conceito de pessoa com deficiência",
+  "enunciado": "Para fins do benefício assistencial, considera-se pessoa com deficiência aquela que:",
+  "alternativas": {
+   "A": "apresenta qualquer redução da capacidade laborativa",
+   "B": "possui laudo médico atestando doença crônica",
+   "C": "está temporariamente incapacitada para o trabalho habitual",
+   "D": "tem impedimento de longo prazo de natureza física, mental, intelectual ou sensorial, o qual, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições",
+   "E": "encontra-se afastada do mercado de trabalho há mais de um ano"
+  },
+  "gabarito": "D",
+  "justificativa": "O conceito adota o modelo biopsicossocial: a deficiência resulta da interação entre o impedimento e as barreiras do meio, e não apenas da condição clínica do indivíduo.",
+  "nivel": 2,
+  "verbetes": [
+   "bpc-loas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.742/1993, art. 20, §2º; Lei 13.146/2015, art. 2º"
+ },
+ {
+  "id": "prev-195",
+  "materia": "Direito Previdenciário",
+  "tema": "Saúde e assistência social na seguridade",
+  "assunto": "Organização da assistência social",
+  "enunciado": "A organização da assistência social observa como diretriz:",
+  "alternativas": {
+   "A": "a vedação à participação de organizações da sociedade civil",
+   "B": "a descentralização político-administrativa e a participação da população na formulação das políticas e no controle das ações, por meio de organizações representativas",
+   "C": "a subordinação das ações municipais ao Ministério da Saúde",
+   "D": "a execução exclusiva por entidades privadas conveniadas",
+   "E": "a centralização das ações na esfera federal"
+  },
+  "gabarito": "B",
+  "justificativa": "As diretrizes espelham as da saúde, o que evidencia a unidade de concepção da seguridade social quanto à gestão descentralizada e participativa.",
+  "nivel": 2,
+  "verbetes": [
+   "bpc-loas",
+   "seguridade-principios"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 204, I e II"
+ },
+ {
+  "id": "prev-196",
+  "materia": "Direito Previdenciário",
+  "tema": "Saúde e assistência social na seguridade",
+  "assunto": "Auxílio-inclusão",
+  "enunciado": "O auxílio-inclusão é devido:",
+  "alternativas": {
+   "A": "a qualquer beneficiário do benefício assistencial que ingresse no mercado de trabalho",
+   "B": "à pessoa com deficiência moderada ou grave que passe a exercer atividade remunerada que a enquadre como segurada obrigatória, tendo recebido o benefício assistencial nos cinco anos anteriores",
+   "C": "às pessoas idosas que retornem à atividade remunerada",
+   "D": "em substituição definitiva ao benefício assistencial",
+   "E": "independentemente de percepção anterior de benefício assistencial"
+  },
+  "gabarito": "B",
+  "justificativa": "O benefício corresponde a metade do valor do benefício assistencial e busca remover o desestímulo ao trabalho gerado pelo receio de perder a prestação assistencial.",
+  "nivel": 2,
+  "verbetes": [
+   "bpc-loas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.742/1993, art. 26-A; Lei 14.176/2021"
+ },
+ {
+  "id": "prev-197",
+  "materia": "Direito Previdenciário",
+  "tema": "Saúde e assistência social na seguridade",
+  "assunto": "Suspensão e cessação do benefício assistencial",
+  "enunciado": "O benefício assistencial:",
+  "alternativas": {
+   "A": "deve ser revisto a cada dois anos para avaliação da continuidade das condições que lhe deram origem, sendo suspenso quando superadas",
+   "B": "é vitalício e insuscetível de revisão após a concessão",
+   "C": "é revisto anualmente por perícia médica obrigatória",
+   "D": "somente cessa com o falecimento do beneficiário",
+   "E": "converte-se automaticamente em aposentadoria após dez anos"
+  },
+  "gabarito": "A",
+  "justificativa": "O caráter assistencial condiciona a manutenção à persistência da situação de necessidade, o que justifica a revisão periódica e afasta a natureza vitalícia.",
+  "nivel": 3,
+  "verbetes": [
+   "bpc-loas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.742/1993, art. 21, caput e §1º"
+ },
+ {
+  "id": "prev-198",
+  "materia": "Direito Previdenciário",
+  "tema": "Saúde e assistência social na seguridade",
+  "assunto": "Distinção entre benefício assistencial e previdenciário",
+  "enunciado": "A distinção entre o benefício assistencial de prestação continuada e a aposentadoria por idade reside em que aquele:",
+  "alternativas": {
+   "A": "tem valor calculado sobre a média dos salários de contribuição",
+   "B": "exige carência de cento e oitenta contribuições mensais",
+   "C": "independe de contribuição, não gera direito a décimo terceiro nem a pensão por morte e exige comprovação de vulnerabilidade socioeconômica",
+   "D": "gera direito a pensão aos dependentes do beneficiário",
+   "E": "admite acumulação com aposentadoria do Regime Geral"
+  },
+  "gabarito": "C",
+  "justificativa": "A vedação de acumulação com outro benefício da seguridade, salvo assistência médica e pensão especial de natureza indenizatória, decorre do caráter substitutivo da prestação.",
+  "nivel": 3,
+  "verbetes": [
+   "bpc-loas",
+   "aposentadorias"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.742/1993, arts. 20, §4º, e 21"
+ },
+ {
+  "id": "prev-199",
+  "materia": "Direito Previdenciário",
+  "tema": "Regimes próprios e previdência complementar",
+  "assunto": "Regime próprio de previdência social",
+  "enunciado": "Os regimes próprios de previdência social:",
+  "alternativas": {
+   "A": "destinam-se aos servidores titulares de cargos efetivos e observam critérios que preservem o equilíbrio financeiro e atuarial",
+   "B": "aplicam-se aos empregados públicos regidos pela legislação trabalhista",
+   "C": "abrangem todos os servidores públicos, inclusive os ocupantes exclusivamente de cargo em comissão",
+   "D": "são facultativos para os entes federativos que os instituírem",
+   "E": "dispensam a observância de equilíbrio atuarial"
+  },
+  "gabarito": "A",
+  "justificativa": "Servidores ocupantes exclusivamente de cargo em comissão, temporários e empregados públicos vinculam-se obrigatoriamente ao Regime Geral, e não ao regime próprio.",
+  "nivel": 1,
+  "verbetes": [
+   "rpps"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 40, caput e §13"
+ },
+ {
+  "id": "prev-200",
+  "materia": "Direito Previdenciário",
+  "tema": "Regimes próprios e previdência complementar",
+  "assunto": "Previdência complementar",
+  "enunciado": "O regime de previdência complementar caracteriza-se por ser:",
+  "alternativas": {
+   "A": "financiado exclusivamente por recursos públicos",
+   "B": "facultativo, autônomo em relação ao regime geral e baseado na constituição de reservas que garantam o benefício contratado",
+   "C": "obrigatório para todos os trabalhadores urbanos",
+   "D": "operado apenas por entidades estatais",
+   "E": "integrante do Regime Geral de Previdência Social"
+  },
+  "gabarito": "B",
+  "justificativa": "A autonomia em relação ao regime básico implica que o benefício complementar não se vincula às regras de cálculo e reajuste da previdência pública.",
+  "nivel": 1,
+  "verbetes": [
+   "previdencia-complementar"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "Banco do Brasil"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 202, caput; LC 109/2001, art. 1º"
+ },
+ {
+  "id": "prev-201",
+  "materia": "Direito Previdenciário",
+  "tema": "Regimes próprios e previdência complementar",
+  "assunto": "Entidades abertas e fechadas",
+  "enunciado": "A distinção entre entidades de previdência complementar abertas e fechadas reside em que as fechadas:",
+  "alternativas": {
+   "A": "operam exclusivamente planos individuais de capitalização",
+   "B": "distribuem lucros a seus participantes anualmente",
+   "C": "são constituídas obrigatoriamente como sociedades anônimas",
+   "D": "são acessíveis a qualquer pessoa que contrate o plano",
+   "E": "são acessíveis exclusivamente a empregados de uma empresa ou grupo, ou a associados de entidades de caráter profissional ou classista, e não têm fins lucrativos"
+  },
+  "gabarito": "E",
+  "justificativa": "As entidades abertas são acessíveis a qualquer interessado, constituem-se como sociedades anônimas e podem ter fins lucrativos, ao contrário dos fundos de pensão.",
+  "nivel": 1,
+  "verbetes": [
+   "previdencia-complementar"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "Banco do Brasil"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "LC 109/2001, arts. 31 e 36"
+ },
+ {
+  "id": "prev-202",
+  "materia": "Direito Previdenciário",
+  "tema": "Regimes próprios e previdência complementar",
+  "assunto": "Teto do regime próprio",
+  "enunciado": "Nos entes que instituíram regime de previdência complementar para seus servidores:",
+  "alternativas": {
+   "A": "o regime complementar substitui integralmente o regime próprio",
+   "B": "a adesão ao regime complementar é obrigatória para todos os servidores",
+   "C": "não há limite máximo para os benefícios do regime próprio",
+   "D": "o limite aplica-se apenas aos servidores admitidos antes da instituição",
+   "E": "aplica-se ao regime próprio o mesmo limite máximo de benefícios do Regime Geral, ficando a parcela superior sujeita à adesão facultativa ao regime complementar"
+  },
+  "gabarito": "E",
+  "justificativa": "A instituição do teto aproximou o regime dos servidores ao do setor privado. Servidores anteriores à instituição podem optar pelo novo regime, mediante manifestação expressa.",
+  "nivel": 2,
+  "verbetes": [
+   "rpps",
+   "previdencia-complementar"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 40, §§14, 15 e 16"
+ },
+ {
+  "id": "prev-203",
+  "materia": "Direito Previdenciário",
+  "tema": "Regimes próprios e previdência complementar",
+  "assunto": "Vedações aos regimes próprios",
+  "enunciado": "É vedado aos regimes próprios de previdência social:",
+  "alternativas": {
+   "A": "observar idade mínima para a aposentadoria voluntária",
+   "B": "exigir contribuição dos servidores ativos",
+   "C": "conceder aposentadoria por incapacidade permanente",
+   "D": "instituir benefícios distintos dos previstos no Regime Geral, ressalvadas as hipóteses expressamente admitidas na Constituição",
+   "E": "prever pensão por morte aos dependentes do servidor"
+  },
+  "gabarito": "D",
+  "justificativa": "A vedação busca conter a criação de vantagens sem lastro atuarial. A aposentadoria especial de professores e de servidores expostos a agentes nocivos figura entre as ressalvas constitucionais.",
+  "nivel": 2,
+  "verbetes": [
+   "rpps"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 40, §§4º-A a 4º-C e 22"
+ },
+ {
+  "id": "prev-204",
+  "materia": "Direito Previdenciário",
+  "tema": "Regimes próprios e previdência complementar",
+  "assunto": "Portabilidade e resgate",
+  "enunciado": "No regime de previdência complementar fechado, o participante que se desliga do plano tem direito a:",
+  "alternativas": {
+   "A": "manter o benefício integral independentemente de novas contribuições",
+   "B": "resgatar integralmente as contribuições do patrocinador",
+   "C": "transferir automaticamente os recursos ao Regime Geral",
+   "D": "optar entre o resgate das contribuições que verteu, a portabilidade dos recursos para outro plano, o benefício proporcional diferido ou o autopatrocínio",
+   "E": "receber imediatamente o benefício, sem carência"
+  },
+  "gabarito": "D",
+  "justificativa": "O resgate alcança apenas as contribuições do participante, e não as do patrocinador, que permanecem no plano quando não há direito acumulado ao benefício.",
+  "nivel": 2,
+  "verbetes": [
+   "previdencia-complementar"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "LC 109/2001, art. 14, I a III, e art. 15"
+ },
+ {
+  "id": "prev-205",
+  "materia": "Direito Previdenciário",
+  "tema": "Regimes próprios e previdência complementar",
+  "assunto": "Natureza da relação no regime complementar",
+  "enunciado": "A relação jurídica entre o participante e a entidade fechada de previdência complementar:",
+  "alternativas": {
+   "A": "gera vínculo empregatício com a entidade de previdência",
+   "B": "é regida pelas normas do Regime Geral de Previdência Social",
+   "C": "submete-se integralmente à legislação trabalhista",
+   "D": "integra o contrato de trabalho e a remuneração do empregado",
+   "E": "é de natureza civil e autônoma em relação ao contrato de trabalho, não integrando a remuneração do participante para qualquer efeito"
+  },
+  "gabarito": "E",
+  "justificativa": "A autonomia da relação define a competência para julgar litígios sobre complementação de aposentadoria, atribuída à Justiça comum, e não à Justiça do Trabalho.",
+  "nivel": 2,
+  "verbetes": [
+   "previdencia-complementar"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "Banco do Brasil"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 202, §2º; LC 109/2001, art. 68; RE 586.453, Tema 190"
+ },
+ {
+  "id": "prev-206",
+  "materia": "Direito Previdenciário",
+  "tema": "Regimes próprios e previdência complementar",
+  "assunto": "Servidor sem regime próprio",
+  "enunciado": "O servidor público de ente federativo que não instituiu regime próprio de previdência:",
+  "alternativas": {
+   "A": "fica desprovido de cobertura previdenciária",
+   "B": "filia-se ao regime próprio do estado a que pertence o município",
+   "C": "vincula-se ao regime próprio da União",
+   "D": "vincula-se obrigatoriamente ao Regime Geral de Previdência Social",
+   "E": "adere facultativamente ao regime complementar"
+  },
+  "gabarito": "D",
+  "justificativa": "A vinculação ao Regime Geral é automática e decorre da própria Constituição, não dependendo de manifestação do servidor nem de convênio entre entes federativos.",
+  "nivel": 2,
+  "verbetes": [
+   "rpps",
+   "segurados"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 40, §13; Lei 8.213/1991, art. 11, I, g"
+ },
+ {
+  "id": "prev-207",
+  "materia": "Direito Previdenciário",
+  "tema": "Regimes próprios e previdência complementar",
+  "assunto": "Equilíbrio financeiro e atuarial",
+  "enunciado": "O princípio do equilíbrio financeiro e atuarial, aplicável aos regimes previdenciários:",
+  "alternativas": {
+   "A": "aplica-se exclusivamente ao Regime Geral",
+   "B": "impõe apenas o equilíbrio das contas no exercício financeiro corrente",
+   "C": "dispensa a elaboração de avaliações atuariais periódicas",
+   "D": "veda qualquer forma de financiamento por recursos do tesouro",
+   "E": "exige correspondência entre receitas e obrigações presentes e futuras, orientando a fixação de requisitos de acesso e de regras de cálculo dos benefícios"
+  },
+  "gabarito": "E",
+  "justificativa": "A dimensão atuarial é projetiva e olha para obrigações de longo prazo, enquanto a financeira cuida do fluxo corrente. Ambas foram inscritas expressamente no texto constitucional.",
+  "nivel": 3,
+  "verbetes": [
+   "rpps",
+   "seguridade-principios"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, arts. 40, caput, e 201, caput"
+ },
+ {
+  "id": "prev-208",
+  "materia": "Direito Previdenciário",
+  "tema": "Regimes próprios e previdência complementar",
+  "assunto": "Fiscalização da previdência complementar",
+  "enunciado": "A fiscalização das entidades fechadas de previdência complementar:",
+  "alternativas": {
+   "A": "cabe aos participantes reunidos em assembleia",
+   "B": "é exercida pelo Banco Central do Brasil",
+   "C": "cabe a órgão federal com competência para supervisionar planos de benefícios e aplicar sanções, sem prejuízo da atuação dos órgãos de controle quando envolvidos patrocinadores públicos",
+   "D": "compete exclusivamente às próprias entidades, em autorregulação",
+   "E": "dispensa qualquer supervisão estatal"
+  },
+  "gabarito": "C",
+  "justificativa": "Quando o patrocinador é ente público ou estatal, incide também o controle externo exercido pelo Legislativo com auxílio dos Tribunais de Contas, dada a origem dos recursos.",
+  "nivel": 3,
+  "verbetes": [
+   "previdencia-complementar",
+   "controle-externo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "LC 109/2001, arts. 5º e 65; CF, art. 71"
+ },
+ {
+  "id": "prev-209",
+  "materia": "Direito Previdenciário",
+  "tema": "Acumulação de benefícios e cálculos especiais",
+  "assunto": "Vedação geral de acumulação",
+  "enunciado": "Quanto à acumulação de benefícios do Regime Geral:",
+  "alternativas": {
+   "A": "é vedada a percepção conjunta de benefícios que se substituem entre si, como duas aposentadorias, admitindo-se acumulações expressamente autorizadas em lei",
+   "B": "é vedada toda e qualquer acumulação, sem exceção",
+   "C": "somente se admite acumulação entre benefícios de valor mínimo",
+   "D": "a acumulação depende de autorização judicial em cada caso",
+   "E": "é livre a acumulação de quaisquer benefícios previdenciários"
+  },
+  "gabarito": "A",
+  "justificativa": "A vedação decorre do caráter substitutivo da renda: benefícios que cobrem o mesmo risco não se somam. Aposentadoria e pensão por morte, por cobrirem riscos distintos, podem ser acumuladas.",
+  "nivel": 1,
+  "verbetes": [
+   "acumulacao-beneficios"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 124"
+ },
+ {
+  "id": "prev-210",
+  "materia": "Direito Previdenciário",
+  "tema": "Acumulação de benefícios e cálculos especiais",
+  "assunto": "Acumulação de pensão e aposentadoria",
+  "enunciado": "Após a Emenda Constitucional 103/2019, a acumulação de pensão por morte com aposentadoria:",
+  "alternativas": {
+   "A": "condiciona-se à renúncia de um dos benefícios",
+   "B": "passou a ser integralmente vedada",
+   "C": "permite a percepção integral de ambos os benefícios",
+   "D": "aplica-se apenas a benefícios de valor mínimo",
+   "E": "é admitida, assegurada a percepção integral do benefício mais vantajoso e de percentual reduzido do outro, conforme faixas de valor"
+  },
+  "gabarito": "E",
+  "justificativa": "A redução incide sobre o benefício menos vantajoso, em faixas decrescentes, sendo assegurado ao menos um salário mínimo quando o beneficiário não tiver outra fonte de renda formal.",
+  "nivel": 1,
+  "verbetes": [
+   "acumulacao-beneficios",
+   "pensao-por-morte"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "EC 103/2019, art. 24, caput e §§1º e 3º"
+ },
+ {
+  "id": "prev-211",
+  "materia": "Direito Previdenciário",
+  "tema": "Acumulação de benefícios e cálculos especiais",
+  "assunto": "Benefícios acumuláveis",
+  "enunciado": "É admitida a acumulação de:",
+  "alternativas": {
+   "A": "auxílio por incapacidade temporária com aposentadoria",
+   "B": "benefício assistencial com aposentadoria por idade",
+   "C": "aposentadoria com salário-família e com auxílio-acidente nas hipóteses ressalvadas em lei, além de pensão por morte deixada por cônjuge com aposentadoria própria",
+   "D": "duas aposentadorias do Regime Geral pelo mesmo segurado",
+   "E": "duas pensões por morte deixadas pelo mesmo instituidor"
+  },
+  "gabarito": "C",
+  "justificativa": "A vedação de acumular auxílio por incapacidade temporária com aposentadoria decorre de ambos substituírem a renda do trabalho, cobrindo o mesmo risco social.",
+  "nivel": 1,
+  "verbetes": [
+   "acumulacao-beneficios"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 124, I a V"
+ },
+ {
+  "id": "prev-212",
+  "materia": "Direito Previdenciário",
+  "tema": "Acumulação de benefícios e cálculos especiais",
+  "assunto": "Melhor benefício",
+  "enunciado": "O direito ao benefício mais vantajoso significa que o segurado:",
+  "alternativas": {
+   "A": "pode alterar o benefício concedido a qualquer tempo, sem limitação",
+   "B": "somente pode escolher entre benefícios de mesma espécie",
+   "C": "pode ter reconhecido o benefício correspondente ao momento em que reuniu condições mais favoráveis, ainda que tenha requerido posteriormente",
+   "D": "tem direito a somar os valores de todos os benefícios a que faria jus",
+   "E": "deve necessariamente optar pelo benefício requerido na via administrativa"
+  },
+  "gabarito": "C",
+  "justificativa": "O direito adquirido ao melhor benefício não se confunde com a revisão da vida toda nem com a desaposentação, institutos com disciplina e desfecho jurisprudencial próprios.",
+  "nivel": 2,
+  "verbetes": [
+   "acumulacao-beneficios",
+   "calculo-do-beneficio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 122; jurisprudência do STF sobre direito adquirido"
+ },
+ {
+  "id": "prev-213",
+  "materia": "Direito Previdenciário",
+  "tema": "Acumulação de benefícios e cálculos especiais",
+  "assunto": "Reafirmação da data de entrada do requerimento",
+  "enunciado": "A reafirmação da data de entrada do requerimento consiste em:",
+  "alternativas": {
+   "A": "converter aposentadoria já concedida em outra mais vantajosa",
+   "B": "deslocar a data do requerimento para momento posterior, em que o segurado passou a preencher os requisitos do benefício, inclusive no curso do processo judicial",
+   "C": "retroagir a data do requerimento ao início da atividade laboral",
+   "D": "anular o requerimento anterior e exigir novo pedido administrativo",
+   "E": "somar períodos de contribuição de regimes distintos"
+  },
+  "gabarito": "B",
+  "justificativa": "O instituto evita que o segurado tenha de reiniciar o procedimento por preencher os requisitos poucos meses após o pedido, e foi admitido em julgamento de recursos repetitivos.",
+  "nivel": 2,
+  "verbetes": [
+   "processo-previdenciario",
+   "acumulacao-beneficios"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Decreto 3.048/1999, art. 690; REsp 1.727.063, Tema 995"
+ },
+ {
+  "id": "prev-214",
+  "materia": "Direito Previdenciário",
+  "tema": "Acumulação de benefícios e cálculos especiais",
+  "assunto": "Salário-maternidade e acumulação",
+  "enunciado": "O salário-maternidade:",
+  "alternativas": {
+   "A": "pode ser acumulado livremente com qualquer benefício",
+   "B": "não integra o salário de contribuição da beneficiária",
+   "C": "é devido apenas à segurada empregada",
+   "D": "tem duração máxima de sessenta dias em qualquer hipótese",
+   "E": "não pode ser acumulado com benefício por incapacidade, devendo este ser suspenso enquanto perdurar o pagamento daquele"
+  },
+  "gabarito": "E",
+  "justificativa": "O salário-maternidade é a única prestação previdenciária que integra o salário de contribuição, e é devido a todas as seguradas, inclusive à contribuinte individual e à facultativa.",
+  "nivel": 2,
+  "verbetes": [
+   "acumulacao-beneficios"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, arts. 71 e 124, parágrafo único; Lei 8.212/1991, art. 28, §9º"
+ },
+ {
+  "id": "prev-215",
+  "materia": "Direito Previdenciário",
+  "tema": "Acumulação de benefícios e cálculos especiais",
+  "assunto": "Abono anual",
+  "enunciado": "O abono anual é devido:",
+  "alternativas": {
+   "A": "a todos os beneficiários da seguridade, inclusive assistenciais",
+   "B": "ao segurado e ao dependente que tenham recebido, no ano, auxílio por incapacidade temporária, auxílio-acidente, aposentadoria, pensão por morte ou auxílio-reclusão",
+   "C": "exclusivamente aos dependentes pensionistas",
+   "D": "apenas aos aposentados por idade e por tempo de contribuição",
+   "E": "somente aos segurados que mantenham vínculo empregatício"
+  },
+  "gabarito": "B",
+  "justificativa": "O benefício assistencial de prestação continuada não gera direito ao abono anual, por não ter natureza previdenciária, distinção frequentemente explorada em prova.",
+  "nivel": 2,
+  "verbetes": [
+   "acumulacao-beneficios",
+   "calculo-do-beneficio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 40; Lei 8.742/1993, art. 20"
+ },
+ {
+  "id": "prev-216",
+  "materia": "Direito Previdenciário",
+  "tema": "Acumulação de benefícios e cálculos especiais",
+  "assunto": "Renúncia e desistência de benefício",
+  "enunciado": "Quanto à possibilidade de o segurado renunciar à aposentadoria para obter outra mais vantajosa:",
+  "alternativas": {
+   "A": "o Supremo Tribunal Federal firmou a impossibilidade, na ausência de previsão legal que autorize a chamada desaposentação",
+   "B": "a renúncia é admitida apenas na esfera judicial",
+   "C": "a renúncia é admitida mediante devolução dos valores recebidos",
+   "D": "a renúncia é livre e independe de previsão legal",
+   "E": "a matéria depende de regulamentação por decreto do Poder Executivo"
+  },
+  "gabarito": "A",
+  "justificativa": "A tese foi firmada em repercussão geral, com fundamento na ausência de autorização legislativa e no princípio da solidariedade que rege o sistema previdenciário.",
+  "nivel": 2,
+  "verbetes": [
+   "acumulacao-beneficios",
+   "aposentadorias"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "RE 661.256, Tema 503; CF, art. 195, caput"
+ },
+ {
+  "id": "prev-217",
+  "materia": "Direito Previdenciário",
+  "tema": "Acumulação de benefícios e cálculos especiais",
+  "assunto": "Auxílio-reclusão e acumulação",
+  "enunciado": "O auxílio-reclusão:",
+  "alternativas": {
+   "A": "é devido em qualquer regime de cumprimento de pena",
+   "B": "é devido cumulativamente com aposentadoria do segurado recluso",
+   "C": "não é devido ao dependente do segurado que, recolhido à prisão, esteja em gozo de auxílio por incapacidade, aposentadoria ou abono de permanência",
+   "D": "é pago diretamente ao segurado recolhido à prisão",
+   "E": "independe da condição de baixa renda do segurado"
+  },
+  "gabarito": "C",
+  "justificativa": "O benefício destina-se a substituir a renda que o segurado deixou de prover à família. Havendo outro benefício em manutenção, inexiste a perda de renda que o justifica.",
+  "nivel": 3,
+  "verbetes": [
+   "acumulacao-beneficios",
+   "dependentes"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 80, caput"
+ },
+ {
+  "id": "prev-218",
+  "materia": "Direito Previdenciário",
+  "tema": "Acumulação de benefícios e cálculos especiais",
+  "assunto": "Descontos e consignações",
+  "enunciado": "Os benefícios previdenciários:",
+  "alternativas": {
+   "A": "não comportam qualquer forma de desconto ou consignação",
+   "B": "admitem cessão do direito a terceiros mediante escritura pública",
+   "C": "não podem ser objeto de penhora, arresto ou sequestro, sendo nula de pleno direito a venda ou cessão do direito, admitidos descontos autorizados em lei dentro de limites definidos",
+   "D": "podem ser integralmente penhorados para satisfação de dívidas",
+   "E": "sujeitam-se a penhora quando o valor superar dois salários mínimos"
+  },
+  "gabarito": "C",
+  "justificativa": "A impenhorabilidade decorre do caráter alimentar da prestação. Os descontos admitidos incluem contribuições devidas, pagamentos de benefícios além do devido e consignações dentro do limite legal.",
+  "nivel": 3,
+  "verbetes": [
+   "calculo-do-beneficio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 114 e art. 115"
+ },
+ {
+  "id": "prev-219",
+  "materia": "Direito Previdenciário",
+  "tema": "Contagem recíproca e tempo de contribuição",
+  "assunto": "Conceito de contagem recíproca",
+  "enunciado": "A contagem recíproca de tempo de contribuição consiste em:",
+  "alternativas": {
+   "A": "somar tempos de contribuição vertidos simultaneamente a dois regimes",
+   "B": "computar em dobro o tempo de serviço prestado em atividade insalubre",
+   "C": "converter tempo de contribuição em tempo de serviço público efetivo",
+   "D": "assegurar o cômputo do tempo de contribuição na administração pública e na atividade privada, rural e urbana, hipótese em que os regimes se compensam financeiramente",
+   "E": "transferir contribuições de um segurado para outro do mesmo grupo familiar"
+  },
+  "gabarito": "D",
+  "justificativa": "A garantia constitucional viabiliza a mobilidade entre os setores público e privado sem perda do tempo já contribuído, com acerto de contas entre os regimes envolvidos.",
+  "nivel": 1,
+  "verbetes": [
+   "contagem-reciproca"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 201, §9º; Lei 8.213/1991, art. 94"
+ },
+ {
+  "id": "prev-220",
+  "materia": "Direito Previdenciário",
+  "tema": "Contagem recíproca e tempo de contribuição",
+  "assunto": "Certidão de tempo de contribuição",
+  "enunciado": "A certidão de tempo de contribuição:",
+  "alternativas": {
+   "A": "pode ser utilizada simultaneamente em mais de um regime previdenciário",
+   "B": "é o documento que instrumentaliza a contagem recíproca, devendo o tempo nela certificado ser baixado no regime de origem para evitar cômputo duplo",
+   "C": "é emitida apenas para servidores públicos federais",
+   "D": "tem validade limitada a doze meses após a expedição",
+   "E": "dispensa a comprovação do efetivo recolhimento das contribuições"
+  },
+  "gabarito": "B",
+  "justificativa": "A baixa no regime de origem é o que impede a utilização do mesmo período em dois regimes, prática vedada e que compromete o equilíbrio de ambos.",
+  "nivel": 1,
+  "verbetes": [
+   "contagem-reciproca"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 96, III; Decreto 3.048/1999, art. 130"
+ },
+ {
+  "id": "prev-221",
+  "materia": "Direito Previdenciário",
+  "tema": "Contagem recíproca e tempo de contribuição",
+  "assunto": "Vedação ao tempo fictício",
+  "enunciado": "Na contagem recíproca de tempo de contribuição, é vedado:",
+  "alternativas": {
+   "A": "computar período de licença-maternidade da segurada",
+   "B": "computar tempo de serviço público com o de atividade privada quando concomitantes, bem como contar em dobro ou em outras condições especiais qualquer tempo de serviço",
+   "C": "considerar o tempo de serviço militar prestado às Forças Armadas",
+   "D": "aproveitar tempo de atividade rural anterior à Lei 8.213/1991",
+   "E": "aproveitar tempo de contribuição vertido como contribuinte individual"
+  },
+  "gabarito": "B",
+  "justificativa": "A vedação ao tempo fictício foi reforçada pela Emenda Constitucional 103/2019, que proibiu expressamente sua contagem em qualquer regime previdenciário.",
+  "nivel": 1,
+  "verbetes": [
+   "contagem-reciproca"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 96, I e II; CF, art. 40, §10"
+ },
+ {
+  "id": "prev-222",
+  "materia": "Direito Previdenciário",
+  "tema": "Contagem recíproca e tempo de contribuição",
+  "assunto": "Compensação financeira entre regimes",
+  "enunciado": "A compensação financeira entre os regimes previdenciários:",
+  "alternativas": {
+   "A": "cabe ao segurado, mediante recolhimento complementar",
+   "B": "depende de convênio específico entre os entes envolvidos em cada caso",
+   "C": "aplica-se apenas entre regimes próprios de estados e municípios",
+   "D": "é suportada integralmente pelo regime que concede o benefício",
+   "E": "opera entre o regime instituidor, que concede o benefício, e o regime de origem, que reembolsa proporcionalmente o tempo nele contribuído"
+  },
+  "gabarito": "E",
+  "justificativa": "O mecanismo evita que o regime concedente arque sozinho com benefício custeado, em parte, por contribuições vertidas a outro regime ao longo da vida laboral do segurado.",
+  "nivel": 2,
+  "verbetes": [
+   "contagem-reciproca",
+   "rpps"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 201, §9º; Lei 9.796/1999, arts. 1º e 2º"
+ },
+ {
+  "id": "prev-223",
+  "materia": "Direito Previdenciário",
+  "tema": "Contagem recíproca e tempo de contribuição",
+  "assunto": "Tempo de atividade rural anterior à Lei 8.213/1991",
+  "enunciado": "O tempo de atividade rural anterior à vigência da Lei 8.213/1991:",
+  "alternativas": {
+   "A": "exige sempre a comprovação do recolhimento à época",
+   "B": "não pode ser aproveitado em nenhuma hipótese",
+   "C": "somente é reconhecido mediante decisão judicial",
+   "D": "pode ser computado independentemente do recolhimento das contribuições, salvo para efeito de carência e de contagem recíproca, hipóteses que exigem a indenização do período",
+   "E": "é computado integralmente para todos os fins, sem qualquer restrição"
+  },
+  "gabarito": "D",
+  "justificativa": "A distinção é decisiva: o mesmo período pode ser válido para tempo de contribuição no Regime Geral e insuficiente para levar tempo a um regime próprio sem indenização.",
+  "nivel": 2,
+  "verbetes": [
+   "contagem-reciproca",
+   "segurados"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, arts. 55, §2º, e 96, IV"
+ },
+ {
+  "id": "prev-224",
+  "materia": "Direito Previdenciário",
+  "tema": "Contagem recíproca e tempo de contribuição",
+  "assunto": "Comprovação do tempo de contribuição",
+  "enunciado": "O tempo de contribuição do segurado empregado:",
+  "alternativas": {
+   "A": "presume-se recolhido pela empresa, não podendo o segurado ser prejudicado pela falta de repasse, cuja cobrança cabe à autarquia previdenciária",
+   "B": "somente é computado mediante comprovação do efetivo recolhimento",
+   "C": "é desconsiderado quando a empresa encerra suas atividades",
+   "D": "deve ser indenizado pelo próprio segurado em caso de inadimplência do empregador",
+   "E": "exige recolhimento complementar do segurado a cada competência"
+  },
+  "gabarito": "A",
+  "justificativa": "A responsabilidade pelo recolhimento é do empregador, e a inadimplência não repercute sobre o segurado. Já o contribuinte individual responde por suas próprias contribuições.",
+  "nivel": 2,
+  "verbetes": [
+   "contagem-reciproca",
+   "custeio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.212/1991, art. 30, I; Lei 8.213/1991, art. 34, I"
+ },
+ {
+  "id": "prev-225",
+  "materia": "Direito Previdenciário",
+  "tema": "Contagem recíproca e tempo de contribuição",
+  "assunto": "Tempo especial e contagem recíproca",
+  "enunciado": "Quanto ao aproveitamento de tempo de atividade especial na contagem recíproca:",
+  "alternativas": {
+   "A": "a conversão é admitida mediante indenização das contribuições",
+   "B": "a conversão depende apenas de laudo técnico das condições ambientais",
+   "C": "é vedada a conversão do tempo especial em comum para fins de contagem recíproca em regime próprio, por configurar contagem de tempo em condições especiais",
+   "D": "a conversão é livre entre os regimes previdenciários",
+   "E": "o tempo especial não pode ser certificado em nenhuma hipótese"
+  },
+  "gabarito": "C",
+  "justificativa": "A vedação decorre da proibição de contar tempo em condições especiais na contagem recíproca. O tempo pode ser certificado, mas em sua duração real, sem fator de conversão.",
+  "nivel": 3,
+  "verbetes": [
+   "contagem-reciproca",
+   "aposentadorias"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.213/1991, art. 96, I; CF, art. 40, §10"
+ },
+ {
+  "id": "prev-226",
+  "materia": "Direito Previdenciário",
+  "tema": "Contagem recíproca e tempo de contribuição",
+  "assunto": "Indenização de período sem contribuição",
+  "enunciado": "A indenização de período de atividade sem recolhimento de contribuições, para fins de cômputo do tempo:",
+  "alternativas": {
+   "A": "dispensa a comprovação do exercício da atividade no período",
+   "B": "é vedada, por implicar aquisição irregular de tempo",
+   "C": "é gratuita, bastando a comprovação do exercício da atividade",
+   "D": "cabe ao empregador em qualquer hipótese",
+   "E": "é calculada sobre a média dos salários de contribuição, com incidência de juros moratórios e multa, cabendo ao próprio interessado promovê-la"
+  },
+  "gabarito": "E",
+  "justificativa": "A indenização pressupõe a comprovação do efetivo exercício da atividade: não se compra tempo, apenas se regulariza período efetivamente trabalhado sem recolhimento.",
+  "nivel": 3,
+  "verbetes": [
+   "contagem-reciproca",
+   "custeio"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.212/1991, art. 45-A"
+ },
+ {
+  "id": "prev-227",
+  "materia": "Direito Previdenciário",
+  "tema": "Contencioso previdenciário",
+  "assunto": "Prévio requerimento administrativo",
+  "enunciado": "O acesso ao Poder Judiciário em matéria previdenciária:",
+  "alternativas": {
+   "A": "independe de qualquer providência administrativa prévia",
+   "B": "pressupõe, em regra, prévio requerimento administrativo, dispensado quando houver recusa notória da autarquia quanto à matéria ou quando o pedido for de revisão de benefício já concedido",
+   "C": "exige decisão administrativa transitada em julgado",
+   "D": "depende do exaurimento de todas as instâncias administrativas",
+   "E": "somente é admitido após decurso de prazo de um ano do requerimento"
+  },
+  "gabarito": "B",
+  "justificativa": "A exigência não configura condição de procedibilidade absoluta, mas decorre da necessidade de configurar pretensão resistida, sem a qual falta interesse de agir.",
+  "nivel": 1,
+  "verbetes": [
+   "processo-previdenciario"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, XXXV; RE 631.240, Tema 350"
+ },
+ {
+  "id": "prev-228",
+  "materia": "Direito Previdenciário",
+  "tema": "Contencioso previdenciário",
+  "assunto": "Competência jurisdicional",
+  "enunciado": "As causas em que a autarquia previdenciária federal é parte:",
+  "alternativas": {
+   "A": "são de competência exclusiva dos tribunais superiores",
+   "B": "são julgadas por juízo arbitral quando houver acordo entre as partes",
+   "C": "tramitam na Justiça do Trabalho quando envolverem segurado empregado",
+   "D": "são processadas e julgadas, em regra, na Justiça Federal, ressalvadas as ações acidentárias, de competência da Justiça Estadual",
+   "E": "tramitam sempre na Justiça Estadual do domicílio do segurado"
+  },
+  "gabarito": "D",
+  "justificativa": "A ressalva das causas acidentárias consta do próprio texto constitucional e é frequentemente cobrada, por constituir exceção à regra geral de competência federal.",
+  "nivel": 1,
+  "verbetes": [
+   "processo-previdenciario"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 109, I e §3º"
+ },
+ {
+  "id": "prev-229",
+  "materia": "Direito Previdenciário",
+  "tema": "Contencioso previdenciário",
+  "assunto": "Juizados especiais federais",
+  "enunciado": "Nos juizados especiais federais, em matéria previdenciária:",
+  "alternativas": {
+   "A": "é obrigatória a representação por advogado em primeira instância",
+   "B": "a competência é facultativa, cabendo ao autor optar pelo rito comum",
+   "C": "a competência abrange causas de valor até sessenta salários mínimos, sendo absoluta no foro onde instalados",
+   "D": "o limite de valor é de vinte salários mínimos",
+   "E": "não se admite a participação de autarquias federais como rés"
+  },
+  "gabarito": "C",
+  "justificativa": "A natureza absoluta da competência afasta a escolha do rito pelo autor. Em primeiro grau, admite-se o ajuizamento sem advogado, embora a assistência técnica seja recomendável.",
+  "nivel": 1,
+  "verbetes": [
+   "processo-previdenciario"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "INSS",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 10.259/2001, arts. 3º, caput e §3º, e 10"
+ }
+]

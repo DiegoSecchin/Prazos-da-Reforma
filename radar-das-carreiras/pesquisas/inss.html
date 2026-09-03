@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inteligência de Seleção e Provimento INSS - Painel Interativo</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0f7ff',
+                            100: '#e0effe',
+                            500: '#005691',
+                            700: '#003b66',
+                            800: '#002947',
+                            900: '#00192e',
+                        },
+                        amberCustom: '#d97706',
+                        emeraldCustom: '#059669',
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Embedded CSS for Chart Containers and Clean Scrollbars -->
+    <style>
+        /* Chosen Palette: Professional Slate & Institutional Navy (Warm Neutral Canvas) */
+        body {
+            background-color: #f8fafc;
+            color: #1e293b;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        }
+        
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 380px;
+        }
+        
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+
+        /* Custom Scrollbar for dynamic tables */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+
+        .active-tab {
+            border-bottom: 3px solid #005691;
+            color: #005691;
+            font-weight: 700;
+        }
+
+        .no-select {
+            user-select: none;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col"><div class="radar-reader-tools" style="position:relative;z-index:9999;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 16px;background:#031632;color:#dff5ff;border-bottom:1px solid rgba(138,216,255,.35);font-family:Segoe UI,Arial,sans-serif;font-size:13px"><a href="/radar-das-carreiras/" style="display:inline-flex;align-items:center;gap:7px;padding:8px 12px;background:#0a5bff;color:#fff;border:1px solid #b8e9ff;border-radius:8px;font-weight:800;text-decoration:none;box-shadow:0 0 18px rgba(10,91,255,.35)">← Voltar ao Radar das Carreiras</a><span style="color:#b8cce4">Comece por: vagas, concorrência, remuneração e o que estudar primeiro.</span></div>
+
+    <!-- Chosen Palette: Slate Warm Neutral (#f8fafc), Navy Deep Blue (#005691 / #003b66), Muted Gold (#d97706), Emerald Green (#059669) -->
+    <!-- Application Structure Plan: The SPA is structured logically into 5 primary interactive areas to optimize user exploration:
+         1. Executive Navigation & Header: Provides overarching context and tab-based switching.
+         2. Executive KPI Summary & Alert Banner: Highlights macro statistics (vacancies, salaries, strategic attraction) and current 2026/2027 forecast status.
+         3. Dynamic Analytics Dashboard & Matrix: Interactive filters (Cargo, Escolaridade, GEX) connected to a sortable database table and multi-dimensional Chart.js visualizations.
+         4. Strategic Attraction & Career Structure: Interactive breakdown of career tracks, salary progression (Base 2026), and the Strategic Attraction Index (IAE) comparing effort vs reward.
+         5. Syllabus & Programmatic Intelligence ("O Que Estudar"): Interactive subject breakdown and weight analyzer for Cebraspe tests.
+         WHY: This structure moves from high-level decision insights (KPIs, status) down to detailed empirical data (Matrix/Charts), strategic career comparison (IAE), and tactical preparation advice (Syllabus), making dense government data intuitive and actionable without clutter. -->
+    <!-- Visualization & Content Choices: 
+         - Data Matrix: Interactive HTML table with JS multi-column sort and dynamic row filtering.
+         - Historical Vacancies & Applicants Chart: Chart.js Bar Chart showing evolution across 2011, 2015/16, 2022, 2024/25.
+         - Strategic Attraction Index (IAE) Chart: Chart.js Horizontal Bar Chart ranking positions by ROI (Salary per Competition density).
+         - Syllabus Distribution Chart: Chart.js Donut Chart illustrating point distribution between Basic and Specific knowledge.
+         - Confirming NO SVG / NO MERMAID JS used. Pure HTML/CSS Tailwind + Canvas Chart.js. -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+
+    <!-- Header Section -->
+    <header class="bg-brand-800 text-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-amber-600 flex items-center justify-center font-bold text-xl text-white shadow-md">
+                    INSS
+                </div>
+                <div>
+                    <h1 class="text-xl sm:text-2xl font-bold tracking-tight">Radar de Concursos do INSS</h1>
+                    <p class="text-xs text-slate-300">Vagas, salários, concorrência e preparação</p>
+                </div>
+            </div>
+            
+            <!-- Navigation Tabs -->
+            <nav class="flex flex-wrap gap-2 text-sm font-medium">
+                <button onclick="switchTab('dashboard')" id="tab-dashboard" class="px-3 py-2 rounded-md transition hover:bg-brand-700 active-tab bg-brand-700/50">Visão geral</button>
+                <button onclick="switchTab('carreiras')" id="tab-carreiras" class="px-3 py-2 rounded-md transition hover:bg-brand-700">Cargos e salários</button>
+                <button onclick="switchTab('estudos')" id="tab-estudos" class="px-3 py-2 rounded-md transition hover:bg-brand-700">O que estudar</button>
+                <button onclick="switchTab('relatorio')" id="tab-relatorio" class="px-3 py-2 rounded-md transition hover:bg-brand-700">Contexto e previsões</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+
+        <section class="radar-beginner-summary rounded-2xl border border-blue-200 bg-white p-5 shadow-sm">
+            <p class="text-xs font-black uppercase tracking-wider text-brand-700">Resumo para começar</p>
+            <h2 class="mt-1 text-xl font-black text-slate-900">Qual cargo do INSS pode fazer sentido para você?</h2>
+            <div class="mt-4 grid grid-cols-1 gap-3 md:grid-cols-3">
+                <div class="rounded-xl bg-blue-50 p-4 border border-blue-100"><strong class="block text-brand-800">Técnico tem mais vagas históricas</strong><span class="text-sm text-slate-600">Aceita nível médio, mas costuma atrair muita concorrência.</span></div>
+                <div class="rounded-xl bg-emerald-50 p-4 border border-emerald-100"><strong class="block text-emerald-900">Analista exige formação específica</strong><span class="text-sm text-slate-600">O diploma limita o público e o salário inicial é maior.</span></div>
+                <div class="rounded-xl bg-amber-50 p-4 border border-amber-100"><strong class="block text-amber-900">Comece por Previdenciário</strong><span class="text-sm text-slate-600">Para Técnico, legislação previdenciária costuma ser o principal diferencial da prova.</span></div>
+            </div>
+        </section>
+
+        <!-- Status Alert Banner -->
+        <section class="bg-gradient-to-r from-amber-500/10 via-amber-500/5 to-transparent border-l-4 border-amber-500 p-4 rounded-r-lg shadow-sm">
+            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3">
+                <div>
+                    <span class="inline-block px-2.5 py-0.5 rounded text-xs font-semibold bg-amber-500 text-white uppercase tracking-wider mb-1">Status do Próximo Ciclo (2026/2027)</span>
+                    <h2 class="text-base font-bold text-slate-800">Solicitação de 8.500+ Vagas em Análise no MGI</h2>
+                    <p class="text-xs text-slate-600">Déficit acumulado supera 24.436 cargos vagos (21.829 Técnicos e 2.607 Analistas). Novo edital em trâmite orçamentário.</p>
+                </div>
+                <div class="text-right flex-shrink-0">
+                    <span class="text-xs font-semibold text-slate-500 block">Previsão de Edital</span>
+                    <span class="text-sm font-extrabold text-amber-700 bg-amber-100 px-3 py-1 rounded-full border border-amber-300 inline-block mt-0.5">2026/2 - 2027/1</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTRODUCTORY PARAGRAPH FOR EXECUTIVE DASHBOARD SECTION -->
+        <section id="section-intro" class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm text-sm text-slate-600 leading-relaxed">
+            <h3 class="font-bold text-slate-800 text-base mb-1 flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-brand-500"></span> Visão Geral da Pesquisa de Seleção
+            </h3>
+            <p>
+                Veja o histórico de vagas, a evolução dos salários e a concorrência dos concursos do INSS. Use os filtros para comparar Técnico, Analista e Perito Médico por escolaridade e Gerência Executiva (GEX).
+            </p>
+        </section>
+
+        <!-- KPI Metrics Grid -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Déficit Estrutural Total</p>
+                        <h3 class="text-2xl font-black text-brand-700 mt-1" id="kpi-deficit">24.436</h3>
+                    </div>
+                    <span class="p-2 rounded-lg bg-red-50 text-red-600 text-xs font-bold">Cargos Vagos</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-3">21.829 Técnicos | 2.607 Analistas</p>
+            </div>
+
+            <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Média Salarial Inicial</p>
+                        <h3 class="text-2xl font-black text-emeraldCustom mt-1" id="kpi-avg-salary">R$ 9.138</h3>
+                    </div>
+                    <span class="p-2 rounded-lg bg-emerald-50 text-emeraldCustom text-xs font-bold">Base 2026</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-3">Inclui VB + GAE + GDASS/GDAMP</p>
+            </div>
+
+            <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Vagas Históricas Mapeadas</p>
+                        <h3 class="text-2xl font-black text-brand-700 mt-1" id="kpi-vagas">3.475</h3>
+                    </div>
+                    <span class="p-2 rounded-lg bg-blue-50 text-brand-500 text-xs font-bold">4 Certames</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-3" id="kpi-ratio-nivel">51.8% Médio | 48.2% Superior</p>
+            </div>
+
+            <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Concorrência Médida (C/V)</p>
+                        <h3 class="text-2xl font-black text-amberCustom mt-1" id="kpi-cv-media">1.034</h3>
+                    </div>
+                    <span class="p-2 rounded-lg bg-amber-50 text-amberCustom text-xs font-bold">GEX/Nacional</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-3">Pico em GEX São Luís: 1.834 C/V</p>
+            </div>
+        </section>
+
+        <!-- TAB CONTENT 1: DASHBOARD & MATRIX -->
+        <div id="content-dashboard" class="space-y-8">
+            
+            <!-- Visual Charts Section -->
+            <section class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- Chart 1: Historical Evolution of Vacancies & Applicants -->
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-slate-800 text-base mb-1">Evolução Histórica: Vagas vs. Inscritos</h3>
+                        <p class="text-xs text-slate-500 mb-4">Volume total de vagas ofertadas por edital e total de inscritos (em milhares).</p>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="chartEvolucao"></canvas>
+                    </div>
+                    <p class="text-xs text-slate-400 text-center mt-2">Fonte: Editais Oficiais FCC/Cebraspe (2011 - 2025)</p>
+                </div>
+
+                <!-- Chart 2: Strategic Attraction Index (IAE) Comparison -->
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-slate-800 text-base mb-1">Onde o salário compensa mais a concorrência?</h3>
+                        <p class="text-xs text-slate-500 mb-4">Comparação de salário inicial com o número de candidatos por vaga.</p>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="chartIAE"></canvas>
+                    </div>
+                    <p class="text-xs text-slate-400 text-center mt-2">Quanto maior a barra, melhor a relação entre salário e concorrência.</p>
+                </div>
+            </section>
+
+            <!-- Dynamic Interactive Filter Bar & Data Matrix -->
+            <section class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
+                <div class="p-5 border-b border-slate-200 bg-slate-50/50 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+                    <div>
+                        <h3 class="font-bold text-slate-800 text-lg">Compare concursos anteriores e previsões</h3>
+                        <p class="text-xs text-slate-500">Filtre por cargo, escolaridade e localidade.</p>
+                    </div>
+
+                    <!-- Dynamic Controls -->
+                    <div class="flex flex-wrap gap-3 w-full md:w-auto">
+                        <!-- Filter by Cargo -->
+                        <div class="flex flex-col flex-grow sm:flex-grow-0">
+                            <label for="filter-cargo" class="text-xs font-semibold text-slate-600 mb-1">Cargo</label>
+                            <select id="filter-cargo" onchange="applyFilters()" class="text-xs bg-white border border-slate-300 rounded-lg px-3 py-2 outline-none focus:ring-2 focus:ring-brand-500">
+                                <option value="Todos">Todos os Cargos</option>
+                                <option value="Técnico do Seguro Social">Técnico do Seguro Social</option>
+                                <option value="Analista do Seguro Social">Analista do Seguro Social</option>
+                                <option value="Perito Médico Federal">Perito Médico Federal</option>
+                            </select>
+                        </div>
+
+                        <!-- Filter by Escolaridade -->
+                        <div class="flex flex-col flex-grow sm:flex-grow-0">
+                            <label for="filter-nivel" class="text-xs font-semibold text-slate-600 mb-1">Nível</label>
+                            <select id="filter-nivel" onchange="applyFilters()" class="text-xs bg-white border border-slate-300 rounded-lg px-3 py-2 outline-none focus:ring-2 focus:ring-brand-500">
+                                <option value="Todos">Todos os Níveis</option>
+                                <option value="Médio">Nível Médio</option>
+                                <option value="Superior">Nível Superior</option>
+                            </select>
+                        </div>
+
+                        <!-- Filter by GEX/Abrangência -->
+                        <div class="flex flex-col flex-grow sm:flex-grow-0">
+                            <label for="filter-gex" class="text-xs font-semibold text-slate-600 mb-1">Lotação / GEX</label>
+                            <select id="filter-gex" onchange="applyFilters()" class="text-xs bg-white border border-slate-300 rounded-lg px-3 py-2 outline-none focus:ring-2 focus:ring-brand-500">
+                                <option value="Todos">Todas as Lotações</option>
+                                <option value="Nacional">Nacional</option>
+                                <option value="GEX São Luís/MA">GEX São Luís/MA</option>
+                                <option value="Maranhão (Regional)">Maranhão (Regional)</option>
+                                <option value="GEX São Paulo/SP">GEX São Paulo/SP</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Table Container -->
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-xs text-slate-700">
+                        <thead class="bg-slate-100 text-slate-700 font-bold uppercase tracking-wider border-b border-slate-200 no-select">
+                            <tr>
+                                <th onclick="sortTable('cargo')" class="p-3.5 cursor-pointer hover:bg-slate-200 transition">Cargo / Formação <span class="text-slate-400">↕</span></th>
+                                <th onclick="sortTable('gex')" class="p-3.5 cursor-pointer hover:bg-slate-200 transition">Lotação / GEX <span class="text-slate-400">↕</span></th>
+                                <th onclick="sortTable('ano')" class="p-3.5 cursor-pointer hover:bg-slate-200 transition">Ano <span class="text-slate-400">↕</span></th>
+                                <th onclick="sortTable('vagas')" class="p-3.5 cursor-pointer hover:bg-slate-200 transition text-right">Vagas <span class="text-slate-400">↕</span></th>
+                                <th onclick="sortTable('inscritos')" class="p-3.5 cursor-pointer hover:bg-slate-200 transition text-right">Inscritos <span class="text-slate-400">↕</span></th>
+                                <th onclick="sortTable('cv')" class="p-3.5 cursor-pointer hover:bg-slate-200 transition text-right">C/V <span class="text-slate-400">↕</span></th>
+                                <th onclick="sortTable('salario')" class="p-3.5 cursor-pointer hover:bg-slate-200 transition text-right">Salário Base 2026 <span class="text-slate-400">↕</span></th>
+                                <th onclick="sortTable('iae')" class="p-3.5 cursor-pointer hover:bg-slate-200 transition text-right">IAE <span class="text-slate-400">↕</span></th>
+                                <th onclick="sortTable('banca')" class="p-3.5 cursor-pointer hover:bg-slate-200 transition">Banca <span class="text-slate-400">↕</span></th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableBody" class="divide-y divide-slate-100 bg-white">
+                            <!-- Dynamic Rows rendered via JS -->
+                        </tbody>
+                    </table>
+                </div>
+                <div class="p-3 border-t border-slate-200 bg-slate-50 text-right text-xs text-slate-500">
+                    <span id="record-count">Mostrando 9 registros</span>
+                </div>
+            </section>
+        </div>
+
+        <!-- TAB CONTENT 2: CARREIRAS & IAE -->
+        <div id="content-carreiras" class="hidden space-y-8">
+            
+            <!-- INTRODUCTORY PARAGRAPH FOR CAREERS SECTION -->
+            <section class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm text-sm text-slate-600 leading-relaxed">
+                <h3 class="font-bold text-slate-800 text-base mb-1 flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-emeraldCustom"></span> Cargos, salários e nível de concorrência
+                </h3>
+                <p>
+                    Compare os requisitos e as faixas salariais de Técnico, Analista e Perito Médico. A nota comparativa ajuda a enxergar onde a remuneração é mais alta em relação à concorrência observada, sem prometer chance de aprovação.
+                </p>
+            </section>
+
+            <!-- Career Breakdown Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <!-- Técnico -->
+                <div class="bg-white rounded-xl border border-slate-200 shadow-sm p-5 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-blue-100 text-brand-700">Nível Médio</span>
+                            <span class="text-xs font-semibold text-slate-400">40h Semanais</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-800">Técnico do Seguro Social</h3>
+                        <p class="text-xs text-slate-500 mt-1 mb-4">Atendimento ao público, instrução e análise de requerimentos de direitos previdenciários e assistenciais (BPC/LOAS).</p>
+                        
+                        <div class="space-y-2 border-t border-slate-100 pt-3">
+                            <div class="flex justify-between text-xs">
+                                <span class="text-slate-500">Classe Inicial (A1):</span>
+                                <span class="font-bold text-slate-700">R$ 6.355,13 - R$ 7.217,96</span>
+                            </div>
+                            <div class="flex justify-between text-xs">
+                                <span class="text-slate-500">Topo de Carreira (Especial):</span>
+                                <span class="font-bold text-slate-700">R$ 10.312,70 - R$ 11.676,78</span>
+                            </div>
+                            <div class="flex justify-between text-xs">
+                                <span class="text-slate-500">Composição Principal:</span>
+                                <span class="font-medium text-slate-600">VB + GAE (160%) + GDASS + Aux.</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-3 border-t border-slate-100 bg-slate-50 -mx-5 -mb-5 p-4 rounded-b-xl">
+                        <span class="text-xs font-bold text-slate-600 block">Déficit Atual: <span class="text-red-600">21.829 vagas</span></span>
+                    </div>
+                </div>
+
+                <!-- Analista -->
+                <div class="bg-white rounded-xl border border-slate-200 shadow-sm p-5 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emeraldCustom">Nível Superior</span>
+                            <span class="text-xs font-semibold text-slate-400">40h Semanais</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-800">Analista do Seguro Social</h3>
+                        <p class="text-xs text-slate-500 mt-1 mb-4">Análise técnica especializada, Serviço Social, pareceres complexos, gestão e instrução socioeconômica do BPC.</p>
+                        
+                        <div class="space-y-2 border-t border-slate-100 pt-3">
+                            <div class="flex justify-between text-xs">
+                                <span class="text-slate-500">Classe Inicial (A1):</span>
+                                <span class="font-bold text-slate-700">R$ 9.874,97 - R$ 10.808,01</span>
+                            </div>
+                            <div class="flex justify-between text-xs">
+                                <span class="text-slate-500">Topo de Carreira (Especial):</span>
+                                <span class="font-bold text-slate-700">R$ 14.980,78 - R$ 16.769,79</span>
+                            </div>
+                            <div class="flex justify-between text-xs">
+                                <span class="text-slate-500">Composição Principal:</span>
+                                <span class="font-medium text-slate-600">VB + GAE + GDASS (100 pts) + Aux.</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-3 border-t border-slate-100 bg-slate-50 -mx-5 -mb-5 p-4 rounded-b-xl">
+                        <span class="text-xs font-bold text-slate-600 block">Déficit Atual: <span class="text-red-600">2.607 vagas</span></span>
+                    </div>
+                </div>
+
+                <!-- Perito -->
+                <div class="bg-white rounded-xl border border-slate-200 shadow-sm p-5 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-purple-100 text-purple-700">Medicina</span>
+                            <span class="text-xs font-semibold text-slate-400">40h Semanais</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-800">Perito Médico Federal</h3>
+                        <p class="text-xs text-slate-500 mt-1 mb-4">Emissão de pareceres de incapacidade laboral, auxílio-doença, aposentadoria por invalidez e auditoria médica.</p>
+                        
+                        <div class="space-y-2 border-t border-slate-100 pt-3">
+                            <div class="flex justify-between text-xs">
+                                <span class="text-slate-500">Classe Inicial (2025/26):</span>
+                                <span class="font-bold text-slate-700">R$ 14.166,99 - R$ 15.800,00</span>
+                            </div>
+                            <div class="flex justify-between text-xs">
+                                <span class="text-slate-500">Topo de Carreira (Projeção):</span>
+                                <span class="font-bold text-slate-700">R$ 17.265,66+</span>
+                            </div>
+                            <div class="flex justify-between text-xs">
+                                <span class="text-slate-500">Composição Principal:</span>
+                                <span class="font-medium text-slate-600">VB + GDAMP + Auxílios</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-3 border-t border-slate-100 bg-slate-50 -mx-5 -mb-5 p-4 rounded-b-xl">
+                        <span class="text-xs font-bold text-slate-600 block">Status: <span class="text-amberCustom">Edital 2024/25 Concluído</span></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Deep Dive into Strategic Attraction Index (IAE) -->
+            <section class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm space-y-4">
+                <h3 class="text-lg font-bold text-slate-800">Comparação rápida entre cargos e localidades</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">Os exemplos abaixo mostram onde o salário parece compensar mais a concorrência observada. Use essa leitura como referência e considere também formação exigida, localidade e quantidade de vagas.</p>
+                <details class="rounded-lg border border-slate-200 bg-slate-50 p-3 text-xs text-slate-600">
+                    <summary class="cursor-pointer font-bold text-slate-700">Nota técnica: como a comparação foi calculada</summary>
+                    <p class="mt-2">A nota usa a remuneração inicial bruta e a concorrência em candidatos por vaga: <code class="bg-white px-2 py-1 rounded text-brand-700 font-mono">nota = (remuneração / concorrência) × 100</code>. Ela não calcula probabilidade de aprovação.</p>
+                </details>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 pt-2">
+                    <div class="p-4 rounded-lg bg-slate-50 border border-slate-200">
+                        <span class="text-xs font-bold text-slate-500">Técnico (GEX São Paulo)</span>
+                        <h4 class="text-xl font-black text-slate-800 mt-1">Nota: 135,3</h4>
+                        <p class="text-xs text-slate-500 mt-1">Concorrência extrema (5.333 C/V) reduz o retorno marginal per capita.</p>
+                    </div>
+
+                    <div class="p-4 rounded-lg bg-slate-50 border border-slate-200">
+                        <span class="text-xs font-bold text-slate-500">Técnico (GEX São Luís)</span>
+                        <h4 class="text-xl font-black text-brand-700 mt-1">Nota: 426,8</h4>
+                        <p class="text-xs text-slate-500 mt-1">Concorrência de 1.691 C/V. Média de atratividade para o Nordeste.</p>
+                    </div>
+
+                    <div class="p-4 rounded-lg bg-slate-50 border border-slate-200">
+                        <span class="text-xs font-bold text-slate-500">Analista (Nacional)</span>
+                        <h4 class="text-xl font-black text-emeraldCustom mt-1">Nota: 3.370,3</h4>
+                        <p class="text-xs text-slate-500 mt-1">A exigência do diploma atua como filtro de eficiência competitiva.</p>
+                    </div>
+
+                    <div class="p-4 rounded-lg bg-slate-50 border border-slate-200">
+                        <span class="text-xs font-bold text-slate-500">Perito Médico (Nacional)</span>
+                        <h4 class="text-xl font-black text-purple-700 mt-1">Nota: 16.100,0</h4>
+                        <p class="text-xs text-slate-500 mt-1">Apenas 88 C/V com alto salário inicial gera um IAE exponencial.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- TAB CONTENT 3: PLANO DE ESTUDOS -->
+        <div id="content-estudos" class="hidden space-y-8">
+            
+            <!-- INTRODUCTORY PARAGRAPH FOR SYLLABUS SECTION -->
+            <section class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm text-sm text-slate-600 leading-relaxed">
+                <h3 class="font-bold text-slate-800 text-base mb-1 flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-amberCustom"></span> O que estudar primeiro
+                </h3>
+                <p>
+                    A aprovação nos certames do INSS exige um planejamento focado na banca examinadora Cebraspe (histórico de itens Certo/Errado com fator de correção negativo). Esta seção traz o mapeamento dos eixos temáticos e a distribuição percentual de pontos entre Conhecimentos Básicos e Específicos para cada cargo.
+                </p>
+            </section>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Interactive Subject Selector -->
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-slate-800 text-base mb-2">Monte a distribuição da sua prova</h3>
+                        <p class="text-xs text-slate-500 mb-4">Selecione o cargo para visualizar a divisão exata de itens e peso no edital do Cebraspe.</p>
+                        
+                        <div class="space-y-2">
+                            <button onclick="updateSyllabusChart('tecnico')" id="btn-syl-tecnico" class="w-full text-left px-4 py-3 rounded-lg border text-xs font-bold transition border-brand-500 bg-brand-50 text-brand-700">
+                                Técnico do Seguro Social (120 Itens)
+                            </button>
+                            <button onclick="updateSyllabusChart('analista')" id="btn-syl-analista" class="w-full text-left px-4 py-3 rounded-lg border text-xs font-bold transition border-slate-200 hover:border-brand-300">
+                                Analista - Serviço Social (120 Itens)
+                            </button>
+                            <button onclick="updateSyllabusChart('perito')" id="btn-syl-perito" class="w-full text-left px-4 py-3 rounded-lg border text-xs font-bold transition border-slate-200 hover:border-brand-300">
+                                Perito Médico Federal (120 Itens + Títulos)
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="chart-container mt-4">
+                        <canvas id="chartSyllabus"></canvas>
+                    </div>
+                </div>
+
+                <!-- Detailed Subjects List -->
+                <div class="lg:col-span-2 bg-white p-6 rounded-xl border border-slate-200 shadow-sm space-y-6">
+                    <div id="syllabus-details-tecnico">
+                        <div class="flex justify-between items-center border-b border-slate-200 pb-3">
+                            <h3 class="font-bold text-slate-800 text-lg">Diretrizes: Técnico do Seguro Social</h3>
+                            <span class="px-2.5 py-1 rounded bg-red-100 text-red-700 text-xs font-bold">Núcleo Crítico: 58.3% do Total</span>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+                            <div class="p-4 rounded-lg bg-slate-50 border border-slate-200">
+                                <h4 class="font-bold text-brand-700 text-xs uppercase tracking-wider mb-2">Conhecimentos Específicos (70 Itens)</h4>
+                                <ul class="text-xs text-slate-600 space-y-1.5 list-disc list-inside">
+                                    <li><strong>Seguridade Social:</strong> CF/88 (Arts. 194 a 204).</li>
+                                    <li><strong>Leis Fundamentais:</strong> Lei 8.212/91 e Lei 8.213/91.</li>
+                                    <li><strong>Regulamentação:</strong> Decreto nº 3.048/1999.</li>
+                                    <li><strong>Instrução Normativa:</strong> IN PRES/INSS nº 128/2022.</li>
+                                    <li><strong>Assistência Social:</strong> BPC / LOAS (Lei 8.742/93).</li>
+                                </ul>
+                            </div>
+                            <div class="p-4 rounded-lg bg-slate-50 border border-slate-200">
+                                <h4 class="font-bold text-slate-700 text-xs uppercase tracking-wider mb-2">Conhecimentos Básicos (50 Itens)</h4>
+                                <ul class="text-xs text-slate-600 space-y-1.5 list-disc list-inside">
+                                    <li><strong>Língua Portuguesa:</strong> Compreensão, coesão e reescrita.</li>
+                                    <li><strong>Raciocínio Lógico-Matemático:</strong> Lógica proposicional.</li>
+                                    <li><strong>Noções de Informática:</strong> Segurança e Nuvem.</li>
+                                    <li><strong>Direito Administrativo:</strong> Lei 8.112/90 e Atos.</li>
+                                    <li><strong>Direito Constitucional & Ética:</strong> Dec. 1.171/94.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="syllabus-details-analista" class="hidden">
+                        <div class="flex justify-between items-center border-b border-slate-200 pb-3">
+                            <h3 class="font-bold text-slate-800 text-lg">Diretrizes: Analista - Serviço Social</h3>
+                            <span class="px-2.5 py-1 rounded bg-emerald-100 text-emeraldCustom text-xs font-bold">Foco: Avaliação Social</span>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+                            <div class="p-4 rounded-lg bg-slate-50 border border-slate-200">
+                                <h4 class="font-bold text-emeraldCustom text-xs uppercase tracking-wider mb-2">Eixo Específico (70 Itens)</h4>
+                                <ul class="text-xs text-slate-600 space-y-1.5 list-disc list-inside">
+                                    <li><strong>Fundamentos do Serviço Social:</strong> Matriz Teórico-Metodológica.</li>
+                                    <li><strong>Legislação Social:</strong> LOAS, Estatuto do Idoso, PCD.</li>
+                                    <li><strong>Instrumental Técnico:</strong> Laudos e Pareceres Sociais.</li>
+                                    <li><strong>Reabilitação Profissional:</strong> Diretrizes institucionais.</li>
+                                </ul>
+                            </div>
+                            <div class="p-4 rounded-lg bg-slate-50 border border-slate-200">
+                                <h4 class="font-bold text-slate-700 text-xs uppercase tracking-wider mb-2">Eixo Comum (50 Itens)</h4>
+                                <ul class="text-xs text-slate-600 space-y-1.5 list-disc list-inside">
+                                    <li><strong>Língua Portuguesa & Redação Oficial.</strong></li>
+                                    <li><strong>Direito Público:</strong> Constitucional e Administrativo.</li>
+                                    <li><strong>Legislação Previdenciária Aplicada.</strong></li>
+                                    <li><strong>Gestão Pública e Ética.</strong></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="syllabus-details-perito" class="hidden">
+                        <div class="flex justify-between items-center border-b border-slate-200 pb-3">
+                            <h3 class="font-bold text-slate-800 text-lg">Diretrizes: Perito Médico Federal</h3>
+                            <span class="px-2.5 py-1 rounded bg-purple-100 text-purple-700 text-xs font-bold">Avaliação de Títulos Relevante</span>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+                            <div class="p-4 rounded-lg bg-slate-50 border border-slate-200">
+                                <h4 class="font-bold text-purple-700 text-xs uppercase tracking-wider mb-2">Medicina Pericial (70 Itens)</h4>
+                                <ul class="text-xs text-slate-600 space-y-1.5 list-disc list-inside">
+                                    <li><strong>Medicina do Trabalho:</strong> Patologias Ocupacionais.</li>
+                                    <li><strong>Perícia Médica Judicial e Administrativa.</strong></li>
+                                    <li><strong>Ergonomia e Toxicologia Social.</strong></li>
+                                    <li><strong>Direito do Trabalho & Legislação SUS.</strong></li>
+                                </ul>
+                            </div>
+                            <div class="p-4 rounded-lg bg-slate-50 border border-slate-200">
+                                <h4 class="font-bold text-slate-700 text-xs uppercase tracking-wider mb-2">Conhecimentos Gerais (50 Itens)</h4>
+                                <ul class="text-xs text-slate-600 space-y-1.5 list-disc list-inside">
+                                    <li><strong>Língua Portuguesa.</strong></li>
+                                    <li><strong>Direito Administrativo e Constitucional.</strong></li>
+                                    <li><strong>Ética Médica e no Serviço Público.</strong></li>
+                                    <li><strong>Legislação da Seguridade Social.</strong></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB CONTENT 4: RELATÓRIO QUALITATIVO DETALHADO -->
+        <div id="content-relatorio" class="hidden space-y-8">
+            
+            <!-- INTRODUCTORY PARAGRAPH FOR QUALITATIVE REPORT SECTION -->
+            <section class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm text-sm text-slate-600 leading-relaxed">
+                <h3 class="font-bold text-slate-800 text-base mb-1 flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-brand-700"></span> Entenda o cenário completo do INSS
+                </h3>
+                <p>
+                    Abaixo encontra-se a pesquisa qualitativa aprofundada, abrangendo o contexto histórico de esvaziamento do quadro do INSS, a análise regionalizada da Gerência Executiva (GEX) São Luís/MA, o impacto dos programas contingenciais de redução de filas (PEFPS e Acelera INSS) e a perspectiva para o próximo concurso em 2026/2027.
+                </p>
+            </section>
+
+            <!-- Qualitative Text Document Container -->
+            <article class="bg-white p-6 sm:p-8 rounded-xl border border-slate-200 shadow-sm prose prose-slate max-w-none text-slate-700 text-sm leading-relaxed space-y-6">
+                
+                <div>
+                    <h2 class="text-xl font-bold text-slate-900 border-b border-slate-200 pb-2">1. Contextualização do Planejamento de Pessoal na Previdência Social</h2>
+                    <p class="mt-3">
+                        O Instituto Nacional do Seguro Social (INSS) configura-se como a espinha dorsal da seguridade social e da distribuição de renda no Brasil. A autarquia é responsável pela operacionalização do reconhecimento de direitos, manutenção e pagamento de benefícios previdenciários e assistenciais que sustentam a economia de milhares de municípios brasileiros. Historicamente, a eficácia do INSS está intrinsecamente ligada à capilaridade de sua força de trabalho. Contudo, a análise longitudinal do quadro de pessoal da autarquia revela um cenário de esvaziamento crônico e um déficit estrutural agudo, resultado de uma assimetria contínua entre o volume de aposentadorias de servidores estatutários e a periodicidade e magnitude dos concursos públicos realizados na última década.
+                    </p>
+                    <p class="mt-2">
+                        Dados consolidados registram a existência de mais de 24.436 cargos vagos na estrutura do órgão. Esse déficit concentra-se de forma alarmante na carreira de Técnico do Seguro Social, que acumula aproximadamente 21.829 vacâncias, seguida pela carreira de Analista do Seguro Social, com mais de 2.607 postos ociosos. Essa escassez de capital humano afeta diretamente o atendimento à população, gerando filas colossais e atrasos severos na concessão de benefícios.
+                    </p>
+                </div>
+
+                <div>
+                    <h2 class="text-xl font-bold text-slate-900 border-b border-slate-200 pb-2">2. Panorama Analítico Regional: A Gerência Executiva (GEX) de São Luís (MA)</h2>
+                    <p class="mt-3">
+                        Para compreender a dinâmica operacional do INSS, é imperativo descer do nível macro (nacional) para a realidade micro das Gerências Executivas. A GEX de São Luís, no Maranhão, ilustra as complexidades da gestão previdenciária no Nordeste brasileiro, uma região marcada por altos índices de dependência de benefícios assistenciais (BPC/LOAS) e aposentadorias rurais.
+                    </p>
+                    <p class="mt-2">
+                        A GEX São Luís abrange uma vasta rede de Agências da Previdência Social (APS), distribuídas de forma planejada em municípios como São Luís (APS Bom Menino, Cohab, Deodoro, Nazaré), Bacabal, Caxias, Pinheiro, Timon, Codó, Chapadinha e Zé Doca. A realidade socioeconômica do Maranhão impõe desafios únicos: a alta taxa de informalidade no mercado de trabalho eleva a proporção de cidadãos que buscam benefícios não contributivos ou aposentadorias por idade na modalidade de segurado especial (trabalhador rural). Esses processos exigem uma análise minuciosa de provas materiais, demandando tempo e conhecimento técnico aprofundado dos servidores lotados na GEX.
+                    </p>
+                </div>
+
+                <div>
+                    <h2 class="text-xl font-bold text-slate-900 border-b border-slate-200 pb-2">3. Contratações Excepcionais e Programas de Redução de Filas</h2>
+                    <p class="mt-3">
+                        A incapacidade do Estado de repor seu Quadro Efetivo na velocidade do avanço da demanda gerou um ecossistema de soluções administrativas contingenciais:
+                    </p>
+                    <ul class="list-disc list-inside space-y-2 mt-2">
+                        <li><strong>Processo Seletivo Simplificado (PSS 2020):</strong> O Edital Conjunto nº 01/2020 ofereceu 8.230 vagas temporárias para aposentados da União e militares inativos. A conversão prática foi baixa (apenas 1.969 militares e 1.900 aposentados do INSS ingressaram), com limitações operacionais devido à restrição de acesso a sistemas corporativos de concessão.</li>
+                        <li><strong>Programa de Enfrentamento à Fila (PEFPS):</strong> Instituiu bônus de produtividade por processo analisado fora da jornada regular. Embora tenha gerado alívio momentâneo, elevou os índices de adoecimento ocupacional e sofreu paralisações por contingenciamento orçamentário.</li>
+                        <li><strong>Programa Acelera INSS:</strong> Mutirões regionais táticos para perícias médicas e avaliações sociais em agências críticas (como Timon e Cohab no Maranhão), indispensáveis para cumprir prazos judiciais, porém insustentáveis como política permanente.</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h2 class="text-xl font-bold text-slate-900 border-b border-slate-200 pb-2">4. Rastreamento Temporal e Monitoramento Prospectivo (2026/2027)</h2>
+                    <p class="mt-3">
+                        Notas técnicas emitidas pela Diretoria de Gestão de Pessoas do INSS e encaminhadas ao Ministério da Gestão e da Inovação em Serviços Públicos (MGI) formalizaram solicitações orçamentárias entre 8.500 e 10.468 vagas totais. O núcleo do pedido solicita formalmente 7.000 vagas para Técnico do Seguro Social e 1.500 vagas para Analista do Seguro Social.
+                    </p>
+                    <p class="mt-2">
+                        Diante das restrições fiscais e dos trâmites de autorização do MGI, a projeção do mercado institucional sinaliza a publicação do edital entre o segundo semestre de 2026 e o primeiro trimestre de 2027, sendo a preparação pré-edital indispensável para superar a nota de corte histórica (que ultrapassa 85% a 90% de aproveitamento líquido no padrão Cebraspe).
+                    </p>
+                </div>
+            </article>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 text-xs py-6 mt-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p>© 2026 Relatório de Inteligência de Seleção e Provimento - INSS / MGI</p>
+            <p>Desenvolvido para análise analítica e exploração de dados públicos.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Data & Interaction Logic -->
+    <script>
+        // Empirical Database extracted from official sources & research
+        const inssData = [
+            { cargo: "Técnico do Seguro Social", nivel: "Médio", gex: "GEX São Luís/MA", ano: 2022, vagas: 15, inscritos: 25373, cv: 1691, salario: 7217.96, iae: 426.8, banca: "Cebraspe", especialidade: "Geral" },
+            { cargo: "Técnico do Seguro Social", nivel: "Médio", gex: "GEX São Paulo/SP", ano: 2022, vagas: 16, inscritos: 85328, cv: 5333, salario: 7217.96, iae: 135.3, banca: "Cebraspe", especialidade: "Geral" },
+            { cargo: "Técnico do Seguro Social", nivel: "Médio", gex: "GEX São Luís/MA", ano: 2015, vagas: 14, inscritos: 25688, cv: 1834, salario: 5413.90, iae: 295.1, banca: "Cebraspe", especialidade: "Geral" },
+            { cargo: "Técnico do Seguro Social", nivel: "Médio", gex: "Nacional", ano: 2022, vagas: 1000, inscritos: 1023494, cv: 1023, salario: 7217.96, iae: 705.5, banca: "Cebraspe", especialidade: "Geral" },
+            { cargo: "Técnico do Seguro Social", nivel: "Médio", gex: "Nacional", ano: 2015, vagas: 800, inscritos: 1043807, cv: 1304, salario: 5413.90, iae: 415.1, banca: "Cebraspe", especialidade: "Geral" },
+            { cargo: "Analista do Seguro Social", nivel: "Superior", gex: "Nacional", ano: 2015, vagas: 150, inscritos: 43982, cv: 293, salario: 9874.97, iae: 3370.3, banca: "Cebraspe", especialidade: "Serviço Social" },
+            { cargo: "Analista do Seguro Social", nivel: "Superior", gex: "Nacional", ano: 2026, vagas: 1500, inscritos: 0, cv: 0, salario: 10808.01, iae: 0, banca: "A Definir (MGI)", especialidade: "Multidisciplinar" },
+            { cargo: "Perito Médico Federal", nivel: "Superior", gex: "Maranhão (Regional)", ano: 2025, vagas: 25, inscritos: 2200, cv: 88, salario: 14166.99, iae: 16100.0, banca: "Cebraspe", especialidade: "Medicina" },
+            { cargo: "Perito Médico Federal", nivel: "Superior", gex: "Nacional", ano: 2025, vagas: 250, inscritos: 22039, cv: 88, salario: 14166.99, iae: 16100.0, banca: "Cebraspe", especialidade: "Medicina" },
+            { cargo: "Perito Médico Federal", nivel: "Superior", gex: "Nacional", ano: 2011, vagas: 375, inscritos: 11760, cv: 31, salario: 10616.14, iae: 34245.6, banca: "FCC", especialidade: "Medicina" }
+        ];
+
+        let currentData = [...inssData];
+        let sortCol = 'ano';
+        let sortAsc = false;
+
+        // Chart Instance References
+        let chartEvolucaoInstance = null;
+        let chartIAEInstance = null;
+        let chartSyllabusInstance = null;
+
+        // Formatter BRL
+        const formatBRL = (val) => new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }).format(val);
+
+        // Switch Active SPA Tab
+        function switchTab(tabId) {
+            const tabs = ['dashboard', 'carreiras', 'estudos', 'relatorio'];
+            tabs.forEach(t => {
+                const btn = document.getElementById(`tab-${t}`);
+                const content = document.getElementById(`content-${t}`);
+                
+                if (t === tabId) {
+                    btn.classList.add('active-tab', 'bg-brand-700/50');
+                    content.classList.remove('hidden');
+                } else {
+                    btn.classList.remove('active-tab', 'bg-brand-700/50');
+                    content.classList.add('hidden');
+                }
+            });
+        }
+
+        // Render Matrix Table
+        function renderTable(data) {
+            const tbody = document.getElementById('tableBody');
+            tbody.innerHTML = '';
+
+            data.forEach(row => {
+                const tr = document.createElement('tr');
+                tr.className = "hover:bg-slate-50 transition border-b border-slate-100";
+                
+                const cvText = row.cv > 0 ? row.cv.toLocaleString('pt-BR') : 'Aguardando';
+                const inscritosText = row.inscritos > 0 ? row.inscritos.toLocaleString('pt-BR') : 'Aguardando';
+                const iaeText = row.iae > 0 ? row.iae.toFixed(1) : 'N/A';
+
+                tr.innerHTML = `
+                    <td class="p-3.5">
+                        <span class="font-bold text-slate-800 block">${row.cargo}</span>
+                        <span class="inline-block px-2 py-0.5 rounded text-[10px] font-semibold bg-slate-100 text-slate-600">${row.nivel} - ${row.especialidade}</span>
+                    </td>
+                    <td class="p-3.5 font-medium text-slate-700">${row.gex}</td>
+                    <td class="p-3.5 font-bold text-slate-800">${row.ano}</td>
+                    <td class="p-3.5 text-right font-bold text-brand-700">${row.vagas.toLocaleString('pt-BR')}</td>
+                    <td class="p-3.5 text-right text-slate-600">${inscritosText}</td>
+                    <td class="p-3.5 text-right font-semibold text-amberCustom">${cvText}</td>
+                    <td class="p-3.5 text-right font-bold text-emeraldCustom">${formatBRL(row.salario)}</td>
+                    <td class="p-3.5 text-right font-mono font-bold text-slate-800">${iaeText}</td>
+                    <td class="p-3.5"><span class="px-2 py-1 rounded bg-slate-100 text-slate-700 font-medium text-[11px]">${row.banca}</span></td>
+                `;
+                tbody.appendChild(tr);
+            });
+
+            document.getElementById('record-count').innerText = `Mostrando ${data.length} de ${inssData.length} registros mapeados`;
+        }
+
+        // Apply Multi-Filters
+        function applyFilters() {
+            const fCargo = document.getElementById('filter-cargo').value;
+            const fNivel = document.getElementById('filter-nivel').value;
+            const fGex = document.getElementById('filter-gex').value;
+
+            currentData = inssData.filter(item => {
+                const mCargo = (fCargo === 'Todos') || (item.cargo === fCargo);
+                const mNivel = (fNivel === 'Todos') || (item.nivel === fNivel);
+                const mGex = (fGex === 'Todos') || (item.gex === fGex);
+                return mCargo && mNivel && mGex;
+            });
+
+            renderTable(currentData);
+        }
+
+        // Table Column Sort
+        function sortTable(col) {
+            if (sortCol === col) {
+                sortAsc = !sortAsc;
+            } else {
+                sortCol = col;
+                sortAsc = true;
+            }
+
+            currentData.sort((a, b) => {
+                let valA = a[col];
+                let valB = b[col];
+
+                if (typeof valA === 'string') {
+                    valA = valA.toLowerCase();
+                    valB = valB.toLowerCase();
+                }
+
+                if (valA < valB) return sortAsc ? -1 : 1;
+                if (valA > valB) return sortAsc ? 1 : -1;
+                return 0;
+            });
+
+            renderTable(currentData);
+        }
+
+        // Initialize Chart 1: Historical Evolution
+        function initChartEvolucao() {
+            const ctx = document.getElementById('chartEvolucao').getContext('2d');
+            
+            // Aggregated datasets
+            const labels = ['2011 (FCC)', '2015/16 (Cebraspe)', '2022 (Cebraspe)', '2024/25 (Cebraspe)'];
+            const vagas = [1875, 950, 1000, 250];
+            const inscritosEmMilhares = [916.2, 1087.7, 1023.4, 22.0];
+
+            chartEvolucaoInstance = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: labels,
+                    datasets: [
+                        {
+                            label: 'Vagas Totais Ofertadas',
+                            data: vagas,
+                            backgroundColor: '#005691',
+                            borderRadius: 6,
+                            yAxisID: 'y'
+                        },
+                        {
+                            label: 'Inscritos (em milhares)',
+                            data: inscritosEmMilhares,
+                            backgroundColor: '#d97706',
+                            borderRadius: 6,
+                            yAxisID: 'y1'
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { position: 'bottom', labels: { boxWidth: 12, font: { size: 11 } } },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    if (context.dataset.yAxisID === 'y1') {
+                                        return `${context.dataset.label}: ${(context.raw * 1000).toLocaleString('pt-BR')} candidatos`;
+                                    }
+                                    return `${context.dataset.label}: ${context.raw} vagas`;
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        x: { grid: { display: false } },
+                        y: { type: 'linear', position: 'left', title: { display: true, text: 'Vagas' } },
+                        y1: { type: 'linear', position: 'right', grid: { drawOnChartArea: false }, title: { display: true, text: 'Inscritos (Mil)' } }
+                    }
+                }
+            });
+        }
+
+        // Initialize Chart 2: IAE Comparison
+        function initChartIAE() {
+            const ctx = document.getElementById('chartIAE').getContext('2d');
+
+            const labels = [
+                'Técnico SP (2022)',
+                'Técnico MA (2015)',
+                'Técnico MA (2022)',
+                'Analista Nac. (2015)',
+                'Perito Med. (2025)'
+            ];
+            const iaeValues = [135.3, 295.1, 426.8, 3370.3, 16100.0];
+
+            chartIAEInstance = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: labels,
+                    datasets: [{
+                        label: 'Nota comparativa',
+                        data: iaeValues,
+                        backgroundColor: [
+                            '#cbd5e1',
+                            '#94a3b8',
+                            '#005691',
+                            '#059669',
+                            '#7c3aed'
+                        ],
+                        borderRadius: 6
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            callbacks: {
+                                label: (ctx) => `Nota: ${ctx.raw.toLocaleString('pt-BR')} pts`
+                            }
+                        }
+                    },
+                    scales: {
+                        x: { type: 'logarithmic', title: { display: true, text: 'Comparação entre salário e concorrência' } }
+                    }
+                }
+            });
+        }
+
+        // Initialize Chart 3: Syllabus Donut
+        function initChartSyllabus() {
+            const ctx = document.getElementById('chartSyllabus').getContext('2d');
+
+            chartSyllabusInstance = new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Direito Previdenciário / Esp.', 'Língua Portuguesa', 'Outras Disciplinas Básicas'],
+                    datasets: [{
+                        data: [70, 15, 35],
+                        backgroundColor: ['#005691', '#d97706', '#94a3b8'],
+                        borderWidth: 2
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { position: 'bottom', labels: { boxWidth: 10, font: { size: 10 } } }
+                    }
+                }
+            });
+        }
+
+        // Update Syllabus Chart Dynamic State
+        function updateSyllabusChart(type) {
+            const btnTec = document.getElementById('btn-syl-tecnico');
+            const btnAna = document.getElementById('btn-syl-analista');
+            const btnPer = document.getElementById('btn-syl-perito');
+
+            const detTec = document.getElementById('syllabus-details-tecnico');
+            const detAna = document.getElementById('syllabus-details-analista');
+            const detPer = document.getElementById('syllabus-details-perito');
+
+            detTec.classList.add('hidden');
+            detAna.classList.add('hidden');
+            detPer.classList.add('hidden');
+
+            btnTec.className = "w-full text-left px-4 py-3 rounded-lg border text-xs font-bold transition border-slate-200 hover:border-brand-300";
+            btnAna.className = "w-full text-left px-4 py-3 rounded-lg border text-xs font-bold transition border-slate-200 hover:border-brand-300";
+            btnPer.className = "w-full text-left px-4 py-3 rounded-lg border text-xs font-bold transition border-slate-200 hover:border-brand-300";
+
+            if (type === 'tecnico') {
+                btnTec.className = "w-full text-left px-4 py-3 rounded-lg border text-xs font-bold transition border-brand-500 bg-brand-50 text-brand-700";
+                detTec.classList.remove('hidden');
+                chartSyllabusInstance.data.labels = ['Seguridade Social (70 items)', 'Português (15 items)', 'Outras Básicas (35 items)'];
+                chartSyllabusInstance.data.datasets[0].data = [70, 15, 35];
+                chartSyllabusInstance.data.datasets[0].backgroundColor = ['#005691', '#d97706', '#94a3b8'];
+            } else if (type === 'analista') {
+                btnAna.className = "w-full text-left px-4 py-3 rounded-lg border text-xs font-bold transition border-emerald-500 bg-emerald-50 text-emeraldCustom";
+                detAna.classList.remove('hidden');
+                chartSyllabusInstance.data.labels = ['Serviço Social Esp. (70 items)', 'Língua Portuguesa (15 items)', 'Direito Público (35 items)'];
+                chartSyllabusInstance.data.datasets[0].data = [70, 15, 35];
+                chartSyllabusInstance.data.datasets[0].backgroundColor = ['#059669', '#d97706', '#64748b'];
+            } else if (type === 'perito') {
+                btnPer.className = "w-full text-left px-4 py-3 rounded-lg border text-xs font-bold transition border-purple-500 bg-purple-50 text-purple-700";
+                detPer.classList.remove('hidden');
+                chartSyllabusInstance.data.labels = ['Medicina Pericial (70 items)', 'Conhecimentos Gerais (50 items)'];
+                chartSyllabusInstance.data.datasets[0].data = [70, 50];
+                chartSyllabusInstance.data.datasets[0].backgroundColor = ['#7c3aed', '#64748b'];
+            }
+            chartSyllabusInstance.update();
+        }
+
+        // On Load Initializer
+        window.onload = () => {
+            renderTable(currentData);
+            initChartEvolucao();
+            initChartIAE();
+            initChartSyllabus();
+        };
+    </script>
+</body>
+</html>

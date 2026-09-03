@@ -1,0 +1,3018 @@
+[
+ {
+  "id": "dadm-101",
+  "materia": "Direito Administrativo",
+  "tema": "Princípios e regime jurídico administrativo",
+  "assunto": "Princípio da legalidade administrativa",
+  "enunciado": "O princípio da legalidade, aplicado à administração pública, significa que o administrador:",
+  "alternativas": {
+   "A": "está autorizado a inovar na ordem jurídica por ato próprio",
+   "B": "submete-se apenas aos regulamentos editados pelo Poder Executivo",
+   "C": "pode afastar a aplicação da lei quando entender inconveniente",
+   "D": "pode agir livremente, desde que não contrarie proibição legal expressa",
+   "E": "só pode agir conforme autorização legal, ao contrário do particular, a quem é permitido fazer tudo o que a lei não proíbe"
+  },
+  "gabarito": "E",
+  "justificativa": "A legalidade administrativa é vinculação positiva à lei: exige autorização, não apenas ausência de proibição. É garantia contra o arbítrio, e não formalidade burocrática.",
+  "nivel": 1,
+  "verbetes": [
+   "principios-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, caput; CF, art. 5º, II"
+ },
+ {
+  "id": "dadm-102",
+  "materia": "Direito Administrativo",
+  "tema": "Princípios e regime jurídico administrativo",
+  "assunto": "Princípio da impessoalidade",
+  "enunciado": "O princípio da impessoalidade impõe que:",
+  "alternativas": {
+   "A": "os servidores atuem sem qualquer vinculação hierárquica",
+   "B": "a atuação administrativa seja dirigida ao interesse público, vedada a promoção pessoal de autoridades na publicidade de atos e programas de governo",
+   "C": "a administração se abstenha de divulgar seus atos ao público",
+   "D": "os atos administrativos dispensem motivação expressa",
+   "E": "os atos administrativos sejam praticados sem identificação do agente responsável"
+  },
+  "gabarito": "B",
+  "justificativa": "A publicidade oficial deve ter caráter educativo, informativo ou de orientação social. O princípio também fundamenta a exigência de concurso e de licitação, que impessoalizam o acesso.",
+  "nivel": 1,
+  "verbetes": [
+   "principios-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, caput e §1º"
+ },
+ {
+  "id": "dadm-103",
+  "materia": "Direito Administrativo",
+  "tema": "Princípios e regime jurídico administrativo",
+  "assunto": "Autotutela",
+  "enunciado": "Pelo princípio da autotutela, a administração pública:",
+  "alternativas": {
+   "A": "está impedida de reexaminar atos já publicados",
+   "B": "só pode revogar atos ilegais, jamais anulá-los",
+   "C": "pode anular seus próprios atos quando eivados de vício de legalidade e revogá-los por motivo de conveniência e oportunidade, respeitados os direitos adquiridos",
+   "D": "pode desfazer qualquer ato, ainda que sacrifique direito adquirido",
+   "E": "depende de provocação judicial para rever seus atos"
+  },
+  "gabarito": "C",
+  "justificativa": "Anulação e revogação distinguem-se pelo fundamento e pelos efeitos: a primeira remove ato ilegal, com efeitos retroativos; a segunda, ato válido inconveniente, com efeitos futuros.",
+  "nivel": 1,
+  "verbetes": [
+   "principios-administrativos",
+   "atos-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Súmula 473/STF; Lei 9.784/1999, art. 53"
+ },
+ {
+  "id": "dadm-104",
+  "materia": "Direito Administrativo",
+  "tema": "Princípios e regime jurídico administrativo",
+  "assunto": "Supremacia e indisponibilidade do interesse público",
+  "enunciado": "As duas pedras angulares do regime jurídico administrativo são:",
+  "alternativas": {
+   "A": "a supremacia do interesse público sobre o privado, que confere prerrogativas à administração, e a indisponibilidade do interesse público, que lhe impõe sujeições",
+   "B": "a publicidade e a motivação de todos os atos praticados",
+   "C": "a legalidade e a eficiência, ambas expressas no texto constitucional",
+   "D": "a discricionariedade e a autoexecutoriedade dos atos administrativos",
+   "E": "a hierarquia e a disciplina no âmbito interno da administração"
+  },
+  "gabarito": "A",
+  "justificativa": "O binômio explica a bipolaridade do regime: prerrogativas como a autoexecutoriedade convivem com restrições como a exigência de licitação e de concurso público.",
+  "nivel": 2,
+  "verbetes": [
+   "principios-administrativos",
+   "regime-juridico-administrativo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37; construção doutrinária do regime jurídico-administrativo"
+ },
+ {
+  "id": "dadm-105",
+  "materia": "Direito Administrativo",
+  "tema": "Princípios e regime jurídico administrativo",
+  "assunto": "Motivação das decisões administrativas",
+  "enunciado": "Na esfera administrativa federal, a motivação dos atos:",
+  "alternativas": {
+   "A": "é dispensada quando o ato beneficiar o administrado",
+   "B": "exige sempre exposição autônoma, vedada remissão a pareceres",
+   "C": "aplica-se exclusivamente aos atos vinculados",
+   "D": "é exigida com indicação dos fatos e fundamentos jurídicos, podendo consistir em declaração de concordância com pareceres anteriores, que passam a integrar o ato",
+   "E": "é facultativa em todos os atos discricionários"
+  },
+  "gabarito": "D",
+  "justificativa": "A motivação aliunde é expressamente admitida. Atos discricionários também exigem motivação: é ela que permite o controle sobre os limites da discricionariedade exercida.",
+  "nivel": 2,
+  "verbetes": [
+   "principios-administrativos",
+   "atos-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 9.784/1999, art. 50, caput e §1º"
+ },
+ {
+  "id": "dadm-106",
+  "materia": "Direito Administrativo",
+  "tema": "Princípios e regime jurídico administrativo",
+  "assunto": "Segurança jurídica na aplicação do direito público",
+  "enunciado": "A Lei de Introdução às Normas do Direito Brasileiro, na parte que disciplina a interpretação do direito público, estabelece que:",
+  "alternativas": {
+   "A": "as decisões devem apoiar-se exclusivamente em princípios gerais do direito",
+   "B": "o controlador pode invalidar atos sem indicar as consequências da invalidação",
+   "C": "não se decidirá com base em valores jurídicos abstratos sem que sejam consideradas as consequências práticas da decisão",
+   "D": "a revisão de orientação administrativa alcança situações já constituídas",
+   "E": "é vedada a celebração de compromisso entre a administração e o particular"
+  },
+  "gabarito": "C",
+  "justificativa": "A invalidação de ato deve indicar de modo expresso suas consequências e, quando for o caso, as condições para regularização, de forma proporcional e sem prejuízos anormais aos atingidos.",
+  "nivel": 2,
+  "verbetes": [
+   "regime-juridico-administrativo",
+   "principios-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Decreto-Lei 4.657/1942, arts. 20 e 21, incluídos pela Lei 13.655/2018"
+ },
+ {
+  "id": "dadm-107",
+  "materia": "Direito Administrativo",
+  "tema": "Princípios e regime jurídico administrativo",
+  "assunto": "Prazo decadencial para anulação",
+  "enunciado": "O direito da administração federal de anular os atos administrativos de que decorram efeitos favoráveis aos destinatários decai em:",
+  "alternativas": {
+   "A": "dois anos, contados da ciência do interessado",
+   "B": "prazo indeterminado, por se tratar de ato ilegal",
+   "C": "cinco anos, contados do trânsito em julgado de decisão judicial",
+   "D": "dez anos, contados da data da prática do ato",
+   "E": "cinco anos, contados da data em que foram praticados, salvo comprovada má-fé"
+  },
+  "gabarito": "E",
+  "justificativa": "A decadência tutela a segurança jurídica e a boa-fé. Comprovada a má-fé do beneficiário, não há prazo: a administração pode anular o ato a qualquer tempo.",
+  "nivel": 3,
+  "verbetes": [
+   "principios-administrativos",
+   "atos-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 9.784/1999, art. 54, caput"
+ },
+ {
+  "id": "dadm-108",
+  "materia": "Direito Administrativo",
+  "tema": "Princípios e regime jurídico administrativo",
+  "assunto": "Interesse público primário e secundário",
+  "enunciado": "A distinção entre interesse público primário e secundário implica reconhecer que:",
+  "alternativas": {
+   "A": "o primário refere-se ao interesse da autoridade que pratica o ato",
+   "B": "ambos se confundem, tratando-se de expressões sinônimas",
+   "C": "o primário corresponde ao interesse da coletividade, ao passo que o secundário é o interesse patrimonial do próprio ente estatal, que só se legitima quando não conflita com aquele",
+   "D": "o secundário prevalece sempre, por envolver recursos públicos",
+   "E": "o secundário alcança exclusivamente as empresas estatais"
+  },
+  "gabarito": "C",
+  "justificativa": "A distinção explica por que o Estado não pode invocar a supremacia do interesse público para negar direito legítimo do administrado apenas por conveniência financeira.",
+  "nivel": 3,
+  "verbetes": [
+   "regime-juridico-administrativo",
+   "principios-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Construção doutrinária; CF, art. 37, caput"
+ },
+ {
+  "id": "dadm-109",
+  "materia": "Direito Administrativo",
+  "tema": "Atos administrativos",
+  "assunto": "Elementos do ato administrativo",
+  "enunciado": "São elementos ou requisitos do ato administrativo:",
+  "alternativas": {
+   "A": "vinculação, discricionariedade e mérito administrativo",
+   "B": "presunção de legitimidade, imperatividade e autoexecutoriedade",
+   "C": "anulação, revogação, cassação e caducidade",
+   "D": "legalidade, moralidade, publicidade e eficiência",
+   "E": "competência, finalidade, forma, motivo e objeto"
+  },
+  "gabarito": "E",
+  "justificativa": "A segunda alternativa lista atributos, e não elementos. A distinção é frequentemente cobrada: elementos condicionam a validade; atributos decorrem do regime jurídico.",
+  "nivel": 1,
+  "verbetes": [
+   "atos-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 4.717/1965, art. 2º"
+ },
+ {
+  "id": "dadm-110",
+  "materia": "Direito Administrativo",
+  "tema": "Atos administrativos",
+  "assunto": "Atributos do ato administrativo",
+  "enunciado": "A presunção de legitimidade dos atos administrativos implica que:",
+  "alternativas": {
+   "A": "o vício de legalidade não pode ser arguido pelo administrado",
+   "B": "os atos produzem efeitos apenas após confirmação judicial",
+   "C": "a administração fica dispensada de motivar seus atos",
+   "D": "os atos presumem-se conformes ao direito até prova em contrário, invertendo-se o ônus da prova em desfavor de quem alega o vício",
+   "E": "os atos são insuscetíveis de controle judicial"
+  },
+  "gabarito": "D",
+  "justificativa": "Trata-se de presunção relativa, que admite prova em contrário. Sua função é assegurar a continuidade da atuação administrativa sem paralisar-se a cada questionamento.",
+  "nivel": 1,
+  "verbetes": [
+   "atos-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Construção doutrinária; CF, art. 5º, XXXV"
+ },
+ {
+  "id": "dadm-111",
+  "materia": "Direito Administrativo",
+  "tema": "Atos administrativos",
+  "assunto": "Autoexecutoriedade",
+  "enunciado": "A autoexecutoriedade dos atos administrativos:",
+  "alternativas": {
+   "A": "está presente em todos os atos administrativos indistintamente",
+   "B": "afasta o controle judicial posterior do ato executado",
+   "C": "permite à administração executar diretamente suas decisões, sem prévia autorização judicial, desde que haja previsão legal ou situação de urgência",
+   "D": "depende sempre de autorização judicial prévia",
+   "E": "aplica-se exclusivamente aos atos de natureza tributária"
+  },
+  "gabarito": "C",
+  "justificativa": "O atributo não é universal: a cobrança de multa, por exemplo, exige execução fiscal. O controle judicial posterior permanece assegurado em qualquer hipótese.",
+  "nivel": 1,
+  "verbetes": [
+   "atos-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Construção doutrinária; CF, art. 5º, XXXV"
+ },
+ {
+  "id": "dadm-112",
+  "materia": "Direito Administrativo",
+  "tema": "Atos administrativos",
+  "assunto": "Ato vinculado e ato discricionário",
+  "enunciado": "A distinção entre ato vinculado e ato discricionário reside em que, no discricionário:",
+  "alternativas": {
+   "A": "todos os elementos do ato admitem valoração subjetiva",
+   "B": "não há possibilidade de controle judicial de qualquer aspecto",
+   "C": "a competência e a finalidade tornam-se disponíveis ao agente",
+   "D": "o administrador atua sem qualquer limite legal",
+   "E": "a lei confere ao administrador margem de escolha quanto à conveniência e à oportunidade, nos limites por ela estabelecidos"
+  },
+  "gabarito": "E",
+  "justificativa": "Competência, finalidade e forma são sempre vinculados, mesmo nos atos discricionários. A margem de escolha recai sobre motivo e objeto, e comporta controle de legalidade.",
+  "nivel": 1,
+  "verbetes": [
+   "atos-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Construção doutrinária; Lei 4.717/1965, art. 2º"
+ },
+ {
+  "id": "dadm-113",
+  "materia": "Direito Administrativo",
+  "tema": "Atos administrativos",
+  "assunto": "Teoria dos motivos determinantes",
+  "enunciado": "Segundo a teoria dos motivos determinantes:",
+  "alternativas": {
+   "A": "a validade do ato vincula-se aos motivos declarados pela administração, ainda que a motivação fosse dispensável, de modo que a falsidade do motivo invalida o ato",
+   "B": "os motivos declarados são irrelevantes para a validade do ato",
+   "C": "a inexistência do motivo apenas gera irregularidade sanável",
+   "D": "a administração pode substituir livremente os motivos após a prática do ato",
+   "E": "a teoria aplica-se apenas aos atos vinculados"
+  },
+  "gabarito": "A",
+  "justificativa": "A exoneração de ocupante de cargo em comissão é o exemplo clássico: embora dispensável a motivação, uma vez declarado o motivo, sua inveracidade compromete a validade do ato.",
+  "nivel": 2,
+  "verbetes": [
+   "atos-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Construção doutrinária e jurisprudencial; Lei 9.784/1999, art. 50"
+ },
+ {
+  "id": "dadm-114",
+  "materia": "Direito Administrativo",
+  "tema": "Atos administrativos",
+  "assunto": "Anulação e revogação",
+  "enunciado": "Quanto ao desfazimento dos atos administrativos:",
+  "alternativas": {
+   "A": "a anulação é privativa da administração, vedado o controle judicial",
+   "B": "ambas podem ser determinadas pelo Poder Judiciário",
+   "C": "a anulação produz efeitos futuros e a revogação, retroativos",
+   "D": "a revogação alcança atos vinculados e atos que geraram direito adquirido",
+   "E": "a anulação decorre de ilegalidade e opera efeitos retroativos, ao passo que a revogação funda-se em conveniência e oportunidade e produz efeitos a partir da decisão"
+  },
+  "gabarito": "E",
+  "justificativa": "O Judiciário anula atos ilegais, mas não os revoga, por não lhe caber juízo de conveniência sobre atuação alheia. Atos vinculados e que geraram direito adquirido são irrevogáveis.",
+  "nivel": 2,
+  "verbetes": [
+   "atos-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Súmula 473/STF; Lei 9.784/1999, arts. 53 e 55"
+ },
+ {
+  "id": "dadm-115",
+  "materia": "Direito Administrativo",
+  "tema": "Atos administrativos",
+  "assunto": "Convalidação",
+  "enunciado": "A convalidação do ato administrativo:",
+  "alternativas": {
+   "A": "produz efeitos apenas a partir da decisão que a determina",
+   "B": "é vedada em nosso ordenamento jurídico",
+   "C": "é admitida em defeitos sanáveis de competência quanto à pessoa e de forma, desde que não acarrete lesão ao interesse público nem prejuízo a terceiros",
+   "D": "alcança qualquer vício, inclusive de finalidade e de objeto",
+   "E": "depende de autorização judicial em todos os casos"
+  },
+  "gabarito": "C",
+  "justificativa": "Vícios de finalidade, motivo e objeto são insanáveis, por comprometerem o núcleo do ato. A competência em razão da matéria também não admite convalidação.",
+  "nivel": 2,
+  "verbetes": [
+   "atos-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 9.784/1999, art. 55"
+ },
+ {
+  "id": "dadm-116",
+  "materia": "Direito Administrativo",
+  "tema": "Atos administrativos",
+  "assunto": "Espécies de extinção",
+  "enunciado": "A extinção do ato administrativo por descumprimento, pelo beneficiário, das condições que permitiam sua manutenção denomina-se:",
+  "alternativas": {
+   "A": "cassação",
+   "B": "revogação",
+   "C": "contraposição",
+   "D": "caducidade",
+   "E": "anulação"
+  },
+  "gabarito": "A",
+  "justificativa": "A caducidade decorre de norma superveniente que torna inadmissível a situação antes permitida; a contraposição, da edição de ato novo com efeitos contrapostos ao anterior.",
+  "nivel": 2,
+  "verbetes": [
+   "atos-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Construção doutrinária sobre extinção dos atos administrativos"
+ },
+ {
+  "id": "dadm-117",
+  "materia": "Direito Administrativo",
+  "tema": "Atos administrativos",
+  "assunto": "Ato administrativo complexo e composto",
+  "enunciado": "A distinção entre ato complexo e ato composto reside em que, no ato complexo:",
+  "alternativas": {
+   "A": "as vontades são sucessivas e formam atos autônomos",
+   "B": "não há participação de mais de um órgão administrativo",
+   "C": "há vontade única emanada de órgão colegiado",
+   "D": "a vontade acessória precede necessariamente a principal",
+   "E": "duas ou mais vontades de órgãos distintos fundem-se para formar um ato único, ao passo que no composto a vontade principal é apenas ratificada ou aprovada por outra, acessória"
+  },
+  "gabarito": "E",
+  "justificativa": "A distinção tem repercussão prática no início do prazo decadencial: nos atos complexos, ele só se inicia com a manifestação final que aperfeiçoa o ato.",
+  "nivel": 2,
+  "verbetes": [
+   "atos-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Construção doutrinária; jurisprudência do STF sobre aposentadoria como ato complexo"
+ },
+ {
+  "id": "dadm-118",
+  "materia": "Direito Administrativo",
+  "tema": "Atos administrativos",
+  "assunto": "Controle judicial do mérito",
+  "enunciado": "Quanto ao controle judicial dos atos administrativos discricionários:",
+  "alternativas": {
+   "A": "o controle alcança apenas a forma e a publicidade do ato",
+   "B": "é vedado qualquer exame judicial de ato discricionário",
+   "C": "o Judiciário pode revogar o ato quando o considerar inconveniente",
+   "D": "a discricionariedade impede a aplicação da teoria dos motivos determinantes",
+   "E": "o Judiciário não substitui o juízo de conveniência do administrador, mas pode examinar a legalidade, inclusive quanto à razoabilidade, à proporcionalidade e à veracidade dos motivos"
+  },
+  "gabarito": "E",
+  "justificativa": "A fronteira é entre mérito e legalidade: o Judiciário não escolhe a melhor solução administrativa, mas afasta escolhas que extrapolem os limites legais da discricionariedade.",
+  "nivel": 3,
+  "verbetes": [
+   "atos-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, XXXV; jurisprudência do STF e do STJ"
+ },
+ {
+  "id": "dadm-119",
+  "materia": "Direito Administrativo",
+  "tema": "Atos administrativos",
+  "assunto": "Vícios de competência",
+  "enunciado": "O excesso de poder, como vício do ato administrativo:",
+  "alternativas": {
+   "A": "identifica-se com o desvio de finalidade, tratando-se de sinônimos",
+   "B": "constitui vício insanável em qualquer hipótese",
+   "C": "atinge sempre o elemento objeto do ato",
+   "D": "configura-se quando o agente, competente para a matéria, ultrapassa os limites de sua atribuição, distinguindo-se do desvio de finalidade, que atinge o elemento finalidade",
+   "E": "somente ocorre em atos vinculados"
+  },
+  "gabarito": "D",
+  "justificativa": "Excesso de poder e desvio de finalidade são as duas espécies do gênero abuso de poder. O primeiro é vício de competência, em regra sanável; o segundo, de finalidade, insanável.",
+  "nivel": 3,
+  "verbetes": [
+   "atos-administrativos",
+   "poderes-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 4.717/1965, art. 2º, a e e; Lei 13.869/2019"
+ },
+ {
+  "id": "dadm-120",
+  "materia": "Direito Administrativo",
+  "tema": "Atos administrativos",
+  "assunto": "Efeitos da anulação sobre terceiros de boa-fé",
+  "enunciado": "A anulação de ato administrativo ilegal:",
+  "alternativas": {
+   "A": "produz efeitos exclusivamente a partir da decisão anulatória",
+   "B": "converte-se automaticamente em revogação quando houver boa-fé",
+   "C": "opera efeitos retroativos, preservados, contudo, os efeitos já produzidos em relação a terceiros de boa-fé, conforme a ponderação exigida pela segurança jurídica",
+   "D": "desfaz integralmente todos os efeitos, sem qualquer ressalva",
+   "E": "depende de concordância do beneficiário do ato"
+  },
+  "gabarito": "C",
+  "justificativa": "A ressalva impede que a retroatividade produza injustiça contra quem confiou legitimamente na aparência de validade do ato, orientação reforçada pela legislação de 2018.",
+  "nivel": 3,
+  "verbetes": [
+   "atos-administrativos",
+   "principios-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Decreto-Lei 4.657/1942, art. 24; Lei 9.784/1999, art. 54"
+ },
+ {
+  "id": "dadm-121",
+  "materia": "Direito Administrativo",
+  "tema": "Poderes administrativos",
+  "assunto": "Poder hierárquico",
+  "enunciado": "O poder hierárquico confere à administração as prerrogativas de:",
+  "alternativas": {
+   "A": "ordenar, coordenar, controlar, rever, delegar e avocar atribuições no âmbito de sua estrutura interna",
+   "B": "aplicar sanções a particulares que descumpram normas administrativas",
+   "C": "exercer controle sobre entidades da administração indireta",
+   "D": "editar atos gerais que inovem originariamente na ordem jurídica",
+   "E": "condicionar o exercício de direitos individuais em favor da coletividade"
+  },
+  "gabarito": "A",
+  "justificativa": "O controle sobre a administração indireta é tutela ou supervisão ministerial, não hierarquia: entre a administração direta e as entidades descentralizadas não há relação hierárquica.",
+  "nivel": 1,
+  "verbetes": [
+   "poderes-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 9.784/1999, arts. 11 a 17"
+ },
+ {
+  "id": "dadm-122",
+  "materia": "Direito Administrativo",
+  "tema": "Poderes administrativos",
+  "assunto": "Poder de polícia",
+  "enunciado": "O poder de polícia administrativa consiste na atividade estatal de:",
+  "alternativas": {
+   "A": "punir servidores públicos por faltas funcionais",
+   "B": "editar regulamentos autônomos sobre qualquer matéria",
+   "C": "apurar infrações penais e exercer a persecução criminal",
+   "D": "estruturar internamente os órgãos da administração",
+   "E": "condicionar e restringir o uso de bens, o exercício de direitos e a prática de atividades em razão do interesse público"
+  },
+  "gabarito": "E",
+  "justificativa": "A polícia administrativa incide sobre bens, direitos e atividades, com caráter preventivo; a polícia judiciária recai sobre pessoas e destina-se à apuração de infrações penais.",
+  "nivel": 1,
+  "verbetes": [
+   "poderes-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CTN, art. 78"
+ },
+ {
+  "id": "dadm-123",
+  "materia": "Direito Administrativo",
+  "tema": "Poderes administrativos",
+  "assunto": "Ciclos do poder de polícia",
+  "enunciado": "Quanto à delegação do poder de polícia a entidades da administração indireta:",
+  "alternativas": {
+   "A": "admite-se a delegação do consentimento e da fiscalização a pessoas jurídicas de direito privado integrantes da administração indireta, vedada quanto ao poder de legislar e à sanção de natureza cautelar",
+   "B": "depende sempre de autorização legislativa específica caso a caso",
+   "C": "alcança apenas a ordem de polícia, isto é, a atividade normativa",
+   "D": "é admitida integralmente, inclusive a particulares",
+   "E": "é vedada em qualquer de seus ciclos"
+  },
+  "gabarito": "A",
+  "justificativa": "Os quatro ciclos são ordem, consentimento, fiscalização e sanção. A jurisprudência delimitou quais podem ser exercidos por entidades de direito privado da administração indireta.",
+  "nivel": 2,
+  "verbetes": [
+   "poderes-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "RE 633.782, Tema 532"
+ },
+ {
+  "id": "dadm-124",
+  "materia": "Direito Administrativo",
+  "tema": "Poderes administrativos",
+  "assunto": "Poder disciplinar",
+  "enunciado": "O poder disciplinar caracteriza-se por:",
+  "alternativas": {
+   "A": "confundir-se com o poder de polícia quanto ao alcance subjetivo",
+   "B": "ter natureza vinculada quanto à escolha da penalidade aplicável",
+   "C": "dispensar o contraditório por decorrer da hierarquia",
+   "D": "aplicar sanções a qualquer particular que infrinja norma administrativa",
+   "E": "apurar infrações e aplicar penalidades a servidores e a pessoas sujeitas à disciplina interna da administração, assegurados o contraditório e a ampla defesa"
+  },
+  "gabarito": "E",
+  "justificativa": "O alcance subjetivo restrito distingue o poder disciplinar do poder de polícia. A apuração de irregularidade é dever, não faculdade, embora a dosimetria comporte valoração.",
+  "nivel": 2,
+  "verbetes": [
+   "poderes-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, LV; Lei 8.112/1990, art. 143"
+ },
+ {
+  "id": "dadm-125",
+  "materia": "Direito Administrativo",
+  "tema": "Poderes administrativos",
+  "assunto": "Poder regulamentar",
+  "enunciado": "Os decretos regulamentares editados pelo Chefe do Executivo:",
+  "alternativas": {
+   "A": "dispensam a existência de lei sobre a matéria regulamentada",
+   "B": "equiparam-se às leis ordinárias em hierarquia",
+   "C": "podem ser editados por qualquer autoridade administrativa",
+   "D": "destinam-se à fiel execução da lei, não podendo criar direitos, obrigações ou restrições nela não previstos",
+   "E": "podem inovar originariamente na ordem jurídica"
+  },
+  "gabarito": "D",
+  "justificativa": "A Constituição admite decreto autônomo em hipóteses restritas: organização e funcionamento da administração federal, quando não implique aumento de despesa, e extinção de cargos vagos.",
+  "nivel": 2,
+  "verbetes": [
+   "poderes-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 84, IV e VI; CF, art. 49, V"
+ },
+ {
+  "id": "dadm-126",
+  "materia": "Direito Administrativo",
+  "tema": "Poderes administrativos",
+  "assunto": "Delegação e avocação",
+  "enunciado": "Quanto à delegação de competência na administração federal:",
+  "alternativas": {
+   "A": "dispensa publicação do ato de delegação",
+   "B": "é admitida a órgãos ou titulares ainda que não haja subordinação hierárquica, vedada quanto à edição de atos normativos, à decisão de recursos administrativos e às matérias de competência exclusiva",
+   "C": "alcança qualquer matéria, sem exceção",
+   "D": "transfere definitivamente a titularidade da competência",
+   "E": "somente é admitida entre órgãos subordinados hierarquicamente"
+  },
+  "gabarito": "B",
+  "justificativa": "A delegação transfere o exercício, não a titularidade, e é revogável a qualquer tempo. A avocação é excepcional e temporária, admitida apenas de órgão hierarquicamente inferior.",
+  "nivel": 2,
+  "verbetes": [
+   "poderes-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 9.784/1999, arts. 12, 13 e 15"
+ },
+ {
+  "id": "dadm-127",
+  "materia": "Direito Administrativo",
+  "tema": "Poderes administrativos",
+  "assunto": "Prescrição no exercício do poder de polícia",
+  "enunciado": "A ação punitiva da administração pública federal, no exercício do poder de polícia, prescreve em:",
+  "alternativas": {
+   "A": "um ano, contado da lavratura do auto de infração",
+   "B": "prazo indeterminado, por se tratar de interesse público indisponível",
+   "C": "cinco anos, contados da data da prática do ato ou, no caso de infração permanente ou continuada, do dia em que tiver cessado",
+   "D": "três anos, contados da ciência do fato pela administração",
+   "E": "dez anos, contados do encerramento do processo administrativo"
+  },
+  "gabarito": "C",
+  "justificativa": "Incide também a prescrição intercorrente quando o processo administrativo fica paralisado por mais de três anos, pendente de julgamento ou despacho.",
+  "nivel": 3,
+  "verbetes": [
+   "poderes-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 9.873/1999, arts. 1º, caput e §1º"
+ },
+ {
+  "id": "dadm-128",
+  "materia": "Direito Administrativo",
+  "tema": "Poderes administrativos",
+  "assunto": "Abuso de poder e controle",
+  "enunciado": "Configura desvio de finalidade a conduta do agente que:",
+  "alternativas": {
+   "A": "emprega forma diversa da prescrita em lei para o ato",
+   "B": "pratica ato cujo objeto é juridicamente impossível",
+   "C": "pratica ato de sua competência visando a fim diverso do previsto, explícita ou implicitamente, na regra de competência",
+   "D": "deixa de motivar ato para o qual a motivação é exigida",
+   "E": "atua fora dos limites de sua atribuição funcional"
+  },
+  "gabarito": "C",
+  "justificativa": "O desvio é vício subjetivo e de difícil demonstração direta, o que leva a jurisprudência a admitir sua comprovação por indícios e pelo conjunto das circunstâncias do caso.",
+  "nivel": 3,
+  "verbetes": [
+   "poderes-administrativos",
+   "atos-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 4.717/1965, art. 2º, parágrafo único, e"
+ },
+ {
+  "id": "dadm-129",
+  "materia": "Direito Administrativo",
+  "tema": "Organização administrativa",
+  "assunto": "Administração direta e indireta",
+  "enunciado": "Integram a administração indireta:",
+  "alternativas": {
+   "A": "as concessionárias e permissionárias de serviços públicos",
+   "B": "os ministérios, as secretarias e os órgãos subordinados",
+   "C": "os conselhos de fiscalização profissional e os sindicatos",
+   "D": "as autarquias, as fundações públicas, as empresas públicas e as sociedades de economia mista",
+   "E": "as organizações sociais e as organizações da sociedade civil de interesse público"
+  },
+  "gabarito": "D",
+  "justificativa": "Entidades do terceiro setor e concessionárias são pessoas privadas que colaboram com o Estado, mas não integram sua estrutura administrativa.",
+  "nivel": 1,
+  "verbetes": [
+   "organizacao-administrativa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Decreto-Lei 200/1967, art. 4º, II"
+ },
+ {
+  "id": "dadm-130",
+  "materia": "Direito Administrativo",
+  "tema": "Organização administrativa",
+  "assunto": "Autarquias",
+  "enunciado": "As autarquias caracterizam-se por:",
+  "alternativas": {
+   "A": "ter sua criação condicionada a decreto do Chefe do Executivo",
+   "B": "submeter-se ao regime jurídico próprio das empresas privadas",
+   "C": "ser pessoas jurídicas de direito privado autorizadas por lei",
+   "D": "ser pessoas jurídicas de direito público criadas por lei específica, com capacidade de autoadministração e sujeitas a controle finalístico",
+   "E": "integrar a administração direta como órgãos despersonalizados"
+  },
+  "gabarito": "D",
+  "justificativa": "Autarquias e fundações de direito público são criadas diretamente por lei; empresas públicas e sociedades de economia mista têm sua criação apenas autorizada por lei.",
+  "nivel": 1,
+  "verbetes": [
+   "organizacao-administrativa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, XIX; Decreto-Lei 200/1967, art. 5º, I"
+ },
+ {
+  "id": "dadm-131",
+  "materia": "Direito Administrativo",
+  "tema": "Organização administrativa",
+  "assunto": "Desconcentração e descentralização",
+  "enunciado": "A distinção entre desconcentração e descentralização reside em que a desconcentração:",
+  "alternativas": {
+   "A": "transfere atribuições a outra pessoa jurídica, com autonomia",
+   "B": "depende sempre de autorização legislativa específica",
+   "C": "ocorre dentro da mesma pessoa jurídica, mediante distribuição interna de competências entre órgãos, com relação de hierarquia",
+   "D": "extingue a competência do órgão delegante",
+   "E": "afasta qualquer forma de controle sobre o órgão desconcentrado"
+  },
+  "gabarito": "C",
+  "justificativa": "A presença ou ausência de hierarquia é o critério prático: na desconcentração há subordinação; na descentralização, apenas vinculação e controle finalístico.",
+  "nivel": 1,
+  "verbetes": [
+   "organizacao-administrativa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Decreto-Lei 200/1967, arts. 6º, II, e 10"
+ },
+ {
+  "id": "dadm-132",
+  "materia": "Direito Administrativo",
+  "tema": "Organização administrativa",
+  "assunto": "Empresas públicas e sociedades de economia mista",
+  "enunciado": "A distinção entre empresa pública e sociedade de economia mista apoia-se em que a sociedade de economia mista:",
+  "alternativas": {
+   "A": "admite qualquer forma societária e tem capital exclusivamente público",
+   "B": "adota obrigatoriamente a forma de sociedade anônima e admite capital privado, com maioria das ações com direito a voto pertencente ao poder público",
+   "C": "é criada diretamente por lei específica",
+   "D": "tem seu capital integralmente subscrito por particulares",
+   "E": "submete-se ao regime jurídico de direito público em suas relações"
+  },
+  "gabarito": "B",
+  "justificativa": "A empresa pública admite qualquer forma societária e tem capital exclusivamente público. As ações judiciais das federais tramitam na Justiça Federal apenas no caso das empresas públicas.",
+  "nivel": 2,
+  "verbetes": [
+   "organizacao-administrativa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 13.303/2016, arts. 3º e 4º; CF, art. 109, I"
+ },
+ {
+  "id": "dadm-133",
+  "materia": "Direito Administrativo",
+  "tema": "Organização administrativa",
+  "assunto": "Agências reguladoras",
+  "enunciado": "O regime especial das agências reguladoras caracteriza-se por:",
+  "alternativas": {
+   "A": "subordinação hierárquica direta ao ministério supervisor",
+   "B": "exoneração ad nutum de seus dirigentes pelo Chefe do Executivo",
+   "C": "mandato fixo dos dirigentes, ausência de subordinação hierárquica ao ente instituidor e maior autonomia técnica, financeira e administrativa",
+   "D": "natureza jurídica de direito privado",
+   "E": "vedação ao exercício de poder normativo em sua área de atuação"
+  },
+  "gabarito": "C",
+  "justificativa": "A estabilidade dos mandatos protege a atuação técnica contra oscilações políticas. As agências são autarquias e exercem poder normativo técnico nos limites da lei setorial.",
+  "nivel": 2,
+  "verbetes": [
+   "organizacao-administrativa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 13.848/2019, arts. 3º e 8º"
+ },
+ {
+  "id": "dadm-134",
+  "materia": "Direito Administrativo",
+  "tema": "Organização administrativa",
+  "assunto": "Consórcios públicos",
+  "enunciado": "Os consórcios públicos, instrumentos de gestão associada entre entes federativos:",
+  "alternativas": {
+   "A": "são contratos sem personalidade jurídica própria",
+   "B": "constituem pessoa jurídica, de direito público ou privado, formada por entes da federação para a realização de objetivos de interesse comum",
+   "C": "podem ser celebrados entre entes públicos e empresas privadas",
+   "D": "somente podem ser constituídos entre municípios do mesmo estado",
+   "E": "dispensam ratificação legislativa do protocolo de intenções"
+  },
+  "gabarito": "B",
+  "justificativa": "Constituído como associação pública de direito público, o consórcio integra a administração indireta de todos os entes consorciados, particularidade sem equivalente no direito brasileiro.",
+  "nivel": 2,
+  "verbetes": [
+   "organizacao-administrativa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 241; Lei 11.107/2005, arts. 1º, §1º, e 6º"
+ },
+ {
+  "id": "dadm-135",
+  "materia": "Direito Administrativo",
+  "tema": "Organização administrativa",
+  "assunto": "Entidades do terceiro setor",
+  "enunciado": "As organizações sociais e as organizações da sociedade civil de interesse público:",
+  "alternativas": {
+   "A": "dispensam prestação de contas dos recursos públicos recebidos",
+   "B": "são entidades privadas sem fins lucrativos que recebem qualificação estatal e firmam, respectivamente, contrato de gestão e termo de parceria com o poder público",
+   "C": "podem distribuir excedentes a seus dirigentes",
+   "D": "submetem-se integralmente ao regime jurídico de direito público",
+   "E": "integram a administração indireta após a qualificação"
+  },
+  "gabarito": "B",
+  "justificativa": "A qualificação é título jurídico, não forma de criação: as entidades permanecem privadas. A prestação de contas dos recursos públicos é obrigatória e sujeita ao controle dos tribunais de contas.",
+  "nivel": 2,
+  "verbetes": [
+   "organizacao-administrativa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 9.637/1998, arts. 1º e 5º; Lei 9.790/1999, arts. 1º e 9º"
+ },
+ {
+  "id": "dadm-136",
+  "materia": "Direito Administrativo",
+  "tema": "Organização administrativa",
+  "assunto": "Fundações públicas",
+  "enunciado": "Quanto às fundações instituídas pelo poder público:",
+  "alternativas": {
+   "A": "podem ter personalidade de direito público, hipótese em que se equiparam às autarquias, ou de direito privado, cabendo à lei complementar definir suas áreas de atuação",
+   "B": "possuem sempre personalidade de direito público",
+   "C": "possuem sempre personalidade de direito privado",
+   "D": "são criadas por escritura pública, como as fundações privadas",
+   "E": "não integram a administração indireta"
+  },
+  "gabarito": "A",
+  "justificativa": "A fundação pública de direito público, também chamada autarquia fundacional, é criada diretamente por lei; a de direito privado tem sua criação apenas autorizada.",
+  "nivel": 2,
+  "verbetes": [
+   "organizacao-administrativa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, XIX; jurisprudência do STF sobre fundações públicas"
+ },
+ {
+  "id": "dadm-137",
+  "materia": "Direito Administrativo",
+  "tema": "Organização administrativa",
+  "assunto": "Regime das estatais",
+  "enunciado": "As empresas estatais que exploram atividade econômica:",
+  "alternativas": {
+   "A": "submetem-se integralmente ao regime de direito público",
+   "B": "sujeitam-se ao regime jurídico próprio das empresas privadas quanto a direitos e obrigações civis, comerciais, trabalhistas e tributários, vedados privilégios fiscais não extensivos ao setor privado",
+   "C": "estão dispensadas de licitar para qualquer contratação",
+   "D": "podem ter seus bens submetidos ao regime de precatórios",
+   "E": "gozam de imunidade tributária recíproca em qualquer hipótese"
+  },
+  "gabarito": "B",
+  "justificativa": "As estatais prestadoras de serviço público em regime de exclusividade recebem tratamento distinto pela jurisprudência, com reconhecimento de imunidade recíproca em determinadas situações.",
+  "nivel": 3,
+  "verbetes": [
+   "organizacao-administrativa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 173, §1º, II, e §2º; Lei 13.303/2016"
+ },
+ {
+  "id": "dadm-138",
+  "materia": "Direito Administrativo",
+  "tema": "Organização administrativa",
+  "assunto": "Controle das entidades da administração indireta",
+  "enunciado": "O controle exercido pela administração direta sobre as entidades da administração indireta:",
+  "alternativas": {
+   "A": "é finalístico, também denominado tutela ou supervisão, limitado às hipóteses e aos termos previstos em lei, não decorrendo de relação hierárquica",
+   "B": "autoriza a avocação de competências pela autoridade supervisora",
+   "C": "permite a revisão de ofício de qualquer decisão da entidade",
+   "D": "é hierárquico e amplo, alcançando todos os atos da entidade",
+   "E": "dispensa previsão legal por decorrer da própria descentralização"
+  },
+  "gabarito": "A",
+  "justificativa": "A ausência de hierarquia é consequência da personalidade jurídica própria das entidades descentralizadas: sem previsão legal, não há controle admissível.",
+  "nivel": 3,
+  "verbetes": [
+   "organizacao-administrativa",
+   "poderes-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Decreto-Lei 200/1967, arts. 19 e 26"
+ },
+ {
+  "id": "dadm-139",
+  "materia": "Direito Administrativo",
+  "tema": "Agentes públicos e regime disciplinar",
+  "assunto": "Cargo, emprego e função",
+  "enunciado": "A distinção entre cargo público e emprego público reside em que o emprego público:",
+  "alternativas": {
+   "A": "é privativo das entidades de direito público",
+   "B": "vincula-se a regime celetista, de natureza contratual, ao passo que o cargo submete-se a regime estatutário, de natureza legal",
+   "C": "é criado por ato administrativo, e não por lei",
+   "D": "confere ao ocupante estabilidade após três anos de exercício",
+   "E": "dispensa aprovação prévia em concurso público"
+  },
+  "gabarito": "B",
+  "justificativa": "A natureza legal do vínculo estatutário permite alteração unilateral do regime por lei; a contratual do emprego atrai a proteção das normas trabalhistas quanto às condições pactuadas.",
+  "nivel": 1,
+  "verbetes": [
+   "agentes-publicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, I e II; Lei 8.112/1990, art. 3º"
+ },
+ {
+  "id": "dadm-140",
+  "materia": "Direito Administrativo",
+  "tema": "Agentes públicos e regime disciplinar",
+  "assunto": "Formas de provimento",
+  "enunciado": "São formas de provimento de cargo público, entre outras:",
+  "alternativas": {
+   "A": "a posse, o exercício e a lotação",
+   "B": "a nomeação, a promoção, a readaptação, a reversão, o aproveitamento, a reintegração e a recondução",
+   "C": "a exoneração, a demissão e a aposentadoria",
+   "D": "a cessão, a requisição e o afastamento",
+   "E": "a remoção, a redistribuição e a substituição"
+  },
+  "gabarito": "B",
+  "justificativa": "Exoneração, demissão e aposentadoria são formas de vacância. Remoção e redistribuição são deslocamentos que não alteram a titularidade do cargo.",
+  "nivel": 1,
+  "verbetes": [
+   "agentes-publicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.112/1990, arts. 8º e 33"
+ },
+ {
+  "id": "dadm-141",
+  "materia": "Direito Administrativo",
+  "tema": "Agentes públicos e regime disciplinar",
+  "assunto": "Posse e exercício",
+  "enunciado": "No regime jurídico dos servidores federais, a posse:",
+  "alternativas": {
+   "A": "deve ocorrer no prazo de trinta dias contados da publicação do ato de provimento, e o exercício, no prazo de quinze dias contados da posse",
+   "B": "coincide com o exercício, tratando-se do mesmo ato",
+   "C": "é exigida em todas as formas de provimento",
+   "D": "deve ocorrer no prazo de quinze dias e o exercício, no de trinta",
+   "E": "pode ser dispensada mediante requerimento do interessado"
+  },
+  "gabarito": "A",
+  "justificativa": "A posse é exigida apenas no provimento por nomeação. Não ocorrendo nos prazos, o ato de provimento é tornado sem efeito; não iniciado o exercício, o servidor é exonerado de ofício.",
+  "nivel": 1,
+  "verbetes": [
+   "agentes-publicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.112/1990, arts. 13, §§1º e 6º, e 15, §1º"
+ },
+ {
+  "id": "dadm-142",
+  "materia": "Direito Administrativo",
+  "tema": "Agentes públicos e regime disciplinar",
+  "assunto": "Reintegração e recondução",
+  "enunciado": "A reintegração de servidor estável, decorrente da invalidação de sua demissão:",
+  "alternativas": {
+   "A": "exige nova aprovação em concurso público",
+   "B": "produz efeitos apenas a partir da decisão que a determina",
+   "C": "impede o retorno quando o cargo já estiver provido por outro servidor",
+   "D": "acarreta o retorno ao cargo anteriormente ocupado, com ressarcimento de todas as vantagens, sendo o eventual ocupante reconduzido ao cargo de origem ou aproveitado em outro",
+   "E": "converte-se em indenização quando extinto o cargo"
+  },
+  "gabarito": "D",
+  "justificativa": "Extinto o cargo, o reintegrado fica em disponibilidade. O ocupante desalojado não é prejudicado: retorna ao cargo de origem ou é aproveitado em outro de atribuições e vencimentos compatíveis.",
+  "nivel": 2,
+  "verbetes": [
+   "agentes-publicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 41, §2º; Lei 8.112/1990, arts. 28 e 29"
+ },
+ {
+  "id": "dadm-143",
+  "materia": "Direito Administrativo",
+  "tema": "Agentes públicos e regime disciplinar",
+  "assunto": "Penalidades disciplinares",
+  "enunciado": "São penalidades disciplinares aplicáveis ao servidor público federal:",
+  "alternativas": {
+   "A": "repreensão, detenção administrativa e exoneração",
+   "B": "advertência, suspensão, demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão e destituição de função comissionada",
+   "C": "suspensão, remoção punitiva e perda da função",
+   "D": "advertência, transferência compulsória e aposentadoria compulsória",
+   "E": "advertência, multa, suspensão e demissão"
+  },
+  "gabarito": "B",
+  "justificativa": "Exoneração não é penalidade: extingue o vínculo sem caráter punitivo. A suspensão pode ser convertida em multa, na base de cinquenta por cento da remuneração, com permanência em serviço.",
+  "nivel": 2,
+  "verbetes": [
+   "agentes-publicos",
+   "regime-disciplinar"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.112/1990, arts. 127 e 130, §2º"
+ },
+ {
+  "id": "dadm-144",
+  "materia": "Direito Administrativo",
+  "tema": "Agentes públicos e regime disciplinar",
+  "assunto": "Sindicância e processo disciplinar",
+  "enunciado": "Da sindicância instaurada para apuração de irregularidade no serviço público federal:",
+  "alternativas": {
+   "A": "decorre a impossibilidade de qualquer penalidade",
+   "B": "somente pode resultar arquivamento ou instauração de processo disciplinar",
+   "C": "pode resultar diretamente a aplicação de demissão",
+   "D": "pode resultar arquivamento, aplicação de advertência ou suspensão de até trinta dias, ou instauração de processo disciplinar quando a infração for mais grave",
+   "E": "resulta necessariamente em processo administrativo disciplinar"
+  },
+  "gabarito": "D",
+  "justificativa": "As penalidades de demissão, cassação de aposentadoria e destituição exigem processo administrativo disciplinar, com comissão de três servidores estáveis.",
+  "nivel": 2,
+  "verbetes": [
+   "regime-disciplinar"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.112/1990, arts. 145 e 146"
+ },
+ {
+  "id": "dadm-145",
+  "materia": "Direito Administrativo",
+  "tema": "Agentes públicos e regime disciplinar",
+  "assunto": "Prescrição da ação disciplinar",
+  "enunciado": "A ação disciplinar prescreve, quanto às infrações puníveis com demissão, cassação de aposentadoria e destituição de cargo em comissão, em:",
+  "alternativas": {
+   "A": "cento e oitenta dias, contados da instauração do processo",
+   "B": "prazo indeterminado, por se tratar de interesse público",
+   "C": "cinco anos, contados da data em que o fato se tornou conhecido",
+   "D": "dois anos, contados da data do fato",
+   "E": "dez anos, contados da data em que o fato ocorreu"
+  },
+  "gabarito": "C",
+  "justificativa": "Para suspensão o prazo é de dois anos e para advertência, de cento e oitenta dias. Infrações também tipificadas como crime sujeitam-se aos prazos prescricionais da lei penal.",
+  "nivel": 2,
+  "verbetes": [
+   "regime-disciplinar"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.112/1990, art. 142, I a III, e §2º"
+ },
+ {
+  "id": "dadm-146",
+  "materia": "Direito Administrativo",
+  "tema": "Agentes públicos e regime disciplinar",
+  "assunto": "Estabilidade e vitaliciedade",
+  "enunciado": "A distinção entre estabilidade e vitaliciedade apoia-se em que a vitaliciedade:",
+  "alternativas": {
+   "A": "assegura a perda do cargo somente por sentença judicial transitada em julgado, ao passo que o servidor estável também pode perdê-lo por processo administrativo ou avaliação de desempenho",
+   "B": "aplica-se a todos os servidores públicos efetivos",
+   "C": "admite a perda do cargo por decisão administrativa fundamentada",
+   "D": "é assegurada aos ocupantes de cargo em comissão",
+   "E": "é adquirida após três anos de efetivo exercício, como a estabilidade"
+  },
+  "gabarito": "A",
+  "justificativa": "A vitaliciedade é garantia de magistrados, membros do Ministério Público e dos tribunais de contas, e destina-se a proteger a independência funcional no exercício dessas atribuições.",
+  "nivel": 2,
+  "verbetes": [
+   "agentes-publicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, arts. 41, §1º, 95, I, e 128, §5º, I, a"
+ },
+ {
+  "id": "dadm-147",
+  "materia": "Direito Administrativo",
+  "tema": "Agentes públicos e regime disciplinar",
+  "assunto": "Independência das instâncias",
+  "enunciado": "Quanto à relação entre as instâncias civil, penal e administrativa:",
+  "alternativas": {
+   "A": "a decisão administrativa vincula o juízo criminal",
+   "B": "são absolutamente independentes, sem qualquer repercussão recíproca",
+   "C": "a condenação criminal exclui a responsabilização administrativa",
+   "D": "a absolvição criminal por insuficiência de provas impede a sanção administrativa",
+   "E": "são independentes entre si, mas a absolvição criminal que negue a existência do fato ou a autoria repercute nas demais esferas"
+  },
+  "gabarito": "E",
+  "justificativa": "Absolvição por insuficiência de provas não repercute nas demais instâncias, pois os padrões probatórios são distintos. Só a negativa categórica de fato ou autoria vincula.",
+  "nivel": 3,
+  "verbetes": [
+   "regime-disciplinar",
+   "agentes-publicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.112/1990, arts. 121, 125 e 126"
+ },
+ {
+  "id": "dadm-148",
+  "materia": "Direito Administrativo",
+  "tema": "Agentes públicos e regime disciplinar",
+  "assunto": "Responsabilidade do servidor",
+  "enunciado": "A responsabilidade civil do servidor perante a administração, por dano causado a terceiro:",
+  "alternativas": {
+   "A": "é apurada em ação regressiva, dependendo da demonstração de dolo ou culpa, após a administração ter respondido objetivamente perante a vítima",
+   "B": "afasta a responsabilidade do ente público perante a vítima",
+   "C": "permite ao terceiro acionar diretamente o servidor causador do dano",
+   "D": "é objetiva, dispensando prova de dolo ou culpa",
+   "E": "exige prévia condenação criminal do servidor"
+  },
+  "gabarito": "A",
+  "justificativa": "O STF firmou a tese da dupla garantia: a vítima aciona a pessoa jurídica, e não diretamente o agente, cabendo ao ente o regresso quando comprovado dolo ou culpa.",
+  "nivel": 3,
+  "verbetes": [
+   "agentes-publicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, §6º; Lei 8.112/1990, art. 122, §2º; RE 1.027.633, Tema 940"
+ },
+ {
+  "id": "dadm-149",
+  "materia": "Direito Administrativo",
+  "tema": "Licitações e contratos administrativos",
+  "assunto": "Objetivos do processo licitatório",
+  "enunciado": "Constituem objetivos do processo licitatório, segundo a Lei 14.133/2021:",
+  "alternativas": {
+   "A": "ampliar o número de participantes, independentemente da qualificação",
+   "B": "reduzir o prazo de contratação a qualquer custo",
+   "C": "priorizar fornecedores previamente cadastrados pela administração",
+   "D": "assegurar a seleção da proposta apta a gerar o resultado de contratação mais vantajoso, assegurar tratamento isonômico, evitar contratações com sobrepreço e incentivar a inovação e o desenvolvimento nacional sustentável",
+   "E": "obter exclusivamente o menor preço entre as propostas apresentadas"
+  },
+  "gabarito": "D",
+  "justificativa": "A noção de resultado mais vantajoso substituiu a de proposta mais vantajosa: considera-se o ciclo de vida do objeto, e não apenas o preço de aquisição.",
+  "nivel": 1,
+  "verbetes": [
+   "licitacoes"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 14.133/2021, art. 11, I a IV"
+ },
+ {
+  "id": "dadm-150",
+  "materia": "Direito Administrativo",
+  "tema": "Licitações e contratos administrativos",
+  "assunto": "Modalidades de licitação",
+  "enunciado": "São modalidades de licitação previstas na Lei 14.133/2021:",
+  "alternativas": {
+   "A": "pregão presencial, pregão eletrônico e concorrência",
+   "B": "pregão, concorrência, concurso, leilão e diálogo competitivo",
+   "C": "concorrência, tomada de preços, convite, concurso e leilão",
+   "D": "pregão, concorrência, tomada de preços e convite",
+   "E": "concorrência, consulta, pregão e diálogo competitivo"
+  },
+  "gabarito": "B",
+  "justificativa": "Tomada de preços e convite foram extintos. O diálogo competitivo é a modalidade nova, destinada a objetos de inovação tecnológica ou de solução não disponível no mercado.",
+  "nivel": 1,
+  "verbetes": [
+   "licitacoes"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 14.133/2021, art. 28, I a V"
+ },
+ {
+  "id": "dadm-151",
+  "materia": "Direito Administrativo",
+  "tema": "Licitações e contratos administrativos",
+  "assunto": "Dispensa e inexigibilidade",
+  "enunciado": "A distinção entre licitação dispensável e inexigível reside em que, na inexigibilidade:",
+  "alternativas": {
+   "A": "a competição é viável, mas inconveniente à administração",
+   "B": "dispensa-se a formalização de processo de contratação direta",
+   "C": "as hipóteses são exemplificativas, e na dispensa, taxativas",
+   "D": "há inviabilidade de competição, ao passo que na dispensa a competição seria possível, mas a lei autoriza a contratação direta",
+   "E": "a contratação direta depende de autorização legislativa específica"
+  },
+  "gabarito": "D",
+  "justificativa": "As hipóteses de inexigibilidade são exemplificativas, pois decorrem da inviabilidade fática de competição; as de dispensa são taxativas, por constituírem exceção legal à regra do certame.",
+  "nivel": 1,
+  "verbetes": [
+   "licitacoes"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 14.133/2021, arts. 74 e 75"
+ },
+ {
+  "id": "dadm-152",
+  "materia": "Direito Administrativo",
+  "tema": "Licitações e contratos administrativos",
+  "assunto": "Fases do processo licitatório",
+  "enunciado": "Na sequência das fases do processo licitatório definida pela Lei 14.133/2021, a habilitação ocorre:",
+  "alternativas": {
+   "A": "simultaneamente à divulgação do edital",
+   "B": "após o julgamento das propostas, admitida a inversão por ato motivado, mediante previsão no edital",
+   "C": "após a homologação do certame",
+   "D": "necessariamente antes da apresentação das propostas",
+   "E": "somente na fase recursal, quando houver impugnação"
+  },
+  "gabarito": "B",
+  "justificativa": "A inversão de fases, antes característica exclusiva do pregão, tornou-se regra geral, o que reduz o volume de documentação a examinar e acelera o procedimento.",
+  "nivel": 2,
+  "verbetes": [
+   "licitacoes"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 14.133/2021, art. 17, caput e §1º"
+ },
+ {
+  "id": "dadm-153",
+  "materia": "Direito Administrativo",
+  "tema": "Licitações e contratos administrativos",
+  "assunto": "Critérios de julgamento",
+  "enunciado": "São critérios de julgamento das propostas admitidos pela Lei 14.133/2021:",
+  "alternativas": {
+   "A": "menor preço e melhor técnica, exclusivamente",
+   "B": "melhor proposta a critério discricionário da comissão",
+   "C": "menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço, maior lance e maior retorno econômico",
+   "D": "menor preço global, vedada a adjudicação por item",
+   "E": "menor preço, maior desconto e sorteio entre propostas equivalentes"
+  },
+  "gabarito": "C",
+  "justificativa": "O critério de maior retorno econômico é próprio dos contratos de eficiência, em que a remuneração do contratado vincula-se à economia efetivamente gerada à administração.",
+  "nivel": 2,
+  "verbetes": [
+   "licitacoes"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 14.133/2021, art. 33, I a VI"
+ },
+ {
+  "id": "dadm-154",
+  "materia": "Direito Administrativo",
+  "tema": "Licitações e contratos administrativos",
+  "assunto": "Cláusulas exorbitantes",
+  "enunciado": "Constituem prerrogativas da administração nos contratos administrativos:",
+  "alternativas": {
+   "A": "suspender o pagamento por prazo indeterminado sem justificativa",
+   "B": "rescindir o contrato sem qualquer indenização ao contratado",
+   "C": "alterar livremente o objeto contratado, sem limite quantitativo",
+   "D": "modificar unilateralmente o contrato para melhor adequação às finalidades de interesse público, extingui-lo unilateralmente, fiscalizar sua execução, aplicar sanções e ocupar provisoriamente bens e serviços",
+   "E": "exigir do contratado a renúncia ao equilíbrio econômico-financeiro"
+  },
+  "gabarito": "D",
+  "justificativa": "As prerrogativas são exorbitantes em relação ao direito privado, mas não ilimitadas: sujeitam-se à preservação do equilíbrio econômico-financeiro e aos limites quantitativos de alteração.",
+  "nivel": 2,
+  "verbetes": [
+   "contratos-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 14.133/2021, art. 104, I a V"
+ },
+ {
+  "id": "dadm-155",
+  "materia": "Direito Administrativo",
+  "tema": "Licitações e contratos administrativos",
+  "assunto": "Limites da alteração unilateral",
+  "enunciado": "Nas alterações unilaterais dos contratos administrativos, o contratado é obrigado a aceitar acréscimos ou supressões de até:",
+  "alternativas": {
+   "A": "25% do valor inicial atualizado do contrato, elevando-se o limite a 50% para acréscimos em caso de reforma de edifício ou de equipamento",
+   "B": "50% do valor inicial, em qualquer hipótese",
+   "C": "25% para acréscimos e 50% para supressões, indistintamente",
+   "D": "10% do valor inicial atualizado do contrato",
+   "E": "valor ilimitado, desde que preservado o objeto contratual"
+  },
+  "gabarito": "A",
+  "justificativa": "O limite ampliado de cinquenta por cento aplica-se apenas a acréscimos em reformas, hipótese em que a imprevisibilidade das intervenções necessárias é maior.",
+  "nivel": 2,
+  "verbetes": [
+   "contratos-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 14.133/2021, art. 125"
+ },
+ {
+  "id": "dadm-156",
+  "materia": "Direito Administrativo",
+  "tema": "Licitações e contratos administrativos",
+  "assunto": "Agente de contratação",
+  "enunciado": "O agente de contratação, figura instituída pela Lei 14.133/2021:",
+  "alternativas": {
+   "A": "é o dirigente máximo do órgão contratante",
+   "B": "pode ser ocupante exclusivo de cargo em comissão sem vínculo",
+   "C": "responde objetivamente por qualquer irregularidade no certame",
+   "D": "é servidor efetivo ou empregado público designado pela autoridade competente para conduzir o processo licitatório, auxiliado por equipe de apoio",
+   "E": "corresponde à antiga comissão de licitação, mantida em sua composição"
+  },
+  "gabarito": "D",
+  "justificativa": "A exigência de vínculo permanente busca profissionalizar a função. Em licitações que envolvam bens ou serviços especiais, a condução pode caber a comissão de contratação.",
+  "nivel": 2,
+  "verbetes": [
+   "licitacoes"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 14.133/2021, art. 8º, caput e §2º"
+ },
+ {
+  "id": "dadm-157",
+  "materia": "Direito Administrativo",
+  "tema": "Licitações e contratos administrativos",
+  "assunto": "Equilíbrio econômico-financeiro",
+  "enunciado": "A manutenção do equilíbrio econômico-financeiro do contrato administrativo:",
+  "alternativas": {
+   "A": "é direito do contratado assegurado constitucionalmente, exigindo revisão quando eventos supervenientes e extraordinários alterem a equação originalmente pactuada",
+   "B": "é faculdade da administração, exercida por conveniência",
+   "C": "é afastada nas alterações unilaterais promovidas pela administração",
+   "D": "aplica-se apenas aos contratos de obras e serviços de engenharia",
+   "E": "confunde-se com o reajuste periódico por índice de preços"
+  },
+  "gabarito": "A",
+  "justificativa": "Reajuste e revisão são institutos distintos: o primeiro atualiza valores por índice previsto no contrato; a segunda recompõe a equação rompida por evento imprevisível ou de consequências incalculáveis.",
+  "nivel": 3,
+  "verbetes": [
+   "contratos-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, XXI; Lei 14.133/2021, arts. 124, II, d, e 130"
+ },
+ {
+  "id": "dadm-158",
+  "materia": "Direito Administrativo",
+  "tema": "Licitações e contratos administrativos",
+  "assunto": "Sanções administrativas",
+  "enunciado": "São sanções aplicáveis ao licitante ou contratado que incorrer nas infrações previstas na Lei 14.133/2021:",
+  "alternativas": {
+   "A": "advertência, suspensão temporária e demissão",
+   "B": "multa e rescisão contratual, exclusivamente",
+   "C": "advertência, multa e cassação da inscrição cadastral",
+   "D": "impedimento de licitar, apenas, com prazo de até dois anos",
+   "E": "advertência, multa, impedimento de licitar e contratar e declaração de inidoneidade para licitar ou contratar"
+  },
+  "gabarito": "E",
+  "justificativa": "O impedimento alcança o âmbito do ente federativo sancionador, por até três anos; a declaração de inidoneidade alcança toda a administração pública, por prazo de três a seis anos.",
+  "nivel": 3,
+  "verbetes": [
+   "licitacoes",
+   "contratos-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 14.133/2021, arts. 156, I a IV, e §§4º e 5º"
+ },
+ {
+  "id": "dadm-159",
+  "materia": "Direito Administrativo",
+  "tema": "Licitações e contratos administrativos",
+  "assunto": "Exceção do contrato não cumprido",
+  "enunciado": "Nos contratos administrativos, o atraso de pagamento pela administração autoriza o contratado a:",
+  "alternativas": {
+   "A": "prosseguir na execução indefinidamente, vedada a suspensão",
+   "B": "suspender a execução do contrato após noventa dias de inadimplemento, mediante notificação, ressalvadas as hipóteses de calamidade pública, grave perturbação da ordem interna ou guerra",
+   "C": "suspender imediatamente a execução, independentemente de prazo",
+   "D": "rescindir unilateralmente o contrato, sem prévia notificação",
+   "E": "compensar o crédito com tributos devidos ao ente contratante"
+  },
+  "gabarito": "B",
+  "justificativa": "A exceção do contrato não cumprido é admitida de forma mitigada no direito administrativo: o prazo de tolerância protege a continuidade do serviço público.",
+  "nivel": 3,
+  "verbetes": [
+   "contratos-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 14.133/2021, art. 137, §2º, IV, e §3º"
+ },
+ {
+  "id": "dadm-160",
+  "materia": "Direito Administrativo",
+  "tema": "Licitações e contratos administrativos",
+  "assunto": "Governança das contratações",
+  "enunciado": "A Lei 14.133/2021 estabelece, quanto à governança das contratações públicas, que:",
+  "alternativas": {
+   "A": "a matriz de riscos aplica-se apenas aos contratos de concessão",
+   "B": "o controle das contratações cabe exclusivamente aos tribunais de contas",
+   "C": "a segregação de funções é vedada por comprometer a celeridade",
+   "D": "a gestão de riscos é facultativa e depende do porte do órgão",
+   "E": "a alta administração deve implementar processos e estruturas de gestão de riscos e controles internos para avaliar, direcionar e monitorar os processos licitatórios e os contratos"
+  },
+  "gabarito": "E",
+  "justificativa": "A lei incorporou instrumentos de governança antes restritos à prática administrativa, entre eles o plano de contratações anual, a segregação de funções e as três linhas de defesa no controle.",
+  "nivel": 3,
+  "verbetes": [
+   "licitacoes"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 14.133/2021, arts. 11, parágrafo único, e 169"
+ },
+ {
+  "id": "dadm-161",
+  "materia": "Direito Administrativo",
+  "tema": "Serviços públicos e delegação",
+  "assunto": "Conceito de serviço público",
+  "enunciado": "Serviço público pode ser definido como:",
+  "alternativas": {
+   "A": "qualquer atividade desempenhada por servidor público",
+   "B": "a atividade material que o Estado assume como própria, por considerá-la essencial à coletividade, prestada diretamente ou por delegação, sob regime de direito público",
+   "C": "a prestação de utilidades exclusivamente gratuitas ao cidadão",
+   "D": "a atuação restritiva do Estado sobre direitos individuais",
+   "E": "toda atividade econômica exercida por empresa estatal"
+  },
+  "gabarito": "B",
+  "justificativa": "A atuação restritiva sobre direitos caracteriza o poder de polícia, atividade jurídica e não material. A gratuidade não é elemento do conceito: muitos serviços públicos são remunerados por tarifa.",
+  "nivel": 1,
+  "verbetes": [
+   "servicos-publicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 175, caput; construção doutrinária"
+ },
+ {
+  "id": "dadm-162",
+  "materia": "Direito Administrativo",
+  "tema": "Serviços públicos e delegação",
+  "assunto": "Serviço adequado",
+  "enunciado": "Considera-se serviço adequado, na legislação de concessões, aquele que satisfaz as condições de:",
+  "alternativas": {
+   "A": "pontualidade, sigilo e padronização",
+   "B": "regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia na prestação e modicidade das tarifas",
+   "C": "economicidade, discricionariedade e flexibilidade",
+   "D": "gratuidade, universalidade e uniformidade absoluta",
+   "E": "rentabilidade, celeridade e exclusividade"
+  },
+  "gabarito": "B",
+  "justificativa": "A atualidade compreende a modernidade das técnicas e equipamentos e sua conservação, bem como a melhoria e a expansão do serviço prestado.",
+  "nivel": 1,
+  "verbetes": [
+   "servicos-publicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.987/1995, art. 6º, §§1º e 2º"
+ },
+ {
+  "id": "dadm-163",
+  "materia": "Direito Administrativo",
+  "tema": "Serviços públicos e delegação",
+  "assunto": "Concessão e permissão",
+  "enunciado": "A distinção entre concessão e permissão de serviço público reside em que a permissão:",
+  "alternativas": {
+   "A": "possui prazo determinado sempre superior ao da concessão",
+   "B": "somente pode ser outorgada a consórcio de empresas",
+   "C": "é delegada a título precário, formalizada por contrato de adesão, admitindo pessoa física ou jurídica",
+   "D": "não admite revogação unilateral pelo poder concedente",
+   "E": "prescinde de licitação prévia"
+  },
+  "gabarito": "C",
+  "justificativa": "A concessão exige pessoa jurídica ou consórcio e não comporta a precariedade da permissão. Ambas dependem de licitação, exigência que decorre diretamente da Constituição.",
+  "nivel": 1,
+  "verbetes": [
+   "servicos-publicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.987/1995, arts. 2º, II e IV, e 40; CF, art. 175"
+ },
+ {
+  "id": "dadm-164",
+  "materia": "Direito Administrativo",
+  "tema": "Serviços públicos e delegação",
+  "assunto": "Continuidade e interrupção do serviço",
+  "enunciado": "Não caracteriza descontinuidade do serviço público a interrupção:",
+  "alternativas": {
+   "A": "aplicada como sanção a usuário que impugne administrativamente a fatura",
+   "B": "em situação de emergência ou, após aviso prévio, por razões de ordem técnica, de segurança das instalações ou por inadimplemento do usuário, considerado o interesse da coletividade",
+   "C": "decorrente de atraso no repasse de subsídios pelo poder concedente",
+   "D": "motivada por greve de empregados da concessionária",
+   "E": "determinada unilateralmente pela concessionária por conveniência comercial"
+  },
+  "gabarito": "B",
+  "justificativa": "A jurisprudência restringe o corte por inadimplemento quando atinge serviços essenciais de unidades públicas de saúde e segurança, e exige aviso prévio ao usuário.",
+  "nivel": 2,
+  "verbetes": [
+   "servicos-publicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.987/1995, art. 6º, §3º"
+ },
+ {
+  "id": "dadm-165",
+  "materia": "Direito Administrativo",
+  "tema": "Serviços públicos e delegação",
+  "assunto": "Encampação",
+  "enunciado": "A encampação, como forma de extinção da concessão:",
+  "alternativas": {
+   "A": "dispensa qualquer indenização à concessionária",
+   "B": "consiste na retomada do serviço pelo poder concedente durante o prazo da concessão, por motivo de interesse público, mediante lei autorizativa específica e prévio pagamento da indenização",
+   "C": "decorre de inexecução total ou parcial do contrato pela concessionária",
+   "D": "opera automaticamente ao término do prazo contratual",
+   "E": "é declarada judicialmente por iniciativa da concessionária"
+  },
+  "gabarito": "B",
+  "justificativa": "A inexecução contratual pela concessionária caracteriza a caducidade, declarada por decreto após processo administrativo, com indenização apurada e descontadas as multas devidas.",
+  "nivel": 2,
+  "verbetes": [
+   "servicos-publicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.987/1995, arts. 35, II e 37; art. 38"
+ },
+ {
+  "id": "dadm-166",
+  "materia": "Direito Administrativo",
+  "tema": "Serviços públicos e delegação",
+  "assunto": "Parcerias público-privadas",
+  "enunciado": "As parcerias público-privadas caracterizam-se por:",
+  "alternativas": {
+   "A": "ter prazo máximo de cinco anos, improrrogáveis",
+   "B": "prescindir de licitação, por envolver parceria",
+   "C": "aplicar-se exclusivamente a obras de infraestrutura viária",
+   "D": "dispensar qualquer contraprestação do poder público",
+   "E": "envolver contraprestação pecuniária do parceiro público ao privado, nas modalidades patrocinada e administrativa, observados valor e prazo mínimos definidos em lei"
+  },
+  "gabarito": "E",
+  "justificativa": "A concessão comum não admite contraprestação pública, remunerando-se por tarifa. A presença dessa contraprestação é justamente o traço que caracteriza a parceria público-privada.",
+  "nivel": 2,
+  "verbetes": [
+   "servicos-publicos",
+   "contratos-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 11.079/2004, arts. 2º, §§1º a 4º, e 3º"
+ },
+ {
+  "id": "dadm-167",
+  "materia": "Direito Administrativo",
+  "tema": "Serviços públicos e delegação",
+  "assunto": "Responsabilidade das concessionárias",
+  "enunciado": "A concessionária de serviço público responde pelos danos causados a terceiros:",
+  "alternativas": {
+   "A": "objetivamente apenas perante os usuários do serviço",
+   "B": "objetivamente, inclusive em relação a usuários e não usuários do serviço, subsistindo a responsabilidade subsidiária do poder concedente",
+   "C": "somente quando houver previsão expressa no contrato de concessão",
+   "D": "subjetivamente, exigindo-se prova de culpa da prestadora",
+   "E": "solidariamente com o poder concedente em qualquer hipótese"
+  },
+  "gabarito": "B",
+  "justificativa": "A extensão da responsabilidade objetiva a não usuários foi firmada em repercussão geral. O poder concedente responde de forma subsidiária, se exaurido o patrimônio da concessionária.",
+  "nivel": 2,
+  "verbetes": [
+   "servicos-publicos",
+   "responsabilidade-estado"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, §6º; RE 591.874, Tema 130"
+ },
+ {
+  "id": "dadm-168",
+  "materia": "Direito Administrativo",
+  "tema": "Serviços públicos e delegação",
+  "assunto": "Política tarifária",
+  "enunciado": "Quanto à tarifa cobrada pela prestação de serviço público concedido:",
+  "alternativas": {
+   "A": "corresponde sempre ao valor de tributo instituído em lei",
+   "B": "é uniforme em todo o território nacional, por exigência legal",
+   "C": "é fixada pelo preço da proposta vencedora da licitação e preservada pelas regras de revisão previstas no contrato e na legislação",
+   "D": "é definida unilateralmente pela concessionária conforme os custos",
+   "E": "não admite qualquer forma de reajuste ao longo do contrato"
+  },
+  "gabarito": "C",
+  "justificativa": "Tarifa e taxa não se confundem: a primeira tem natureza contratual e é facultativa; a segunda é tributo, compulsório e sujeito ao regime tributário.",
+  "nivel": 2,
+  "verbetes": [
+   "servicos-publicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.987/1995, arts. 9º e 10; Súmula 545/STF"
+ },
+ {
+  "id": "dadm-169",
+  "materia": "Direito Administrativo",
+  "tema": "Serviços públicos e delegação",
+  "assunto": "Reversão de bens",
+  "enunciado": "Extinta a concessão, os bens reversíveis:",
+  "alternativas": {
+   "A": "transferem-se sem qualquer indenização, em qualquer hipótese",
+   "B": "retornam ao poder concedente, procedendo-se aos levantamentos e avaliações necessários à determinação do montante da indenização das parcelas ainda não amortizadas",
+   "C": "são partilhados entre concedente e concessionária em partes iguais",
+   "D": "permanecem em propriedade definitiva da concessionária",
+   "E": "são leiloados, revertendo o produto ao poder concedente"
+  },
+  "gabarito": "B",
+  "justificativa": "A reversão assegura a continuidade do serviço após a extinção do contrato. A indenização limita-se aos investimentos ainda não amortizados ou depreciados durante a vigência.",
+  "nivel": 3,
+  "verbetes": [
+   "servicos-publicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 8.987/1995, arts. 35, §1º, e 36"
+ },
+ {
+  "id": "dadm-170",
+  "materia": "Direito Administrativo",
+  "tema": "Serviços públicos e delegação",
+  "assunto": "Titularidade e delegação",
+  "enunciado": "Na delegação de serviço público a particular, transfere-se:",
+  "alternativas": {
+   "A": "a titularidade do serviço, que passa a integrar o patrimônio do delegatário",
+   "B": "nem a titularidade nem a execução, tratando-se de mero convênio",
+   "C": "apenas a titularidade, mantida a execução pelo poder público",
+   "D": "a titularidade e a execução, de forma definitiva",
+   "E": "apenas a execução do serviço, permanecendo a titularidade com o poder público, que conserva os poderes de fiscalização, alteração e extinção"
+  },
+  "gabarito": "E",
+  "justificativa": "A permanência da titularidade explica as prerrogativas do poder concedente e a possibilidade de retomada do serviço, sem que isso configure desapropriação de direito do delegatário.",
+  "nivel": 3,
+  "verbetes": [
+   "servicos-publicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 175; Lei 8.987/1995, art. 29"
+ },
+ {
+  "id": "dadm-171",
+  "materia": "Direito Administrativo",
+  "tema": "Bens públicos",
+  "assunto": "Classificação dos bens públicos",
+  "enunciado": "Os bens públicos classificam-se em:",
+  "alternativas": {
+   "A": "bens de uso comum do povo, bens de uso especial e bens dominicais",
+   "B": "bens federais, estaduais e municipais, exclusivamente",
+   "C": "bens móveis, imóveis e semoventes",
+   "D": "bens tangíveis e intangíveis",
+   "E": "bens afetados, desafetados e reversíveis"
+  },
+  "gabarito": "A",
+  "justificativa": "Ruas e praças exemplificam bens de uso comum; edifícios de repartições, bens de uso especial; terras devolutas e imóveis desafetados, bens dominicais.",
+  "nivel": 1,
+  "verbetes": [
+   "bens-publicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Código Civil, art. 99, I a III"
+ },
+ {
+  "id": "dadm-172",
+  "materia": "Direito Administrativo",
+  "tema": "Bens públicos",
+  "assunto": "Imprescritibilidade",
+  "enunciado": "Quanto à aquisição de bens públicos por usucapião:",
+  "alternativas": {
+   "A": "depende de prévia desafetação do bem",
+   "B": "é possível quanto aos bens móveis, vedada quanto aos imóveis",
+   "C": "é admitida quando o possuidor der destinação social ao imóvel",
+   "D": "é vedada, seja qual for a classificação do bem, por expressa disposição constitucional",
+   "E": "é admitida em relação aos bens dominicais, após vinte anos"
+  },
+  "gabarito": "D",
+  "justificativa": "A vedação alcança imóveis urbanos e rurais e independe da classificação ou do tempo de posse, orientação também consolidada em súmula do Supremo Tribunal Federal.",
+  "nivel": 1,
+  "verbetes": [
+   "bens-publicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, arts. 183, §3º, e 191, parágrafo único; Súmula 340/STF"
+ },
+ {
+  "id": "dadm-173",
+  "materia": "Direito Administrativo",
+  "tema": "Bens públicos",
+  "assunto": "Afetação e desafetação",
+  "enunciado": "A desafetação de um bem público consiste em:",
+  "alternativas": {
+   "A": "submetê-lo ao regime jurídico de direito privado integralmente",
+   "B": "extinguir os direitos reais de terceiros sobre o bem",
+   "C": "retirar-lhe a destinação pública específica, convertendo-o em bem dominical e viabilizando sua alienação nos termos da lei",
+   "D": "atribuir-lhe destinação pública que antes não possuía",
+   "E": "transferir sua propriedade a particular mediante licitação"
+  },
+  "gabarito": "C",
+  "justificativa": "A atribuição de destinação pública é a afetação, movimento inverso. Bens de uso comum e de uso especial são inalienáveis enquanto conservarem essa qualificação.",
+  "nivel": 1,
+  "verbetes": [
+   "bens-publicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Código Civil, arts. 100 e 101"
+ },
+ {
+  "id": "dadm-174",
+  "materia": "Direito Administrativo",
+  "tema": "Bens públicos",
+  "assunto": "Impenhorabilidade",
+  "enunciado": "A impenhorabilidade dos bens públicos implica que:",
+  "alternativas": {
+   "A": "admitem penhora até o limite do valor da dívida executada",
+   "B": "sujeitam-se a execução direta, dispensado o precatório",
+   "C": "não podem ser objeto de penhora, arresto ou sequestro, sujeitando-se a execução contra a fazenda pública ao regime de precatórios",
+   "D": "podem ser dados em garantia real de operações de crédito",
+   "E": "podem ser penhorados quando desafetados"
+  },
+  "gabarito": "C",
+  "justificativa": "A impenhorabilidade decorre da própria sistemática constitucional de pagamento por precatório e alcança todos os bens públicos, inclusive os dominicais.",
+  "nivel": 2,
+  "verbetes": [
+   "bens-publicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 100; Código Civil, art. 100"
+ },
+ {
+  "id": "dadm-175",
+  "materia": "Direito Administrativo",
+  "tema": "Bens públicos",
+  "assunto": "Uso privativo de bem público",
+  "enunciado": "O uso privativo de bem público por particular pode ser formalizado por:",
+  "alternativas": {
+   "A": "autorização de uso, permissão de uso ou concessão de uso, conforme o grau de estabilidade e o interesse predominante",
+   "B": "contrato de compra e venda, com transferência de domínio",
+   "C": "usucapião, após período mínimo de posse mansa e pacífica",
+   "D": "doação com encargo, independentemente de autorização legislativa",
+   "E": "mero ato de tolerância, sem qualquer formalização"
+  },
+  "gabarito": "A",
+  "justificativa": "A autorização atende ao interesse predominante do particular e é precária; a concessão de uso, mais estável, é formalizada por contrato e em regra exige licitação.",
+  "nivel": 2,
+  "verbetes": [
+   "bens-publicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Construção doutrinária; Lei 14.133/2021, art. 2º, IV"
+ },
+ {
+  "id": "dadm-176",
+  "materia": "Direito Administrativo",
+  "tema": "Bens públicos",
+  "assunto": "Alienação de bens públicos",
+  "enunciado": "A alienação de bens imóveis da administração pública depende, em regra, de:",
+  "alternativas": {
+   "A": "autorização legislativa, avaliação prévia, demonstração de interesse público e licitação, dispensada esta nas hipóteses legalmente previstas",
+   "B": "referendo dos munícipes, no caso de bens municipais",
+   "C": "simples decisão do administrador, dispensadas formalidades",
+   "D": "autorização judicial específica para cada operação",
+   "E": "licitação, apenas, sem exigência de avaliação prévia"
+  },
+  "gabarito": "A",
+  "justificativa": "A autorização legislativa é exigida para imóveis da administração direta e das entidades autárquicas e fundacionais. Bens móveis dispensam essa autorização.",
+  "nivel": 2,
+  "verbetes": [
+   "bens-publicos",
+   "licitacoes"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 14.133/2021, art. 76, I"
+ },
+ {
+  "id": "dadm-177",
+  "materia": "Direito Administrativo",
+  "tema": "Bens públicos",
+  "assunto": "Terras devolutas",
+  "enunciado": "As terras devolutas caracterizam-se por:",
+  "alternativas": {
+   "A": "constituir bens de uso comum do povo por natureza",
+   "B": "pertencer integralmente à União em todo o território nacional",
+   "C": "ser passíveis de aquisição por usucapião especial rural",
+   "D": "pertencer aos municípios em que estejam localizadas",
+   "E": "integrar o domínio público sem destinação específica, pertencendo aos estados, salvo as indispensáveis à defesa das fronteiras, das fortificações, das vias federais de comunicação e à preservação ambiental, que são da União"
+  },
+  "gabarito": "E",
+  "justificativa": "As terras devolutas são bens dominicais e, por integrarem o patrimônio público, permanecem insuscetíveis de usucapião, ainda que sem afetação a finalidade determinada.",
+  "nivel": 3,
+  "verbetes": [
+   "bens-publicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, arts. 20, II, e 26, IV"
+ },
+ {
+  "id": "dadm-178",
+  "materia": "Direito Administrativo",
+  "tema": "Bens públicos",
+  "assunto": "Bens das empresas estatais",
+  "enunciado": "Os bens das empresas públicas e sociedades de economia mista que exploram atividade econômica:",
+  "alternativas": {
+   "A": "sujeitam-se integralmente ao regime de precatórios",
+   "B": "submetem-se, em regra, ao regime de direito privado, admitindo penhora, ressalvada a orientação distinta para estatais prestadoras de serviço público em regime não concorrencial",
+   "C": "são insuscetíveis de constituição de garantia real",
+   "D": "não podem ser alienados sem autorização legislativa",
+   "E": "são bens públicos em qualquer hipótese, impenhoráveis"
+  },
+  "gabarito": "B",
+  "justificativa": "A jurisprudência distingue conforme a atividade: estatais que prestam serviço público essencial em regime não concorrencial têm recebido tratamento aproximado ao das pessoas de direito público.",
+  "nivel": 3,
+  "verbetes": [
+   "bens-publicos",
+   "organizacao-administrativa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 173, §1º, II; jurisprudência do STF"
+ },
+ {
+  "id": "dadm-179",
+  "materia": "Direito Administrativo",
+  "tema": "Intervenção do Estado na propriedade",
+  "assunto": "Modalidades de intervenção",
+  "enunciado": "Constituem formas de intervenção restritiva do Estado na propriedade:",
+  "alternativas": {
+   "A": "a concessão e a permissão de uso de bem público",
+   "B": "o poder disciplinar e o poder hierárquico",
+   "C": "a servidão administrativa, a requisição, a ocupação temporária, a limitação administrativa e o tombamento",
+   "D": "a licitação e o contrato administrativo",
+   "E": "a desapropriação, exclusivamente"
+  },
+  "gabarito": "C",
+  "justificativa": "A desapropriação é forma supressiva, pois retira a propriedade do particular. As demais modalidades restringem o uso ou o gozo sem transferir o domínio.",
+  "nivel": 1,
+  "verbetes": [
+   "intervencao-propriedade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, XXIV e XXV; Decreto-Lei 3.365/1941"
+ },
+ {
+  "id": "dadm-180",
+  "materia": "Direito Administrativo",
+  "tema": "Intervenção do Estado na propriedade",
+  "assunto": "Fundamentos da desapropriação",
+  "enunciado": "A desapropriação pode fundar-se em:",
+  "alternativas": {
+   "A": "interesse exclusivamente patrimonial do ente expropriante",
+   "B": "utilidade pública, apenas, vedadas as demais hipóteses",
+   "C": "mera conveniência administrativa, sem indicação de fundamento",
+   "D": "necessidade pública, utilidade pública ou interesse social, mediante justa e prévia indenização em dinheiro, ressalvados os casos previstos na Constituição",
+   "E": "decisão judicial, independentemente de declaração administrativa"
+  },
+  "gabarito": "D",
+  "justificativa": "As ressalvas constitucionais alcançam a desapropriação para fins de reforma agrária e a sanção urbanística, indenizadas em títulos da dívida agrária e da dívida pública, respectivamente.",
+  "nivel": 1,
+  "verbetes": [
+   "intervencao-propriedade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, arts. 5º, XXIV, 182, §4º, III, e 184"
+ },
+ {
+  "id": "dadm-181",
+  "materia": "Direito Administrativo",
+  "tema": "Intervenção do Estado na propriedade",
+  "assunto": "Servidão administrativa",
+  "enunciado": "A servidão administrativa caracteriza-se por:",
+  "alternativas": {
+   "A": "vedar qualquer utilização do imóvel pelo proprietário",
+   "B": "instituir direito real de uso sobre propriedade alheia em favor do poder público, com indenização condicionada à comprovação de dano efetivo",
+   "C": "autorizar o uso transitório de bem em razão de perigo público iminente",
+   "D": "impor restrição geral e abstrata a proprietários indeterminados",
+   "E": "transferir a propriedade do bem ao poder público"
+  },
+  "gabarito": "B",
+  "justificativa": "A restrição geral e abstrata caracteriza a limitação administrativa, em regra não indenizável; o uso em perigo iminente configura requisição, de natureza transitória.",
+  "nivel": 2,
+  "verbetes": [
+   "intervencao-propriedade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Decreto-Lei 3.365/1941, art. 40; Código Civil, art. 1.378"
+ },
+ {
+  "id": "dadm-182",
+  "materia": "Direito Administrativo",
+  "tema": "Intervenção do Estado na propriedade",
+  "assunto": "Requisição administrativa",
+  "enunciado": "A requisição administrativa pressupõe:",
+  "alternativas": {
+   "A": "indenização prévia e em dinheiro, sob pena de nulidade",
+   "B": "transferência definitiva da propriedade ao poder público",
+   "C": "processo administrativo prévio com contraditório e ampla defesa",
+   "D": "perigo público iminente, autorizando o uso de propriedade particular pela autoridade competente, assegurada indenização ulterior se houver dano",
+   "E": "autorização judicial específica em cada caso"
+  },
+  "gabarito": "D",
+  "justificativa": "A urgência justifica a dispensa de procedimento prévio e a postergação da indenização, que é condicionada à ocorrência de dano e apurada posteriormente.",
+  "nivel": 2,
+  "verbetes": [
+   "intervencao-propriedade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, XXV"
+ },
+ {
+  "id": "dadm-183",
+  "materia": "Direito Administrativo",
+  "tema": "Intervenção do Estado na propriedade",
+  "assunto": "Limitação administrativa",
+  "enunciado": "A limitação administrativa distingue-se das demais formas de intervenção por:",
+  "alternativas": {
+   "A": "depender de declaração de utilidade pública",
+   "B": "incidir sobre bem determinado, com indenização prévia",
+   "C": "transferir o uso do bem ao poder público",
+   "D": "impor obrigações gerais e abstratas a proprietários indeterminados, não gerando, em regra, direito a indenização",
+   "E": "exigir registro no cartório de imóveis para produzir efeitos"
+  },
+  "gabarito": "D",
+  "justificativa": "A generalidade afasta o dever de indenizar, salvo quando a restrição esvazia por completo o conteúdo econômico da propriedade, hipótese que se aproxima da desapropriação indireta.",
+  "nivel": 2,
+  "verbetes": [
+   "intervencao-propriedade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, XXIII; construção doutrinária e jurisprudencial"
+ },
+ {
+  "id": "dadm-184",
+  "materia": "Direito Administrativo",
+  "tema": "Intervenção do Estado na propriedade",
+  "assunto": "Tombamento",
+  "enunciado": "O tombamento tem por objeto:",
+  "alternativas": {
+   "A": "a proteção do patrimônio histórico, artístico, cultural, arqueológico ou paisagístico, impondo ao proprietário restrições de conservação e alienação sem transferir a propriedade",
+   "B": "a transferência do bem tombado ao patrimônio público",
+   "C": "a demolição de edificações irregulares",
+   "D": "a requisição temporária de imóveis em situação de calamidade",
+   "E": "a desapropriação de bens de valor cultural"
+  },
+  "gabarito": "A",
+  "justificativa": "O proprietário conserva o domínio, mas fica sujeito a deveres de conservação e ao direito de preferência do poder público em caso de alienação, além de restrições quanto a obras.",
+  "nivel": 2,
+  "verbetes": [
+   "intervencao-propriedade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 216, §1º; Decreto-Lei 25/1937"
+ },
+ {
+  "id": "dadm-185",
+  "materia": "Direito Administrativo",
+  "tema": "Intervenção do Estado na propriedade",
+  "assunto": "Desapropriação indireta",
+  "enunciado": "Configura desapropriação indireta a situação em que:",
+  "alternativas": {
+   "A": "a desapropriação é promovida por entidade delegatária",
+   "B": "o poder público se apossa de bem particular sem observar o devido processo expropriatório, cabendo ao proprietário ação de indenização",
+   "C": "o expropriante desiste do procedimento antes do pagamento",
+   "D": "o bem desapropriado recebe destinação diversa da declarada",
+   "E": "o proprietário concorda com a transferência amigável do imóvel"
+  },
+  "gabarito": "B",
+  "justificativa": "A hipótese de destinação diversa da declarada caracteriza a tredestinação, que pode ser lícita quando preservado o interesse público, ou ilícita, autorizando a retrocessão.",
+  "nivel": 3,
+  "verbetes": [
+   "intervencao-propriedade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Decreto-Lei 3.365/1941, art. 35; construção jurisprudencial"
+ },
+ {
+  "id": "dadm-186",
+  "materia": "Direito Administrativo",
+  "tema": "Intervenção do Estado na propriedade",
+  "assunto": "Imissão provisória na posse",
+  "enunciado": "Na ação de desapropriação, a imissão provisória na posse pelo expropriante:",
+  "alternativas": {
+   "A": "é vedada antes do trânsito em julgado da sentença",
+   "B": "é admitida mediante alegação de urgência e depósito do valor arbitrado, ainda que impugnado pelo expropriado, prosseguindo a discussão sobre o valor da indenização",
+   "C": "depende de concordância expressa do proprietário",
+   "D": "exige o pagamento integral do valor definitivo da indenização",
+   "E": "dispensa qualquer depósito prévio pelo expropriante"
+  },
+  "gabarito": "B",
+  "justificativa": "O instituto viabiliza a execução de obras públicas sem aguardar o desfecho da discussão sobre o valor, que prossegue nos autos e culmina na indenização definitiva.",
+  "nivel": 3,
+  "verbetes": [
+   "intervencao-propriedade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Decreto-Lei 3.365/1941, art. 15; Súmula 652/STF"
+ },
+ {
+  "id": "dadm-187",
+  "materia": "Direito Administrativo",
+  "tema": "Responsabilidade civil do Estado",
+  "assunto": "Teoria do risco administrativo",
+  "enunciado": "A responsabilidade civil do Estado no ordenamento brasileiro adota, como regra, a teoria:",
+  "alternativas": {
+   "A": "da responsabilidade contratual, restrita aos vínculos negociais",
+   "B": "do risco integral, que não admite qualquer excludente",
+   "C": "da culpa subjetiva do agente causador do dano",
+   "D": "do risco administrativo, que dispensa a prova de culpa mas admite excludentes do nexo causal",
+   "E": "da irresponsabilidade estatal por atos de império"
+  },
+  "gabarito": "D",
+  "justificativa": "O risco integral, sem excludentes, é excepcional e apontado em hipóteses como dano ambiental e acidente nuclear, não constituindo a regra geral do sistema.",
+  "nivel": 1,
+  "verbetes": [
+   "responsabilidade-estado"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, §6º"
+ },
+ {
+  "id": "dadm-188",
+  "materia": "Direito Administrativo",
+  "tema": "Responsabilidade civil do Estado",
+  "assunto": "Pressupostos da responsabilização",
+  "enunciado": "Para a responsabilização objetiva do Estado exige-se a demonstração de:",
+  "alternativas": {
+   "A": "condenação prévia do agente na esfera criminal",
+   "B": "conduta, dano, nexo causal e culpa do agente",
+   "C": "apenas a ocorrência do dano suportado pelo particular",
+   "D": "dolo específico do agente causador do dano",
+   "E": "conduta de agente público, dano e nexo de causalidade entre ambos"
+  },
+  "gabarito": "E",
+  "justificativa": "A dispensa da prova de culpa é o que caracteriza a objetividade da responsabilidade. O elemento subjetivo permanece relevante apenas na ação de regresso contra o agente.",
+  "nivel": 1,
+  "verbetes": [
+   "responsabilidade-estado"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, §6º"
+ },
+ {
+  "id": "dadm-189",
+  "materia": "Direito Administrativo",
+  "tema": "Responsabilidade civil do Estado",
+  "assunto": "Ação de regresso",
+  "enunciado": "A ação de regresso contra o agente causador do dano:",
+  "alternativas": {
+   "A": "pressupõe a demonstração de dolo ou culpa do agente e é proposta após a condenação ou o pagamento pela pessoa jurídica",
+   "B": "deve ser proposta pela vítima diretamente contra o agente",
+   "C": "é vedada quando o dano decorrer de ato praticado no exercício da função",
+   "D": "prescinde de processo, bastando desconto em folha de pagamento",
+   "E": "independe de comprovação de dolo ou culpa"
+  },
+  "gabarito": "A",
+  "justificativa": "O desconto em folha exige autorização do servidor ou processo administrativo com contraditório. A responsabilidade do agente perante o Estado é subjetiva.",
+  "nivel": 1,
+  "verbetes": [
+   "responsabilidade-estado"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, §6º; Lei 8.112/1990, art. 46"
+ },
+ {
+  "id": "dadm-190",
+  "materia": "Direito Administrativo",
+  "tema": "Responsabilidade civil do Estado",
+  "assunto": "Excludentes de responsabilidade",
+  "enunciado": "Afasta a responsabilidade civil do Estado:",
+  "alternativas": {
+   "A": "o fato de o agente ter atuado no exercício regular da função",
+   "B": "a inexistência de dolo do agente causador do dano",
+   "C": "a mera alegação de insuficiência orçamentária do ente público",
+   "D": "a culpa exclusiva da vítima, o caso fortuito e a força maior, por romperem o nexo de causalidade",
+   "E": "a ausência de previsão legal específica para o dano ocorrido"
+  },
+  "gabarito": "D",
+  "justificativa": "A culpa concorrente não exclui, mas atenua a responsabilidade, reduzindo proporcionalmente o valor da indenização devida.",
+  "nivel": 2,
+  "verbetes": [
+   "responsabilidade-estado"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, §6º; Código Civil, art. 945"
+ },
+ {
+  "id": "dadm-191",
+  "materia": "Direito Administrativo",
+  "tema": "Responsabilidade civil do Estado",
+  "assunto": "Responsabilidade por omissão",
+  "enunciado": "Quanto à responsabilidade do Estado por condutas omissivas, prevalece o entendimento de que:",
+  "alternativas": {
+   "A": "a omissão genérica atrai responsabilidade subjetiva, fundada na falha do serviço, ao passo que a omissão específica, quando o Estado tinha dever concreto de agir, admite responsabilização objetiva",
+   "B": "a responsabilidade por omissão exige prova de dolo do agente",
+   "C": "toda omissão gera responsabilidade objetiva do Estado",
+   "D": "a omissão só gera dever de indenizar mediante previsão legal expressa",
+   "E": "a omissão jamais enseja responsabilização estatal"
+  },
+  "gabarito": "A",
+  "justificativa": "A distinção é decisiva na prática: a morte de detento sob custódia estatal exemplifica omissão específica, reconhecida em repercussão geral como hipótese de responsabilidade objetiva.",
+  "nivel": 2,
+  "verbetes": [
+   "responsabilidade-estado"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, §6º; RE 841.526, Tema 592"
+ },
+ {
+  "id": "dadm-192",
+  "materia": "Direito Administrativo",
+  "tema": "Responsabilidade civil do Estado",
+  "assunto": "Responsabilidade por atos legislativos",
+  "enunciado": "A responsabilização do Estado por atos legislativos:",
+  "alternativas": {
+   "A": "exige comprovação de dolo dos parlamentares que a aprovaram",
+   "B": "depende de prévia revogação da lei pelo Legislativo",
+   "C": "é excepcional, admitida em hipóteses como a lei declarada inconstitucional e a lei de efeitos concretos que cause dano específico",
+   "D": "é vedada em termos absolutos, por se tratar de ato soberano",
+   "E": "é ampla, alcançando qualquer prejuízo decorrente de lei em vigor"
+  },
+  "gabarito": "C",
+  "justificativa": "A generalidade e a abstração da lei afastam, em regra, o dano específico. As exceções pressupõem prejuízo individualizado, que rompe a igualdade dos encargos sociais.",
+  "nivel": 2,
+  "verbetes": [
+   "responsabilidade-estado"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, §6º; jurisprudência do STF"
+ },
+ {
+  "id": "dadm-193",
+  "materia": "Direito Administrativo",
+  "tema": "Responsabilidade civil do Estado",
+  "assunto": "Erro judiciário",
+  "enunciado": "Quanto à responsabilidade do Estado por atos jurisdicionais:",
+  "alternativas": {
+   "A": "depende de condenação criminal do magistrado responsável",
+   "B": "alcança qualquer decisão judicial posteriormente reformada",
+   "C": "aplica-se apenas a decisões proferidas em primeira instância",
+   "D": "é excepcional, assegurada indenização ao condenado por erro judiciário e a quem ficar preso além do tempo fixado na sentença",
+   "E": "é vedada em qualquer hipótese, por força da soberania dos julgados"
+  },
+  "gabarito": "D",
+  "justificativa": "A simples reforma de decisão em grau recursal não gera dever de indenizar, sob pena de inviabilizar a atividade jurisdicional e o próprio sistema de recursos.",
+  "nivel": 2,
+  "verbetes": [
+   "responsabilidade-estado"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, LXXV"
+ },
+ {
+  "id": "dadm-194",
+  "materia": "Direito Administrativo",
+  "tema": "Responsabilidade civil do Estado",
+  "assunto": "Responsabilidade por danos de obra pública",
+  "enunciado": "Nos danos decorrentes de obra pública:",
+  "alternativas": {
+   "A": "a responsabilidade é sempre exclusiva da empresa contratada",
+   "B": "a responsabilidade é sempre exclusiva do ente contratante",
+   "C": "não há dever de indenizar, por se tratar de interesse coletivo",
+   "D": "a responsabilização depende de comprovação de dolo do executor",
+   "E": "se o prejuízo resulta da só existência da obra, responde objetivamente o ente público; se decorre da má execução, responde a empresa executora, sem prejuízo da responsabilidade subsidiária estatal"
+  },
+  "gabarito": "E",
+  "justificativa": "A distinção entre o dano inerente à obra e o dano por execução defeituosa define quem responde primeiro, sem afastar a garantia subsidiária do poder público.",
+  "nivel": 2,
+  "verbetes": [
+   "responsabilidade-estado"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, §6º; construção jurisprudencial"
+ },
+ {
+  "id": "dadm-195",
+  "materia": "Direito Administrativo",
+  "tema": "Responsabilidade civil do Estado",
+  "assunto": "Prescrição da pretensão indenizatória",
+  "enunciado": "A pretensão de reparação civil contra a fazenda pública prescreve em:",
+  "alternativas": {
+   "A": "dez anos, na ausência de prazo específico",
+   "B": "prazo indeterminado, por se tratar de direito indisponível",
+   "C": "três anos, por aplicação do Código Civil",
+   "D": "cinco anos, prevalecendo o prazo quinquenal previsto na legislação especial sobre o trienal do Código Civil",
+   "E": "dois anos, contados da ciência do dano pela vítima"
+  },
+  "gabarito": "D",
+  "justificativa": "A controvérsia entre os dois prazos foi resolvida em favor da norma especial, que disciplina especificamente as pretensões contra a fazenda pública.",
+  "nivel": 3,
+  "verbetes": [
+   "responsabilidade-estado"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Decreto 20.910/1932, art. 1º; RE 669.069, Tema 666"
+ },
+ {
+  "id": "dadm-196",
+  "materia": "Direito Administrativo",
+  "tema": "Responsabilidade civil do Estado",
+  "assunto": "Ação contra o agente público",
+  "enunciado": "Segundo a tese da dupla garantia firmada pelo Supremo Tribunal Federal, a vítima de dano causado por agente público:",
+  "alternativas": {
+   "A": "pode acionar diretamente o agente causador do dano",
+   "B": "somente pode acionar o ente após esgotar a via administrativa",
+   "C": "deve ajuizar a ação contra a pessoa jurídica de direito público ou prestadora de serviço público, e não diretamente contra o agente",
+   "D": "deve acionar simultaneamente o ente e o agente, em litisconsórcio",
+   "E": "deve escolher entre acionar o ente ou o agente, a seu critério"
+  },
+  "gabarito": "C",
+  "justificativa": "A garantia é dupla: assegura à vítima solvência do devedor e protege o agente contra demandas diretas, remetendo sua responsabilização à ação de regresso.",
+  "nivel": 3,
+  "verbetes": [
+   "responsabilidade-estado"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, §6º; RE 1.027.633, Tema 940"
+ },
+ {
+  "id": "dadm-197",
+  "materia": "Direito Administrativo",
+  "tema": "Controle da administração pública",
+  "assunto": "Espécies de controle",
+  "enunciado": "Quanto ao momento de exercício, o controle da administração classifica-se em:",
+  "alternativas": {
+   "A": "prévio, concomitante e posterior",
+   "B": "interno, externo e social",
+   "C": "de legalidade e de mérito",
+   "D": "hierárquico e finalístico",
+   "E": "administrativo, legislativo e judicial"
+  },
+  "gabarito": "A",
+  "justificativa": "As demais alternativas correspondem a outros critérios classificatórios: origem, aspecto controlado, natureza do vínculo e órgão controlador.",
+  "nivel": 1,
+  "verbetes": [
+   "controle-administracao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Construção doutrinária; CF, arts. 70 e 74"
+ },
+ {
+  "id": "dadm-198",
+  "materia": "Direito Administrativo",
+  "tema": "Controle da administração pública",
+  "assunto": "Inafastabilidade do controle judicial",
+  "enunciado": "O princípio da inafastabilidade da jurisdição implica que:",
+  "alternativas": {
+   "A": "o Judiciário pode substituir o administrador no juízo de conveniência",
+   "B": "nenhuma lesão ou ameaça a direito será excluída da apreciação do Poder Judiciário, não se exigindo, em regra, o esgotamento da via administrativa",
+   "C": "o acesso ao Judiciário depende de prévio exaurimento administrativo",
+   "D": "atos discricionários são imunes a qualquer exame judicial",
+   "E": "decisões administrativas definitivas produzem coisa julgada material"
+  },
+  "gabarito": "B",
+  "justificativa": "A exigência de prévio requerimento administrativo, admitida em matéria previdenciária, é exceção fundada na necessidade de configurar a pretensão resistida, e não regra geral.",
+  "nivel": 1,
+  "verbetes": [
+   "controle-administracao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, XXXV; RE 631.240, Tema 350"
+ },
+ {
+  "id": "dadm-199",
+  "materia": "Direito Administrativo",
+  "tema": "Controle da administração pública",
+  "assunto": "Controle legislativo",
+  "enunciado": "Constitui manifestação do controle legislativo sobre a administração:",
+  "alternativas": {
+   "A": "a revisão judicial de decisões proferidas em processo administrativo",
+   "B": "a anulação de atos administrativos ilegais pela própria administração",
+   "C": "a fiscalização exercida pela controladoria interna do órgão",
+   "D": "o exame da conveniência dos atos discricionários pelo Judiciário",
+   "E": "a sustação de atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa"
+  },
+  "gabarito": "E",
+  "justificativa": "O controle legislativo compreende ainda a convocação de autoridades, os pedidos de informação, as comissões de inquérito e a fiscalização com auxílio do Tribunal de Contas.",
+  "nivel": 1,
+  "verbetes": [
+   "controle-administracao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 49, V e X"
+ },
+ {
+  "id": "dadm-200",
+  "materia": "Direito Administrativo",
+  "tema": "Controle da administração pública",
+  "assunto": "Controle social e transparência",
+  "enunciado": "O acesso a informações públicas, no ordenamento brasileiro:",
+  "alternativas": {
+   "A": "é a regra e o sigilo a exceção, cabendo aos órgãos promover divulgação de interesse coletivo independentemente de requerimento",
+   "B": "abrange apenas documentos produzidos há mais de cinco anos",
+   "C": "é restrito a quem demonstre interesse jurídico direto",
+   "D": "depende sempre de requerimento fundamentado do interessado",
+   "E": "exclui integralmente informações sobre execução orçamentária"
+  },
+  "gabarito": "A",
+  "justificativa": "A lei veda exigir motivação do pedido de acesso. As restrições alcançam informações imprescindíveis à segurança do Estado e dados pessoais, com prazos e critérios definidos.",
+  "nivel": 1,
+  "verbetes": [
+   "controle-administracao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 12.527/2011, arts. 3º, 8º e 10, §3º"
+ },
+ {
+  "id": "dadm-201",
+  "materia": "Direito Administrativo",
+  "tema": "Controle da administração pública",
+  "assunto": "Recurso hierárquico próprio e impróprio",
+  "enunciado": "O recurso hierárquico impróprio caracteriza-se por:",
+  "alternativas": {
+   "A": "ser dirigido à autoridade imediatamente superior na mesma estrutura",
+   "B": "dispensar previsão legal, por decorrer do poder hierárquico",
+   "C": "ser dirigido a autoridade ou órgão estranho à estrutura hierárquica de quem proferiu a decisão, dependendo de previsão legal expressa",
+   "D": "ser cabível apenas contra decisões de mérito",
+   "E": "ter efeito suspensivo automático em qualquer hipótese"
+  },
+  "gabarito": "C",
+  "justificativa": "O recurso próprio decorre naturalmente da hierarquia e independe de previsão específica. O impróprio, por romper a estrutura hierárquica, exige autorização legal.",
+  "nivel": 2,
+  "verbetes": [
+   "controle-administracao",
+   "processo-administrativo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 9.784/1999, arts. 56 e 57; construção doutrinária"
+ },
+ {
+  "id": "dadm-202",
+  "materia": "Direito Administrativo",
+  "tema": "Controle da administração pública",
+  "assunto": "Coisa julgada administrativa",
+  "enunciado": "A chamada coisa julgada administrativa:",
+  "alternativas": {
+   "A": "alcança apenas os processos de natureza disciplinar",
+   "B": "produz efeitos idênticos aos da coisa julgada judicial",
+   "C": "significa apenas a impossibilidade de revisão do ato na própria esfera administrativa, não impedindo o controle judicial",
+   "D": "depende de homologação pelo Poder Judiciário",
+   "E": "impede qualquer questionamento posterior do ato"
+  },
+  "gabarito": "C",
+  "justificativa": "A expressão é imprecisa e induz a erro: não há imutabilidade absoluta, apenas preclusão administrativa, sempre sujeita à apreciação judicial de legalidade.",
+  "nivel": 2,
+  "verbetes": [
+   "controle-administracao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, XXXV; construção doutrinária"
+ },
+ {
+  "id": "dadm-203",
+  "materia": "Direito Administrativo",
+  "tema": "Controle da administração pública",
+  "assunto": "Limites do controle judicial",
+  "enunciado": "No controle judicial dos atos administrativos, é vedado ao Judiciário:",
+  "alternativas": {
+   "A": "examinar a legalidade dos atos discricionários",
+   "B": "aferir a razoabilidade e a proporcionalidade da decisão administrativa",
+   "C": "anular ato praticado com desvio de finalidade",
+   "D": "substituir a valoração de conveniência e oportunidade feita pelo administrador nos limites legais da discricionariedade",
+   "E": "verificar a veracidade dos motivos declarados no ato"
+  },
+  "gabarito": "D",
+  "justificativa": "A vedação recai sobre o mérito. Razoabilidade, proporcionalidade, veracidade dos motivos e finalidade são aspectos de legalidade, plenamente sindicáveis pelo Judiciário.",
+  "nivel": 2,
+  "verbetes": [
+   "controle-administracao",
+   "atos-administrativos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, XXXV; jurisprudência do STF e do STJ"
+ },
+ {
+  "id": "dadm-204",
+  "materia": "Direito Administrativo",
+  "tema": "Controle da administração pública",
+  "assunto": "Prazo do recurso administrativo",
+  "enunciado": "No processo administrativo federal, o recurso administrativo:",
+  "alternativas": {
+   "A": "deve ser interposto em trinta dias e tramita por instância única",
+   "B": "tem efeito suspensivo automático em todos os casos",
+   "C": "não possui prazo, podendo ser apresentado a qualquer tempo",
+   "D": "exige depósito prévio como condição de admissibilidade",
+   "E": "deve ser interposto no prazo de dez dias contados da ciência da decisão e tramita por no máximo três instâncias administrativas, salvo disposição legal diversa"
+  },
+  "gabarito": "E",
+  "justificativa": "A exigência de depósito prévio como condição de admissibilidade de recurso administrativo foi declarada inconstitucional, entendimento consolidado em súmula vinculante.",
+  "nivel": 2,
+  "verbetes": [
+   "processo-administrativo",
+   "controle-administracao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Lei 9.784/1999, arts. 57 e 59; Súmula Vinculante 21"
+ },
+ {
+  "id": "dadm-205",
+  "materia": "Direito Administrativo",
+  "tema": "Controle da administração pública",
+  "assunto": "Controle exercido pelos Tribunais de Contas",
+  "enunciado": "No exercício do controle externo, os Tribunais de Contas:",
+  "alternativas": {
+   "A": "estão impedidos de examinar qualquer questão constitucional",
+   "B": "possuem competência jurisdicional em sentido próprio",
+   "C": "exercem controle concentrado de constitucionalidade",
+   "D": "julgam definitivamente as contas do Chefe do Executivo",
+   "E": "podem apreciar a constitucionalidade das leis e dos atos do poder público para afastar sua aplicação em casos concretos submetidos a seu julgamento"
+  },
+  "gabarito": "E",
+  "justificativa": "O afastamento incidental não se confunde com o controle concentrado, privativo do Supremo. A orientação está consolidada em súmula, e sua atualidade é objeto de debate no próprio tribunal.",
+  "nivel": 2,
+  "verbetes": [
+   "controle-administracao",
+   "controle-externo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Súmula 347/STF; CF, art. 71"
+ }
+]

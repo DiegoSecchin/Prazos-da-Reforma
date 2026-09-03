@@ -1,0 +1,1334 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inteligência Analítica PJU - Concursos TRF1 a TRF6</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- FontAwesome CDN (Apenas para ícones baseados em CSS/Webfont, sem uso de elementos SVG brutos) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            800: '#1e293b',
+                            900: '#0f172a',
+                        },
+                        slateBg: '#f8fafc',
+                        accentBlue: '#2563eb',
+                        accentGold: '#d97706',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Estilização específica e segura para os contêineres de gráficos */
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="bg-slateBg text-slate-800 font-sans antialiased leading-relaxed custom-scrollbar selection:bg-accentBlue selection:text-white"><div class="radar-reader-tools" style="position:relative;z-index:9999;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 16px;background:#031632;color:#dff5ff;border-bottom:1px solid rgba(138,216,255,.35);font-family:Segoe UI,Arial,sans-serif;font-size:13px"><a href="/radar-das-carreiras/" style="display:inline-flex;align-items:center;gap:7px;padding:8px 12px;background:#0a5bff;color:#fff;border:1px solid #b8e9ff;border-radius:8px;font-weight:800;text-decoration:none;box-shadow:0 0 18px rgba(10,91,255,.35)">← Voltar ao Radar das Carreiras</a><span style="color:#b8cce4">Comece por: vagas, concorrência, remuneração e o que estudar primeiro.</span></div>
+
+<!-- Chosen Palette: Warm Neutrals & Deep Navy Slate (Primary: Navy #0f172a, Accent: Blue #2563eb / Amber #d97706, BG: #f8fafc) -->
+
+<!-- Application Structure Plan:
+     1. Navegação Principal (Header): Barra superior fixa com acesso direto aos eixos analíticos.
+     2. Painel Executivo (Dashboard KPIs e Gráficos Canvas): Visualização macro das vagas imediatas (>10 vagas focus), concorrência e massa salarial.
+     3. Explorador de Vagas e Matriz Analítica: Tabela dinâmica interativa com busca, filtros multidimensionais (TRF, Cargo, Status, Região) e ordenação por colunas.
+     4. Simulador Remuneratório PJU (2024-2026): Calculadora dinâmica com regras da Lei 14.523/2023, GAJ, AQ, GAE/GAS e auxílios.
+     5. Inteligência Programática ("O Que Estudar"): Abas interativas alternando entre Servidores (Técnicos/Analistas) e Magistratura (Juiz Substituto/ENAM) com pesagem de disciplinas.
+     6. Mapeamento de Viabilidade Regional: Visão em cards detalhados para cada TRF (TRF1 ao TRF6), ressaltando focos como TRF3 (269 vagas) e TRF1 (Magistratura e SJMA).
+     7. Modal Detalhador de Edital: Janela popup para exploração aprofundada ao clicar em cada registro.
+-->
+
+<!-- Visualization & Content Choices:
+     - Gráfico 1: Vagas Imediatas por TRF e Categoria (Chart.js Bar Chart Canvas) -> Comparativo direto de viabilidade.
+     - Gráfico 2: Composição Remuneratória por Cargo (Chart.js Stacked Bar Canvas) -> Visualização da estrutura de remuneração.
+     - Tabela Dinâmica: Filtro por texto/dropdowns + Sort nativo em JS -> Navegação fluida em grandes volumes de dados.
+     - Calculadora Remuneratória: Inputs dinâmicos + cálculo JS instantâneo -> Engajamento e entendimento da estrutura financeira do PJU.
+     - Mapeamento de Estudos: Indicadores gráficos de progresso em HTML/CSS -> Clareza pedagógica dos conteúdos essenciais (Previdenciário, Tributário, ENAM).
+-->
+
+<!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+
+    <!-- Header / Menu de Navegação -->
+    <header class="sticky top-0 z-40 bg-navy-900 text-white shadow-md border-b border-slate-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center space-x-3">
+                    <div class="bg-accentBlue text-white font-black px-2.5 py-1 rounded text-lg tracking-wider">PJU</div>
+                    <div>
+                        <h1 class="text-base font-bold leading-tight">Radar de Concursos dos TRFs</h1>
+                        <p class="text-xs text-slate-400 hidden sm:block">Painel Analítico do Poder Judiciário da União</p>
+                    </div>
+                </div>
+                <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                    <a href="#dashboard" class="text-slate-300 hover:text-white transition"><i class="fa-solid fa-chart-pie mr-1"></i> Dashboard</a>
+                    <a href="#matriz" class="text-slate-300 hover:text-white transition"><i class="fa-solid fa-table-list mr-1"></i> Cargos e vagas</a>
+                    <a href="#simulador" class="text-slate-300 hover:text-white transition"><i class="fa-solid fa-calculator mr-1"></i> Calcular salário</a>
+                    <a href="#estudos" class="text-slate-300 hover:text-white transition"><i class="fa-solid fa-book-bookmark mr-1"></i> O Que Estudar</a>
+                    <a href="#regionais" class="text-slate-300 hover:text-white transition"><i class="fa-solid fa-map-location-dot mr-1"></i> Análise por TRF</a>
+                </nav>
+                <div class="md:hidden">
+                    <a href="#matriz" class="bg-accentBlue hover:bg-blue-600 px-3 py-1.5 rounded text-xs font-bold text-white transition">
+                        Ver Vagas
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12">
+
+        <section class="radar-beginner-summary rounded-2xl border border-blue-200 bg-white p-5 shadow-sm">
+            <p class="text-xs font-black uppercase tracking-wider text-accentBlue">Resumo para começar</p>
+            <h2 class="mt-1 text-xl font-black text-navy-900">Como comparar concursos da Justiça Federal</h2>
+            <div class="mt-4 grid grid-cols-1 gap-3 md:grid-cols-3">
+                <div class="rounded-xl bg-blue-50 p-4 border border-blue-100"><strong class="block text-blue-900">Vaga imediata dá mais segurança</strong><span class="text-sm text-slate-600">Cadastro de reserva pode chamar bastante, mas não garante nomeação.</span></div>
+                <div class="rounded-xl bg-emerald-50 p-4 border border-emerald-100"><strong class="block text-emerald-900">O cargo muda as matérias</strong><span class="text-sm text-slate-600">Técnico, Analista e Magistratura têm requisitos e provas muito diferentes.</span></div>
+                <div class="rounded-xl bg-amber-50 p-4 border border-amber-100"><strong class="block text-amber-900">Direito Federal é o diferencial</strong><span class="text-sm text-slate-600">Depois da base comum, priorize as disciplinas ligadas à competência da Justiça Federal.</span></div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 1: DASHBOARD EXECUTIVO -->
+        <section id="dashboard" class="space-y-6">
+            <div class="border-l-4 border-accentBlue pl-4 py-1">
+                <h2 class="text-2xl font-extrabold text-navy-900">Visão geral: vagas, salários e concursos</h2>
+                <p class="text-slate-600 text-sm mt-1">
+                    Compare os concursos dos TRFs de forma direta. O painel destaca seleções com pelo menos 10 vagas imediatas, pois elas oferecem mais segurança do que editais apenas para cadastro de reserva. Ainda assim, o histórico de convocações deve ser considerado.
+                </p>
+            </div>
+
+            <!-- KPI Cards Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200 hover:shadow-md transition">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Vagas Diretas Analíticas</span>
+                        <span class="w-8 h-8 bg-blue-50 text-accentBlue rounded-full flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-briefcase"></i></span>
+                    </div>
+                    <div class="text-3xl font-black text-navy-900 mt-3">347</div>
+                    <p class="text-xs text-emerald-600 font-medium mt-1"><i class="fa-solid fa-circle-check mr-1"></i>TRF3 (269) + Magistratura TRF1/5 (61) + TRF1 (17)</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200 hover:shadow-md transition">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Demanda Total Mapeada</span>
+                        <span class="w-8 h-8 bg-amber-50 text-accentGold rounded-full flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-users"></i></span>
+                    </div>
+                    <div class="text-3xl font-black text-navy-900 mt-3">222.326</div>
+                    <p class="text-xs text-slate-500 font-medium mt-1">Inscrições homologadas (TRF1, TRF5 e TRF6 recentes)</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200 hover:shadow-md transition">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Remuneração Inicial Máxima</span>
+                        <span class="w-8 h-8 bg-emerald-50 text-emerald-600 rounded-full flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-sack-dollar"></i></span>
+                    </div>
+                    <div class="text-3xl font-black text-navy-900 mt-3">R$ 37.765</div>
+                    <p class="text-xs text-slate-500 font-medium mt-1">Juiz Federal Substituto (+ Benefícios / Indenizações)</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200 hover:shadow-md transition">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Radar de Oportunidades</span>
+                        <span class="w-8 h-8 bg-purple-50 text-purple-600 rounded-full flex items-center justify-center font-bold text-sm"><i class="fa-solid fa-bell"></i></span>
+                    </div>
+                    <div class="text-sm font-bold text-navy-900 mt-2 space-y-1">
+                        <div class="text-emerald-700"><i class="fa-solid fa-caret-right mr-1"></i>TRF1 Magistratura: 50 Vagas</div>
+                        <div class="text-blue-700"><i class="fa-solid fa-caret-right mr-1"></i>TRF5 Magistratura: 11 Vagas</div>
+                    </div>
+                    <p class="text-[11px] text-slate-400 mt-2">ENAM Obrigatório para Magistratura</p>
+                </div>
+            </div>
+
+            <!-- Gráficos Interativos (Canvas) -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- Gráfico 1: Oferta de Vagas por Tribunal -->
+                <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200 flex flex-col">
+                    <h3 class="text-base font-bold text-navy-900 mb-1">Vagas imediatas e cadastro de reserva por TRF</h3>
+                    <p class="text-xs text-slate-500 mb-4">Volume comparativo entre vagas imediatas garantidas e modalidade CR.</p>
+                    <div class="chart-container my-auto">
+                        <canvas id="chartVagasTRF"></canvas>
+                    </div>
+                    <div class="mt-3 text-center">
+                        <span class="inline-block bg-blue-50 text-blue-700 text-xs px-2.5 py-1 rounded font-medium">
+                            <i class="fa-solid fa-lightbulb mr-1"></i>TRF3 destaca-se com 269 vagas diretas para Técnicos e Analistas.
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Gráfico 2: Estrutura Remuneratória do PJU -->
+                <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200 flex flex-col">
+                    <h3 class="text-base font-bold text-navy-900 mb-1">Salário inicial no Judiciário Federal (2024-2026)</h3>
+                    <p class="text-xs text-slate-500 mb-4">Composição de Vencimento Básico, GAJ (140%), Gratificações Específicas e Auxílios.</p>
+                    <div class="chart-container my-auto">
+                        <canvas id="chartRemuneracao"></canvas>
+                    </div>
+                    <div class="mt-3 text-center">
+                        <span class="inline-block bg-amber-50 text-amber-800 text-xs px-2.5 py-1 rounded font-medium">
+                            <i class="fa-solid fa-info-circle mr-1"></i>Valores acrescidos do Auxílio-Alimentação padrão de R$ 1.393,10.
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 2: EXPLORADOR DE VAGAS E MATRIZ ANALÍTICA -->
+        <section id="matriz" class="space-y-6">
+            <div class="border-l-4 border-accentGold pl-4 py-1">
+                <h2 class="text-2xl font-extrabold text-navy-900">Encontre cargos e compare vagas</h2>
+                <p class="text-slate-600 text-sm mt-1">
+                    Utilize os filtros multidimensionais abaixo para refinar e filtrar as oportunidades dos Tribunais Regionais Federais. O painel permite busca por palavra-chave (órgão, estado, banca) e ordenação dinâmica ao clicar nos cabeçalhos da tabela.
+                </p>
+            </div>
+
+            <!-- Painel de Filtros -->
+            <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200 space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <!-- Filtro Busca -->
+                    <div>
+                        <label for="inputSearch" class="block text-xs font-bold text-slate-700 uppercase mb-1">Buscar por Palavra-Chave</label>
+                        <input type="text" id="inputSearch" placeholder="Ex: Maranhão, FGV, Polícia, SP..." class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-accentBlue focus:outline-none">
+                    </div>
+
+                    <!-- Filtro TRF -->
+                    <div>
+                        <label for="selectTRF" class="block text-xs font-bold text-slate-700 uppercase mb-1">Tribunal / Região</label>
+                        <select id="selectTRF" class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-accentBlue focus:outline-none">
+                            <option value="ALL">Todos os TRFs (TRF1 - TRF6)</option>
+                            <option value="TRF1">TRF1 (Sede DF - 13 Estados incl. MA)</option>
+                            <option value="TRF2">TRF2 (RJ e ES)</option>
+                            <option value="TRF3">TRF3 (SP e MS)</option>
+                            <option value="TRF4">TRF4 (RS, SC, PR)</option>
+                            <option value="TRF5">TRF5 (PE, CE, AL, PB, RN, SE)</option>
+                            <option value="TRF6">TRF6 (Minas Gerais)</option>
+                        </select>
+                    </div>
+
+                    <!-- Filtro Categoria -->
+                    <div>
+                        <label for="selectCargo" class="block text-xs font-bold text-slate-700 uppercase mb-1">Categoria Funcional</label>
+                        <select id="selectCargo" class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-accentBlue focus:outline-none">
+                            <option value="ALL">Todas as Categorias</option>
+                            <option value="Tecnico">Técnico Judiciário (Nível Superior)</option>
+                            <option value="Analista">Analista Judiciário (Jud./Adm.)</option>
+                            <option value="OJAF">Oficial de Justiça (OJAF)</option>
+                            <option value="Policia">Polícia Judicial</option>
+                            <option value="Juiz">Magistratura (Juiz Substituto)</option>
+                        </select>
+                    </div>
+
+                    <!-- Filtro Status -->
+                    <div>
+                        <label for="selectStatus" class="block text-xs font-bold text-slate-700 uppercase mb-1">Status / Fase do Certame</label>
+                        <select id="selectStatus" class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-accentBlue focus:outline-none">
+                            <option value="ALL">Todos os Status</option>
+                            <option value="Ativo">Provas Realizadas / Em Andamento</option>
+                            <option value="Iminente">Iminente / Edital Previsto (2025/2026)</option>
+                            <option value="Homologado">Homologado / Validade Vigente</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-between border-t border-slate-100 pt-3">
+                    <span id="counterResultados" class="text-xs font-semibold text-slate-500">Exibindo 12 registros</span>
+                    <button id="btnClearFilters" class="text-xs font-bold text-accentBlue hover:underline flex items-center gap-1">
+                        <i class="fa-solid fa-arrows-rotate"></i> Limpar Filtros
+                    </button>
+                </div>
+            </div>
+
+            <!-- Tabela Estilizada -->
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <div class="overflow-x-auto custom-scrollbar">
+                    <table class="w-full text-left text-sm border-collapse">
+                        <thead class="bg-slate-100 text-slate-700 uppercase text-[11px] tracking-wider font-bold border-b border-slate-200">
+                            <tr>
+                                <th class="py-3.5 px-4 cursor-pointer hover:bg-slate-200 transition" onclick="sortTable('trf')">
+                                    Órgão / Jurisdição <i class="fa-solid fa-sort text-slate-400 ml-1"></i>
+                                </th>
+                                <th class="py-3.5 px-4 cursor-pointer hover:bg-slate-200 transition" onclick="sortTable('cargo')">
+                                    Cargo / Especialidade <i class="fa-solid fa-sort text-slate-400 ml-1"></i>
+                                </th>
+                                <th class="py-3.5 px-4 cursor-pointer hover:bg-slate-200 transition" onclick="sortTable('vagas')">
+                                    Oferta de Vagas <i class="fa-solid fa-sort text-slate-400 ml-1"></i>
+                                </th>
+                                <th class="py-3.5 px-4 cursor-pointer hover:bg-slate-200 transition" onclick="sortTable('remuneracao')">
+                                    Remuneração Inicial <i class="fa-solid fa-sort text-slate-400 ml-1"></i>
+                                </th>
+                                <th class="py-3.5 px-4 cursor-pointer hover:bg-slate-200 transition" onclick="sortTable('concorrencia')">
+                                    Demanda / Concorrência <i class="fa-solid fa-sort text-slate-400 ml-1"></i>
+                                </th>
+                                <th class="py-3.5 px-4">Status & Banca</th>
+                                <th class="py-3.5 px-4 text-center">Ação</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableBody" class="divide-y divide-slate-200 text-slate-700">
+                            <!-- Preenchido via JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 3: SIMULADOR REMUNERATÓRIO PJU -->
+        <section id="simulador" class="space-y-6">
+            <div class="border-l-4 border-emerald-500 pl-4 py-1">
+                <h2 class="text-2xl font-extrabold text-navy-900">Calcule a remuneração inicial</h2>
+                <p class="text-slate-600 text-sm mt-1">
+                    Calcule os vencimentos brutos e líquidos estimados para as carreiras do Poder Judiciário da União, considerando o escalonamento da Lei nº 14.523/2023 (140% de GAJ em 2026), Adicional de Qualificação (AQ) e gratificações de atividade externa ou de segurança.
+                </p>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Formulário de Seleção -->
+                <div class="lg:col-span-6 space-y-4">
+                    <h3 class="text-base font-bold text-navy-900 border-b pb-2"><i class="fa-solid fa-sliders text-accentBlue mr-2"></i> Informe cargo e adicionais</h3>
+
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Cargo Pretendido</label>
+                        <select id="simCargo" class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-accentBlue focus:outline-none" onchange="calculateSalary()">
+                            <option value="tec_adm">Técnico Judiciário - Área Administrativa</option>
+                            <option value="tec_pol">Técnico Judiciário - Polícia Judicial (com GAS)</option>
+                            <option value="ana_jud">Analista Judiciário - Área Judiciária / Adm.</option>
+                            <option value="ana_ojaf">Analista Judiciário - Oficial de Justiça (com GAE)</option>
+                            <option value="juiz">Juiz Federal Substituto (Magistratura)</option>
+                        </select>
+                    </div>
+
+                    <div id="wrapperAQ">
+                        <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Adicional de Qualificação (AQ Títulos)</label>
+                        <select id="simAQ" class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-accentBlue focus:outline-none" onchange="calculateSalary()">
+                            <option value="0">Nenhum adicional (0%)</option>
+                            <option value="0.05">Pós-Graduação Lato Sensu (+5%)</option>
+                            <option value="0.075">Mestrado (+7,5%)</option>
+                            <option value="0.125">Doutorado (+12,5%)</option>
+                        </select>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Dependentes (Pré-Escolar)</label>
+                            <input type="number" id="simDep" min="0" max="5" value="0" class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-accentBlue focus:outline-none" onchange="calculateSalary()">
+                            <span class="text-[10px] text-slate-400">R$ 935,22 por filho até 6 anos</span>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Ano de Referência</label>
+                            <select id="simAno" class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-accentBlue focus:outline-none" onchange="calculateSalary()">
+                                <option value="2024">2024 (Reajuste Intermediário)</option>
+                                <option value="2025">2025 (Transição)</option>
+                                <option value="2026" selected>2026 (Reajuste Integral - 140% GAJ)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Detalhamento dos Cálculos -->
+                <div class="lg:col-span-6 bg-slate-50 rounded-lg p-5 border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-base font-bold text-navy-900 border-b border-slate-200 pb-2 mb-4">
+                            <i class="fa-solid fa-receipt text-emerald-600 mr-2"></i>Estimativa de remuneração
+                        </h3>
+
+                        <div class="space-y-2 text-sm">
+                            <div class="flex justify-between text-slate-600">
+                                <span>Vencimento Básico / Subsídio:</span>
+                                <span id="outVB" class="font-semibold text-slate-800">R$ 0,00</span>
+                            </div>
+                            <div class="flex justify-between text-slate-600" id="rowGAJ">
+                                <span>GAJ (Gratificação Atividade Judiciária):</span>
+                                <span id="outGAJ" class="font-semibold text-slate-800">R$ 0,00</span>
+                            </div>
+                            <div class="flex justify-between text-slate-600" id="rowEsp">
+                                <span>Gratificação Específica (GAS/GAE):</span>
+                                <span id="outEsp" class="font-semibold text-slate-800">R$ 0,00</span>
+                            </div>
+                            <div class="flex justify-between text-slate-600" id="rowAQ">
+                                <span>Adicional de Qualificação (AQ):</span>
+                                <span id="outAQ" class="font-semibold text-slate-800">R$ 0,00</span>
+                            </div>
+                            <div class="flex justify-between text-slate-600">
+                                <span>Auxílio-Alimentação:</span>
+                                <span id="outAli" class="font-semibold text-slate-800">R$ 1.393,10</span>
+                            </div>
+                            <div class="flex justify-between text-slate-600" id="rowPre">
+                                <span>Assistência Pré-Escolar:</span>
+                                <span id="outPre" class="font-semibold text-slate-800">R$ 0,00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 mt-4 border-t border-slate-300">
+                        <div class="flex justify-between items-baseline mb-1">
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Total Bruto Estimado:</span>
+                            <span id="outBruto" class="text-2xl font-black text-navy-900">R$ 0,00</span>
+                        </div>
+                        <div class="flex justify-between items-baseline text-xs text-slate-500">
+                            <span>Líquido Estimado (Aprox. -22% descontos):</span>
+                            <span id="outLiquido" class="font-bold text-emerald-600">R$ 0,00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 4: INTELIGÊNCIA PROGRAMÁTICA ("O QUE ESTUDAR") -->
+        <section id="estudos" class="space-y-6">
+            <div class="border-l-4 border-purple-600 pl-4 py-1">
+                <h2 class="text-2xl font-extrabold text-navy-900">O que estudar para cada cargo</h2>
+                <p class="text-slate-600 text-sm mt-1">
+                    Análise dos eixos temáticos com base no histórico recente de bancas examinadoras (FGV, FCC, Cebraspe). A aprovação na Justiça Federal exige domínio acentuado de matérias específicas vinculadas às competências do artigo 109 da Constituição Federal.
+                </p>
+            </div>
+
+            <!-- Selector de Abas -->
+            <div class="flex border-b border-slate-200">
+                <button id="tabServidores" onclick="switchTab('servidores')" class="px-6 py-3 font-bold text-sm border-b-2 border-accentBlue text-accentBlue focus:outline-none transition">
+                    <i class="fa-solid fa-user-graduate mr-2"></i> Quadro de Servidores (Técnicos & Analistas)
+                </button>
+                <button id="tabMagistratura" onclick="switchTab('magistratura')" class="px-6 py-3 font-bold text-sm text-slate-500 hover:text-slate-800 border-b-2 border-transparent focus:outline-none transition">
+                    <i class="fa-solid fa-gavel mr-2"></i> Quadro da Magistratura (Juiz Substituto & ENAM)
+                </button>
+            </div>
+
+            <!-- Conteúdo Aba Servidores -->
+            <div id="contentServidores" class="space-y-6">
+                <div class="bg-blue-50 border border-blue-200 rounded-lg p-4 text-xs text-blue-900">
+                    <strong>Impacto da Lei nº 14.456/2022:</strong> A exigência de Nível Superior para o cargo de Técnico Judiciário elevou substancialmente a profundidade das cobranças. As provas de Técnico e Analista agora se equiparam em densidade, exigindo resolução prática de casos concretos nas áreas formais da União.
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Matérias Núcleo Duro -->
+                    <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200 space-y-4">
+                        <h3 class="font-bold text-navy-900 text-base border-b pb-2 text-accentBlue">
+                            <i class="fa-solid fa-star mr-2"></i> Disciplinas de Competência Federal (O Grande Diferencial)
+                        </h3>
+
+                        <!-- Item Previdenciário -->
+                        <div class="space-y-1">
+                            <div class="flex justify-between text-xs font-bold">
+                                <span>Direito Previdenciário (Custeio e Benefícios)</span>
+                                <span class="text-emerald-600">Peso Extremo (25-30%)</span>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-2">
+                                <div class="bg-emerald-500 h-2 rounded-full" style="width: 90%"></div>
+                            </div>
+                            <p class="text-[11px] text-slate-500 mt-1">Foco: Benefícios em espécie do RGPS, BPC/LOAS e aposentadorias rurais. INSS é o maior litigante dos TRFs.</p>
+                        </div>
+
+                        <!-- Item Tributário -->
+                        <div class="space-y-1">
+                            <div class="flex justify-between text-xs font-bold">
+                                <span>Direito Tributário & Execução Fiscal</span>
+                                <span class="text-accentBlue">Peso Alto (20%)</span>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-2">
+                                <div class="bg-accentBlue h-2 rounded-full" style="width: 80%"></div>
+                            </div>
+                            <p class="text-[11px] text-slate-500 mt-1">Foco: Lei nº 6.830/1980 (LEF), Prescrição Intercorrente (Súmula 314 STJ) e Imunidades Tributárias.</p>
+                        </div>
+
+                        <!-- Item Regimento Interno -->
+                        <div class="space-y-1">
+                            <div class="flex justify-between text-xs font-bold">
+                                <span>Regimento Interno do TRF Pretendido</span>
+                                <span class="text-amber-600">Fiel da Balança (10-15%)</span>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-2">
+                                <div class="bg-amber-500 h-2 rounded-full" style="width: 65%"></div>
+                            </div>
+                            <p class="text-[11px] text-slate-500 mt-1">Foco: Competência do Pleno, Turmas Recursais e Incidentes de Assunção de Competência (IAC).</p>
+                        </div>
+                    </div>
+
+                    <!-- Matérias Gerais -->
+                    <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200 space-y-4">
+                        <h3 class="font-bold text-navy-900 text-base border-b pb-2 text-slate-700">
+                            <i class="fa-solid fa-layer-group mr-2"></i> Eixo de Conhecimentos Fundamentais
+                        </h3>
+
+                        <div class="space-y-3 text-xs">
+                            <div class="p-2.5 bg-slate-50 rounded border border-slate-200">
+                                <div class="font-bold text-slate-800">Língua Portuguesa (FGV / FCC)</div>
+                                <div class="text-slate-500 mt-0.5">Estilo FGV: Interpretação de texto dedutiva e coesão textual. Estilo FCC: Sintaxe e concordância direta. Principal filtro eliminatório.</div>
+                            </div>
+                            <div class="p-2.5 bg-slate-50 rounded border border-slate-200">
+                                <div class="font-bold text-slate-800">Direito Constitucional & Administrativo</div>
+                                <div class="text-slate-500 mt-0.5">Artigo 109 da CF/88 (Competência da Justiça Federal), Agentes Públicos (Lei 8.112/90) e Nova Lei de Licitações (Lei 14.133/21).</div>
+                            </div>
+                            <div class="p-2.5 bg-slate-50 rounded border border-slate-200">
+                                <div class="font-bold text-slate-800">Processo Civil Aplicado à Fazenda Pública</div>
+                                <div class="text-slate-500 mt-0.5">Juizados Especiais Federais (Lei 10.259/2001), Prazos para a Fazenda, Reexame Necessário e Mandado de Segurança.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Conteúdo Aba Magistratura -->
+            <div id="contentMagistratura" class="space-y-6 hidden">
+                <div class="bg-purple-50 border border-purple-200 rounded-lg p-4 text-xs text-purple-900">
+                    <strong>Resolução CNJ nº 531/2023 - O Filtro do ENAM:</strong> A habilitação prévia no Exame Nacional da Magistratura (ENAM) tornou-se requisito de inscrição definitiva nos concursos locais dos TRFs. O ENAM prioriza Formação Humanística e Direitos Humanos.
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                    <!-- Bloco I -->
+                    <div class="bg-white rounded-xl p-4 shadow-sm border border-slate-200 space-y-2">
+                        <div class="text-xs font-bold text-purple-700 uppercase tracking-wider">Bloco I - Direito Público</div>
+                        <h4 class="font-bold text-slate-800 text-sm">Núcleo Constitucional e Federal</h4>
+                        <ul class="text-xs text-slate-600 space-y-1.5 list-disc pl-4">
+                            <li>Direito Constitucional & Teoria do Estado</li>
+                            <li>Direito Administrativo & Regulação</li>
+                            <li>Direito Tributário & Financeiro</li>
+                            <li>Direito Previdenciário Exauriente</li>
+                            <li>Direito Ambiental e Agrário</li>
+                        </ul>
+                    </div>
+
+                    <!-- Bloco II -->
+                    <div class="bg-white rounded-xl p-4 shadow-sm border border-slate-200 space-y-2">
+                        <div class="text-xs font-bold text-accentBlue uppercase tracking-wider">Bloco II - Esfera Privada</div>
+                        <h4 class="font-bold text-slate-800 text-sm">Relações Civis e Comerciais</h4>
+                        <ul class="text-xs text-slate-600 space-y-1.5 list-disc pl-4">
+                            <li>Direito Civil e Contratos Complexos</li>
+                            <li>Direito Processual Civil Avançado</li>
+                            <li>Direito Empresarial & Falimentar</li>
+                            <li>Direito do Consumidor</li>
+                        </ul>
+                    </div>
+
+                    <!-- Bloco III -->
+                    <div class="bg-white rounded-xl p-4 shadow-sm border border-slate-200 space-y-2">
+                        <div class="text-xs font-bold text-emerald-700 uppercase tracking-wider">Bloco III - Tutela Punitiva</div>
+                        <h4 class="font-bold text-slate-800 text-sm">Poder Punitivo e Internacional</h4>
+                        <ul class="text-xs text-slate-600 space-y-1.5 list-disc pl-4">
+                            <li>Direito Penal & Crimes Federais</li>
+                            <li>Processo Penal & Lavagem de Dinheiro</li>
+                            <li>Direito Internacional Público e Privado</li>
+                            <li>Direitos Humanos e Convenções</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200">
+                    <h3 class="font-bold text-navy-900 text-sm mb-2"><i class="fa-solid fa-pen-nib text-accentGold mr-2"></i> Fases Práticas e Redação de Sentenças</h3>
+                    <p class="text-xs text-slate-600">
+                        Após a Prova Objetiva Seletiva, os candidatos habilitados prestam duas provas práticas de Sentença: uma <strong>Sentença Cível</strong> (frequentemente envolvendo desapropriação, execução fiscal ou benefício previdenciário) e uma <strong>Sentença Criminal</strong> (foco em dosimetria da pena para crimes transnacionais, contrabando ou estelionato contra o INSS).
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 5: MAPEAMENTO DE VIABILIDADE REGIONAL -->
+        <section id="regionais" class="space-y-6">
+            <div class="border-l-4 border-accentBlue pl-4 py-1">
+                <h2 class="text-2xl font-extrabold text-navy-900">Quais regiões parecem oferecer mais oportunidades?</h2>
+                <p class="text-slate-600 text-sm mt-1">
+                    Análise individualizada de cada corte federal regional. Destacam-se o TRF3 e o TRF1 como polos prioritários para alocação de esforço de estudo devido à liquidez de convocação de aprovados.
+                </p>
+            </div>
+
+            <!-- Cards Grid Regional -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- TRF3 Card -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-5 flex flex-col justify-between hover:border-accentBlue transition">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-emerald-100 text-emerald-800 text-xs font-extrabold px-2.5 py-1 rounded">BOA COMBINAÇÃO DE VAGAS</span>
+                            <span class="text-xs font-bold text-slate-400">São Paulo e MS</span>
+                        </div>
+                        <h3 class="text-lg font-black text-navy-900">TRF 3ª Região</h3>
+                        <p class="text-xs text-slate-500 mt-1 mb-4">Sede em São Paulo / FCC</p>
+
+                        <div class="space-y-2 text-xs text-slate-700 border-t border-slate-100 pt-3">
+                            <div class="flex justify-between">
+                                <span class="text-slate-500">Vagas Imediatas:</span>
+                                <span class="font-bold text-emerald-600">269 Vagas Diretas</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-slate-500">Destaque Técnico:</span>
+                                <span class="font-bold">200 Vagas Interior SP</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-slate-500">Último Certame:</span>
+                                <span class="font-bold">FCC (Provas 2024)</span>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-600 mt-4">
+                            O TRF3 é o epicentro de aprovação no PJU devido ao volume massivo de execuções fiscais no estado de SP. Excelente taxa de nomeação histórica.
+                        </p>
+                    </div>
+                    <button onclick="filterByTRF('TRF3')" class="mt-4 w-full bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold py-2 rounded transition">
+                        Ver vagas do TRF3
+                    </button>
+                </div>
+
+                <!-- TRF1 Card -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-5 flex flex-col justify-between hover:border-accentBlue transition">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-blue-100 text-blue-800 text-xs font-extrabold px-2.5 py-1 rounded">GIGANTE TERRITORIAL</span>
+                            <span class="text-xs font-bold text-slate-400">13 UFs (incl. MA)</span>
+                        </div>
+                        <h3 class="text-lg font-black text-navy-900">TRF 1ª Região</h3>
+                        <p class="text-xs text-slate-500 mt-1 mb-4">Sede em Brasília / FGV</p>
+
+                        <div class="space-y-2 text-xs text-slate-700 border-t border-slate-100 pt-3">
+                            <div class="flex justify-between">
+                                <span class="text-slate-500">Servidores (2024):</span>
+                                <span class="font-bold">17 Vagas + CR (86k inscritos)</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-slate-500">Magistratura (2025):</span>
+                                <span class="font-bold text-purple-700">50 Vagas Imediatas</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-slate-500">Subseção SJMA:</span>
+                                <span class="font-bold">São Luís, Imperatriz +4 subseções</span>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-600 mt-4">
+                            Sua imensa jurisdição na Amazônia Legal e Nordeste Ocidental gera alta rotatividade e necessidade permanente de nomeações via Cadastro de Reserva.
+                        </p>
+                    </div>
+                    <button onclick="filterByTRF('TRF1')" class="mt-4 w-full bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold py-2 rounded transition">
+                        Ver vagas do TRF1
+                    </button>
+                </div>
+
+                <!-- TRF5 Card -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-5 flex flex-col justify-between hover:border-accentBlue transition">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-amber-100 text-amber-800 text-xs font-extrabold px-2.5 py-1 rounded">REPOSIÇÃO ORÇAMENTÁRIA</span>
+                            <span class="text-xs font-bold text-slate-400">Nordeste</span>
+                        </div>
+                        <h3 class="text-lg font-black text-navy-900">TRF 5ª Região</h3>
+                        <p class="text-xs text-slate-500 mt-1 mb-4">Sede em Recife / IBFC / FGV</p>
+
+                        <div class="space-y-2 text-xs text-slate-700 border-t border-slate-100 pt-3">
+                            <div class="flex justify-between">
+                                <span class="text-slate-500">LOA Previsão:</span>
+                                <span class="font-bold text-emerald-600">57 Provimentos Autorizados</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-slate-500">Magistratura:</span>
+                                <span class="font-bold text-purple-700">11 Vagas Imediatas</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-slate-500">Servidores:</span>
+                                <span class="font-bold">82.5k inscritos (IBFC)</span>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-600 mt-4">
+                            Apesar de o edital de servidores ser CR, a chancela orçamentária da LOA/CJF garante a nomeação inicial de pelo menos 32 Analistas e 25 Técnicos.
+                        </p>
+                    </div>
+                    <button onclick="filterByTRF('TRF5')" class="mt-4 w-full bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold py-2 rounded transition">
+                        Ver vagas do TRF5
+                    </button>
+                </div>
+
+                <!-- TRF6 Card -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-5 flex flex-col justify-between hover:border-slate-300 transition">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-slate-100 text-slate-700 text-xs font-bold px-2.5 py-1 rounded">ESTRUTURAÇÃO</span>
+                            <span class="text-xs font-bold text-slate-400">Minas Gerais</span>
+                        </div>
+                        <h3 class="text-lg font-black text-navy-900">TRF 6ª Região</h3>
+                        <p class="text-xs text-slate-500 mt-1 mb-4">Sede em Belo Horizonte / Cebraspe</p>
+
+                        <div class="space-y-2 text-xs text-slate-700 border-t border-slate-100 pt-3">
+                            <div class="flex justify-between">
+                                <span class="text-slate-500">Inscritos:</span>
+                                <span class="font-bold">53.683 candidatos</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-slate-500">Formato:</span>
+                                <span class="font-bold">Cadastro de Reserva (CR)</span>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-600 mt-4">
+                            Novo tribunal criado para desmembrar Minas Gerais do TRF1. Provimentos gradativos condicionamos à absorção orçamentária.
+                        </p>
+                    </div>
+                    <button onclick="filterByTRF('TRF6')" class="mt-4 w-full bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold py-2 rounded transition">
+                        Ver Vagas do TRF6
+                    </button>
+                </div>
+
+                <!-- TRF4 Card -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-5 flex flex-col justify-between hover:border-slate-300 transition">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-slate-100 text-slate-700 text-xs font-bold px-2.5 py-1 rounded">VIGENTE</span>
+                            <span class="text-xs font-bold text-slate-400">Região Sul</span>
+                        </div>
+                        <h3 class="text-lg font-black text-navy-900">TRF 4ª Região</h3>
+                        <p class="text-xs text-slate-500 mt-1 mb-4">Sede em Porto Alegre / FCC</p>
+
+                        <div class="space-y-2 text-xs text-slate-700 border-t border-slate-100 pt-3">
+                            <div class="flex justify-between">
+                                <span class="text-slate-500">Edital Ativo:</span>
+                                <span class="font-bold">Edital Nº 1/2025 (FCC)</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-slate-500">Formato:</span>
+                                <span class="font-bold">CR para Múltiplas Áreas</span>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-600 mt-4">
+                            Histórico de altíssimo aproveitamento do Cadastro de Reserva ao longo dos 4 anos de validade.
+                        </p>
+                    </div>
+                    <button onclick="filterByTRF('TRF4')" class="mt-4 w-full bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold py-2 rounded transition">
+                        Ver Vagas do TRF4
+                    </button>
+                </div>
+
+                <!-- TRF2 Card -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-5 flex flex-col justify-between hover:border-slate-300 transition">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-slate-100 text-slate-700 text-xs font-bold px-2.5 py-1 rounded">HOMOLOGADO</span>
+                            <span class="text-xs font-bold text-slate-400">RJ e ES</span>
+                        </div>
+                        <h3 class="text-lg font-black text-navy-900">TRF 2ª Região</h3>
+                        <p class="text-xs text-slate-500 mt-1 mb-4">Sede no Rio de Janeiro / Instituto AOCP</p>
+
+                        <div class="space-y-2 text-xs text-slate-700 border-t border-slate-100 pt-3">
+                            <div class="flex justify-between">
+                                <span class="text-slate-500">Validade:</span>
+                                <span class="font-bold">Até 2026 (Prorrogável)</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-slate-500">Formato:</span>
+                                <span class="font-bold">Cadastro de Reserva (CR)</span>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-600 mt-4">
+                            Concurso realizado em 2024. Nomeações graduais conforme autorização do CJF.
+                        </p>
+                    </div>
+                    <button onclick="filterByTRF('TRF2')" class="mt-4 w-full bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold py-2 rounded transition">
+                        Ver Vagas do TRF2
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Modal para Detalhes do Edital -->
+    <div id="modalDetail" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-white rounded-xl shadow-xl max-w-2xl w-full p-6 space-y-4 max-h-[90vh] overflow-y-auto custom-scrollbar">
+            <div class="flex justify-between items-start border-b border-slate-100 pb-3">
+                <div>
+                    <span id="modalBadge" class="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded bg-blue-100 text-blue-800">TRF3</span>
+                    <h3 id="modalTitle" class="text-lg font-black text-navy-900 mt-1">Técnico Judiciário - Área Administrativa</h3>
+                </div>
+                <button onclick="closeModal()" class="text-slate-400 hover:text-slate-700 text-xl font-bold">&times;</button>
+            </div>
+
+            <div id="modalBody" class="space-y-3 text-xs text-slate-700">
+                <!-- Conteúdo dinâmico via JS -->
+            </div>
+
+            <div class="border-t border-slate-100 pt-3 flex justify-end">
+                <button onclick="closeModal()" class="bg-navy-900 hover:bg-slate-800 text-white font-bold px-4 py-2 rounded text-xs transition">
+                    Fechar Janela
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="bg-navy-900 text-slate-400 border-t border-slate-800 mt-16 py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center text-xs space-y-2">
+            <p class="font-semibold text-slate-300">Inteligência Analítica de Concursos do Poder Judiciário da União (PJU)</p>
+            <p>Dados consolidados a partir de fontes oficiais: Diário Oficial da União, CJF, CNJ e Tribunais Regionais Federais (TRF1-TRF6).</p>
+            <p class="text-[11px] text-slate-500">Desenvolvido para análise analítica e planejamento avançado de estudos.</p>
+        </div>
+    </footer>
+
+    <!-- LOGICA JAVASCRIPT NATIVA -->
+    <script>
+        // BASE DE DADOS COMPLETA DOS CONCURSOS TRF
+        const rawDatabase = [
+            {
+                id: 1,
+                trf: 'TRF3',
+                regiao: 'SP e MS',
+                cargo: 'Técnico Judiciário - Área Administrativa',
+                cat: 'Tecnico',
+                vagas: 263,
+                vagasLabel: '263 Vagas Diretas',
+                remuneracao: 8529.65,
+                remunLabel: 'R$ 8.529,65',
+                concorrencia: 65000,
+                concorrLabel: 'Alta Demanda (FCC)',
+                status: 'Homologado',
+                statusTag: 'Resultado Final (2024)',
+                banca: 'FCC',
+                detalhes: 'O certame do TRF3 ofereceu 263 vagas diretas para Técnico, sendo 200 reservadas para o Interior do Estado de SP, 63 para a Capital e 6 para Mato Grosso do Sul. Provas aplicadas em julho de 2024. Exigiu nota mínima de 50% em Conhecimentos Gerais e Específicos.'
+            },
+            {
+                id: 2,
+                trf: 'TRF1',
+                regiao: 'DF, MA, PA, GO, AM + 8 UFs',
+                cargo: 'Técnico Judiciário - Área Administrativa',
+                cat: 'Tecnico',
+                vagas: 7,
+                vagasLabel: '7 Vagas + CR (1 no MA)',
+                remuneracao: 9776.74,
+                remunLabel: 'R$ 9.776,74',
+                concorrencia: 29737,
+                concorrLabel: '4.248 c/vaga',
+                status: 'Ativo',
+                statusTag: 'Provas Realizadas (2024)',
+                banca: 'FGV',
+                detalhes: 'Edital gerido pela FGV com mais de 29 mil inscritos para Técnico Adm. Na Seção Judiciária do Maranhão (SJMA - São Luís, Imperatriz, Caxias, Bacabal, Balsas), foi ofertada 1 vaga imediata + CR com altíssima perspectiva de convocação durante a validade.'
+            },
+            {
+                id: 3,
+                trf: 'TRF1',
+                regiao: 'Sede DF e 13 Estados',
+                cargo: 'Juiz Federal Substituto',
+                cat: 'Juiz',
+                vagas: 50,
+                vagasLabel: '50 Vagas Diretas',
+                remuneracao: 37765.55,
+                remunLabel: 'R$ 37.765,55',
+                concorrencia: 0,
+                concorrLabel: 'Exige ENAM Prévio',
+                status: 'Iminente',
+                statusTag: 'Edital Previsto 2025/2026',
+                banca: 'FGV',
+                detalhes: 'Grande concurso para recomposição da 1ª instância da Justiça Federal no Norte e Centro-Oeste. Provas objetivas organizadas pela FGV. Exige habilitação prévia no Exame Nacional da Magistratura (ENAM) e reserva de 20% para cota negra e 3% para indígena.'
+            },
+            {
+                id: 4,
+                trf: 'TRF5',
+                regiao: 'PE, CE, AL, PB, RN, SE',
+                cargo: 'Juiz Federal Substituto',
+                cat: 'Juiz',
+                vagas: 11,
+                vagasLabel: '11 Vagas Diretas',
+                remuneracao: 37765.55,
+                remunLabel: 'R$ 37.765,55',
+                concorrencia: 0,
+                concorrLabel: 'Inscrições em 2025',
+                status: 'Iminente',
+                statusTag: 'Edital Lançamento 2025',
+                banca: 'FGV',
+                detalhes: 'Certame da Magistratura da 5ª Região organizado pela FGV. Seleção para 11 vagas imediatas mais cadastro de reserva. Requer o cumprimento de todas as fases da Resolução CNJ nº 75/2009 e aprovação no ENAM.'
+            },
+            {
+                id: 5,
+                trf: 'TRF1',
+                regiao: 'Sede DF e 13 Estados',
+                cargo: 'Analista Judiciário - Área Judiciária',
+                cat: 'Analista',
+                vagas: 2,
+                vagasLabel: '2 Vagas + CR',
+                remuneracao: 16041.21,
+                remunLabel: 'R$ 16.041,21',
+                concorrencia: 21276,
+                concorrLabel: '10.638 c/vaga',
+                status: 'Ativo',
+                statusTag: 'Provas Realizadas (2024)',
+                banca: 'FGV',
+                detalhes: 'Uma das maiores densidades da história dos concursos de Tribunais, atingindo mais de 10.600 candidatos por vaga imediata. O cadastro de reserva será intensamente utilizado para suprir aposentadorias.'
+            },
+            {
+                id: 6,
+                trf: 'TRF1',
+                regiao: 'Sede DF e 13 Estados',
+                cargo: 'Oficial de Justiça Avaliador Federal (OJAF)',
+                cat: 'OJAF',
+                vagas: 1,
+                vagasLabel: '1 Vaga + CR',
+                remuneracao: 17428.79,
+                remunLabel: 'R$ 17.428,79 (c/ GAE)',
+                concorrencia: 7029,
+                concorrLabel: '7.029 c/vaga',
+                status: 'Ativo',
+                statusTag: 'Provas Realizadas (2024)',
+                banca: 'FGV',
+                detalhes: 'A inclusão da Gratificação de Atividade Externa (GAE) eleva a remuneração inicial para mais de R$ 17,4 mil. Alta procura de bacharéis em Direito para atuação em mandados externos.'
+            },
+            {
+                id: 7,
+                trf: 'TRF5',
+                regiao: 'PE, CE, AL, PB, RN, SE',
+                cargo: 'Analista & Técnico Judiciário',
+                cat: 'Analista',
+                vagas: 0,
+                vagasLabel: 'CR (57 Previstos na LOA)',
+                remuneracao: 13994.78,
+                remunLabel: 'Até R$ 13.994,78',
+                concorrencia: 82583,
+                concorrLabel: '82.583 Inscritos',
+                status: 'Ativo',
+                statusTag: 'Provas Realizadas (2024)',
+                banca: 'IBFC',
+                detalhes: 'Embora lançado em Cadastro de Reserva, os atos normativos do CJF e da LOA 2024/2025 asseguram lastro fiscal para nomeação imediata de 32 Analistas e 25 Técnicos no Nordeste.'
+            },
+            {
+                id: 8,
+                trf: 'TRF6',
+                regiao: 'Minas Gerais',
+                cargo: 'Técnico e Analista Judiciário',
+                cat: 'Tecnico',
+                vagas: 0,
+                vagasLabel: 'CR Institucional',
+                remuneracao: 13994.78,
+                remunLabel: 'Até R$ 13.994,78',
+                concorrencia: 53683,
+                concorrLabel: '53.683 Inscritos',
+                status: 'Homologado',
+                statusTag: 'Validade até 2026/2028',
+                banca: 'Cebraspe',
+                detalhes: 'Primeiro concurso do recém-criado TRF6. Organizado pelo Cebraspe com provas aplicadas em 2024. As nomeações ocorrem gradualmente conforme a transferência de orçamento da 1ª Região.'
+            },
+            {
+                id: 9,
+                trf: 'TRF3',
+                regiao: 'SP e MS',
+                cargo: 'Analista Judiciário - Área Judiciária',
+                cat: 'Analista',
+                vagas: 6,
+                vagasLabel: '6 Vagas + CR',
+                remuneracao: 13994.78,
+                remunLabel: 'R$ 13.994,78',
+                concorrencia: 18000,
+                concorrLabel: 'Estimado (FCC)',
+                status: 'Homologado',
+                statusTag: 'Resultado Final (2024)',
+                banca: 'FCC',
+                detalhes: 'Concurso homologado com convocações em andamento nas seções judiciárias de São Paulo e Mato Grosso do Sul.'
+            },
+            {
+                id: 10,
+                trf: 'TRF4',
+                regiao: 'RS, SC, PR',
+                cargo: 'Técnico e Analista - Múltiplas Áreas',
+                cat: 'Tecnico',
+                vagas: 0,
+                vagasLabel: 'CR Múltiplas Áreas',
+                remuneracao: 16041.21,
+                remunLabel: 'Até R$ 16.041,21',
+                concorrencia: 0,
+                concorrLabel: 'Edital Lançado',
+                status: 'Ativo',
+                statusTag: 'Edital 1/2025 (FCC)',
+                banca: 'FCC',
+                detalhes: 'Edital de 2025 publicado pela Fundação Carlos Chagas para recomposição das varas dos três estados do Sul do país.'
+            },
+            {
+                id: 11,
+                trf: 'TRF2',
+                regiao: 'RJ e ES',
+                cargo: 'Técnico e Analista Judiciário',
+                cat: 'Tecnico',
+                vagas: 0,
+                vagasLabel: 'CR Exclusivo',
+                remuneracao: 13994.78,
+                remunLabel: 'Até R$ 13.994,78',
+                concorrencia: 40000,
+                concorrLabel: 'Estimado (AOCP)',
+                status: 'Homologado',
+                statusTag: 'Validade até 2026',
+                banca: 'Inst. AOCP',
+                detalhes: 'Certame homologado em 2024 para formação de banco de talentos no Rio de Janeiro e Espírito Santo.'
+            },
+            {
+                id: 12,
+                trf: 'TRF1',
+                regiao: 'Sede DF e 13 Estados',
+                cargo: 'Técnico Judiciário - Polícia Judicial',
+                cat: 'Policia',
+                vagas: 1,
+                vagasLabel: '1 Vaga + CR',
+                remuneracao: 11000.00,
+                remunLabel: '~ R$ 11.000,00 (GAS)',
+                concorrencia: 5000,
+                concorrLabel: 'Requer TAF',
+                status: 'Ativo',
+                statusTag: 'Provas Realizadas (2024)',
+                banca: 'FGV',
+                detalhes: 'Cargo com exigência do Teste de Aptidão Física (TAF) promovido pela FGV. Inclui a Gratificação de Atividade de Segurança (GAS).'
+            }
+        ];
+
+        let filteredData = [...rawDatabase];
+        let currentSortColumn = null;
+        let isAscending = true;
+
+        // INICIALIZAÇÃO E EVENT LISTENERS
+        document.addEventListener('DOMContentLoaded', () => {
+            renderTable(filteredData);
+            initCharts();
+            calculateSalary();
+
+            // Listeners de Filtro
+            document.getElementById('inputSearch').addEventListener('input', applyFilters);
+            document.getElementById('selectTRF').addEventListener('change', applyFilters);
+            document.getElementById('selectCargo').addEventListener('change', applyFilters);
+            document.getElementById('selectStatus').addEventListener('change', applyFilters);
+            document.getElementById('btnClearFilters').addEventListener('click', resetFilters);
+        });
+
+        // RENDERIZAÇÃO DA TABELA
+        function renderTable(data) {
+            const tbody = document.getElementById('tableBody');
+            const counter = document.getElementById('counterResultados');
+            tbody.innerHTML = '';
+
+            counter.innerText = `Exibindo ${data.length} registro(s)`;
+
+            if (data.length === 0) {
+                tbody.innerHTML = `
+                    <tr>
+                        <td colspan="7" class="text-center py-8 text-slate-400 font-medium">
+                            <i class="fa-solid fa-folder-open text-2xl block mb-2"></i>
+                            Nenhum concurso encontrado com os parâmetros selecionados.
+                        </td>
+                    </tr>
+                `;
+                return;
+            }
+
+            data.forEach(item => {
+                const tr = document.createElement('tr');
+                tr.className = "hover:bg-slate-50 transition border-b border-slate-100";
+
+                let badgeVagasClass = item.vagas > 10 ? 'bg-emerald-100 text-emerald-800' : 'bg-slate-100 text-slate-700';
+
+                tr.innerHTML = `
+                    <td class="py-3 px-4 font-bold text-navy-900">
+                        ${item.trf}
+                        <span class="block text-[10px] font-normal text-slate-500">${item.regiao}</span>
+                    </td>
+                    <td class="py-3 px-4 font-semibold text-slate-800">${item.cargo}</td>
+                    <td class="py-3 px-4">
+                        <span class="inline-block px-2 py-0.5 rounded text-xs font-bold ${badgeVagasClass}">
+                            ${item.vagasLabel}
+                        </span>
+                    </td>
+                    <td class="py-3 px-4 font-bold text-slate-800">${item.remunLabel}</td>
+                    <td class="py-3 px-4 text-xs text-slate-600">${item.concorrLabel}</td>
+                    <td class="py-3 px-4 text-xs">
+                        <span class="font-bold text-accentBlue block">${item.statusTag}</span>
+                        <span class="text-[10px] text-slate-400">Banca: ${item.banca}</span>
+                    </td>
+                    <td class="py-3 px-4 text-center">
+                        <button onclick="openModal(${item.id})" class="bg-blue-50 hover:bg-accentBlue hover:text-white text-accentBlue p-1.5 rounded transition text-xs font-bold">
+                            <i class="fa-solid fa-eye"></i> Detalhes
+                        </button>
+                    </td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        // LÓGICA DE FILTRAGEM MULTIDIMENSIONAL
+        function applyFilters() {
+            const search = document.getElementById('inputSearch').value.toLowerCase();
+            const trf = document.getElementById('selectTRF').value;
+            const cargo = document.getElementById('selectCargo').value;
+            const status = document.getElementById('selectStatus').value;
+
+            filteredData = rawDatabase.filter(item => {
+                const matchSearch = item.trf.toLowerCase().includes(search) ||
+                                    item.cargo.toLowerCase().includes(search) ||
+                                    item.regiao.toLowerCase().includes(search) ||
+                                    item.banca.toLowerCase().includes(search);
+
+                const matchTRF = (trf === 'ALL') || (item.trf === trf);
+                const matchCargo = (cargo === 'ALL') || (item.cat === cargo);
+                const matchStatus = (status === 'ALL') || (item.status === status);
+
+                return matchSearch && matchTRF && matchCargo && matchStatus;
+            });
+
+            if (currentSortColumn) {
+                sortTable(currentSortColumn, false);
+            } else {
+                renderTable(filteredData);
+            }
+        }
+
+        function resetFilters() {
+            document.getElementById('inputSearch').value = '';
+            document.getElementById('selectTRF').value = 'ALL';
+            document.getElementById('selectCargo').value = 'ALL';
+            document.getElementById('selectStatus').value = 'ALL';
+            filteredData = [...rawDatabase];
+            renderTable(filteredData);
+        }
+
+        function filterByTRF(trfCode) {
+            document.getElementById('selectTRF').value = trfCode;
+            applyFilters();
+            document.getElementById('matriz').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // ORDENAÇÃO DE COLUNAS
+        function sortTable(columnKey, toggleDir = true) {
+            if (toggleDir) {
+                if (currentSortColumn === columnKey) {
+                    isAscending = !isAscending;
+                } else {
+                    currentSortColumn = columnKey;
+                    isAscending = true;
+                }
+            }
+
+            filteredData.sort((a, b) => {
+                let valA = a[columnKey];
+                let valB = b[columnKey];
+
+                if (typeof valA === 'string') {
+                    return isAscending ? valA.localeCompare(valB) : valB.localeCompare(valA);
+                } else {
+                    return isAscending ? valA - valB : valB - valA;
+                }
+            });
+
+            renderTable(filteredData);
+        }
+
+        // LÓGICA DO SIMULADOR REMUNERATÓRIO
+        function calculateSalary() {
+            const cargo = document.getElementById('simCargo').value;
+            const aq = parseFloat(document.getElementById('simAQ').value);
+            const dep = parseInt(document.getElementById('simDep').value) || 0;
+            const ano = document.getElementById('simAno').value;
+
+            let vb = 0;
+            let gajPercent = 1.40; // 140% em 2026
+            let gasGae = 0;
+            const auxAlimentacao = 1393.10;
+            const auxPreEscolar = 935.22;
+
+            if (ano === '2024') gajPercent = 1.20;
+            if (ano === '2025') gajPercent = 1.30;
+
+            if (cargo === 'tec_adm') {
+                vb = 3554.02; // Técnico base
+                document.getElementById('rowEsp').style.display = 'none';
+                document.getElementById('rowAQ').style.display = 'flex';
+                document.getElementById('wrapperAQ').style.display = 'block';
+            } else if (cargo === 'tec_pol') {
+                vb = 3554.02;
+                gasGae = vb * 0.35; // GAS 35%
+                document.getElementById('rowEsp').style.display = 'flex';
+                document.getElementById('rowAQ').style.display = 'flex';
+                document.getElementById('wrapperAQ').style.display = 'block';
+            } else if (cargo === 'ana_jud') {
+                vb = 5831.16; // Analista base
+                document.getElementById('rowEsp').style.display = 'none';
+                document.getElementById('rowAQ').style.display = 'flex';
+                document.getElementById('wrapperAQ').style.display = 'block';
+            } else if (cargo === 'ana_ojaf') {
+                vb = 5831.16;
+                gasGae = vb * 0.35; // GAE 35%
+                document.getElementById('rowEsp').style.display = 'flex';
+                document.getElementById('rowAQ').style.display = 'flex';
+                document.getElementById('wrapperAQ').style.display = 'block';
+            } else if (cargo === 'juiz') {
+                vb = 37765.55; // Subsídio fixo
+                gajPercent = 0;
+                gasGae = 0;
+                document.getElementById('rowGAJ').style.display = 'none';
+                document.getElementById('rowEsp').style.display = 'none';
+                document.getElementById('rowAQ').style.display = 'none';
+                document.getElementById('wrapperAQ').style.display = 'none';
+            }
+
+            if (cargo !== 'juiz') {
+                document.getElementById('rowGAJ').style.display = 'flex';
+            }
+
+            const gajVal = vb * gajPercent;
+            const aqVal = vb * aq;
+            const totalPre = dep * auxPreEscolar;
+            const bruto = vb + gajVal + gasGae + aqVal + auxAlimentacao + totalPre;
+            const liquido = bruto * 0.78; // Estimativa com INSS e IRRF
+
+            // Atualização do DOM
+            document.getElementById('outVB').innerText = fmtCurr(vb);
+            document.getElementById('outGAJ').innerText = fmtCurr(gajVal);
+            document.getElementById('outEsp').innerText = fmtCurr(gasGae);
+            document.getElementById('outAQ').innerText = fmtCurr(aqVal);
+            document.getElementById('outAli').innerText = fmtCurr(auxAlimentacao);
+            document.getElementById('outPre').innerText = fmtCurr(totalPre);
+            document.getElementById('outBruto').innerText = fmtCurr(bruto);
+            document.getElementById('outLiquido').innerText = fmtCurr(liquido);
+        }
+
+        function fmtCurr(val) {
+            return val.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+        }
+
+        // LÓGICA DE ABAS (O QUE ESTUDAR)
+        function switchTab(tabKey) {
+            const btnServidores = document.getElementById('tabServidores');
+            const btnMagistratura = document.getElementById('tabMagistratura');
+            const cntServidores = document.getElementById('contentServidores');
+            const cntMagistratura = document.getElementById('contentMagistratura');
+
+            if (tabKey === 'servidores') {
+                btnServidores.className = "px-6 py-3 font-bold text-sm border-b-2 border-accentBlue text-accentBlue focus:outline-none transition";
+                btnMagistratura.className = "px-6 py-3 font-bold text-sm text-slate-500 hover:text-slate-800 border-b-2 border-transparent focus:outline-none transition";
+                cntServidores.classList.remove('hidden');
+                cntMagistratura.classList.add('hidden');
+            } else {
+                btnMagistratura.className = "px-6 py-3 font-bold text-sm border-b-2 border-purple-600 text-purple-700 focus:outline-none transition";
+                btnServidores.className = "px-6 py-3 font-bold text-sm text-slate-500 hover:text-slate-800 border-b-2 border-transparent focus:outline-none transition";
+                cntMagistratura.classList.remove('hidden');
+                cntServidores.classList.add('hidden');
+            }
+        }
+
+        // MODAL DE DETALHES
+        function openModal(id) {
+            const item = rawDatabase.find(x => x.id === id);
+            if (!item) return;
+
+            document.getElementById('modalTitle').innerText = `${item.cargo} (${item.trf})`;
+            document.getElementById('modalBadge').innerText = item.trf;
+
+            document.getElementById('modalBody').innerHTML = `
+                <div class="p-3 bg-slate-50 rounded border border-slate-200 space-y-1">
+                    <p><strong>Abrangência Territorial:</strong> ${item.regiao}</p>
+                    <p><strong>Banca Examinadora:</strong> ${item.banca}</p>
+                    <p><strong>Status Atual:</strong> ${item.statusTag}</p>
+                </div>
+                <div class="space-y-1">
+                    <h4 class="font-bold text-navy-900">Análise de Viabilidade do Certame:</h4>
+                    <p class="leading-relaxed text-slate-600">${item.detalhes}</p>
+                </div>
+            `;
+
+            document.getElementById('modalDetail').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('modalDetail').classList.add('hidden');
+        }
+
+        // INICIALIZAÇÃO DOS GRÁFICOS CHART.JS (CANVAS)
+        function initCharts() {
+            // Chart 1: Vagas por TRF
+            const ctx1 = document.getElementById('chartVagasTRF').getContext('2d');
+            new Chart(ctx1, {
+                type: 'bar',
+                data: {
+                    labels: ['TRF3 (SP/MS)', 'TRF1 (DF/MA)', 'TRF5 (Nordeste)', 'TRF6 (MG)', 'TRF4 (Sul)', 'TRF2 (RJ/ES)'],
+                    datasets: [{
+                        label: 'Vagas Diretas Imediatas',
+                        data: [269, 69, 11, 0, 0, 0],
+                        backgroundColor: '#2563eb',
+                        borderRadius: 6
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    return context.raw > 0 ? `${context.raw} vagas imediatas` : 'Cadastro de Reserva (CR)';
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        y: { beginAtZero: true }
+                    }
+                }
+            });
+
+            // Chart 2: Remuneração Comparativa
+            const ctx2 = document.getElementById('chartRemuneracao').getContext('2d');
+            new Chart(ctx2, {
+                type: 'bar',
+                data: {
+                    labels: ['Técnico Adm.', 'Polícia Jud.', 'Analista Jud.', 'OJAF', 'Juiz Federal'],
+                    datasets: [
+                        {
+                            label: 'Vencimento Básico + GAJ',
+                            data: [8529.65, 8529.65, 13994.78, 13994.78, 37765.55],
+                            backgroundColor: '#1e293b'
+                        },
+                        {
+                            label: 'Gratificação Específica / Benefícios',
+                            data: [1393.10, 2470.35, 1393.10, 3434.01, 1393.10],
+                            backgroundColor: '#d97706'
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: { stacked: true },
+                        y: { stacked: true, beginAtZero: true }
+                    },
+                    plugins: {
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    return `${context.dataset.label}: R$ ${context.raw.toLocaleString('pt-BR')}`;
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+        }
+    </script>
+</body>
+</html>

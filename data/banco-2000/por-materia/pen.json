@@ -1,0 +1,3707 @@
+[
+ {
+  "id": "pen-101",
+  "materia": "Direito Penal",
+  "tema": "Princípios e aplicação da lei penal",
+  "assunto": "Legalidade e vedação de medida provisória",
+  "enunciado": "Medida provisória pode criar crime quando houver urgência e relevância.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "A CF proíbe medida provisória sobre direito penal.",
+  "nivel": 1,
+  "verbetes": [
+   "principios-penais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, arts. 5º, XXXIX, e 62, §1º, I, b; CP, art. 1º"
+ },
+ {
+  "id": "pen-102",
+  "materia": "Direito Penal",
+  "tema": "Princípios e aplicação da lei penal",
+  "assunto": "Norma penal em branco",
+  "enunciado": "Norma penal em branco não viola, por si só, a legalidade, desde que a lei preserve o núcleo essencial da proibição.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "O complemento técnico pode vir de ato infralegal quando autorizado e delimitado pela lei.",
+  "nivel": 2,
+  "verbetes": [
+   "principios-penais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 1º"
+ },
+ {
+  "id": "pen-103",
+  "materia": "Direito Penal",
+  "tema": "Princípios e aplicação da lei penal",
+  "assunto": "Retroatividade da lei mais benéfica",
+  "enunciado": "Lei penal posterior mais benéfica aplica-se a condenação transitada em julgado, cabendo ao juízo da execução aplicá-la.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "Art. 2º, parágrafo único, e Súmula 611/STF.",
+  "nivel": 1,
+  "verbetes": [
+   "lei-penal-no-tempo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 2º, parágrafo único; CF, art. 5º, XL; Súmula 611/STF"
+ },
+ {
+  "id": "pen-104",
+  "materia": "Direito Penal",
+  "tema": "Princípios e aplicação da lei penal",
+  "assunto": "Vedação da lex tertia",
+  "enunciado": "É vedado combinar a pena de uma lei com a causa de diminuição de outra para formar regime híbrido mais favorável.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "Súmula 501/STJ.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-penal-no-tempo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Súmula 501/STJ"
+ },
+ {
+  "id": "pen-105",
+  "materia": "Direito Penal",
+  "tema": "Princípios e aplicação da lei penal",
+  "assunto": "Tempo do crime e crime permanente",
+  "enunciado": "Lei mais grave pode incidir em crime permanente se entrar em vigor antes da cessação da permanência.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "Súmula 711/STF.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-penal-no-tempo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 4º; Súmula 711/STF"
+ },
+ {
+  "id": "pen-106",
+  "materia": "Direito Penal",
+  "tema": "Teoria do crime",
+  "assunto": "Relevância da omissão",
+  "enunciado": "Causa relativamente independente superveniente que, sozinha, produz o resultado rompe a imputação do resultado, permanecendo imputáveis os atos anteriores.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "Art. 13, §1º, do CP.",
+  "nivel": 2,
+  "verbetes": [
+   "teoria-do-crime"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 13, §1º"
+ },
+ {
+  "id": "pen-107",
+  "materia": "Direito Penal",
+  "tema": "Teoria do crime",
+  "assunto": "Dolo eventual e culpa consciente",
+  "enunciado": "Na culpa consciente, o agente prevê o resultado e assume o risco de produzi-lo.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "Assunção do risco caracteriza dolo eventual; na culpa consciente, o agente confia em evitar o resultado.",
+  "nivel": 2,
+  "verbetes": [
+   "teoria-do-crime"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 18, I e II"
+ },
+ {
+  "id": "pen-108",
+  "materia": "Direito Penal",
+  "tema": "Teoria do crime",
+  "assunto": "Erro de tipo",
+  "enunciado": "Erro de tipo evitável sempre gera punição por crime culposo.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "Só há punição culposa se a lei prever modalidade culposa.",
+  "nivel": 2,
+  "verbetes": [
+   "teoria-do-crime"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 20"
+ },
+ {
+  "id": "pen-109",
+  "materia": "Direito Penal",
+  "tema": "Teoria do crime",
+  "assunto": "Desistência voluntária e arrependimento eficaz",
+  "enunciado": "Na desistência voluntária, o agente responde pelos atos já praticados, mas não por tentativa do crime inicialmente pretendido.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "Art. 15 do CP.",
+  "nivel": 1,
+  "verbetes": [
+   "teoria-do-crime"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 15"
+ },
+ {
+  "id": "pen-110",
+  "materia": "Direito Penal",
+  "tema": "Teoria do crime",
+  "assunto": "Excesso nas excludentes de ilicitude",
+  "enunciado": "O excesso culposo em legítima defesa é impunível porque a conduta começou justificada.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "O art. 23, parágrafo único, pune excesso doloso ou culposo.",
+  "nivel": 2,
+  "verbetes": [
+   "teoria-do-crime"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 23, parágrafo único"
+ },
+ {
+  "id": "pen-111",
+  "materia": "Direito Penal",
+  "tema": "Culpabilidade e concurso de pessoas",
+  "assunto": "Embriaguez voluntária",
+  "enunciado": "Embriaguez voluntária completa exclui imputabilidade penal.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "A embriaguez voluntária ou culposa não exclui imputabilidade.",
+  "nivel": 1,
+  "verbetes": [
+   "culpabilidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 28, II"
+ },
+ {
+  "id": "pen-112",
+  "materia": "Direito Penal",
+  "tema": "Culpabilidade e concurso de pessoas",
+  "assunto": "Coação física e coação moral irresistível",
+  "enunciado": "Coação física irresistível afasta a conduta; coação moral irresistível afasta a culpabilidade do coagido.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "A primeira elimina voluntariedade; a segunda incide no art. 22.",
+  "nivel": 3,
+  "verbetes": [
+   "culpabilidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 22"
+ },
+ {
+  "id": "pen-113",
+  "materia": "Direito Penal",
+  "tema": "Culpabilidade e concurso de pessoas",
+  "assunto": "Concurso de pessoas e circunstâncias elementares",
+  "enunciado": "Particular que conhece a condição funcional do comparsa pode responder por peculato, porque a elementar se comunica.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "Arts. 29 e 30 do CP.",
+  "nivel": 2,
+  "verbetes": [
+   "concurso-de-pessoas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, arts. 29 e 30"
+ },
+ {
+  "id": "pen-114",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a administração pública",
+  "assunto": "Peculato: objeto material",
+  "enunciado": "Bem particular pode ser objeto material de peculato quando está na posse funcional do servidor.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "O art. 312 menciona bem móvel público ou particular.",
+  "nivel": 1,
+  "verbetes": [
+   "crimes-funcionais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 312"
+ },
+ {
+  "id": "pen-115",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a administração pública",
+  "assunto": "Emprego irregular de verbas",
+  "enunciado": "Aplicar verba pública em finalidade pública diversa da fixada em lei configura necessariamente peculato-desvio.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "Pode configurar emprego irregular de verbas do art. 315; peculato exige proveito próprio ou alheio.",
+  "nivel": 3,
+  "verbetes": [
+   "crimes-funcionais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, arts. 312 e 315"
+ },
+ {
+  "id": "pen-116",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a administração pública",
+  "assunto": "Peculato culposo e reparação do dano",
+  "enunciado": "Reparação do dano antes da sentença irrecorrível extingue a punibilidade do peculato culposo.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "Art. 312, §3º.",
+  "nivel": 1,
+  "verbetes": [
+   "crimes-funcionais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 312, §3º"
+ },
+ {
+  "id": "pen-117",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a administração pública",
+  "assunto": "Inserção de dados falsos em sistemas",
+  "enunciado": "O art. 313-A pode ser praticado por qualquer servidor, ainda que não autorizado a operar o sistema.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "A autorização é elementar expressa.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-funcionais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 313-A"
+ },
+ {
+  "id": "pen-118",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a administração pública",
+  "assunto": "Concussão: crime formal",
+  "enunciado": "Concussão consuma-se com a exigência de vantagem indevida, ainda que nada seja recebido.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "Crime formal; recebimento é exaurimento.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-funcionais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 316"
+ },
+ {
+  "id": "pen-119",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a administração pública",
+  "assunto": "Corrupção passiva privilegiada",
+  "enunciado": "Servidor que retarda ato por pedido de amigo, sem vantagem, pratica corrupção passiva privilegiada, não prevaricação.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "O móvel externo enquadra-se no art. 317, §2º.",
+  "nivel": 3,
+  "verbetes": [
+   "crimes-funcionais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 317, §2º"
+ },
+ {
+  "id": "pen-120",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a administração pública",
+  "assunto": "Desobediência",
+  "enunciado": "Toda recusa pacífica a entregar documento solicitado por agente público configura desobediência.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "É preciso examinar ordem legal, dolo, sanção específica e eventual não autoincriminação.",
+  "nivel": 3,
+  "verbetes": [
+   "crimes-funcionais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 330"
+ },
+ {
+  "id": "pen-121",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a administração pública",
+  "assunto": "Corrupção ativa",
+  "enunciado": "Particular que paga vantagem exigida por servidor em concussão pratica necessariamente corrupção ativa.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "Pagar por submissão à exigência não equivale a oferecer ou prometer.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-funcionais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 333"
+ },
+ {
+  "id": "pen-122",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a administração pública",
+  "assunto": "Tráfico de influência",
+  "enunciado": "O tráfico de influência somente pode ser praticado por particular e apenas em relação a servidores do Poder Executivo.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "O tipo não contém essas limitações.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-funcionais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 332"
+ },
+ {
+  "id": "pen-123",
+  "materia": "Direito Penal",
+  "tema": "Crimes licitatórios",
+  "assunto": "Contratação direta ilegal",
+  "enunciado": "Mera inobservância de formalidade em hipótese legal de contratação direta integra, por si só, o atual art. 337-E do CP.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "O texto atual exige contratação direta fora das hipóteses previstas em lei.",
+  "nivel": 3,
+  "verbetes": [
+   "crimes-licitatorios"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 337-E"
+ },
+ {
+  "id": "pen-124",
+  "materia": "Direito Penal",
+  "tema": "Crimes licitatórios",
+  "assunto": "Frustração do caráter competitivo",
+  "enunciado": "Frustrar a competição exige intuito de obter vantagem decorrente da adjudicação.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "Elemento subjetivo expresso no art. 337-F.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-licitatorios"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 337-F"
+ },
+ {
+  "id": "pen-125",
+  "materia": "Direito Penal",
+  "tema": "Crimes licitatórios",
+  "assunto": "Violação da ordem cronológica de pagamentos",
+  "enunciado": "Pagar fatura com preterição da ordem cronológica pode configurar o art. 337-H.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "O tipo também alcança modificações ou vantagens contratuais irregulares.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-licitatorios"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 337-H"
+ },
+ {
+  "id": "pen-126",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra as finanças públicas",
+  "assunto": "Aumento de despesa com pessoal no fim do mandato",
+  "enunciado": "O art. 359-G alcança ato que aumenta despesa total com pessoal nos 180 dias anteriores ao final do mandato ou legislatura.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "Literalidade do tipo.",
+  "nivel": 1,
+  "verbetes": [
+   "crimes-financas-publicas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 359-G"
+ },
+ {
+  "id": "pen-127",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra as finanças públicas",
+  "assunto": "Assunção de obrigação no fim do mandato",
+  "enunciado": "Assumir obrigação nos dois últimos quadrimestres do mandato é sempre crime, ainda que exista disponibilidade de caixa suficiente.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "E",
+  "justificativa": "O art. 359-C exige obrigação que não possa ser paga no mesmo exercício ou sem suficiente disponibilidade de caixa.",
+  "nivel": 3,
+  "verbetes": [
+   "crimes-financas-publicas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 359-C"
+ },
+ {
+  "id": "pen-128",
+  "materia": "Direito Penal",
+  "tema": "Extinção da punibilidade e prescrição",
+  "assunto": "Suspensão da prescrição durante o ANPP",
+  "enunciado": "Durante a vigência de ANPP ainda não cumprido nem rescindido, a prescrição fica suspensa.",
+  "alternativas": {
+   "C": "Certo",
+   "E": "Errado"
+  },
+  "gabarito": "C",
+  "justificativa": "Art. 116, IV, do CP.",
+  "nivel": 1,
+  "verbetes": [
+   "prescricao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "certo_errado",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 116, IV"
+ },
+ {
+  "id": "pen-129",
+  "materia": "Direito Penal",
+  "tema": "Lei penal no espaço e territorialidade",
+  "assunto": "Lugar do crime",
+  "enunciado": "Quanto ao lugar do crime, o Código Penal adota a teoria:",
+  "alternativas": {
+   "A": "da atividade, considerando-se apenas o local da conduta",
+   "B": "da intenção, considerando-se o local visado pelo agente",
+   "C": "da ubiquidade, considerando-se praticado o crime onde ocorreu a ação ou omissão, no todo ou em parte, e também onde se produziu ou deveria produzir-se o resultado",
+   "D": "do domicílio, considerando-se a residência do autor do fato",
+   "E": "do resultado, considerando-se apenas o local em que se consumou o crime"
+  },
+  "gabarito": "C",
+  "justificativa": "A ubiquidade rege o lugar do crime; o tempo do crime segue a teoria da atividade. O mnemônico usual é LUTA: lugar, ubiquidade; tempo, atividade.",
+  "nivel": 1,
+  "verbetes": [
+   "lei-penal-no-espaco"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 6º"
+ },
+ {
+  "id": "pen-130",
+  "materia": "Direito Penal",
+  "tema": "Lei penal no espaço e territorialidade",
+  "assunto": "Territorialidade temperada",
+  "enunciado": "A regra da territorialidade adotada pelo Código Penal é qualificada como temperada porque:",
+  "alternativas": {
+   "A": "afasta integralmente a aplicação de tratados internacionais",
+   "B": "permite ao juiz escolher a lei aplicável conforme a gravidade do delito",
+   "C": "condiciona a aplicação da lei nacional à nacionalidade do agente",
+   "D": "aplica-se a lei brasileira ao crime cometido no território nacional, sem prejuízo de convenções, tratados e regras de direito internacional",
+   "E": "sujeita todo crime cometido no exterior à lei brasileira"
+  },
+  "gabarito": "D",
+  "justificativa": "A ressalva final do dispositivo é o que tempera a regra, permitindo que imunidades diplomáticas e compromissos internacionais afastem a jurisdição brasileira.",
+  "nivel": 1,
+  "verbetes": [
+   "lei-penal-no-espaco"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 5º, caput"
+ },
+ {
+  "id": "pen-131",
+  "materia": "Direito Penal",
+  "tema": "Lei penal no espaço e territorialidade",
+  "assunto": "Território por extensão",
+  "enunciado": "Consideram-se extensão do território nacional, para fins penais:",
+  "alternativas": {
+   "A": "as representações diplomáticas brasileiras no exterior",
+   "B": "as embarcações e aeronaves brasileiras de natureza pública ou a serviço do governo, onde quer que se encontrem, e as de natureza privada em alto-mar ou espaço aéreo correspondente",
+   "C": "todas as embarcações brasileiras, inclusive em mar territorial estrangeiro",
+   "D": "apenas as embarcações e aeronaves militares em território estrangeiro",
+   "E": "somente as aeronaves civis registradas no país"
+  },
+  "gabarito": "B",
+  "justificativa": "Embaixadas não constituem extensão do território, apesar da crença comum: a inviolabilidade decorre de imunidade diplomática, instituto distinto.",
+  "nivel": 1,
+  "verbetes": [
+   "lei-penal-no-espaco"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 5º, §§1º e 2º"
+ },
+ {
+  "id": "pen-132",
+  "materia": "Direito Penal",
+  "tema": "Lei penal no espaço e territorialidade",
+  "assunto": "Extraterritorialidade incondicionada",
+  "enunciado": "Sujeitam-se à lei brasileira, ainda que absolvidos ou condenados no estrangeiro, os crimes:",
+  "alternativas": {
+   "A": "cometidos em aeronaves privadas brasileiras no exterior",
+   "B": "praticados por brasileiro em qualquer hipótese",
+   "C": "contra a vida ou a liberdade do Presidente da República, contra o patrimônio ou a fé pública de entes federativos, contra a administração pública por quem está a seu serviço e de genocídio quando o agente for brasileiro ou domiciliado no Brasil",
+   "D": "praticados contra brasileiro fora do território nacional",
+   "E": "que a lei estrangeira também considere puníveis"
+  },
+  "gabarito": "C",
+  "justificativa": "São as quatro hipóteses de extraterritorialidade incondicionada. Nelas não se exige entrada do agente no território nacional nem dupla incriminação.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-penal-no-espaco"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 7º, I, e §1º"
+ },
+ {
+  "id": "pen-133",
+  "materia": "Direito Penal",
+  "tema": "Lei penal no espaço e territorialidade",
+  "assunto": "Extraterritorialidade condicionada",
+  "enunciado": "Nas hipóteses de extraterritorialidade condicionada, a aplicação da lei brasileira depende, entre outros requisitos, de:",
+  "alternativas": {
+   "A": "autorização prévia do país onde o crime foi cometido",
+   "B": "nacionalidade brasileira da vítima, em qualquer caso",
+   "C": "gravidade da pena cominada, superior a quatro anos",
+   "D": "requerimento da vítima ou de seu representante legal",
+   "E": "entrar o agente no território nacional, ser o fato punível também no país em que praticado e não ter sido o agente absolvido ou cumprido pena no estrangeiro"
+  },
+  "gabarito": "E",
+  "justificativa": "Os requisitos são cumulativos e incluem ainda estar o crime entre aqueles pelos quais a lei brasileira autoriza extradição e não ter sido o agente perdoado ou extinta a punibilidade.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-penal-no-espaco"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 7º, II, e §2º"
+ },
+ {
+  "id": "pen-134",
+  "materia": "Direito Penal",
+  "tema": "Lei penal no espaço e territorialidade",
+  "assunto": "Pena cumprida no estrangeiro",
+  "enunciado": "A pena cumprida no estrangeiro pelo mesmo crime:",
+  "alternativas": {
+   "A": "somente é considerada mediante tratado específico",
+   "B": "acarreta aumento da pena por reincidência internacional",
+   "C": "é integralmente desconsiderada pela lei brasileira",
+   "D": "atenua a pena imposta no Brasil quando diversa, ou nela é computada quando idêntica",
+   "E": "impede em qualquer hipótese nova persecução no Brasil"
+  },
+  "gabarito": "D",
+  "justificativa": "A regra evita o bis in idem material sem afastar a jurisdição brasileira, especialmente relevante nas hipóteses de extraterritorialidade incondicionada.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-penal-no-espaco"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 8º"
+ },
+ {
+  "id": "pen-135",
+  "materia": "Direito Penal",
+  "tema": "Lei penal no espaço e territorialidade",
+  "assunto": "Eficácia de sentença estrangeira",
+  "enunciado": "A homologação de sentença penal estrangeira, no Brasil, é exigida para:",
+  "alternativas": {
+   "A": "computar no Brasil a pena já cumprida no exterior",
+   "B": "produzir qualquer efeito no território nacional",
+   "C": "obrigar o condenado à reparação do dano, a restituições e a outros efeitos civis, bem como para sujeitá-lo a medida de segurança",
+   "D": "reconhecer a reincidência do agente",
+   "E": "aplicar a lei brasileira nas hipóteses de extraterritorialidade"
+  },
+  "gabarito": "C",
+  "justificativa": "A reincidência independe de homologação, bastando a prova da condenação anterior. A homologação é exigida apenas para os dois efeitos previstos no dispositivo.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-penal-no-espaco"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 9º; CP, art. 63"
+ },
+ {
+  "id": "pen-136",
+  "materia": "Direito Penal",
+  "tema": "Lei penal no espaço e territorialidade",
+  "assunto": "Contagem de prazos penais",
+  "enunciado": "Na contagem dos prazos de natureza penal:",
+  "alternativas": {
+   "A": "inclui-se o dia do começo, contam-se os dias segundo o calendário comum e não se prorroga o vencimento em feriado",
+   "B": "contam-se apenas os dias úteis",
+   "C": "exclui-se o dia do começo e inclui-se o do vencimento, como nos prazos processuais",
+   "D": "o prazo é sempre suspenso durante as férias forenses",
+   "E": "aplica-se subsidiariamente a contagem prevista no Código de Processo Civil"
+  },
+  "gabarito": "A",
+  "justificativa": "A distinção é decisiva na prescrição e no cumprimento de pena: prazo penal computa o dia inicial, ao contrário do processual, que o exclui.",
+  "nivel": 3,
+  "verbetes": [
+   "lei-penal-no-espaco"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 10"
+ },
+ {
+  "id": "pen-137",
+  "materia": "Direito Penal",
+  "tema": "Teoria do crime: tipicidade e nexo causal",
+  "assunto": "Teoria da equivalência dos antecedentes",
+  "enunciado": "Quanto ao nexo de causalidade, o Código Penal adota como regra a teoria:",
+  "alternativas": {
+   "A": "da causalidade adequada, restrita às condições idôneas a produzir o resultado",
+   "B": "da imputação objetiva, fundada na criação de risco proibido",
+   "C": "da conditio sine qua non aplicada apenas aos crimes omissivos",
+   "D": "da causa próxima, limitada ao último antecedente relevante",
+   "E": "da equivalência dos antecedentes, considerando-se causa a ação ou omissão sem a qual o resultado não teria ocorrido"
+  },
+  "gabarito": "E",
+  "justificativa": "A teoria é temperada pelo dolo e pela culpa, que limitam a regressão ao infinito, e pela regra da superveniência de causa relativamente independente.",
+  "nivel": 1,
+  "verbetes": [
+   "teoria-do-crime",
+   "nexo-causal"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 13, caput"
+ },
+ {
+  "id": "pen-138",
+  "materia": "Direito Penal",
+  "tema": "Teoria do crime: tipicidade e nexo causal",
+  "assunto": "Crime consumado e tentado",
+  "enunciado": "Considera-se tentado o crime quando:",
+  "alternativas": {
+   "A": "os atos praticados permanecem na fase preparatória",
+   "B": "o agente desiste voluntariamente de prosseguir na execução",
+   "C": "iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente",
+   "D": "o agente impede que o resultado se produza",
+   "E": "o meio empregado é absolutamente ineficaz"
+  },
+  "gabarito": "C",
+  "justificativa": "As alternativas seguintes descrevem desistência voluntária, arrependimento eficaz, atos preparatórios impuníveis e crime impossível, institutos com disciplina própria.",
+  "nivel": 1,
+  "verbetes": [
+   "teoria-do-crime"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 14, II"
+ },
+ {
+  "id": "pen-139",
+  "materia": "Direito Penal",
+  "tema": "Teoria do crime: tipicidade e nexo causal",
+  "assunto": "Crime impossível",
+  "enunciado": "Não se pune a tentativa quando:",
+  "alternativas": {
+   "A": "o resultado deixa de ocorrer por intervenção de terceiro",
+   "B": "o meio empregado revela-se relativamente ineficaz",
+   "C": "a vítima não sofre prejuízo patrimonial",
+   "D": "por ineficácia absoluta do meio ou por absoluta impropriedade do objeto, é impossível consumar-se o crime",
+   "E": "o agente é primário e de bons antecedentes"
+  },
+  "gabarito": "D",
+  "justificativa": "A absolutidade é o critério: ineficácia ou impropriedade meramente relativas configuram tentativa punível, e não crime impossível.",
+  "nivel": 1,
+  "verbetes": [
+   "teoria-do-crime"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 17"
+ },
+ {
+  "id": "pen-140",
+  "materia": "Direito Penal",
+  "tema": "Teoria do crime: tipicidade e nexo causal",
+  "assunto": "Arrependimento posterior",
+  "enunciado": "O arrependimento posterior, causa de diminuição de pena, exige:",
+  "alternativas": {
+   "A": "confissão espontânea perante a autoridade policial",
+   "B": "primariedade e bons antecedentes do agente",
+   "C": "reparação do dano a qualquer tempo, inclusive após a sentença",
+   "D": "crime praticado sem concurso de pessoas",
+   "E": "crime cometido sem violência ou grave ameaça à pessoa, com reparação do dano ou restituição da coisa por ato voluntário do agente até o recebimento da denúncia ou queixa"
+  },
+  "gabarito": "E",
+  "justificativa": "A redução é de um a dois terços. Se a reparação ocorre após o recebimento da denúncia, incide apenas a atenuante genérica, de efeito mais restrito.",
+  "nivel": 1,
+  "verbetes": [
+   "teoria-do-crime"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 16; CP, art. 65, III, b"
+ },
+ {
+  "id": "pen-141",
+  "materia": "Direito Penal",
+  "tema": "Teoria do crime: tipicidade e nexo causal",
+  "assunto": "Superveniência de causa independente",
+  "enunciado": "A superveniência de causa relativamente independente que por si só produziu o resultado:",
+  "alternativas": {
+   "A": "converte o crime doloso em culposo",
+   "B": "exclui a imputação do resultado, respondendo o agente pelos fatos anteriores que já constituam crime",
+   "C": "não interfere na imputação, que permanece integral",
+   "D": "afasta a ilicitude da conduta anterior",
+   "E": "exclui a tipicidade de toda a conduta praticada"
+  },
+  "gabarito": "B",
+  "justificativa": "O exemplo clássico é o da vítima ferida que morre em incêndio do hospital: rompida a linha causal, o agente responde por tentativa, e não pelo resultado morte.",
+  "nivel": 2,
+  "verbetes": [
+   "nexo-causal",
+   "teoria-do-crime"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 13, §1º"
+ },
+ {
+  "id": "pen-142",
+  "materia": "Direito Penal",
+  "tema": "Teoria do crime: tipicidade e nexo causal",
+  "assunto": "Omissão penalmente relevante",
+  "enunciado": "O dever de agir, que torna a omissão penalmente relevante, incumbe a quem:",
+  "alternativas": {
+   "A": "tenha vínculo de parentesco com a vítima",
+   "B": "exerça função pública de qualquer natureza",
+   "C": "disponha de meios materiais para evitar o resultado",
+   "D": "tenha por lei obrigação de cuidado, proteção ou vigilância, de outra forma assumiu a responsabilidade de impedir o resultado, ou com seu comportamento anterior criou o risco de sua ocorrência",
+   "E": "presencie a prática do crime, em qualquer circunstância"
+  },
+  "gabarito": "D",
+  "justificativa": "As três hipóteses são taxativas e definem o garantidor. Fora delas, a omissão pode caracterizar o crime autônomo de omissão de socorro, mas não a imputação do resultado.",
+  "nivel": 2,
+  "verbetes": [
+   "teoria-do-crime",
+   "nexo-causal"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 13, §2º"
+ },
+ {
+  "id": "pen-143",
+  "materia": "Direito Penal",
+  "tema": "Teoria do crime: tipicidade e nexo causal",
+  "assunto": "Desistência voluntária e arrependimento eficaz",
+  "enunciado": "Na desistência voluntária e no arrependimento eficaz, o agente:",
+  "alternativas": {
+   "A": "tem a pena diminuída de um a dois terços",
+   "B": "responde pelo crime na forma tentada, com atenuante",
+   "C": "responde pelo crime consumado, com redução de pena",
+   "D": "responde apenas pelos atos já praticados, afastando-se a punição pela tentativa",
+   "E": "fica isento de qualquer responsabilidade penal"
+  },
+  "gabarito": "D",
+  "justificativa": "A distinção entre os dois institutos está no momento: na desistência o agente interrompe a execução; no arrependimento eficaz, esgota-a e depois impede o resultado.",
+  "nivel": 2,
+  "verbetes": [
+   "teoria-do-crime"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 15"
+ },
+ {
+  "id": "pen-144",
+  "materia": "Direito Penal",
+  "tema": "Teoria do crime: tipicidade e nexo causal",
+  "assunto": "Crimes que não admitem tentativa",
+  "enunciado": "Não admitem, em regra, a forma tentada os crimes:",
+  "alternativas": {
+   "A": "culposos, preterdolosos, omissivos próprios, unissubsistentes e habituais",
+   "B": "dolosos plurissubsistentes e materiais",
+   "C": "formais e de mera conduta praticados por ação",
+   "D": "qualificados pelo resultado quando este é doloso",
+   "E": "comissivos por omissão praticados por garantidor"
+  },
+  "gabarito": "A",
+  "justificativa": "O critério é a impossibilidade de fracionar o iter criminis ou a ausência de vontade dirigida ao resultado, elementos indispensáveis à configuração da tentativa.",
+  "nivel": 2,
+  "verbetes": [
+   "teoria-do-crime"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 14, II, e parágrafo único"
+ },
+ {
+  "id": "pen-145",
+  "materia": "Direito Penal",
+  "tema": "Teoria do crime: tipicidade e nexo causal",
+  "assunto": "Princípio da insignificância",
+  "enunciado": "A aplicação do princípio da insignificância, segundo a jurisprudência dos tribunais superiores, exige:",
+  "alternativas": {
+   "A": "confissão espontânea acompanhada de reparação do dano",
+   "B": "exclusivamente valor patrimonial inferior ao salário mínimo",
+   "C": "ausência de antecedentes criminais registrados",
+   "D": "primariedade do agente, como único requisito",
+   "E": "mínima ofensividade da conduta, ausência de periculosidade social da ação, reduzido grau de reprovabilidade do comportamento e inexpressividade da lesão jurídica"
+  },
+  "gabarito": "E",
+  "justificativa": "Os quatro vetores são cumulativos e afastam a tipicidade material. Súmula do STJ obsta, em regra, sua aplicação aos crimes contra a Administração Pública.",
+  "nivel": 2,
+  "verbetes": [
+   "teoria-do-crime",
+   "principios-penais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Jurisprudência STF (HC 84.412) e STJ; Súmula 599/STJ"
+ },
+ {
+  "id": "pen-146",
+  "materia": "Direito Penal",
+  "tema": "Teoria do crime: tipicidade e nexo causal",
+  "assunto": "Crime preterdoloso",
+  "enunciado": "O crime preterdoloso caracteriza-se por:",
+  "alternativas": {
+   "A": "culpa na conduta e dolo no resultado",
+   "B": "conduta antecedente dolosa e resultado agravador culposo, respondendo o agente pelo resultado mais grave se o houver causado ao menos culposamente",
+   "C": "ausência de vínculo subjetivo entre conduta e resultado",
+   "D": "responsabilidade objetiva pelo resultado agravador",
+   "E": "dolo tanto na conduta quanto no resultado agravador"
+  },
+  "gabarito": "B",
+  "justificativa": "A exigência de ao menos culpa quanto ao resultado agravador afasta a responsabilidade penal objetiva, vedada pelo sistema desde a reforma de 1984.",
+  "nivel": 3,
+  "verbetes": [
+   "teoria-do-crime"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 19"
+ },
+ {
+  "id": "pen-147",
+  "materia": "Direito Penal",
+  "tema": "Teoria do crime: tipicidade e nexo causal",
+  "assunto": "Crime material, formal e de mera conduta",
+  "enunciado": "A distinção entre crime formal e crime de mera conduta reside em que o crime formal:",
+  "alternativas": {
+   "A": "exige a produção do resultado naturalístico para consumar-se",
+   "B": "descreve resultado naturalístico cuja produção é dispensável para a consumação, ao passo que o de mera conduta não prevê resultado naturalístico algum",
+   "C": "não admite a modalidade tentada em nenhuma hipótese",
+   "D": "prescinde de conduta voluntária do agente",
+   "E": "é sempre punível a título de culpa"
+  },
+  "gabarito": "B",
+  "justificativa": "No crime formal, a produção do resultado configura mero exaurimento, relevante para a dosimetria. A concussão é exemplo clássico dessa categoria.",
+  "nivel": 3,
+  "verbetes": [
+   "teoria-do-crime"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 14, I; CP, art. 316"
+ },
+ {
+  "id": "pen-148",
+  "materia": "Direito Penal",
+  "tema": "Teoria do crime: tipicidade e nexo causal",
+  "assunto": "Tipicidade formal e material",
+  "enunciado": "A distinção entre tipicidade formal e tipicidade material implica reconhecer que:",
+  "alternativas": {
+   "A": "os dois conceitos são equivalentes na dogmática contemporânea",
+   "B": "a subsunção do fato à descrição legal não basta, exigindo-se ainda lesão ou perigo de lesão relevante ao bem jurídico tutelado",
+   "C": "a tipicidade material aplica-se somente aos crimes culposos",
+   "D": "a tipicidade formal é aferida apenas após o exame da culpabilidade",
+   "E": "a tipicidade material dispensa a previsão legal da conduta"
+  },
+  "gabarito": "B",
+  "justificativa": "É nesse plano que opera o princípio da insignificância: a conduta permanece formalmente típica, mas a ausência de lesão relevante afasta a tipicidade material.",
+  "nivel": 3,
+  "verbetes": [
+   "teoria-do-crime",
+   "principios-penais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 1º; jurisprudência STF sobre tipicidade material"
+ },
+ {
+  "id": "pen-149",
+  "materia": "Direito Penal",
+  "tema": "Excludentes de ilicitude",
+  "assunto": "Rol das excludentes",
+  "enunciado": "Não há crime quando o agente pratica o fato:",
+  "alternativas": {
+   "A": "por embriaguez completa proveniente de caso fortuito",
+   "B": "em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito",
+   "C": "em erro sobre elemento constitutivo do tipo",
+   "D": "em razão de doença mental que suprima a capacidade de entendimento",
+   "E": "sob coação moral irresistível ou obediência hierárquica"
+  },
+  "gabarito": "B",
+  "justificativa": "As demais alternativas descrevem causas excludentes de culpabilidade, e não de ilicitude. A distinção é sistematicamente cobrada em provas.",
+  "nivel": 1,
+  "verbetes": [
+   "excludentes-de-ilicitude"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 23"
+ },
+ {
+  "id": "pen-150",
+  "materia": "Direito Penal",
+  "tema": "Excludentes de ilicitude",
+  "assunto": "Legítima defesa",
+  "enunciado": "Age em legítima defesa quem:",
+  "alternativas": {
+   "A": "atua em cumprimento de ordem de superior hierárquico",
+   "B": "pratica o fato para salvar de perigo atual direito próprio, sacrificando bem alheio",
+   "C": "reage a agressão já cessada, para restabelecer a situação anterior",
+   "D": "usando moderadamente dos meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem",
+   "E": "repele agressão futura e previsível a direito próprio"
+  },
+  "gabarito": "D",
+  "justificativa": "A atualidade ou iminência da agressão é requisito: reação a agressão futura configura mera prevenção e, a agressão cessada, vingança, ambas ilícitas.",
+  "nivel": 1,
+  "verbetes": [
+   "excludentes-de-ilicitude"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 25"
+ },
+ {
+  "id": "pen-151",
+  "materia": "Direito Penal",
+  "tema": "Excludentes de ilicitude",
+  "assunto": "Estado de necessidade",
+  "enunciado": "O estado de necessidade não pode ser invocado por quem:",
+  "alternativas": {
+   "A": "agiu para salvar direito de terceiro",
+   "B": "encontrava-se diante de perigo atual",
+   "C": "tinha o dever legal de enfrentar o perigo",
+   "D": "não provocou o perigo por sua vontade",
+   "E": "sacrificou bem de valor inferior ao preservado"
+  },
+  "gabarito": "C",
+  "justificativa": "A ressalva alcança bombeiros, policiais e salva-vidas quanto aos riscos inerentes à função, sem exigir, contudo, sacrifício desproporcional da própria vida.",
+  "nivel": 2,
+  "verbetes": [
+   "excludentes-de-ilicitude"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 24, §1º"
+ },
+ {
+  "id": "pen-152",
+  "materia": "Direito Penal",
+  "tema": "Excludentes de ilicitude",
+  "assunto": "Excesso nas excludentes",
+  "enunciado": "O agente que, em situação inicialmente amparada por excludente de ilicitude, ultrapassa os limites da justificante:",
+  "alternativas": {
+   "A": "responde pelo excesso, doloso ou culposo, conforme o elemento subjetivo verificado",
+   "B": "fica isento de pena por inexigibilidade de conduta diversa",
+   "C": "responde apenas quando o excesso for doloso",
+   "D": "permanece integralmente amparado pela excludente",
+   "E": "tem a pena reduzida de um a dois terços, sem responder pelo excesso"
+  },
+  "gabarito": "A",
+  "justificativa": "A punição do excesso culposo pressupõe previsão legal da modalidade culposa para o crime correspondente, exigência decorrente da excepcionalidade do crime culposo.",
+  "nivel": 2,
+  "verbetes": [
+   "excludentes-de-ilicitude"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 23, parágrafo único; CP, art. 18, parágrafo único"
+ },
+ {
+  "id": "pen-153",
+  "materia": "Direito Penal",
+  "tema": "Excludentes de ilicitude",
+  "assunto": "Estrito cumprimento de dever legal",
+  "enunciado": "O estrito cumprimento de dever legal, como excludente de ilicitude:",
+  "alternativas": {
+   "A": "dispensa a existência de norma que imponha o dever",
+   "B": "afasta a responsabilidade ainda que a atuação exceda os limites legais",
+   "C": "alcança qualquer ordem emanada de superior hierárquico",
+   "D": "exige que o dever decorra de lei em sentido amplo e que a atuação se contenha nos limites por ela traçados",
+   "E": "aplica-se exclusivamente a integrantes das forças de segurança"
+  },
+  "gabarito": "D",
+  "justificativa": "O advérbio estritamente delimita a excludente: transposto o limite legal, a conduta recai no excesso e o agente responde por ele, doloso ou culposo.",
+  "nivel": 2,
+  "verbetes": [
+   "excludentes-de-ilicitude"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 23, III, primeira parte"
+ },
+ {
+  "id": "pen-154",
+  "materia": "Direito Penal",
+  "tema": "Excludentes de ilicitude",
+  "assunto": "Legítima defesa e agente de segurança",
+  "enunciado": "O agente de segurança pública que repele agressão injusta durante operação policial:",
+  "alternativas": {
+   "A": "está isento de responsabilidade por qualquer resultado produzido",
+   "B": "não pode invocar excludente alguma, por atuar em serviço",
+   "C": "atua necessariamente em estrito cumprimento de dever legal, afastada a legítima defesa",
+   "D": "responde objetivamente pelo resultado, independentemente das circunstâncias",
+   "E": "pode ter sua conduta amparada por legítima defesa, própria ou de terceiro, sem prejuízo da análise da moderação dos meios empregados"
+  },
+  "gabarito": "E",
+  "justificativa": "As excludentes não se excluem entre si e podem incidir conjuntamente. Em qualquer delas, a moderação e a necessidade dos meios permanecem sujeitas a exame.",
+  "nivel": 2,
+  "verbetes": [
+   "excludentes-de-ilicitude",
+   "uso-da-forca"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, arts. 23, II e III, e 25"
+ },
+ {
+  "id": "pen-155",
+  "materia": "Direito Penal",
+  "tema": "Excludentes de ilicitude",
+  "assunto": "Legítima defesa putativa",
+  "enunciado": "A legítima defesa putativa, em que o agente supõe por erro situação que tornaria lícita sua conduta:",
+  "alternativas": {
+   "A": "acarreta sempre a punição pelo crime doloso consumado",
+   "B": "equivale ao excesso doloso na legítima defesa",
+   "C": "constitui descriminante putativa, isentando de pena se o erro for escusável e permitindo punição culposa se inescusável e prevista a modalidade",
+   "D": "não produz qualquer efeito sobre a responsabilidade penal",
+   "E": "constitui excludente de ilicitude, como a legítima defesa real"
+  },
+  "gabarito": "C",
+  "justificativa": "A putativa não exclui a ilicitude, pois a agressão não existe: opera no plano do erro. A defesa real, essa sim, torna a conduta lícita.",
+  "nivel": 3,
+  "verbetes": [
+   "excludentes-de-ilicitude",
+   "erro-penal"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 20, §1º"
+ },
+ {
+  "id": "pen-156",
+  "materia": "Direito Penal",
+  "tema": "Excludentes de ilicitude",
+  "assunto": "Consentimento do ofendido",
+  "enunciado": "O consentimento do ofendido, como causa supralegal de exclusão da ilicitude:",
+  "alternativas": {
+   "A": "produz efeito ainda quando manifestado após a consumação",
+   "B": "dispensa a capacidade de compreensão do titular do bem",
+   "C": "está expressamente previsto no rol legal das excludentes",
+   "D": "aplica-se a qualquer bem jurídico, inclusive a vida",
+   "E": "exige bem jurídico disponível, capacidade do titular e manifestação anterior ou concomitante à conduta"
+  },
+  "gabarito": "E",
+  "justificativa": "Trata-se de construção doutrinária e jurisprudencial, ausente do rol legal. Quando o consentimento integra o próprio tipo, sua presença exclui a tipicidade, e não a ilicitude.",
+  "nivel": 3,
+  "verbetes": [
+   "excludentes-de-ilicitude"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Causa supralegal; CP, art. 23 (rol legal), por interpretação doutrinária"
+ },
+ {
+  "id": "pen-157",
+  "materia": "Direito Penal",
+  "tema": "Culpabilidade e erro",
+  "assunto": "Elementos da culpabilidade",
+  "enunciado": "Segundo a teoria normativa pura, adotada pelo Código Penal, são elementos da culpabilidade:",
+  "alternativas": {
+   "A": "o dolo, a culpa e a imputabilidade",
+   "B": "a antijuridicidade, a reprovabilidade e a punibilidade",
+   "C": "a imputabilidade, a potencial consciência da ilicitude e a exigibilidade de conduta diversa",
+   "D": "a tipicidade, a ilicitude e a punibilidade",
+   "E": "a conduta, o resultado e o nexo causal"
+  },
+  "gabarito": "C",
+  "justificativa": "A teoria finalista deslocou dolo e culpa para o tipo, restando na culpabilidade apenas o juízo de reprovação sobre o autor, composto pelos três elementos indicados.",
+  "nivel": 1,
+  "verbetes": [
+   "culpabilidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, arts. 21, 22 e 26, por interpretação sistemática"
+ },
+ {
+  "id": "pen-158",
+  "materia": "Direito Penal",
+  "tema": "Culpabilidade e erro",
+  "assunto": "Inimputabilidade por menoridade",
+  "enunciado": "Os menores de dezoito anos, para fins penais:",
+  "alternativas": {
+   "A": "respondem penalmente quando demonstrarem discernimento",
+   "B": "respondem com pena reduzida de um a dois terços",
+   "C": "estão isentos de qualquer forma de responsabilização",
+   "D": "são penalmente inimputáveis, sujeitos às normas da legislação especial",
+   "E": "são imputáveis a partir dos dezesseis anos"
+  },
+  "gabarito": "D",
+  "justificativa": "A inimputabilidade adota critério puramente biológico, sem indagação sobre o discernimento concreto. A responsabilização ocorre por medida socioeducativa, prevista no Estatuto.",
+  "nivel": 1,
+  "verbetes": [
+   "culpabilidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 228; CP, art. 27; Lei 8.069/1990, art. 104"
+ },
+ {
+  "id": "pen-159",
+  "materia": "Direito Penal",
+  "tema": "Culpabilidade e erro",
+  "assunto": "Erro de proibição",
+  "enunciado": "O erro sobre a ilicitude do fato, se inevitável:",
+  "alternativas": {
+   "A": "afasta a ilicitude do fato",
+   "B": "exclui o dolo, permitindo punição por culpa",
+   "C": "exclui a tipicidade da conduta praticada",
+   "D": "não produz efeito algum sobre a responsabilidade penal",
+   "E": "isenta o agente de pena; se evitável, apenas a diminui de um sexto a um terço"
+  },
+  "gabarito": "E",
+  "justificativa": "O erro de proibição incide sobre a potencial consciência da ilicitude, elemento da culpabilidade. O desconhecimento da lei, esse sim, é inescusável e funciona como atenuante.",
+  "nivel": 2,
+  "verbetes": [
+   "erro-penal",
+   "culpabilidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 21; CP, art. 65, II"
+ },
+ {
+  "id": "pen-160",
+  "materia": "Direito Penal",
+  "tema": "Culpabilidade e erro",
+  "assunto": "Coação moral e obediência hierárquica",
+  "enunciado": "Na coação moral irresistível e na obediência a ordem não manifestamente ilegal de superior hierárquico:",
+  "alternativas": {
+   "A": "o executor responde com pena atenuada",
+   "B": "afasta-se a ilicitude do fato praticado",
+   "C": "respondem coator e coagido em concurso de pessoas",
+   "D": "exclui-se a tipicidade da conduta do executor",
+   "E": "só é punível o autor da coação ou da ordem, por inexigibilidade de conduta diversa quanto ao executor"
+  },
+  "gabarito": "E",
+  "justificativa": "A coação física irresistível opera em plano distinto: exclui a própria conduta, por ausência de voluntariedade. Ordem manifestamente ilegal não escusa o executor.",
+  "nivel": 2,
+  "verbetes": [
+   "culpabilidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 22"
+ },
+ {
+  "id": "pen-161",
+  "materia": "Direito Penal",
+  "tema": "Culpabilidade e erro",
+  "assunto": "Semi-imputabilidade",
+  "enunciado": "Ao agente que, por perturbação da saúde mental ou desenvolvimento mental incompleto, não era inteiramente capaz de entender o caráter ilícito do fato:",
+  "alternativas": {
+   "A": "impõe-se isenção total de pena",
+   "B": "não se admite qualquer redução da pena",
+   "C": "aplica-se obrigatoriamente medida de segurança, vedada a pena",
+   "D": "aplica-se pena integral com agravante genérica",
+   "E": "a pena pode ser reduzida de um a dois terços, admitindo-se sua substituição por medida de segurança se necessário tratamento curativo"
+  },
+  "gabarito": "E",
+  "justificativa": "Vigora o sistema vicariante: ou pena reduzida, ou medida de segurança, jamais as duas cumulativamente, o que afasta o antigo sistema do duplo binário.",
+  "nivel": 2,
+  "verbetes": [
+   "culpabilidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 26, parágrafo único; CP, art. 98"
+ },
+ {
+  "id": "pen-162",
+  "materia": "Direito Penal",
+  "tema": "Culpabilidade e erro",
+  "assunto": "Emoção, paixão e embriaguez",
+  "enunciado": "Quanto à emoção, à paixão e à embriaguez voluntária ou culposa, o Código Penal estabelece que:",
+  "alternativas": {
+   "A": "afastam a ilicitude do fato praticado",
+   "B": "excluem a imputabilidade quando completas",
+   "C": "convertem o crime doloso em culposo",
+   "D": "reduzem obrigatoriamente a pena pela metade",
+   "E": "não excluem a imputabilidade penal, adotando-se, quanto à embriaguez, a teoria da actio libera in causa"
+  },
+  "gabarito": "E",
+  "justificativa": "A embriaguez completa proveniente de caso fortuito ou força maior, essa sim, isenta de pena. A emoção sob domínio de violenta injusta provocação atua como privilégio ou atenuante.",
+  "nivel": 2,
+  "verbetes": [
+   "culpabilidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 28, I e II, e §1º"
+ },
+ {
+  "id": "pen-163",
+  "materia": "Direito Penal",
+  "tema": "Culpabilidade e erro",
+  "assunto": "Distinção entre erro de tipo e erro de proibição",
+  "enunciado": "A diferença essencial entre erro de tipo e erro de proibição está em que, no erro de tipo, o agente:",
+  "alternativas": {
+   "A": "conhece os elementos do tipo mas ignora a norma proibitiva",
+   "B": "pratica conduta amparada por excludente de ilicitude real",
+   "C": "desconhece ou representa mal um elemento da descrição legal, excluindo-se o dolo, ao passo que no erro de proibição sabe o que faz mas supõe lícita a conduta",
+   "D": "encontra-se em estado de inimputabilidade transitória",
+   "E": "atua sob coação moral irresistível de terceiro"
+  },
+  "gabarito": "C",
+  "justificativa": "O erro de tipo incide sobre a situação fática e exclui o dolo, admitindo punição culposa se previsto o tipo; o de proibição incide sobre a valoração jurídica da conduta.",
+  "nivel": 3,
+  "verbetes": [
+   "erro-penal",
+   "culpabilidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, arts. 20, caput, e 21"
+ },
+ {
+  "id": "pen-164",
+  "materia": "Direito Penal",
+  "tema": "Culpabilidade e erro",
+  "assunto": "Erro determinado por terceiro e erro sobre a pessoa",
+  "enunciado": "No erro sobre a pessoa, em que o agente atinge vítima diversa da pretendida por equívoco de representação:",
+  "alternativas": {
+   "A": "afasta-se integralmente a responsabilidade penal",
+   "B": "exclui-se o dolo, punindo-se o agente por culpa",
+   "C": "consideram-se as condições e qualidades da vítima que o agente pretendia atingir, e não as da pessoa efetivamente ofendida",
+   "D": "consideram-se as condições da vítima efetivamente atingida",
+   "E": "aplica-se a regra do concurso formal de crimes"
+  },
+  "gabarito": "C",
+  "justificativa": "Quem pretende matar o próprio pai e por erro atinge estranho responde com a agravante do parentesco. No erro determinado por terceiro, responde quem provocou o erro.",
+  "nivel": 3,
+  "verbetes": [
+   "erro-penal"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 20, §§2º e 3º"
+ },
+ {
+  "id": "pen-165",
+  "materia": "Direito Penal",
+  "tema": "Concurso de crimes e de pessoas",
+  "assunto": "Concurso material",
+  "enunciado": "No concurso material de crimes:",
+  "alternativas": {
+   "A": "o agente, mediante uma só ação, pratica dois ou mais crimes",
+   "B": "o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes, aplicando-se cumulativamente as penas",
+   "C": "considera-se um único crime para efeito de aplicação da pena",
+   "D": "aplica-se a pena mais grave aumentada de um sexto a dois terços",
+   "E": "a pena é reduzida em razão da unidade de desígnios"
+  },
+  "gabarito": "B",
+  "justificativa": "A pluralidade de condutas é o traço distintivo. No concurso formal há conduta única, e a pena segue o critério da exasperação, e não o do cúmulo.",
+  "nivel": 1,
+  "verbetes": [
+   "concurso-de-crimes"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 69"
+ },
+ {
+  "id": "pen-166",
+  "materia": "Direito Penal",
+  "tema": "Concurso de crimes e de pessoas",
+  "assunto": "Teoria monista no concurso de pessoas",
+  "enunciado": "Ao dispor que quem concorre para o crime incide nas penas a este cominadas, na medida de sua culpabilidade, o Código Penal adota a teoria:",
+  "alternativas": {
+   "A": "monista ou unitária, temperada pela individualização das penas",
+   "B": "da acessoriedade máxima da participação",
+   "C": "objetivo-formal restrita à autoria material",
+   "D": "dualista, distinguindo o crime dos autores do crime dos partícipes",
+   "E": "pluralista, atribuindo crime autônomo a cada concorrente"
+  },
+  "gabarito": "A",
+  "justificativa": "Todos respondem pelo mesmo crime, com pena individualizada. O Código adota exceções pluralistas pontuais, como no aborto consentido e na corrupção.",
+  "nivel": 1,
+  "verbetes": [
+   "concurso-de-pessoas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 29, caput"
+ },
+ {
+  "id": "pen-167",
+  "materia": "Direito Penal",
+  "tema": "Concurso de crimes e de pessoas",
+  "assunto": "Crime continuado",
+  "enunciado": "Configura-se o crime continuado quando o agente, mediante mais de uma ação ou omissão, pratica:",
+  "alternativas": {
+   "A": "dois ou mais crimes de espécies diversas em um mesmo contexto",
+   "B": "dois ou mais crimes da mesma espécie que, pelas condições de tempo, lugar, maneira de execução e outras semelhantes, devam os subsequentes ser havidos como continuação do primeiro",
+   "C": "crimes conexos praticados por vários agentes em concurso",
+   "D": "um único crime que se prolonga no tempo por vontade do agente",
+   "E": "crime único com pluralidade de vítimas atingidas"
+  },
+  "gabarito": "B",
+  "justificativa": "O crime permanente, distinto, tem consumação que se prolonga no tempo por conduta única. Na continuidade há pluralidade de crimes tratados ficticiamente como um só.",
+  "nivel": 2,
+  "verbetes": [
+   "concurso-de-crimes"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 71, caput"
+ },
+ {
+  "id": "pen-168",
+  "materia": "Direito Penal",
+  "tema": "Concurso de crimes e de pessoas",
+  "assunto": "Participação de menor importância",
+  "enunciado": "Se a participação for de menor importância, a pena:",
+  "alternativas": {
+   "A": "permanece inalterada, por força da teoria monista",
+   "B": "pode ser diminuída de um sexto a um terço",
+   "C": "é afastada, por inexigibilidade de conduta diversa",
+   "D": "é substituída obrigatoriamente por restritiva de direitos",
+   "E": "deve ser reduzida de um a dois terços"
+  },
+  "gabarito": "B",
+  "justificativa": "O benefício alcança apenas o partícipe, jamais o autor ou coautor, e exige contribuição de reduzida eficácia causal para a produção do resultado.",
+  "nivel": 2,
+  "verbetes": [
+   "concurso-de-pessoas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 29, §1º"
+ },
+ {
+  "id": "pen-169",
+  "materia": "Direito Penal",
+  "tema": "Concurso de crimes e de pessoas",
+  "assunto": "Cooperação dolosamente distinta",
+  "enunciado": "Se algum dos concorrentes quis participar de crime menos grave, ser-lhe-á aplicada a pena deste:",
+  "alternativas": {
+   "A": "aumentada até metade na hipótese de ter sido previsível o resultado mais grave",
+   "B": "substituída pela pena do crime efetivamente praticado",
+   "C": "sem qualquer aumento, ainda que previsível o resultado mais grave",
+   "D": "aumentada de um terço em qualquer hipótese",
+   "E": "reduzida de um sexto a um terço"
+  },
+  "gabarito": "A",
+  "justificativa": "O dispositivo afasta a responsabilidade objetiva no concurso: o concorrente responde pelo que quis, com majoração apenas se o resultado mais grave lhe era previsível.",
+  "nivel": 2,
+  "verbetes": [
+   "concurso-de-pessoas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 29, §2º"
+ },
+ {
+  "id": "pen-170",
+  "materia": "Direito Penal",
+  "tema": "Concurso de crimes e de pessoas",
+  "assunto": "Comunicabilidade de circunstâncias",
+  "enunciado": "No concurso de pessoas, as circunstâncias e condições de caráter pessoal:",
+  "alternativas": {
+   "A": "não se comunicam, salvo quando elementares do crime",
+   "B": "comunicam-se conforme o grau de culpabilidade de cada agente",
+   "C": "comunicam-se sempre a todos os concorrentes",
+   "D": "comunicam-se apenas aos partícipes, não aos coautores",
+   "E": "jamais se comunicam, ainda que elementares"
+  },
+  "gabarito": "A",
+  "justificativa": "A qualidade de funcionário público, elementar do peculato, comunica-se ao particular que dela tenha ciência; a reincidência, circunstância pessoal, não se comunica.",
+  "nivel": 2,
+  "verbetes": [
+   "concurso-de-pessoas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 30"
+ },
+ {
+  "id": "pen-171",
+  "materia": "Direito Penal",
+  "tema": "Concurso de crimes e de pessoas",
+  "assunto": "Concurso formal impróprio",
+  "enunciado": "No concurso formal impróprio, em que os crimes resultam de desígnios autônomos:",
+  "alternativas": {
+   "A": "as penas são aplicadas cumulativamente, afastando-se o sistema da exasperação",
+   "B": "considera-se crime único para efeito de pena",
+   "C": "aplica-se a pena mais grave aumentada de um sexto até metade",
+   "D": "a pena é reduzida em razão da unidade de conduta",
+   "E": "aplica-se a regra do crime continuado"
+  },
+  "gabarito": "A",
+  "justificativa": "A autonomia de desígnios revela pluralidade de vontades dirigidas a resultados distintos, o que justifica o cúmulo apesar da unidade de conduta.",
+  "nivel": 3,
+  "verbetes": [
+   "concurso-de-crimes"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 70, caput, segunda parte"
+ },
+ {
+  "id": "pen-172",
+  "materia": "Direito Penal",
+  "tema": "Concurso de crimes e de pessoas",
+  "assunto": "Crime continuado específico",
+  "enunciado": "Tratando-se de crimes dolosos praticados com violência ou grave ameaça à pessoa, contra vítimas diferentes, a continuidade delitiva:",
+  "alternativas": {
+   "A": "admite aumento até o triplo, observados a culpabilidade, os antecedentes, a conduta social e a personalidade do agente, além dos motivos e circunstâncias",
+   "B": "impõe necessariamente o cúmulo material das penas",
+   "C": "converte-se automaticamente em concurso formal",
+   "D": "é vedada em qualquer hipótese",
+   "E": "segue o aumento comum de um sexto a dois terços"
+  },
+  "gabarito": "A",
+  "justificativa": "É a continuidade específica, com majoração ampliada. O parágrafo único ressalva ainda que a pena não pode exceder a que resultaria do concurso material.",
+  "nivel": 3,
+  "verbetes": [
+   "concurso-de-crimes"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 71, parágrafo único"
+ },
+ {
+  "id": "pen-173",
+  "materia": "Direito Penal",
+  "tema": "Penas e dosimetria",
+  "assunto": "Espécies de pena",
+  "enunciado": "As penas admitidas pelo Código Penal são:",
+  "alternativas": {
+   "A": "privativas de liberdade, restritivas de direitos e de multa",
+   "B": "principais, acessórias e de segurança",
+   "C": "corporais, pecuniárias e infamantes",
+   "D": "de reclusão, de detenção e de prisão simples",
+   "E": "de morte, de prisão perpétua e de banimento"
+  },
+  "gabarito": "A",
+  "justificativa": "Reclusão e detenção são espécies de pena privativa de liberdade; a prisão simples aplica-se às contravenções penais, regidas por lei própria.",
+  "nivel": 1,
+  "verbetes": [
+   "penas-dosimetria"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 32; CF, art. 5º, XLVII"
+ },
+ {
+  "id": "pen-174",
+  "materia": "Direito Penal",
+  "tema": "Penas e dosimetria",
+  "assunto": "Sistema trifásico",
+  "enunciado": "Na fixação da pena privativa de liberdade, o juiz observa a seguinte ordem:",
+  "alternativas": {
+   "A": "circunstâncias judiciais e causas de aumento simultaneamente, depois as atenuantes",
+   "B": "agravantes e atenuantes, depois circunstâncias judiciais, por fim o regime inicial",
+   "C": "pena-base pelas circunstâncias judiciais, depois circunstâncias atenuantes e agravantes, por fim causas de diminuição e de aumento",
+   "D": "causas de aumento e diminuição, depois agravantes e atenuantes, por fim as circunstâncias judiciais",
+   "E": "fase única, considerando todas as circunstâncias conjuntamente"
+  },
+  "gabarito": "C",
+  "justificativa": "O sistema trifásico, atribuído a Nélson Hungria, foi consagrado na reforma de 1984 e sua inobservância acarreta nulidade da dosimetria.",
+  "nivel": 1,
+  "verbetes": [
+   "penas-dosimetria"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 68, caput"
+ },
+ {
+  "id": "pen-175",
+  "materia": "Direito Penal",
+  "tema": "Penas e dosimetria",
+  "assunto": "Circunstâncias judiciais",
+  "enunciado": "Constituem circunstâncias judiciais consideradas na fixação da pena-base:",
+  "alternativas": {
+   "A": "a reincidência e a confissão espontânea",
+   "B": "o concurso de pessoas e a continuidade delitiva",
+   "C": "a culpabilidade, os antecedentes, a conduta social, a personalidade do agente, os motivos, as circunstâncias e consequências do crime e o comportamento da vítima",
+   "D": "a menoridade relativa e a maioridade superior a setenta anos",
+   "E": "a tentativa e o arrependimento posterior"
+  },
+  "gabarito": "C",
+  "justificativa": "São oito vetores, e sua valoração negativa exige fundamentação concreta. Reincidência e confissão são circunstâncias legais, examinadas na segunda fase.",
+  "nivel": 1,
+  "verbetes": [
+   "penas-dosimetria"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 59, caput"
+ },
+ {
+  "id": "pen-176",
+  "materia": "Direito Penal",
+  "tema": "Penas e dosimetria",
+  "assunto": "Reincidência",
+  "enunciado": "Verifica-se a reincidência quando o agente comete novo crime:",
+  "alternativas": {
+   "A": "depois de transitar em julgado a sentença que, no país ou no estrangeiro, o tenha condenado por crime anterior, não prevalecendo a condenação após cinco anos do cumprimento ou extinção da pena",
+   "B": "durante o curso de ação penal ainda não julgada",
+   "C": "somente quando o crime anterior for da mesma espécie",
+   "D": "após condenação anterior, sem qualquer limite temporal",
+   "E": "depois de responder a inquérito policial por fato anterior"
+  },
+  "gabarito": "A",
+  "justificativa": "O prazo depurador de cinco anos computa o período de prova do sursis e do livramento condicional, se não houver revogação. Crimes militares próprios e políticos não induzem reincidência.",
+  "nivel": 2,
+  "verbetes": [
+   "penas-dosimetria"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, arts. 63, 64, I, e 64, II"
+ },
+ {
+  "id": "pen-177",
+  "materia": "Direito Penal",
+  "tema": "Penas e dosimetria",
+  "assunto": "Substituição por restritivas de direitos",
+  "enunciado": "A substituição da pena privativa de liberdade por restritiva de direitos, nos crimes dolosos, exige:",
+  "alternativas": {
+   "A": "primariedade absoluta e reparação integral do dano",
+   "B": "pena não superior a quatro anos, crime cometido sem violência ou grave ameaça, réu não reincidente em crime doloso e circunstâncias judiciais favoráveis",
+   "C": "confissão espontânea perante a autoridade judicial",
+   "D": "pena não superior a dois anos, independentemente das circunstâncias",
+   "E": "pena não superior a oito anos, ainda que praticado com violência"
+  },
+  "gabarito": "B",
+  "justificativa": "Nos crimes culposos a substituição é admitida qualquer que seja a pena aplicada. A reincidência em crime doloso não obsta a substituição se a medida for socialmente recomendável e a reincidência não for específica.",
+  "nivel": 2,
+  "verbetes": [
+   "penas-dosimetria"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 44, I a III, e §3º"
+ },
+ {
+  "id": "pen-178",
+  "materia": "Direito Penal",
+  "tema": "Penas e dosimetria",
+  "assunto": "Regime inicial de cumprimento",
+  "enunciado": "Quanto à fixação do regime inicial de cumprimento da pena privativa de liberdade:",
+  "alternativas": {
+   "A": "o juiz não pode fixar regime diverso do previsto para o quantum",
+   "B": "a gravidade abstrata do delito basta para impor o regime fechado",
+   "C": "a reincidência e as circunstâncias judiciais desfavoráveis podem justificar regime mais gravoso que o indicado pelo quantum da pena, mediante fundamentação concreta",
+   "D": "o regime inicial fechado é obrigatório para todo crime hediondo",
+   "E": "o regime decorre exclusivamente do montante da pena aplicada"
+  },
+  "gabarito": "C",
+  "justificativa": "Súmulas do STJ vedam a imposição de regime mais severo com base apenas na gravidade abstrata do crime ou na opinião do julgador sobre ele.",
+  "nivel": 2,
+  "verbetes": [
+   "penas-dosimetria"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 33, §§2º e 3º; Súmulas 718 e 719/STF; Súmula 440/STJ"
+ },
+ {
+  "id": "pen-179",
+  "materia": "Direito Penal",
+  "tema": "Penas e dosimetria",
+  "assunto": "Limites das atenuantes e agravantes",
+  "enunciado": "Na segunda fase da dosimetria, as circunstâncias atenuantes:",
+  "alternativas": {
+   "A": "não podem conduzir a pena abaixo do mínimo legal cominado ao tipo, segundo entendimento sumulado",
+   "B": "têm o mesmo efeito das causas de diminuição de pena",
+   "C": "aplicam-se cumulativamente às circunstâncias judiciais na primeira fase",
+   "D": "podem reduzir a pena abaixo do mínimo legal, sem restrição",
+   "E": "são consideradas apenas quando expressamente requeridas pela defesa"
+  },
+  "gabarito": "A",
+  "justificativa": "As causas de diminuição, examinadas na terceira fase, podem sim levar a pena abaixo do mínimo, distinção que separa os dois institutos.",
+  "nivel": 3,
+  "verbetes": [
+   "penas-dosimetria"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, arts. 65 e 68; Súmula 231/STJ"
+ },
+ {
+  "id": "pen-180",
+  "materia": "Direito Penal",
+  "tema": "Penas e dosimetria",
+  "assunto": "Concurso de agravante e atenuante",
+  "enunciado": "No concurso de circunstâncias agravantes e atenuantes, a pena deve aproximar-se do limite indicado pelas circunstâncias:",
+  "alternativas": {
+   "A": "mais numerosas no caso concreto",
+   "B": "invocadas em primeiro lugar pela acusação",
+   "C": "de natureza objetiva, sempre",
+   "D": "que favorecerem o réu, em qualquer hipótese",
+   "E": "preponderantes, entendendo-se como tais as que resultam dos motivos determinantes do crime, da personalidade do agente e da reincidência"
+  },
+  "gabarito": "E",
+  "justificativa": "A jurisprudência considera a confissão espontânea igualmente preponderante, por ligar-se à personalidade, o que gera a compensação com a reincidência.",
+  "nivel": 3,
+  "verbetes": [
+   "penas-dosimetria"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 67; jurisprudência do STJ sobre compensação"
+ },
+ {
+  "id": "pen-181",
+  "materia": "Direito Penal",
+  "tema": "Extinção da punibilidade",
+  "assunto": "Causas extintivas",
+  "enunciado": "Constituem causas de extinção da punibilidade:",
+  "alternativas": {
+   "A": "o erro de tipo e o erro de proibição inevitáveis",
+   "B": "a morte do agente, a anistia, a graça, o indulto, a abolitio criminis, a prescrição, a decadência, a perempção, a renúncia, o perdão aceito, a retratação e o perdão judicial",
+   "C": "a legítima defesa e o estado de necessidade",
+   "D": "a coação moral irresistível e a obediência hierárquica",
+   "E": "exclusivamente a morte do agente e a prescrição"
+  },
+  "gabarito": "B",
+  "justificativa": "As demais alternativas listam excludentes de ilicitude e de culpabilidade, que operam antes: afastam o crime, ao passo que a extinção da punibilidade pressupõe crime existente.",
+  "nivel": 1,
+  "verbetes": [
+   "extincao-punibilidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 107"
+ },
+ {
+  "id": "pen-182",
+  "materia": "Direito Penal",
+  "tema": "Extinção da punibilidade",
+  "assunto": "Prescrição antes do trânsito em julgado",
+  "enunciado": "Antes de transitar em julgado a sentença final, a prescrição regula-se:",
+  "alternativas": {
+   "A": "pela pena mínima cominada ao tipo penal",
+   "B": "pela média entre as penas mínima e máxima cominadas",
+   "C": "por prazo fixo de oito anos para todos os crimes",
+   "D": "pela pena efetivamente aplicada na sentença",
+   "E": "pelo máximo da pena privativa de liberdade cominada ao crime"
+  },
+  "gabarito": "E",
+  "justificativa": "É a prescrição da pretensão punitiva pela pena em abstrato. Após o trânsito em julgado para a acusação, passa a regular-se pela pena aplicada.",
+  "nivel": 1,
+  "verbetes": [
+   "extincao-punibilidade",
+   "prescricao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, arts. 109, caput, e 110, §1º"
+ },
+ {
+  "id": "pen-183",
+  "materia": "Direito Penal",
+  "tema": "Extinção da punibilidade",
+  "assunto": "Causas interruptivas da prescrição",
+  "enunciado": "Interrompem o curso da prescrição, entre outras causas:",
+  "alternativas": {
+   "A": "o oferecimento da denúncia pelo Ministério Público",
+   "B": "o recebimento da denúncia ou queixa, a pronúncia, a decisão confirmatória da pronúncia, a publicação da sentença ou acórdão condenatórios recorríveis e o início ou continuação do cumprimento da pena",
+   "C": "a instauração do inquérito policial",
+   "D": "a apresentação de resposta à acusação",
+   "E": "a citação válida do acusado"
+  },
+  "gabarito": "B",
+  "justificativa": "O oferecimento da denúncia não interrompe: apenas o recebimento produz esse efeito. A interrupção zera a contagem, ao contrário da suspensão, que apenas a paralisa.",
+  "nivel": 2,
+  "verbetes": [
+   "prescricao",
+   "extincao-punibilidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 117, I a VI"
+ },
+ {
+  "id": "pen-184",
+  "materia": "Direito Penal",
+  "tema": "Extinção da punibilidade",
+  "assunto": "Redução dos prazos prescricionais",
+  "enunciado": "São reduzidos de metade os prazos de prescrição quando o agente:",
+  "alternativas": {
+   "A": "encontrava-se em situação de vulnerabilidade econômica",
+   "B": "era primário e de bons antecedentes ao tempo do fato",
+   "C": "reparou integralmente o dano causado à vítima",
+   "D": "era, ao tempo do crime, menor de vinte e um anos, ou, na data da sentença, maior de setenta anos",
+   "E": "confessou espontaneamente a autoria do delito"
+  },
+  "gabarito": "D",
+  "justificativa": "Os marcos temporais são distintos e frequentemente cobrados: a menoridade afere-se na data do fato, e a idade avançada, na data da sentença condenatória.",
+  "nivel": 2,
+  "verbetes": [
+   "prescricao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 115"
+ },
+ {
+  "id": "pen-185",
+  "materia": "Direito Penal",
+  "tema": "Extinção da punibilidade",
+  "assunto": "Prescrição da pretensão executória",
+  "enunciado": "A prescrição da pretensão executória:",
+  "alternativas": {
+   "A": "regula-se pela pena aplicada e verifica-se nos mesmos prazos da pretensão punitiva, aumentando-se de um terço se o condenado for reincidente",
+   "B": "regula-se pela pena máxima em abstrato cominada ao tipo",
+   "C": "impede o reconhecimento da reincidência em crime posterior",
+   "D": "não admite qualquer causa de aumento ou redução",
+   "E": "extingue todos os efeitos secundários da condenação"
+  },
+  "gabarito": "A",
+  "justificativa": "Diferentemente da prescrição da pretensão punitiva, a executória mantém a condenação e seus efeitos secundários, entre eles a reincidência e a obrigação de reparar o dano.",
+  "nivel": 2,
+  "verbetes": [
+   "prescricao",
+   "extincao-punibilidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, arts. 110, caput, e 109"
+ },
+ {
+  "id": "pen-186",
+  "materia": "Direito Penal",
+  "tema": "Extinção da punibilidade",
+  "assunto": "Prescrição retroativa",
+  "enunciado": "Após a alteração promovida pela Lei 12.234/2010, a prescrição retroativa:",
+  "alternativas": {
+   "A": "aplica-se apenas aos crimes punidos com detenção",
+   "B": "tornou-se causa de suspensão, e não de extinção",
+   "C": "passou a contar-se da data do fato em qualquer hipótese",
+   "D": "não pode ter por termo inicial data anterior à do recebimento da denúncia ou queixa",
+   "E": "foi integralmente abolida do ordenamento"
+  },
+  "gabarito": "D",
+  "justificativa": "A modificação suprimiu o período entre a data do fato e o recebimento da peça acusatória. Por ser mais gravosa, não retroage aos fatos anteriores à sua vigência.",
+  "nivel": 3,
+  "verbetes": [
+   "prescricao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 110, §1º, com redação da Lei 12.234/2010"
+ },
+ {
+  "id": "pen-187",
+  "materia": "Direito Penal",
+  "tema": "Extinção da punibilidade",
+  "assunto": "Perdão judicial",
+  "enunciado": "A sentença que concede o perdão judicial:",
+  "alternativas": {
+   "A": "impede a concessão de sursis em condenação futura",
+   "B": "mantém a obrigação de reparar o dano como efeito da condenação",
+   "C": "gera reincidência em caso de novo crime",
+   "D": "não subsiste para qualquer efeito condenatório, segundo entendimento sumulado do STJ",
+   "E": "produz efeitos idênticos aos da sentença condenatória"
+  },
+  "gabarito": "D",
+  "justificativa": "A natureza declaratória da sentença afasta todos os efeitos secundários. O perdão judicial só é cabível nas hipóteses expressamente previstas em lei.",
+  "nivel": 3,
+  "verbetes": [
+   "extincao-punibilidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 107, IX, e art. 120; Súmula 18/STJ"
+ },
+ {
+  "id": "pen-188",
+  "materia": "Direito Penal",
+  "tema": "Extinção da punibilidade",
+  "assunto": "Abolitio criminis e efeitos",
+  "enunciado": "A abolitio criminis, ao suprimir a figura criminosa:",
+  "alternativas": {
+   "A": "só produz efeitos em relação a fatos ainda não julgados",
+   "B": "depende de decisão do juízo da condenação para retroagir",
+   "C": "mantém a reincidência para fins de crime posterior",
+   "D": "faz cessar a execução e os efeitos penais da sentença condenatória, subsistindo os efeitos civis",
+   "E": "extingue igualmente os efeitos civis da condenação"
+  },
+  "gabarito": "D",
+  "justificativa": "A retroatividade alcança inclusive a coisa julgada, competindo ao juízo da execução aplicá-la. A obrigação de reparar o dano permanece, por ter natureza civil.",
+  "nivel": 3,
+  "verbetes": [
+   "extincao-punibilidade",
+   "lei-penal-no-tempo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, arts. 2º, caput, e 107, III; Súmula 611/STF"
+ },
+ {
+  "id": "pen-189",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a pessoa",
+  "assunto": "Homicídio simples",
+  "enunciado": "O tipo penal do homicídio simples descreve a conduta de:",
+  "alternativas": {
+   "A": "ofender a integridade corporal ou a saúde de outrem",
+   "B": "matar alguém, sendo o bem jurídico tutelado a vida humana extrauterina",
+   "C": "induzir ou instigar alguém a suicidar-se",
+   "D": "expor a vida ou a saúde de outrem a perigo direto e iminente",
+   "E": "provocar aborto com o consentimento da gestante"
+  },
+  "gabarito": "B",
+  "justificativa": "A tutela da vida intrauterina cabe aos tipos de aborto. As demais alternativas descrevem lesão corporal, perigo para a vida e participação em suicídio, todos com disciplina própria.",
+  "nivel": 1,
+  "verbetes": [
+   "crimes-contra-pessoa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "PM SP",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 121, caput"
+ },
+ {
+  "id": "pen-190",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a pessoa",
+  "assunto": "Homicídio culposo",
+  "enunciado": "No homicídio culposo, o agente:",
+  "alternativas": {
+   "A": "tem a pena agravada pela premeditação da conduta",
+   "B": "causa a morte por imprudência, negligência ou imperícia, sem vontade dirigida ao resultado",
+   "C": "responde pelo crime na forma tentada, se o resultado não ocorre",
+   "D": "assume o risco de produzir o resultado morte",
+   "E": "atua com vontade livre e consciente de matar"
+  },
+  "gabarito": "B",
+  "justificativa": "Assumir o risco caracteriza dolo eventual, e não culpa. O crime culposo não admite tentativa, pois inexiste vontade dirigida ao resultado que possa restar frustrada.",
+  "nivel": 1,
+  "verbetes": [
+   "crimes-contra-pessoa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, arts. 121, §3º, e 18, II"
+ },
+ {
+  "id": "pen-191",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a pessoa",
+  "assunto": "Participação em suicídio",
+  "enunciado": "No crime de induzimento, instigação ou auxílio ao suicídio:",
+  "alternativas": {
+   "A": "a punição do agente depende da consumação do suicídio ou da ocorrência de lesão corporal grave na vítima",
+   "B": "o crime só se configura quando o agente executa o ato material",
+   "C": "a mera conduta de induzir é suficiente para a consumação",
+   "D": "o agente responde como coautor de homicídio",
+   "E": "a tentativa de suicídio pela vítima é igualmente punida"
+  },
+  "gabarito": "A",
+  "justificativa": "A tentativa de suicídio não é punida no direito brasileiro. Se o agente executa o ato material que causa a morte, responde por homicídio, e não por participação.",
+  "nivel": 1,
+  "verbetes": [
+   "crimes-contra-pessoa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 122, caput e §§1º e 2º"
+ },
+ {
+  "id": "pen-192",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a pessoa",
+  "assunto": "Espécies de lesão corporal",
+  "enunciado": "A lesão corporal classifica-se, segundo a gravidade do resultado, em:",
+  "alternativas": {
+   "A": "leve, grave, gravíssima e seguida de morte",
+   "B": "simples e qualificada, apenas",
+   "C": "dolosa e culposa, exclusivamente",
+   "D": "material, formal e de mera conduta",
+   "E": "consumada e tentada, conforme o resultado"
+  },
+  "gabarito": "A",
+  "justificativa": "A denominação gravíssima é doutrinária: a lei descreve apenas os resultados que agravam a pena, sem nomear expressamente essa categoria.",
+  "nivel": 1,
+  "verbetes": [
+   "crimes-contra-pessoa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 129, caput e §§1º, 2º e 3º"
+ },
+ {
+  "id": "pen-193",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a pessoa",
+  "assunto": "Homicídio qualificado",
+  "enunciado": "Qualifica o homicídio a circunstância de ser praticado:",
+  "alternativas": {
+   "A": "por imprudência do agente no exercício de atividade profissional",
+   "B": "com arrependimento posterior manifestado pelo agente",
+   "C": "por relevante valor social ou moral",
+   "D": "sob domínio de violenta emoção após injusta provocação da vítima",
+   "E": "mediante paga ou promessa de recompensa, por motivo fútil ou torpe, com emprego de meio cruel ou mediante recurso que dificulte a defesa da vítima"
+  },
+  "gabarito": "E",
+  "justificativa": "As duas alternativas seguintes descrevem causas de diminuição que configuram o homicídio privilegiado, hipótese oposta à qualificação.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-contra-pessoa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 121, §2º, I a IV"
+ },
+ {
+  "id": "pen-194",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a pessoa",
+  "assunto": "Homicídio privilegiado",
+  "enunciado": "O reconhecimento do homicídio privilegiado:",
+  "alternativas": {
+   "A": "autoriza a redução da pena de um sexto a um terço, quando o agente comete o crime impelido por relevante valor social ou moral, ou sob domínio de violenta emoção logo em seguida a injusta provocação da vítima",
+   "B": "afasta a competência do tribunal do júri",
+   "C": "converte o crime em modalidade culposa",
+   "D": "acarreta a substituição da pena privativa de liberdade por restritiva de direitos",
+   "E": "isenta o agente de pena por inexigibilidade de conduta diversa"
+  },
+  "gabarito": "A",
+  "justificativa": "A violenta emoção exige o domínio, e não a mera influência, além de imediatidade em relação à provocação. A simples influência configura apenas atenuante genérica.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-contra-pessoa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 121, §1º; CP, art. 65, III, c"
+ },
+ {
+  "id": "pen-195",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a pessoa",
+  "assunto": "Lesão corporal de natureza grave",
+  "enunciado": "Configura lesão corporal de natureza grave o resultado consistente em:",
+  "alternativas": {
+   "A": "incapacidade permanente para o trabalho ou enfermidade incurável",
+   "B": "morte da vítima em decorrência das lesões",
+   "C": "deformidade permanente na vítima",
+   "D": "incapacidade para as ocupações habituais por mais de trinta dias, perigo de vida, debilidade permanente de membro, sentido ou função, ou aceleração de parto",
+   "E": "perda ou inutilização de membro, sentido ou função"
+  },
+  "gabarito": "D",
+  "justificativa": "As alternativas seguintes descrevem resultados que a doutrina classifica como lesão gravíssima, com pena mais severa, e a última configura lesão seguida de morte.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-contra-pessoa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 129, §1º, I a IV"
+ },
+ {
+  "id": "pen-196",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a pessoa",
+  "assunto": "Lesão corporal seguida de morte",
+  "enunciado": "A lesão corporal seguida de morte caracteriza-se por:",
+  "alternativas": {
+   "A": "dolo dirigido ao resultado morte desde o início da conduta",
+   "B": "conduta culposa que resulta em morte da vítima",
+   "C": "responsabilidade objetiva do agente pelo resultado mais grave",
+   "D": "concurso material entre lesão corporal e homicídio culposo",
+   "E": "conduta dolosa dirigida à ofensa da integridade corporal, com resultado morte atribuível ao agente ao menos a título de culpa"
+  },
+  "gabarito": "E",
+  "justificativa": "Trata-se de crime preterdoloso: dolo no antecedente e culpa no consequente. Havendo dolo quanto à morte, a conduta configura homicídio, e não lesão qualificada pelo resultado.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-contra-pessoa",
+   "teoria-do-crime"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, arts. 129, §3º, e 19"
+ },
+ {
+  "id": "pen-197",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a pessoa",
+  "assunto": "Violência doméstica",
+  "enunciado": "A lesão corporal praticada contra ascendente, descendente, irmão, cônjuge ou companheiro, ou com quem conviva ou tenha convivido, prevalecendo-se o agente das relações domésticas, de coabitação ou de hospitalidade:",
+  "alternativas": {
+   "A": "afasta a tipicidade quando houver reconciliação do casal",
+   "B": "configura mera circunstância atenuante genérica",
+   "C": "converte o crime em ação penal privada",
+   "D": "constitui forma qualificada do crime, com pena própria, aplicando-se ainda causa de aumento quando a vítima for pessoa com deficiência",
+   "E": "exclui a incidência de qualquer causa de aumento de pena"
+  },
+  "gabarito": "D",
+  "justificativa": "A ação penal na lesão corporal em contexto de violência doméstica é pública incondicionada, entendimento firmado pelo Supremo e consolidado em súmula do Superior Tribunal de Justiça.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-contra-pessoa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 129, §§9º, 11 e 13; Súmula 542/STJ"
+ },
+ {
+  "id": "pen-198",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a pessoa",
+  "assunto": "Omissão de socorro",
+  "enunciado": "O crime de omissão de socorro configura-se quando o agente:",
+  "alternativas": {
+   "A": "causa por imprudência lesão corporal em terceiro",
+   "B": "abandona pessoa sob seus cuidados em local ermo",
+   "C": "deixa de prestar assistência, quando possível fazê-lo sem risco pessoal, a pessoa em grave e iminente perigo, ou de pedir socorro à autoridade pública",
+   "D": "expõe a saúde de subordinado a perigo por excesso de trabalho",
+   "E": "tinha o dever legal de agir e responde pelo resultado como garantidor"
+  },
+  "gabarito": "C",
+  "justificativa": "Quem ocupa posição de garantidor responde pelo resultado, e não pelo crime autônomo de omissão de socorro. A ressalva do risco pessoal integra o próprio tipo.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-contra-pessoa",
+   "teoria-do-crime"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, arts. 135 e 13, §2º"
+ },
+ {
+  "id": "pen-199",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a pessoa",
+  "assunto": "Homicídio qualificado-privilegiado",
+  "enunciado": "A figura do homicídio qualificado-privilegiado:",
+  "alternativas": {
+   "A": "conserva a natureza hedionda do homicídio qualificado",
+   "B": "admite a combinação com qualificadoras de natureza subjetiva",
+   "C": "é admitida quando a qualificadora for de natureza objetiva, sendo incompatível com qualificadoras subjetivas, e não recebe tratamento de crime hediondo",
+   "D": "afasta a competência do tribunal do júri para julgamento",
+   "E": "é vedada em qualquer hipótese, por incompatibilidade lógica"
+  },
+  "gabarito": "C",
+  "justificativa": "As circunstâncias privilegiadoras são subjetivas e não convivem com motivação igualmente subjetiva, como o motivo fútil. Já o meio cruel ou o recurso que dificulta a defesa são objetivos.",
+  "nivel": 3,
+  "verbetes": [
+   "crimes-contra-pessoa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 121, §§1º e 2º; jurisprudência do STF e do STJ"
+ },
+ {
+  "id": "pen-200",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a pessoa",
+  "assunto": "Maus-tratos",
+  "enunciado": "O crime de maus-tratos pressupõe:",
+  "alternativas": {
+   "A": "resultado morte como elemento do tipo básico",
+   "B": "conduta exclusivamente omissiva do agente",
+   "C": "ausência de qualquer vínculo prévio entre agente e vítima",
+   "D": "finalidade de obter vantagem econômica da vítima",
+   "E": "relação de autoridade, guarda ou vigilância entre agente e vítima, expondo-a a perigo a vida ou a saúde para fim de educação, tratamento, custódia ou disciplina"
+  },
+  "gabarito": "E",
+  "justificativa": "O vínculo de subordinação é elementar do tipo. A conduta pode ser comissiva ou omissiva, e os resultados lesão grave ou morte funcionam como qualificadoras.",
+  "nivel": 3,
+  "verbetes": [
+   "crimes-contra-pessoa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 136, caput e §§1º e 2º"
+ },
+ {
+  "id": "pen-201",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a pessoa",
+  "assunto": "Crimes de periclitação da vida",
+  "enunciado": "Os crimes de periclitação da vida e da saúde caracterizam-se por:",
+  "alternativas": {
+   "A": "depender de representação da vítima em todos os casos",
+   "B": "exigir a produção de lesão corporal como resultado",
+   "C": "constituir modalidades tentadas de homicídio",
+   "D": "tutelar a incolumidade individual mediante tipos de perigo, consumando-se independentemente de dano efetivo à vítima",
+   "E": "punir exclusivamente condutas culposas"
+  },
+  "gabarito": "D",
+  "justificativa": "São crimes de perigo, em regra concreto, que se antecipam à lesão. Ocorrendo o dano, aplica-se o tipo correspondente ao resultado efetivamente produzido.",
+  "nivel": 3,
+  "verbetes": [
+   "crimes-contra-pessoa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, arts. 130 a 136"
+ },
+ {
+  "id": "pen-202",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a pessoa",
+  "assunto": "Crimes contra a honra",
+  "enunciado": "A distinção entre calúnia, difamação e injúria reside em que a calúnia:",
+  "alternativas": {
+   "A": "consiste em imputar falsamente fato definido como crime, ao passo que a difamação imputa fato ofensivo à reputação e a injúria atribui qualidade negativa",
+   "B": "somente se configura quando praticada pela imprensa",
+   "C": "consiste em atribuir qualidade negativa à vítima",
+   "D": "exige que o fato imputado seja verdadeiro",
+   "E": "imputa fato ofensivo à reputação, sem definição como crime"
+  },
+  "gabarito": "A",
+  "justificativa": "A exceção da verdade é admitida amplamente na calúnia e apenas em hipóteses restritas na difamação, sendo incabível na injúria, que não imputa fato determinado.",
+  "nivel": 3,
+  "verbetes": [
+   "crimes-contra-pessoa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, arts. 138, 139 e 140"
+ },
+ {
+  "id": "pen-203",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra o patrimônio",
+  "assunto": "Furto",
+  "enunciado": "O crime de furto consiste em:",
+  "alternativas": {
+   "A": "apropriar-se de coisa alheia móvel de que tem a posse ou detenção",
+   "B": "subtrair, para si ou para outrem, coisa alheia móvel, sem emprego de violência ou grave ameaça à pessoa",
+   "C": "subtrair coisa alheia móvel mediante violência ou grave ameaça",
+   "D": "obter vantagem ilícita mediante fraude, induzindo a vítima em erro",
+   "E": "destruir ou inutilizar coisa alheia"
+  },
+  "gabarito": "B",
+  "justificativa": "As demais alternativas descrevem roubo, apropriação indébita, estelionato e dano. A ausência de violência ou grave ameaça é o traço que separa o furto do roubo.",
+  "nivel": 1,
+  "verbetes": [
+   "crimes-patrimoniais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 155, caput"
+ },
+ {
+  "id": "pen-204",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra o patrimônio",
+  "assunto": "Roubo",
+  "enunciado": "O crime de roubo caracteriza-se pela subtração de coisa alheia móvel:",
+  "alternativas": {
+   "A": "com destruição ou rompimento de obstáculo, apenas",
+   "B": "mediante grave ameaça ou violência à pessoa, ou depois de havê-la reduzido à impossibilidade de resistência",
+   "C": "mediante fraude ou abuso de confiança, sem contato com a vítima",
+   "D": "durante o repouso noturno, com aumento de pena",
+   "E": "por agente que detinha a posse legítima do bem"
+  },
+  "gabarito": "B",
+  "justificativa": "A violência pode ser empregada antes, durante ou depois da subtração, para assegurar a impunidade ou a detenção do bem, hipótese conhecida como roubo impróprio.",
+  "nivel": 1,
+  "verbetes": [
+   "crimes-patrimoniais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 157, caput e §1º"
+ },
+ {
+  "id": "pen-205",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra o patrimônio",
+  "assunto": "Apropriação indébita",
+  "enunciado": "Na apropriação indébita, o agente:",
+  "alternativas": {
+   "A": "apropria-se de coisa alheia móvel de que tem a posse ou a detenção legítima, invertendo posteriormente o ânimo de possuir",
+   "B": "recebe coisa que sabe ser produto de crime",
+   "C": "encontra coisa perdida e a devolve ao proprietário",
+   "D": "obtém a coisa mediante fraude desde o início",
+   "E": "subtrai coisa alheia móvel de quem a detinha"
+  },
+  "gabarito": "A",
+  "justificativa": "A licitude da posse inicial distingue a apropriação indébita do furto e do estelionato: naquele há subtração, neste a fraude antecede a entrega da coisa.",
+  "nivel": 1,
+  "verbetes": [
+   "crimes-patrimoniais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 168, caput"
+ },
+ {
+  "id": "pen-206",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra o patrimônio",
+  "assunto": "Estelionato",
+  "enunciado": "O crime de estelionato consiste em:",
+  "alternativas": {
+   "A": "adquirir coisa que sabe ser produto de crime",
+   "B": "exigir vantagem indevida mediante violência ou grave ameaça",
+   "C": "obter, para si ou para outrem, vantagem ilícita em prejuízo alheio, induzindo ou mantendo alguém em erro mediante artifício, ardil ou qualquer outro meio fraudulento",
+   "D": "apropriar-se de valores recebidos em depósito",
+   "E": "subtrair coisa alheia móvel mediante destreza"
+  },
+  "gabarito": "C",
+  "justificativa": "A fraude no estelionato antecede e determina a entrega voluntária do bem pela vítima, o que o distingue do furto mediante fraude, em que há subtração.",
+  "nivel": 1,
+  "verbetes": [
+   "crimes-patrimoniais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 171, caput"
+ },
+ {
+  "id": "pen-207",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra o patrimônio",
+  "assunto": "Furto qualificado",
+  "enunciado": "Qualifica o crime de furto a subtração praticada:",
+  "alternativas": {
+   "A": "com destruição ou rompimento de obstáculo, abuso de confiança, escalada, destreza, emprego de chave falsa ou concurso de duas ou mais pessoas",
+   "B": "durante o repouso noturno",
+   "C": "com posterior reparação do dano pelo agente",
+   "D": "mediante grave ameaça à pessoa",
+   "E": "por agente primário sobre coisa de pequeno valor"
+  },
+  "gabarito": "A",
+  "justificativa": "O repouso noturno é causa de aumento, e não qualificadora. O emprego de grave ameaça deslocaria a conduta para o tipo de roubo.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-patrimoniais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 155, §§1º e 4º"
+ },
+ {
+  "id": "pen-208",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra o patrimônio",
+  "assunto": "Furto privilegiado",
+  "enunciado": "O furto privilegiado exige:",
+  "alternativas": {
+   "A": "somente o pequeno valor da coisa, ainda que reincidente o agente",
+   "B": "a confissão espontânea perante a autoridade policial",
+   "C": "primariedade do agente e pequeno valor da coisa subtraída, podendo o juiz substituir a reclusão por detenção, diminuir a pena ou aplicar somente multa",
+   "D": "a reparação integral do dano antes da denúncia",
+   "E": "apenas a primariedade do agente, independentemente do valor"
+  },
+  "gabarito": "C",
+  "justificativa": "Pequeno valor não se confunde com valor insignificante: aquele reduz a pena, este afasta a tipicidade material pela aplicação do princípio da insignificância.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-patrimoniais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 155, §2º"
+ },
+ {
+  "id": "pen-209",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra o patrimônio",
+  "assunto": "Latrocínio",
+  "enunciado": "O latrocínio configura-se quando:",
+  "alternativas": {
+   "A": "a vítima sofre lesão corporal de natureza grave",
+   "B": "a morte decorre de conduta dolosa autônoma, atraindo o júri",
+   "C": "há concurso de duas ou mais pessoas na subtração",
+   "D": "o roubo é praticado com emprego de arma de fogo",
+   "E": "da violência empregada no roubo resulta morte, sendo a competência para julgamento do juízo singular, e não do tribunal do júri"
+  },
+  "gabarito": "E",
+  "justificativa": "Embora haja resultado morte, o bem jurídico principal é o patrimônio, razão pela qual o crime não é doloso contra a vida e não se submete ao júri, conforme súmula do Supremo.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-patrimoniais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 157, §3º, II; Súmula 603/STF"
+ },
+ {
+  "id": "pen-210",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra o patrimônio",
+  "assunto": "Extorsão",
+  "enunciado": "A distinção entre roubo e extorsão reside em que, na extorsão:",
+  "alternativas": {
+   "A": "o agente subtrai diretamente o bem, sem participação da vítima",
+   "B": "não há emprego de violência ou grave ameaça",
+   "C": "a conduta se consuma apenas com a efetiva obtenção da vantagem",
+   "D": "a colaboração da vítima é imprescindível para a obtenção da vantagem, pois é ela quem realiza, tolera ou deixa de fazer algo",
+   "E": "a vantagem obtida é necessariamente de natureza não econômica"
+  },
+  "gabarito": "D",
+  "justificativa": "A extorsão é crime formal: consuma-se com o constrangimento, independentemente da obtenção da vantagem, entendimento consolidado em súmula do Superior Tribunal de Justiça.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-patrimoniais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 158, caput; Súmula 96/STJ"
+ },
+ {
+  "id": "pen-211",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra o patrimônio",
+  "assunto": "Extorsão mediante sequestro",
+  "enunciado": "Na extorsão mediante sequestro:",
+  "alternativas": {
+   "A": "a privação de liberdade superior a vinte e quatro horas descaracteriza o tipo",
+   "B": "a obtenção do resgate é elemento necessário à consumação",
+   "C": "o crime é permanente, prolongando-se a consumação enquanto durar a privação da liberdade da vítima, e admite delação premiada com redução de pena ao concorrente que facilitar a libertação",
+   "D": "o crime é instantâneo, consumando-se no momento da captura",
+   "E": "não se admite qualquer benefício ao concorrente que colabore"
+  },
+  "gabarito": "C",
+  "justificativa": "A natureza permanente permite a prisão em flagrante a qualquer tempo durante o cativeiro e desloca o termo inicial da prescrição para a data em que cessa a permanência.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-patrimoniais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 159, caput e §4º; CP, art. 111, III"
+ },
+ {
+  "id": "pen-212",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra o patrimônio",
+  "assunto": "Ação penal no estelionato",
+  "enunciado": "Após a alteração promovida pela Lei 13.964/2019, a ação penal no crime de estelionato:",
+  "alternativas": {
+   "A": "passou a depender de autorização judicial prévia",
+   "B": "passou a ser pública condicionada à representação, salvo quando a vítima for a administração pública, criança ou adolescente, pessoa com deficiência mental ou maior de setenta anos",
+   "C": "foi convertida em ação penal popular",
+   "D": "permaneceu pública incondicionada em todas as hipóteses",
+   "E": "tornou-se privada, mediante queixa do ofendido"
+  },
+  "gabarito": "B",
+  "justificativa": "As exceções protegem vítimas em situação de vulnerabilidade ou o interesse público, hipóteses em que a persecução independe de manifestação do ofendido.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-patrimoniais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 171, §5º, com redação da Lei 13.964/2019"
+ },
+ {
+  "id": "pen-213",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra o patrimônio",
+  "assunto": "Receptação",
+  "enunciado": "A receptação, na modalidade dolosa, configura-se quando o agente:",
+  "alternativas": {
+   "A": "apropria-se de coisa recebida por erro",
+   "B": "destrói coisa alheia produto de crime anterior",
+   "C": "encontra coisa perdida e deixa de restituí-la",
+   "D": "adquire, recebe, transporta, conduz ou oculta coisa que sabe ser produto de crime, ou influi para que terceiro de boa-fé a adquira",
+   "E": "subtrai a coisa diretamente da vítima"
+  },
+  "gabarito": "D",
+  "justificativa": "A modalidade culposa pune quem adquire coisa que, pela natureza, desproporção do preço ou condição de quem oferece, deve presumir-se obtida por meio criminoso.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-patrimoniais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 180, caput e §3º"
+ },
+ {
+  "id": "pen-214",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra o patrimônio",
+  "assunto": "Escusas absolutórias",
+  "enunciado": "Nos crimes contra o patrimônio praticados sem violência ou grave ameaça, é isento de pena quem os comete:",
+  "alternativas": {
+   "A": "contra qualquer parente, ainda que com emprego de violência",
+   "B": "contra pessoa idosa, em razão da relação de cuidado",
+   "C": "contra irmão ou tio com quem coabite",
+   "D": "contra o cônjuge, na constância da sociedade conjugal, ou contra ascendente ou descendente, não se aplicando a escusa se a vítima tiver sessenta anos ou mais",
+   "E": "em qualquer hipótese de relação familiar comprovada"
+  },
+  "gabarito": "D",
+  "justificativa": "Quanto a irmão e a tio ou sobrinho com quem o agente coabite, a lei prevê não a isenção, mas a exigência de representação para a ação penal.",
+  "nivel": 3,
+  "verbetes": [
+   "crimes-patrimoniais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, arts. 181, 182 e 183"
+ },
+ {
+  "id": "pen-215",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra o patrimônio",
+  "assunto": "Insignificância nos crimes patrimoniais",
+  "enunciado": "A aplicação do princípio da insignificância aos crimes patrimoniais:",
+  "alternativas": {
+   "A": "é admitida quando presentes os vetores da mínima ofensividade, ausência de periculosidade social, reduzida reprovabilidade e inexpressividade da lesão, sendo afastada nos crimes cometidos com violência ou grave ameaça",
+   "B": "é vedada em qualquer crime contra o patrimônio",
+   "C": "aplica-se igualmente ao roubo, se o valor for reduzido",
+   "D": "depende exclusivamente do valor do bem subtraído",
+   "E": "confunde-se com o furto privilegiado, produzindo os mesmos efeitos"
+  },
+  "gabarito": "A",
+  "justificativa": "A insignificância afasta a tipicidade material e conduz à absolvição; o privilégio apenas reduz a pena. A reincidência específica costuma ser considerada como obstáculo à aplicação.",
+  "nivel": 3,
+  "verbetes": [
+   "crimes-patrimoniais",
+   "principios-penais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 155, §2º; jurisprudência do STF (HC 84.412)"
+ },
+ {
+  "id": "pen-216",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra o patrimônio",
+  "assunto": "Consumação do furto e do roubo",
+  "enunciado": "Quanto ao momento consumativo do furto e do roubo, prevalece o entendimento de que:",
+  "alternativas": {
+   "A": "consumam-se com a inversão da posse do bem, ainda que por breve tempo e mesmo sob vigilância da vítima ou de terceiros, sendo dispensável a posse mansa e pacífica",
+   "B": "a consumação depende da retirada do bem da esfera de vigilância",
+   "C": "a recuperação imediata do bem descaracteriza a consumação",
+   "D": "exige-se a posse mansa e pacífica do bem pelo agente",
+   "E": "a consumação ocorre apenas com a alienação do bem subtraído"
+  },
+  "gabarito": "A",
+  "justificativa": "A tese foi firmada em julgamento de recursos repetitivos e alcança igualmente o furto e o roubo, superando a exigência de posse tranquila antes sustentada por parte da doutrina.",
+  "nivel": 3,
+  "verbetes": [
+   "crimes-patrimoniais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, arts. 155 e 157; REsp 1.524.450 e RE 102.490"
+ },
+ {
+  "id": "pen-217",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a dignidade sexual",
+  "assunto": "Bem jurídico tutelado",
+  "enunciado": "Após a reforma promovida pela Lei 12.015/2009, o bem jurídico tutelado no título relativo aos crimes sexuais passou a ser:",
+  "alternativas": {
+   "A": "a ordem pública e a paz social",
+   "B": "a dignidade sexual, substituindo a anterior referência aos costumes",
+   "C": "a instituição familiar e o matrimônio",
+   "D": "a honra da vítima e de sua família",
+   "E": "a moral pública e os bons costumes"
+  },
+  "gabarito": "B",
+  "justificativa": "A alteração da rubrica deslocou o foco da proteção de padrões morais coletivos para a autodeterminação e a dignidade da pessoa, com reflexos na interpretação dos tipos.",
+  "nivel": 1,
+  "verbetes": [
+   "crimes-dignidade-sexual"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, Título VI, com redação da Lei 12.015/2009"
+ },
+ {
+  "id": "pen-218",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a dignidade sexual",
+  "assunto": "Unificação típica do estupro",
+  "enunciado": "A Lei 12.015/2009 promoveu, quanto ao crime de estupro:",
+  "alternativas": {
+   "A": "a exclusão da violência como elemento do tipo",
+   "B": "a revogação da figura do estupro de vulnerável",
+   "C": "a transformação do crime em modalidade culposa",
+   "D": "a unificação em um único tipo penal das condutas antes previstas como estupro e atentado violento ao pudor",
+   "E": "a criação de tipo autônomo para cada modalidade de ato libidinoso"
+  },
+  "gabarito": "D",
+  "justificativa": "A unificação tem repercussão prática relevante na dosimetria e no reconhecimento de crime único ou continuado, questões antes resolvidas por concurso material.",
+  "nivel": 1,
+  "verbetes": [
+   "crimes-dignidade-sexual"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 213, com redação da Lei 12.015/2009"
+ },
+ {
+  "id": "pen-219",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a dignidade sexual",
+  "assunto": "Ação penal",
+  "enunciado": "Nos crimes contra a dignidade sexual, após a Lei 13.718/2018, a ação penal é:",
+  "alternativas": {
+   "A": "pública condicionada à representação do ofendido",
+   "B": "pública condicionada, salvo se a vítima for vulnerável",
+   "C": "pública incondicionada, em todos os casos",
+   "D": "privada, mediante queixa",
+   "E": "privada subsidiária da pública"
+  },
+  "gabarito": "C",
+  "justificativa": "A alteração eliminou a exigência de representação, que antes condicionava a persecução à iniciativa da vítima e gerava impunidade em casos de constrangimento ou dependência.",
+  "nivel": 1,
+  "verbetes": [
+   "crimes-dignidade-sexual"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 225, com redação da Lei 13.718/2018"
+ },
+ {
+  "id": "pen-220",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a dignidade sexual",
+  "assunto": "Estupro de vulnerável",
+  "enunciado": "Segundo entendimento sumulado do Superior Tribunal de Justiça, no crime de estupro de vulnerável:",
+  "alternativas": {
+   "A": "a tipicidade depende de representação do responsável legal",
+   "B": "a existência de relacionamento afetivo caracteriza excludente de ilicitude",
+   "C": "exige-se a comprovação de violência física para a configuração",
+   "D": "o consentimento da vítima exclui a tipicidade do fato",
+   "E": "o eventual consentimento da vítima, sua experiência anterior ou a existência de relacionamento amoroso não afastam a tipicidade da conduta"
+  },
+  "gabarito": "E",
+  "justificativa": "A vulnerabilidade é presunção absoluta, fundada na ausência de capacidade de autodeterminação sexual, e não comporta relativização pelas circunstâncias do caso concreto.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-dignidade-sexual"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 217-A; Súmula 593/STJ"
+ },
+ {
+  "id": "pen-221",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a dignidade sexual",
+  "assunto": "Importunação sexual",
+  "enunciado": "O tipo penal da importunação sexual, introduzido pela Lei 13.718/2018:",
+  "alternativas": {
+   "A": "aplica-se somente a condutas praticadas em transporte público",
+   "B": "pune a prática de ato libidinoso na presença de alguém e sem sua anuência, com o fim de satisfazer lascívia própria ou de terceiro, aplicando-se apenas se o fato não constituir crime mais grave",
+   "C": "constitui contravenção penal de menor potencial ofensivo",
+   "D": "exige o emprego de violência ou grave ameaça",
+   "E": "depende de representação da vítima para a persecução"
+  },
+  "gabarito": "B",
+  "justificativa": "O tipo preencheu lacuna entre a contravenção de importunação ofensiva ao pudor, então vigente, e o estupro, que exige violência ou grave ameaça.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-dignidade-sexual"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 215-A, incluído pela Lei 13.718/2018"
+ },
+ {
+  "id": "pen-222",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a dignidade sexual",
+  "assunto": "Assédio sexual",
+  "enunciado": "O crime de assédio sexual exige, como elementar do tipo:",
+  "alternativas": {
+   "A": "a efetiva obtenção da vantagem sexual pretendida",
+   "B": "a prática do ato em ambiente aberto ao público",
+   "C": "o emprego de violência ou grave ameaça contra a vítima",
+   "D": "a existência de vínculo familiar entre agente e vítima",
+   "E": "que o agente se prevaleça de sua condição de superior hierárquico ou de ascendência inerentes ao exercício de emprego, cargo ou função"
+  },
+  "gabarito": "E",
+  "justificativa": "A relação hierárquica no âmbito laboral é elementar. Constrangimento praticado entre colegas de mesmo nível, sem essa relação, não se enquadra neste tipo específico.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-dignidade-sexual"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 216-A"
+ },
+ {
+  "id": "pen-223",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a dignidade sexual",
+  "assunto": "Divulgação de cena de sexo sem consentimento",
+  "enunciado": "A divulgação, por qualquer meio, de cena de sexo, nudez ou pornografia sem o consentimento da vítima:",
+  "alternativas": {
+   "A": "somente é punida quando houver finalidade lucrativa",
+   "B": "depende de representação da vítima para a persecução penal",
+   "C": "configura mera infração de natureza civil",
+   "D": "exige que o material tenha sido obtido mediante violência",
+   "E": "constitui crime autônomo, com aumento de pena quando praticada por quem manteve relação íntima de afeto com a vítima ou com o fim de vingança ou humilhação"
+  },
+  "gabarito": "E",
+  "justificativa": "O tipo alcança tanto quem produziu o registro quanto quem apenas o divulga, e a causa de aumento atinge a hipótese usualmente descrita como pornografia de vingança.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-dignidade-sexual"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 218-C, caput e §1º"
+ },
+ {
+  "id": "pen-224",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a dignidade sexual",
+  "assunto": "Causas de aumento de pena",
+  "enunciado": "Nos crimes contra a dignidade sexual, a pena é aumentada:",
+  "alternativas": {
+   "A": "sempre em um terço, qualquer que seja a circunstância",
+   "B": "exclusivamente quando o crime for praticado em via pública",
+   "C": "de um quarto, se o crime é cometido com o concurso de duas ou mais pessoas, e de metade, se o agente é ascendente, padrasto, tutor, curador, preceptor ou empregador da vítima",
+   "D": "apenas quando houver emprego de arma de fogo",
+   "E": "somente se resultar lesão corporal de natureza grave"
+  },
+  "gabarito": "C",
+  "justificativa": "A majoração pelo vínculo de autoridade ou confiança funda-se na maior reprovabilidade da conduta de quem tinha o dever de proteção sobre a vítima.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-dignidade-sexual"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 226, I e II"
+ },
+ {
+  "id": "pen-225",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a dignidade sexual",
+  "assunto": "Formas qualificadas pelo resultado",
+  "enunciado": "No crime de estupro, as formas qualificadas pelo resultado:",
+  "alternativas": {
+   "A": "afastam a natureza hedionda do delito",
+   "B": "elevam a pena quando da conduta resulta lesão corporal de natureza grave ou morte, tratando-se de crime preterdoloso quando o resultado agravador decorre de culpa",
+   "C": "exigem dolo direto quanto ao resultado mais grave",
+   "D": "aplicam-se apenas quando a vítima é pessoa vulnerável",
+   "E": "convertem o crime em modalidade culposa"
+  },
+  "gabarito": "B",
+  "justificativa": "O estupro é crime hediondo em todas as suas formas, inclusive nas qualificadas pelo resultado, o que repercute no regime de cumprimento e nos requisitos para benefícios.",
+  "nivel": 3,
+  "verbetes": [
+   "crimes-dignidade-sexual"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 213, §§1º e 2º; Lei 8.072/1990, art. 1º, V"
+ },
+ {
+  "id": "pen-226",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a dignidade sexual",
+  "assunto": "Registro não autorizado da intimidade sexual",
+  "enunciado": "O tipo penal que pune o registro não autorizado da intimidade sexual:",
+  "alternativas": {
+   "A": "depende de queixa do ofendido para a ação penal",
+   "B": "restringe-se a registros realizados em ambiente público",
+   "C": "exige a efetiva divulgação do material registrado",
+   "D": "aplica-se somente quando houver finalidade comercial",
+   "E": "alcança a produção de fotografia, vídeo ou outro registro de conteúdo íntimo sem autorização dos participantes, independentemente de posterior divulgação"
+  },
+  "gabarito": "E",
+  "justificativa": "O registro e a divulgação são condutas autônomas, com tipos distintos. Praticadas ambas pelo mesmo agente, admite-se o reconhecimento de concurso de crimes.",
+  "nivel": 3,
+  "verbetes": [
+   "crimes-dignidade-sexual"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, arts. 216-B e 218-C"
+ },
+ {
+  "id": "pen-227",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a fé pública",
+  "assunto": "Moeda falsa",
+  "enunciado": "O crime de moeda falsa consiste em:",
+  "alternativas": {
+   "A": "utilizar documento público falsificado por terceiro",
+   "B": "inserir declaração falsa em documento verdadeiro",
+   "C": "adquirir mercadoria sabidamente falsificada",
+   "D": "atribuir-se falsamente identidade diversa",
+   "E": "falsificar, fabricando-a ou alterando-a, moeda metálica ou papel-moeda de curso legal no país ou no estrangeiro"
+  },
+  "gabarito": "E",
+  "justificativa": "A competência para julgar o crime é da Justiça Federal, por atingir a fé pública da União. Falsificação grosseira, incapaz de enganar, pode configurar estelionato.",
+  "nivel": 1,
+  "verbetes": [
+   "crimes-fe-publica"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 289, caput; Súmula 73/STJ"
+ },
+ {
+  "id": "pen-228",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a fé pública",
+  "assunto": "Falsificação de documento público",
+  "enunciado": "A falsificação de documento público configura-se quando o agente:",
+  "alternativas": {
+   "A": "omite declaração que deveria constar de documento",
+   "B": "faz uso de documento falsificado por outrem",
+   "C": "extravia documento público de que tem a guarda",
+   "D": "falsifica, no todo ou em parte, documento público, ou altera documento público verdadeiro",
+   "E": "insere declaração falsa em documento formalmente verdadeiro"
+  },
+  "gabarito": "D",
+  "justificativa": "A falsidade material recai sobre a forma do documento; a inserção de declaração falsa em documento formalmente verdadeiro caracteriza falsidade ideológica.",
+  "nivel": 1,
+  "verbetes": [
+   "crimes-fe-publica"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 297, caput"
+ },
+ {
+  "id": "pen-229",
+  "materia": "Direito Penal",
+  "tema": "Crimes contra a fé pública",
+  "assunto": "Falsidade ideológica",
+  "enunciado": "A falsidade ideológica caracteriza-se por:",
+  "alternativas": {
+   "A": "fabricar documento inteiramente falso",
+   "B": "omitir declaração que deveria constar, ou inserir declaração falsa ou diversa da que deveria ser escrita, em documento verdadeiro quanto à forma",
+   "C": "alterar materialmente documento público verdadeiro",
+   "D": "usar documento cuja falsidade material conhece",
+   "E": "suprimir documento de que não pode dispor"
+  },
+  "gabarito": "B",
+  "justificativa": "O documento é autêntico em sua forma: o vício está no conteúdo. A finalidade específica de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante integra o tipo.",
+  "nivel": 1,
+  "verbetes": [
+   "crimes-fe-publica"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC MA",
+   "PC BA",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CP, art. 299, caput"
+ }
+]

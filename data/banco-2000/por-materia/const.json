@@ -1,0 +1,2982 @@
+[
+ {
+  "id": "const-101",
+  "materia": "Direito Constitucional",
+  "tema": "Princípios fundamentais e eficácia das normas",
+  "assunto": "Fundamentos da República",
+  "enunciado": "Constituem fundamentos da República Federativa do Brasil:",
+  "alternativas": {
+   "A": "a separação dos poderes e a forma federativa de Estado",
+   "B": "a independência nacional e a prevalência dos direitos humanos",
+   "C": "a legalidade, a impessoalidade, a moralidade, a publicidade e a eficiência",
+   "D": "a soberania, a cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa e o pluralismo político",
+   "E": "a construção de uma sociedade livre, justa e solidária e a erradicação da pobreza"
+  },
+  "gabarito": "D",
+  "justificativa": "A distinção entre fundamentos, objetivos e princípios das relações internacionais é sistematicamente cobrada: a segunda alternativa lista objetivos e a terceira, princípios internacionais.",
+  "nivel": 1,
+  "verbetes": [
+   "principios-fundamentais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "PC MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 1º, I a V"
+ },
+ {
+  "id": "const-102",
+  "materia": "Direito Constitucional",
+  "tema": "Princípios fundamentais e eficácia das normas",
+  "assunto": "Separação dos Poderes",
+  "enunciado": "Segundo a Constituição, são Poderes da União:",
+  "alternativas": {
+   "A": "o Executivo e o Legislativo, cabendo ao Judiciário função auxiliar",
+   "B": "o Legislativo, o Executivo e o Judiciário, independentes e harmônicos entre si",
+   "C": "os Poderes federais, estaduais e municipais, em estrutura hierárquica",
+   "D": "o Legislativo, o Executivo, o Judiciário e o Tribunal de Contas",
+   "E": "o Legislativo, o Executivo, o Judiciário e o Ministério Público"
+  },
+  "gabarito": "B",
+  "justificativa": "Ministério Público e Tribunais de Contas são órgãos dotados de autonomia, mas não constituem Poderes autônomos na estrutura constitucional.",
+  "nivel": 1,
+  "verbetes": [
+   "principios-fundamentais",
+   "separacao-de-poderes"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "PC MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 2º"
+ },
+ {
+  "id": "const-103",
+  "materia": "Direito Constitucional",
+  "tema": "Princípios fundamentais e eficácia das normas",
+  "assunto": "Objetivos fundamentais",
+  "enunciado": "Constitui objetivo fundamental da República Federativa do Brasil:",
+  "alternativas": {
+   "A": "erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais",
+   "B": "promover a autodeterminação dos povos nas relações internacionais",
+   "C": "assegurar a soberania nacional sobre o território",
+   "D": "garantir o pluralismo político e a livre iniciativa",
+   "E": "assegurar a dignidade da pessoa humana como valor supremo"
+  },
+  "gabarito": "A",
+  "justificativa": "Os objetivos são prestações a alcançar, redigidos com verbos de ação; os fundamentos são bases sobre as quais o Estado se assenta. A confusão entre as categorias é erro frequente.",
+  "nivel": 1,
+  "verbetes": [
+   "principios-fundamentais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "PC MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 3º, III"
+ },
+ {
+  "id": "const-104",
+  "materia": "Direito Constitucional",
+  "tema": "Princípios fundamentais e eficácia das normas",
+  "assunto": "Normas de eficácia plena",
+  "enunciado": "As normas constitucionais de eficácia plena caracterizam-se por:",
+  "alternativas": {
+   "A": "ter aplicabilidade condicionada à edição de emenda constitucional",
+   "B": "produzir desde a promulgação todos os efeitos essenciais, sendo de aplicabilidade direta, imediata e integral",
+   "C": "admitir restrição por legislação infraconstitucional futura",
+   "D": "depender de lei posterior para produzir seus efeitos essenciais",
+   "E": "produzir efeitos apenas após regulamentação administrativa"
+  },
+  "gabarito": "B",
+  "justificativa": "As de eficácia contida também são de aplicabilidade imediata, mas admitem restrição posterior; as de eficácia limitada dependem de norma integradora para produzir seus efeitos essenciais.",
+  "nivel": 2,
+  "verbetes": [
+   "eficacia-das-normas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Classificação de José Afonso da Silva; CF, art. 5º, §1º"
+ },
+ {
+  "id": "const-105",
+  "materia": "Direito Constitucional",
+  "tema": "Princípios fundamentais e eficácia das normas",
+  "assunto": "Normas de eficácia contida",
+  "enunciado": "A norma que assegura o livre exercício de qualquer trabalho, ofício ou profissão, atendidas as qualificações profissionais que a lei estabelecer, classifica-se como de eficácia:",
+  "alternativas": {
+   "A": "limitada de princípio institutivo, por depender de lei organizadora",
+   "B": "limitada de princípio programático, por veicular diretriz de atuação estatal",
+   "C": "contida, pois produz efeitos desde logo, mas admite restrição por lei posterior",
+   "D": "plena, por não admitir qualquer restrição legislativa",
+   "E": "exaurida, por já ter produzido integralmente seus efeitos"
+  },
+  "gabarito": "C",
+  "justificativa": "Enquanto não sobrevier a lei restritiva, o direito é exercido em sua plenitude. É essa a diferença essencial em relação às normas de eficácia limitada, inaplicáveis sem integração legislativa.",
+  "nivel": 2,
+  "verbetes": [
+   "eficacia-das-normas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, XIII"
+ },
+ {
+  "id": "const-106",
+  "materia": "Direito Constitucional",
+  "tema": "Princípios fundamentais e eficácia das normas",
+  "assunto": "Princípios das relações internacionais",
+  "enunciado": "Rege as relações internacionais da República Federativa do Brasil o princípio:",
+  "alternativas": {
+   "A": "da neutralidade permanente em conflitos entre terceiros Estados",
+   "B": "da prevalência dos direitos humanos, ao lado da independência nacional, da autodeterminação dos povos e da defesa da paz",
+   "C": "da soberania absoluta, vedada a adesão a organismos supranacionais",
+   "D": "da supremacia do direito interno sobre os tratados ratificados",
+   "E": "da reciprocidade comercial como condição de qualquer tratado"
+  },
+  "gabarito": "B",
+  "justificativa": "O dispositivo prevê ainda a busca da integração econômica, política, social e cultural dos povos da América Latina, com vistas à formação de uma comunidade latino-americana de nações.",
+  "nivel": 2,
+  "verbetes": [
+   "principios-fundamentais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 4º, II, e parágrafo único"
+ },
+ {
+  "id": "const-107",
+  "materia": "Direito Constitucional",
+  "tema": "Princípios fundamentais e eficácia das normas",
+  "assunto": "Normas programáticas",
+  "enunciado": "As normas constitucionais programáticas:",
+  "alternativas": {
+   "A": "possuem aplicabilidade direta, imediata e integral",
+   "B": "produzem apenas efeitos morais, sem repercussão normativa",
+   "C": "vinculam-se exclusivamente ao Poder Legislativo",
+   "D": "estabelecem fins e diretrizes a serem perseguidos pelo Estado, possuindo eficácia jurídica ao menos negativa, que impede a edição de normas contrárias ao programa traçado",
+   "E": "são desprovidas de qualquer eficácia jurídica"
+  },
+  "gabarito": "D",
+  "justificativa": "A eficácia negativa permite o controle de constitucionalidade de atos que contrariem a diretriz, o que afasta a tese de que se trataria de mero conselho ao legislador.",
+  "nivel": 3,
+  "verbetes": [
+   "eficacia-das-normas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, arts. 3º, 196 e 205; classificação de José Afonso da Silva"
+ },
+ {
+  "id": "const-108",
+  "materia": "Direito Constitucional",
+  "tema": "Princípios fundamentais e eficácia das normas",
+  "assunto": "Recepção de normas anteriores",
+  "enunciado": "As normas infraconstitucionais anteriores à Constituição de 1988 que com ela sejam materialmente compatíveis:",
+  "alternativas": {
+   "A": "dependem de declaração expressa do Congresso Nacional",
+   "B": "permanecem válidas independentemente de compatibilidade material",
+   "C": "são automaticamente revogadas, exigindo-se reedição",
+   "D": "são recepcionadas, ainda que sob espécie normativa diversa da originária, sem exigência de compatibilidade formal com o processo legislativo atual",
+   "E": "somente são recepcionadas se houver compatibilidade formal e material"
+  },
+  "gabarito": "D",
+  "justificativa": "É o que explica a recepção do Código Tributário Nacional, editado como lei ordinária, com status de lei complementar. A incompatibilidade material gera não recepção, e não inconstitucionalidade.",
+  "nivel": 3,
+  "verbetes": [
+   "eficacia-das-normas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "Teoria da recepção; CF, art. 34 do ADCT; jurisprudência do STF"
+ },
+ {
+  "id": "const-109",
+  "materia": "Direito Constitucional",
+  "tema": "Direitos e deveres individuais e coletivos",
+  "assunto": "Princípio da legalidade",
+  "enunciado": "Segundo o princípio da legalidade previsto no rol de direitos individuais:",
+  "alternativas": {
+   "A": "ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei",
+   "B": "a administração só pode fazer o que a lei expressamente autorizar",
+   "C": "todo ato administrativo depende de autorização legislativa específica",
+   "D": "as obrigações podem ser criadas por qualquer ato normativo estatal",
+   "E": "o particular só pode agir quando houver permissão legal expressa"
+  },
+  "gabarito": "A",
+  "justificativa": "A alternativa que exige autorização expressa descreve a legalidade administrativa, aplicável ao Poder Público. Para o particular, vige a autonomia: o que não é proibido é permitido.",
+  "nivel": 1,
+  "verbetes": [
+   "direitos-individuais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "PC MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, II"
+ },
+ {
+  "id": "const-110",
+  "materia": "Direito Constitucional",
+  "tema": "Direitos e deveres individuais e coletivos",
+  "assunto": "Inviolabilidade do domicílio",
+  "enunciado": "A casa é asilo inviolável do indivíduo, sendo admitido nela penetrar sem consentimento do morador:",
+  "alternativas": {
+   "A": "somente durante o dia, em qualquer hipótese",
+   "B": "em qualquer situação, desde que haja fundada suspeita",
+   "C": "mediante autorização da autoridade policial competente",
+   "D": "em caso de flagrante delito ou desastre, ou para prestar socorro, a qualquer hora, e, durante o dia, por determinação judicial",
+   "E": "a qualquer hora, mediante determinação judicial, exclusivamente"
+  },
+  "gabarito": "D",
+  "justificativa": "A determinação judicial só autoriza o ingresso durante o dia. As três primeiras hipóteses independem de horário e de ordem judicial, por sua natureza urgente.",
+  "nivel": 1,
+  "verbetes": [
+   "direitos-individuais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "PC MA",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, XI"
+ },
+ {
+  "id": "const-111",
+  "materia": "Direito Constitucional",
+  "tema": "Direitos e deveres individuais e coletivos",
+  "assunto": "Liberdade de manifestação do pensamento",
+  "enunciado": "Quanto à liberdade de manifestação do pensamento, a Constituição:",
+  "alternativas": {
+   "A": "admite o anonimato como garantia da liberdade de expressão",
+   "B": "restringe a liberdade aos meios oficiais de comunicação",
+   "C": "assegura seu livre exercício, vedado o anonimato",
+   "D": "condiciona a manifestação à prévia autorização estatal",
+   "E": "veda qualquer responsabilização posterior pelo conteúdo divulgado"
+  },
+  "gabarito": "C",
+  "justificativa": "A vedação ao anonimato viabiliza a responsabilização posterior, assegurado o direito de resposta proporcional ao agravo, além de indenização por dano material, moral ou à imagem.",
+  "nivel": 1,
+  "verbetes": [
+   "direitos-individuais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "PC MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, IV e V"
+ },
+ {
+  "id": "const-112",
+  "materia": "Direito Constitucional",
+  "tema": "Direitos e deveres individuais e coletivos",
+  "assunto": "Presunção de não culpabilidade",
+  "enunciado": "Segundo a Constituição, ninguém será considerado culpado:",
+  "alternativas": {
+   "A": "até a prolação da sentença condenatória em primeira instância",
+   "B": "até o trânsito em julgado de sentença penal condenatória",
+   "C": "antes do recebimento da denúncia pelo juízo competente",
+   "D": "enquanto não houver decisão administrativa definitiva",
+   "E": "até a confirmação da condenação em segunda instância"
+  },
+  "gabarito": "B",
+  "justificativa": "O princípio não impede a prisão preventiva nem a temporária, de natureza cautelar, cuja decretação exige fundamentação concreta em requisitos legais próprios.",
+  "nivel": 1,
+  "verbetes": [
+   "direitos-individuais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, LVII"
+ },
+ {
+  "id": "const-113",
+  "materia": "Direito Constitucional",
+  "tema": "Direitos e deveres individuais e coletivos",
+  "assunto": "Sigilo das comunicações",
+  "enunciado": "A interceptação das comunicações telefônicas é admitida:",
+  "alternativas": {
+   "A": "por ordem judicial, nas hipóteses e na forma que a lei estabelecer, para fins de investigação criminal ou instrução processual penal",
+   "B": "por determinação da autoridade policial, em caso de urgência",
+   "C": "em qualquer procedimento administrativo disciplinar",
+   "D": "por decisão de comissão parlamentar de inquérito",
+   "E": "por requisição do Ministério Público, independentemente de ordem judicial"
+  },
+  "gabarito": "A",
+  "justificativa": "A reserva de jurisdição é absoluta nessa matéria. Comissões parlamentares de inquérito possuem poderes de investigação próprios de autoridades judiciais, mas não alcançam a interceptação telefônica.",
+  "nivel": 2,
+  "verbetes": [
+   "direitos-individuais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, XII; Lei 9.296/1996"
+ },
+ {
+  "id": "const-114",
+  "materia": "Direito Constitucional",
+  "tema": "Direitos e deveres individuais e coletivos",
+  "assunto": "Liberdade de reunião",
+  "enunciado": "A reunião pacífica, sem armas, em locais abertos ao público:",
+  "alternativas": {
+   "A": "depende de autorização prévia da autoridade policial",
+   "B": "somente é admitida mediante requerimento de entidade legalmente constituída",
+   "C": "exige comunicação com antecedência mínima de trinta dias",
+   "D": "independe de autorização, exigindo-se apenas prévio aviso à autoridade competente e que não frustre outra reunião anteriormente convocada para o mesmo local",
+   "E": "é vedada em vias públicas de circulação intensa"
+  },
+  "gabarito": "D",
+  "justificativa": "A distinção entre aviso e autorização é o núcleo da garantia: o Poder Público toma ciência para preservar a ordem, mas não exerce juízo de conveniência sobre a realização do ato.",
+  "nivel": 2,
+  "verbetes": [
+   "direitos-individuais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, XVI"
+ },
+ {
+  "id": "const-115",
+  "materia": "Direito Constitucional",
+  "tema": "Direitos e deveres individuais e coletivos",
+  "assunto": "Liberdade de associação",
+  "enunciado": "Quanto às associações, a Constituição estabelece que:",
+  "alternativas": {
+   "A": "é vedada a criação de associações de caráter paramilitar mediante autorização legal",
+   "B": "sua criação depende de prévia autorização do Poder Executivo",
+   "C": "sua criação independe de autorização, vedada a interferência estatal em seu funcionamento, e sua dissolução compulsória exige decisão judicial transitada em julgado",
+   "D": "sua dissolução pode ser determinada por ato administrativo fundamentado",
+   "E": "suas atividades podem ser suspensas apenas após o trânsito em julgado"
+  },
+  "gabarito": "C",
+  "justificativa": "A suspensão das atividades exige decisão judicial, mas dispensa o trânsito em julgado, exigido apenas para a dissolução compulsória. Associações paramilitares são vedadas em qualquer hipótese.",
+  "nivel": 2,
+  "verbetes": [
+   "direitos-individuais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, XVII a XIX"
+ },
+ {
+  "id": "const-116",
+  "materia": "Direito Constitucional",
+  "tema": "Direitos e deveres individuais e coletivos",
+  "assunto": "Mandado de segurança coletivo",
+  "enunciado": "O mandado de segurança coletivo pode ser impetrado por:",
+  "alternativas": {
+   "A": "exclusivamente pelo Ministério Público",
+   "B": "somente por entidade sindical de âmbito nacional",
+   "C": "qualquer cidadão em defesa de interesse coletivo",
+   "D": "partido político com representação no Congresso Nacional e por organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano",
+   "E": "associação de qualquer natureza, independentemente de tempo de constituição"
+  },
+  "gabarito": "D",
+  "justificativa": "A exigência de um ano de constituição pode ser dispensada pelo juiz quando houver manifesto interesse social. Os legitimados atuam em substituição processual, dispensada autorização dos filiados.",
+  "nivel": 2,
+  "verbetes": [
+   "direitos-individuais",
+   "remedios-constitucionais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, LXX; Lei 12.016/2009, art. 21"
+ },
+ {
+  "id": "const-117",
+  "materia": "Direito Constitucional",
+  "tema": "Direitos e deveres individuais e coletivos",
+  "assunto": "Ação popular",
+  "enunciado": "A ação popular pode ser proposta:",
+  "alternativas": {
+   "A": "exclusivamente pelo Ministério Público",
+   "B": "por qualquer pessoa, brasileira ou estrangeira, residente no país",
+   "C": "por entidade de classe em defesa de seus associados",
+   "D": "por qualquer cidadão, para anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural",
+   "E": "por pessoa jurídica de direito privado com finalidade pública"
+  },
+  "gabarito": "D",
+  "justificativa": "A legitimidade exige a condição de cidadão, isto é, o gozo dos direitos políticos, comprovado pelo título de eleitor. O autor fica isento de custas, salvo comprovada má-fé.",
+  "nivel": 2,
+  "verbetes": [
+   "remedios-constitucionais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, LXXIII; Lei 4.717/1965"
+ },
+ {
+  "id": "const-118",
+  "materia": "Direito Constitucional",
+  "tema": "Direitos e deveres individuais e coletivos",
+  "assunto": "Tratados de direitos humanos",
+  "enunciado": "Os tratados internacionais de direitos humanos ratificados pelo Brasil sem observância do rito qualificado de aprovação:",
+  "alternativas": {
+   "A": "equivalem a emendas constitucionais em qualquer hipótese",
+   "B": "possuem status supralegal, situando-se acima da legislação ordinária e abaixo da Constituição",
+   "C": "prevalecem sobre o texto constitucional",
+   "D": "ingressam no ordenamento com força de lei ordinária",
+   "E": "não produzem efeitos no direito interno"
+  },
+  "gabarito": "B",
+  "justificativa": "A tese da supralegalidade foi firmada no julgamento sobre a prisão civil do depositário infiel, que tornou inaplicável a legislação ordinária que a autorizava.",
+  "nivel": 3,
+  "verbetes": [
+   "direitos-individuais",
+   "status-dos-tratados"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, §§2º e 3º; RE 466.343; Súmula Vinculante 25"
+ },
+ {
+  "id": "const-119",
+  "materia": "Direito Constitucional",
+  "tema": "Direitos e deveres individuais e coletivos",
+  "assunto": "Destinatários dos direitos fundamentais",
+  "enunciado": "Quanto à titularidade dos direitos fundamentais, prevalece o entendimento de que:",
+  "alternativas": {
+   "A": "a titularidade depende de reconhecimento em lei específica",
+   "B": "pessoas jurídicas não titularizam direitos fundamentais",
+   "C": "estrangeiros em trânsito estão excluídos de qualquer proteção",
+   "D": "estrangeiros não residentes e pessoas jurídicas também são titulares dos direitos compatíveis com sua condição, apesar da literalidade do caput do artigo 5º",
+   "E": "somente brasileiros e estrangeiros residentes são titulares"
+  },
+  "gabarito": "D",
+  "justificativa": "Pessoas jurídicas titularizam direitos como o de propriedade, a inviolabilidade de domicílio e o direito de resposta, mas não aqueles inerentes à pessoa natural, como a liberdade de locomoção.",
+  "nivel": 3,
+  "verbetes": [
+   "direitos-individuais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, caput; jurisprudência do STF"
+ },
+ {
+  "id": "const-120",
+  "materia": "Direito Constitucional",
+  "tema": "Direitos e deveres individuais e coletivos",
+  "assunto": "Eficácia horizontal dos direitos fundamentais",
+  "enunciado": "A eficácia horizontal dos direitos fundamentais significa que:",
+  "alternativas": {
+   "A": "esses direitos vinculam também as relações entre particulares, e não apenas a relação entre indivíduo e Estado",
+   "B": "sua aplicação depende de lei que discipline as relações privadas",
+   "C": "os entes federativos situam-se em posição de igualdade quanto à sua proteção",
+   "D": "os direitos fundamentais têm a mesma hierarquia entre si",
+   "E": "os direitos fundamentais vinculam exclusivamente o Poder Público"
+  },
+  "gabarito": "A",
+  "justificativa": "O STF aplicou a tese ao exigir observância do contraditório e da ampla defesa em processo de exclusão de associado, ainda que se tratasse de entidade privada.",
+  "nivel": 3,
+  "verbetes": [
+   "direitos-individuais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, LV; RE 201.819"
+ },
+ {
+  "id": "const-121",
+  "materia": "Direito Constitucional",
+  "tema": "Direitos sociais, nacionalidade e direitos políticos",
+  "assunto": "Rol dos direitos sociais",
+  "enunciado": "São direitos sociais expressamente previstos na Constituição:",
+  "alternativas": {
+   "A": "a vida, a liberdade, a igualdade, a segurança e a propriedade",
+   "B": "o meio ambiente equilibrado, o desenvolvimento e a paz",
+   "C": "a soberania, a dignidade e os valores sociais do trabalho",
+   "D": "a nacionalidade, a cidadania e o pluralismo político",
+   "E": "a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância e a assistência aos desamparados"
+  },
+  "gabarito": "E",
+  "justificativa": "Alimentação, moradia e transporte foram incluídos por emendas posteriores à promulgação, o que ilustra a expansão progressiva do catálogo de direitos sociais.",
+  "nivel": 1,
+  "verbetes": [
+   "direitos-sociais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 6º"
+ },
+ {
+  "id": "const-122",
+  "materia": "Direito Constitucional",
+  "tema": "Direitos sociais, nacionalidade e direitos políticos",
+  "assunto": "Brasileiros natos",
+  "enunciado": "São brasileiros natos:",
+  "alternativas": {
+   "A": "os nascidos no Brasil, exclusivamente de pais brasileiros",
+   "B": "os estrangeiros residentes há mais de quinze anos ininterruptos",
+   "C": "os nascidos no exterior de pais estrangeiros naturalizados",
+   "D": "os originários de países de língua portuguesa com residência de um ano",
+   "E": "os nascidos no Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país"
+  },
+  "gabarito": "E",
+  "justificativa": "As duas últimas alternativas descrevem hipóteses de naturalização. O critério territorial é a regra, complementado por hipóteses de nacionalidade originária por sanguinidade.",
+  "nivel": 1,
+  "verbetes": [
+   "nacionalidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "PC MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 12, I, a"
+ },
+ {
+  "id": "const-123",
+  "materia": "Direito Constitucional",
+  "tema": "Direitos sociais, nacionalidade e direitos políticos",
+  "assunto": "Alistamento eleitoral",
+  "enunciado": "O alistamento eleitoral e o voto são facultativos para:",
+  "alternativas": {
+   "A": "os analfabetos, os maiores de setenta anos e os maiores de dezesseis e menores de dezoito anos",
+   "B": "os estrangeiros residentes há mais de dez anos",
+   "C": "os brasileiros residentes no exterior, exclusivamente",
+   "D": "os maiores de sessenta e cinco anos e os portadores de deficiência",
+   "E": "os conscritos durante o serviço militar obrigatório"
+  },
+  "gabarito": "A",
+  "justificativa": "Para conscritos durante o serviço militar obrigatório e para estrangeiros o alistamento não é facultativo, e sim vedado, hipótese distinta de inalistabilidade.",
+  "nivel": 1,
+  "verbetes": [
+   "direitos-politicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "PC MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 14, §1º, II, e §2º"
+ },
+ {
+  "id": "const-124",
+  "materia": "Direito Constitucional",
+  "tema": "Direitos sociais, nacionalidade e direitos políticos",
+  "assunto": "Cargos privativos de brasileiro nato",
+  "enunciado": "São privativos de brasileiro nato os cargos de:",
+  "alternativas": {
+   "A": "os de magistrado de qualquer tribunal superior",
+   "B": "todos os cargos de Ministro de Estado, sem exceção",
+   "C": "Presidente e Vice-Presidente da República, Presidente da Câmara dos Deputados, Presidente do Senado Federal, Ministro do Supremo Tribunal Federal, da carreira diplomática, de oficial das Forças Armadas e de Ministro de Estado da Defesa",
+   "D": "os de membro do Ministério Público da União",
+   "E": "os de Governador de Estado e Prefeito Municipal"
+  },
+  "gabarito": "C",
+  "justificativa": "O rol é taxativo e liga-se à linha sucessória presidencial e à segurança nacional. Ministros de outros tribunais superiores não integram a lista.",
+  "nivel": 2,
+  "verbetes": [
+   "nacionalidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 12, §3º"
+ },
+ {
+  "id": "const-125",
+  "materia": "Direito Constitucional",
+  "tema": "Direitos sociais, nacionalidade e direitos políticos",
+  "assunto": "Perda e suspensão dos direitos políticos",
+  "enunciado": "Quanto à privação dos direitos políticos, a Constituição:",
+  "alternativas": {
+   "A": "permite a cassação mediante lei complementar específica",
+   "B": "autoriza a perda por decisão administrativa da Justiça Eleitoral",
+   "C": "veda a cassação, admitindo perda ou suspensão nos casos que enumera",
+   "D": "veda tanto a perda quanto a suspensão em qualquer hipótese",
+   "E": "admite a cassação por decisão judicial fundamentada"
+  },
+  "gabarito": "C",
+  "justificativa": "A condenação criminal transitada em julgado e a improbidade administrativa geram suspensão; o cancelamento da naturalização por sentença transitada em julgado gera perda.",
+  "nivel": 2,
+  "verbetes": [
+   "direitos-politicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 15, I a V"
+ },
+ {
+  "id": "const-126",
+  "materia": "Direito Constitucional",
+  "tema": "Direitos sociais, nacionalidade e direitos políticos",
+  "assunto": "Condições de elegibilidade",
+  "enunciado": "Constituem condições de elegibilidade, na forma da lei:",
+  "alternativas": {
+   "A": "a inexistência de condenação criminal de qualquer natureza",
+   "B": "exclusivamente a idade mínima e a filiação partidária",
+   "C": "a nacionalidade brasileira, o pleno exercício dos direitos políticos, o alistamento eleitoral, o domicílio eleitoral na circunscrição, a filiação partidária e a idade mínima",
+   "D": "a nacionalidade brasileira nata e a residência no país",
+   "E": "a apresentação de programa de governo aprovado pelo partido"
+  },
+  "gabarito": "C",
+  "justificativa": "Condições de elegibilidade são requisitos positivos a preencher; inelegibilidades são impedimentos, disciplinados em dispositivo distinto e em lei complementar.",
+  "nivel": 2,
+  "verbetes": [
+   "direitos-politicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 14, §3º"
+ },
+ {
+  "id": "const-127",
+  "materia": "Direito Constitucional",
+  "tema": "Direitos sociais, nacionalidade e direitos políticos",
+  "assunto": "Inelegibilidade reflexa",
+  "enunciado": "O cônjuge e os parentes até o segundo grau do Presidente da República, de Governador ou de Prefeito:",
+  "alternativas": {
+   "A": "somente são inelegíveis para o mesmo cargo do titular",
+   "B": "são inelegíveis em todo o território nacional",
+   "C": "podem candidatar-se mediante renúncia do titular a qualquer tempo",
+   "D": "são inelegíveis no território de jurisdição do titular, salvo se já titular de mandato eletivo e candidato à reeleição",
+   "E": "são elegíveis sem qualquer restrição"
+  },
+  "gabarito": "D",
+  "justificativa": "A inelegibilidade reflexa alcança consanguíneos, afins e o cônjuge, incluída a união estável. A jurisprudência estende a vedação às hipóteses de dissolução do vínculo no curso do mandato.",
+  "nivel": 2,
+  "verbetes": [
+   "direitos-politicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 14, §7º; Súmula Vinculante 18"
+ },
+ {
+  "id": "const-128",
+  "materia": "Direito Constitucional",
+  "tema": "Direitos sociais, nacionalidade e direitos políticos",
+  "assunto": "Direito de greve do servidor público",
+  "enunciado": "O direito de greve do servidor público civil:",
+  "alternativas": {
+   "A": "é assegurado constitucionalmente, aplicando-se, enquanto ausente lei específica, a disciplina da greve no setor privado, no que couber, por decisão do Supremo Tribunal Federal",
+   "B": "produz efeitos apenas após a edição de lei complementar",
+   "C": "depende de autorização prévia do órgão de lotação",
+   "D": "é vedado, por incompatibilidade com o regime estatutário",
+   "E": "é assegurado nos mesmos termos e sem qualquer limitação"
+  },
+  "gabarito": "A",
+  "justificativa": "A solução foi construída em mandados de injunção, diante da omissão legislativa prolongada. Para militares, a Constituição veda expressamente a greve e a sindicalização.",
+  "nivel": 2,
+  "verbetes": [
+   "direitos-sociais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, VII, e art. 142, §3º, IV; MI 708 e MI 712"
+ },
+ {
+  "id": "const-129",
+  "materia": "Direito Constitucional",
+  "tema": "Direitos sociais, nacionalidade e direitos políticos",
+  "assunto": "Extradição e nacionalidade",
+  "enunciado": "Quanto à extradição, a Constituição estabelece que:",
+  "alternativas": {
+   "A": "a extradição de naturalizados é vedada em qualquer hipótese",
+   "B": "brasileiros natos podem ser extraditados por crimes hediondos",
+   "C": "estrangeiros não podem ser extraditados por crime político",
+   "D": "a extradição depende exclusivamente de decisão do Poder Executivo",
+   "E": "nenhum brasileiro será extraditado, salvo o naturalizado por crime comum praticado antes da naturalização ou por comprovado envolvimento em tráfico ilícito de entorpecentes"
+  },
+  "gabarito": "E",
+  "justificativa": "A vedação ao brasileiro nato é absoluta. A extradição de estrangeiro é vedada por crime político ou de opinião, e sua concessão pressupõe deferimento pelo Supremo Tribunal Federal.",
+  "nivel": 3,
+  "verbetes": [
+   "nacionalidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "PC MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 5º, LI e LII"
+ },
+ {
+  "id": "const-130",
+  "materia": "Direito Constitucional",
+  "tema": "Direitos sociais, nacionalidade e direitos políticos",
+  "assunto": "Princípio da anterioridade eleitoral",
+  "enunciado": "A lei que alterar o processo eleitoral:",
+  "alternativas": {
+   "A": "somente entra em vigor um ano após sua publicação",
+   "B": "aplica-se imediatamente a todas as eleições subsequentes",
+   "C": "depende de aprovação por maioria qualificada do Congresso",
+   "D": "não pode ser alterada durante o mandato presidencial em curso",
+   "E": "entra em vigor na data de sua publicação, mas não se aplica à eleição que ocorra até um ano da data de sua vigência"
+  },
+  "gabarito": "E",
+  "justificativa": "A regra protege a segurança jurídica do pleito contra alterações casuísticas. Vigência e eficácia são distintas: a lei vige desde logo, mas não incide na eleição próxima.",
+  "nivel": 3,
+  "verbetes": [
+   "direitos-politicos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 16"
+ },
+ {
+  "id": "const-131",
+  "materia": "Direito Constitucional",
+  "tema": "Organização do Estado e repartição de competências",
+  "assunto": "Entes da federação",
+  "enunciado": "A organização político-administrativa da República Federativa do Brasil compreende:",
+  "alternativas": {
+   "A": "a União e os estados, com os municípios subordinados a estes",
+   "B": "a União, os estados, os territórios e os municípios",
+   "C": "a União, os estados e os municípios, sendo o Distrito Federal autarquia federal",
+   "D": "os estados e os municípios, cabendo à União função de coordenação",
+   "E": "a União, os estados, o Distrito Federal e os municípios, todos autônomos nos termos da Constituição"
+  },
+  "gabarito": "E",
+  "justificativa": "Os territórios federais integram a União e não constituem entes autônomos. A inclusão do município como ente federativo é peculiaridade do federalismo brasileiro.",
+  "nivel": 1,
+  "verbetes": [
+   "organizacao-do-estado",
+   "federalismo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "PC MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 18, caput; CF, art. 18, §2º"
+ },
+ {
+  "id": "const-132",
+  "materia": "Direito Constitucional",
+  "tema": "Organização do Estado e repartição de competências",
+  "assunto": "Vedações aos entes federativos",
+  "enunciado": "É vedado à União, aos estados, ao Distrito Federal e aos municípios:",
+  "alternativas": {
+   "A": "reconhecer efeitos civis ao casamento religioso",
+   "B": "conceder imunidade tributária a templos de qualquer culto",
+   "C": "manter qualquer forma de colaboração com entidades religiosas",
+   "D": "prestar assistência religiosa em estabelecimentos de internação coletiva",
+   "E": "estabelecer cultos religiosos ou igrejas, subvencioná-los ou embaraçar-lhes o funcionamento, ressalvada a colaboração de interesse público na forma da lei"
+  },
+  "gabarito": "E",
+  "justificativa": "O Estado brasileiro é laico, não ateu: a ressalva de colaboração de interesse público, a assistência religiosa em internações e a imunidade dos templos convivem com a laicidade.",
+  "nivel": 1,
+  "verbetes": [
+   "organizacao-do-estado"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 19, I; CF, arts. 5º, VII, e 150, VI, b"
+ },
+ {
+  "id": "const-133",
+  "materia": "Direito Constitucional",
+  "tema": "Organização do Estado e repartição de competências",
+  "assunto": "Competência material da União",
+  "enunciado": "Compete à União, entre outras atribuições materiais:",
+  "alternativas": {
+   "A": "legislar sobre direito tributário, financeiro e urbanístico",
+   "B": "proteger o meio ambiente e combater a poluição",
+   "C": "manter relações com Estados estrangeiros, declarar a guerra e celebrar a paz, emitir moeda e assegurar a defesa nacional",
+   "D": "instituir o plano diretor de desenvolvimento urbano",
+   "E": "organizar o serviço de transporte coletivo de interesse local"
+  },
+  "gabarito": "C",
+  "justificativa": "A segunda alternativa descreve competência concorrente, a terceira, competência comum, e as duas últimas, competências municipais. Competência material não se confunde com legislativa.",
+  "nivel": 1,
+  "verbetes": [
+   "competencias-federativas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 21, I, II, VII e III"
+ },
+ {
+  "id": "const-134",
+  "materia": "Direito Constitucional",
+  "tema": "Organização do Estado e repartição de competências",
+  "assunto": "Competência legislativa privativa da União",
+  "enunciado": "A competência privativa da União para legislar sobre direito civil, comercial, penal, processual, eleitoral e do trabalho:",
+  "alternativas": {
+   "A": "pode ser delegada por lei ordinária federal",
+   "B": "alcança também os municípios, mediante convênio",
+   "C": "é exercida concorrentemente com os estados",
+   "D": "é indelegável em qualquer hipótese",
+   "E": "admite delegação aos estados, mediante lei complementar, de questões específicas das matérias nela relacionadas"
+  },
+  "gabarito": "E",
+  "justificativa": "A delegabilidade por lei complementar é o traço que distingue a competência privativa da exclusiva, esta indelegável. A delegação alcança questões específicas, não a matéria inteira.",
+  "nivel": 2,
+  "verbetes": [
+   "competencias-federativas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 22, I, e parágrafo único"
+ },
+ {
+  "id": "const-135",
+  "materia": "Direito Constitucional",
+  "tema": "Organização do Estado e repartição de competências",
+  "assunto": "Competência comum",
+  "enunciado": "A competência comum da União, dos estados, do Distrito Federal e dos municípios caracteriza-se por:",
+  "alternativas": {
+   "A": "reservar a atuação a um único ente, conforme o interesse predominante",
+   "B": "atribuir a todos os entes o dever de atuação material paralela, cabendo a leis complementares fixar normas de cooperação",
+   "C": "conferir aos municípios apenas função supletiva",
+   "D": "exigir prévio convênio entre os entes para qualquer atuação",
+   "E": "distribuir a competência legislativa entre União e estados"
+  },
+  "gabarito": "B",
+  "justificativa": "A competência comum é material e cumulativa: alcança a proteção do meio ambiente, do patrimônio histórico, a saúde e a assistência pública, entre outras atuações.",
+  "nivel": 2,
+  "verbetes": [
+   "competencias-federativas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 23, caput e parágrafo único"
+ },
+ {
+  "id": "const-136",
+  "materia": "Direito Constitucional",
+  "tema": "Organização do Estado e repartição de competências",
+  "assunto": "Competência concorrente",
+  "enunciado": "No âmbito da competência legislativa concorrente:",
+  "alternativas": {
+   "A": "a União limita-se a estabelecer normas gerais, cabendo aos estados a competência suplementar",
+   "B": "os estados legislam com exclusividade sobre a matéria",
+   "C": "a competência é exercida simultaneamente pelos quatro entes federativos",
+   "D": "os municípios participam em igualdade com os estados",
+   "E": "a União edita normas gerais e específicas, vedada a atuação estadual"
+  },
+  "gabarito": "A",
+  "justificativa": "Os municípios não constam do rol da competência concorrente, embora possam suplementar a legislação federal e estadual no que couber, com base em dispositivo próprio.",
+  "nivel": 2,
+  "verbetes": [
+   "competencias-federativas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 24, §§1º e 2º; CF, art. 30, II"
+ },
+ {
+  "id": "const-137",
+  "materia": "Direito Constitucional",
+  "tema": "Organização do Estado e repartição de competências",
+  "assunto": "Competência municipal",
+  "enunciado": "Compete aos municípios:",
+  "alternativas": {
+   "A": "estabelecer normas gerais sobre proteção ao meio ambiente",
+   "B": "editar normas processuais aplicáveis aos juizados locais",
+   "C": "legislar privativamente sobre trânsito e transporte",
+   "D": "legislar sobre direito urbanístico como norma geral",
+   "E": "legislar sobre assuntos de interesse local e suplementar a legislação federal e a estadual no que couber"
+  },
+  "gabarito": "E",
+  "justificativa": "O interesse local é critério de predominância, não de exclusividade absoluta. Normas gerais de direito urbanístico e ambiental inserem-se na competência concorrente.",
+  "nivel": 2,
+  "verbetes": [
+   "competencias-federativas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 30, I e II"
+ },
+ {
+  "id": "const-138",
+  "materia": "Direito Constitucional",
+  "tema": "Organização do Estado e repartição de competências",
+  "assunto": "Distrito Federal",
+  "enunciado": "Ao Distrito Federal são atribuídas:",
+  "alternativas": {
+   "A": "as competências legislativas reservadas aos estados e aos municípios, vedada sua divisão em municípios",
+   "B": "apenas as competências reservadas aos municípios",
+   "C": "as competências da União, por sediar a capital federal",
+   "D": "apenas as competências reservadas aos estados",
+   "E": "competências definidas anualmente por lei federal"
+  },
+  "gabarito": "A",
+  "justificativa": "O Distrito Federal rege-se por lei orgânica e é ente federativo autônomo, embora a União organize e mantenha sua polícia civil, militar e corpo de bombeiros, bem como o Poder Judiciário local.",
+  "nivel": 2,
+  "verbetes": [
+   "organizacao-do-estado",
+   "competencias-federativas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "SEDF"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 32, caput e §1º; CF, art. 21, XIII e XIV"
+ },
+ {
+  "id": "const-139",
+  "materia": "Direito Constitucional",
+  "tema": "Organização do Estado e repartição de competências",
+  "assunto": "Superveniência de lei federal na competência concorrente",
+  "enunciado": "Inexistindo lei federal sobre normas gerais, os estados exercem competência legislativa plena. Sobrevindo a lei federal:",
+  "alternativas": {
+   "A": "prevalece a lei estadual, por especialidade",
+   "B": "a lei estadual é revogada integralmente",
+   "C": "a lei estadual torna-se inconstitucional desde a origem",
+   "D": "a lei federal não produz efeitos nos estados que já legislaram",
+   "E": "fica suspensa a eficácia da lei estadual no que lhe for contrário"
+  },
+  "gabarito": "E",
+  "justificativa": "Suspensão não é revogação: revogada a lei federal superveniente, a estadual recupera sua eficácia, o que não ocorreria se houvesse sido revogada.",
+  "nivel": 3,
+  "verbetes": [
+   "competencias-federativas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 24, §§3º e 4º"
+ },
+ {
+  "id": "const-140",
+  "materia": "Direito Constitucional",
+  "tema": "Organização do Estado e repartição de competências",
+  "assunto": "Intervenção federal",
+  "enunciado": "A intervenção federal nos estados e no Distrito Federal:",
+  "alternativas": {
+   "A": "é medida excepcional, admitida apenas nas hipóteses taxativamente previstas, com decreto que especifique amplitude, prazo e condições de execução, submetido à apreciação do Congresso Nacional",
+   "B": "dispensa qualquer controle político posterior",
+   "C": "somente ocorre mediante requisição do Supremo Tribunal Federal",
+   "D": "pode ser decretada discricionariamente pelo Presidente da República",
+   "E": "acarreta a extinção dos poderes estaduais durante sua vigência"
+  },
+  "gabarito": "A",
+  "justificativa": "Cessados os motivos, as autoridades afastadas retornam a seus cargos, salvo impedimento legal. A taxatividade das hipóteses protege a autonomia federativa.",
+  "nivel": 3,
+  "verbetes": [
+   "organizacao-do-estado",
+   "federalismo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, arts. 34, 36, §1º, e 36, §4º"
+ },
+ {
+  "id": "const-141",
+  "materia": "Direito Constitucional",
+  "tema": "Administração pública na Constituição",
+  "assunto": "Princípios da administração pública",
+  "enunciado": "A administração pública direta e indireta de qualquer dos Poderes obedecerá aos princípios de:",
+  "alternativas": {
+   "A": "legalidade, oportunidade, conveniência, celeridade e economicidade",
+   "B": "supremacia, indisponibilidade, autotutela e presunção de legitimidade",
+   "C": "legalidade, impessoalidade, moralidade, publicidade e eficiência",
+   "D": "soberania, cidadania, dignidade e pluralismo político",
+   "E": "razoabilidade, proporcionalidade, motivação e segurança jurídica"
+  },
+  "gabarito": "C",
+  "justificativa": "A eficiência foi acrescentada pela Emenda Constitucional 19/1998. Os princípios das demais alternativas existem, mas decorrem de construção doutrinária ou de legislação infraconstitucional.",
+  "nivel": 1,
+  "verbetes": [
+   "administracao-publica-cf"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, caput"
+ },
+ {
+  "id": "const-142",
+  "materia": "Direito Constitucional",
+  "tema": "Administração pública na Constituição",
+  "assunto": "Exigência de concurso público",
+  "enunciado": "A investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, ressalvadas:",
+  "alternativas": {
+   "A": "as contratações de servidores efetivos por prazo determinado",
+   "B": "as promoções internas para cargos de carreira diversa",
+   "C": "as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração",
+   "D": "as designações para funções de confiança exercidas por particulares",
+   "E": "as transferências entre órgãos da administração direta"
+  },
+  "gabarito": "C",
+  "justificativa": "Funções de confiança são exclusivas de servidores ocupantes de cargo efetivo. A contratação temporária para necessidade excepcional de interesse público segue regime próprio.",
+  "nivel": 1,
+  "verbetes": [
+   "administracao-publica-cf"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, II e V; CF, art. 37, IX"
+ },
+ {
+  "id": "const-143",
+  "materia": "Direito Constitucional",
+  "tema": "Administração pública na Constituição",
+  "assunto": "Prazo de validade do concurso",
+  "enunciado": "O prazo de validade do concurso público será de:",
+  "alternativas": {
+   "A": "um ano, prorrogável duas vezes",
+   "B": "seis meses, prorrogável por igual período",
+   "C": "prazo indeterminado, até o esgotamento das vagas",
+   "D": "até dois anos, prorrogável uma vez por igual período",
+   "E": "quatro anos, improrrogáveis"
+  },
+  "gabarito": "D",
+  "justificativa": "Durante a validade, o aprovado será convocado com prioridade sobre novos concursados para assumir cargo ou emprego na carreira.",
+  "nivel": 1,
+  "verbetes": [
+   "administracao-publica-cf"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, III e IV"
+ },
+ {
+  "id": "const-144",
+  "materia": "Direito Constitucional",
+  "tema": "Administração pública na Constituição",
+  "assunto": "Acumulação de cargos públicos",
+  "enunciado": "É admitida a acumulação remunerada de cargos públicos, havendo compatibilidade de horários:",
+  "alternativas": {
+   "A": "de até três cargos, se ao menos um for de magistério",
+   "B": "de quaisquer dois cargos, desde que compatíveis os horários",
+   "C": "somente de cargos em comissão de livre nomeação",
+   "D": "de dois cargos, desde que em entes federativos distintos",
+   "E": "de dois cargos de professor, de um de professor com outro técnico ou científico, e de dois cargos ou empregos privativos de profissionais de saúde com profissões regulamentadas"
+  },
+  "gabarito": "E",
+  "justificativa": "A vedação alcança a administração direta e indireta de todos os entes, inclusive empresas públicas e sociedades de economia mista, e observa o teto remuneratório.",
+  "nivel": 2,
+  "verbetes": [
+   "administracao-publica-cf"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, XVI e XVII"
+ },
+ {
+  "id": "const-145",
+  "materia": "Direito Constitucional",
+  "tema": "Administração pública na Constituição",
+  "assunto": "Teto remuneratório",
+  "enunciado": "O teto remuneratório aplicável à administração pública corresponde:",
+  "alternativas": {
+   "A": "ao subsídio do Presidente da República",
+   "B": "ao subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal",
+   "C": "à remuneração do Presidente do Congresso Nacional",
+   "D": "a valor fixado anualmente na lei de diretrizes orçamentárias",
+   "E": "ao maior vencimento pago na respectiva carreira"
+  },
+  "gabarito": "B",
+  "justificativa": "Nos estados admite-se subteto por Poder, e nos municípios o limite é o subsídio do Prefeito. Parcelas de caráter indenizatório não se computam no teto.",
+  "nivel": 2,
+  "verbetes": [
+   "administracao-publica-cf"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, XI, e §11"
+ },
+ {
+  "id": "const-146",
+  "materia": "Direito Constitucional",
+  "tema": "Administração pública na Constituição",
+  "assunto": "Responsabilidade civil do Estado",
+  "enunciado": "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos respondem pelos danos que seus agentes causarem a terceiros:",
+  "alternativas": {
+   "A": "solidariamente com o agente, em qualquer hipótese",
+   "B": "somente quando houver condenação criminal do agente",
+   "C": "objetivamente, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa",
+   "D": "objetivamente, vedado o direito de regresso",
+   "E": "subjetivamente, exigindo-se prova de dolo ou culpa do agente"
+  },
+  "gabarito": "C",
+  "justificativa": "A responsabilidade do Estado é objetiva, dispensando prova de culpa; a do agente perante o Estado, em regresso, é subjetiva. A dupla natureza é frequentemente cobrada.",
+  "nivel": 2,
+  "verbetes": [
+   "administracao-publica-cf"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, §6º"
+ },
+ {
+  "id": "const-147",
+  "materia": "Direito Constitucional",
+  "tema": "Administração pública na Constituição",
+  "assunto": "Improbidade administrativa",
+  "enunciado": "Os atos de improbidade administrativa importarão:",
+  "alternativas": {
+   "A": "cassação dos direitos políticos do agente responsável",
+   "B": "apenas o ressarcimento ao erário, de natureza civil",
+   "C": "suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível",
+   "D": "responsabilização penal automática pelo mesmo fato",
+   "E": "exclusivamente a perda da função pública"
+  },
+  "gabarito": "C",
+  "justificativa": "A Constituição veda a cassação de direitos políticos: a improbidade acarreta suspensão. As esferas civil, penal e administrativa são independentes entre si.",
+  "nivel": 2,
+  "verbetes": [
+   "administracao-publica-cf"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, §4º; CF, art. 15"
+ },
+ {
+  "id": "const-148",
+  "materia": "Direito Constitucional",
+  "tema": "Administração pública na Constituição",
+  "assunto": "Obrigatoriedade de licitação",
+  "enunciado": "As obras, serviços, compras e alienações da administração pública:",
+  "alternativas": {
+   "A": "seguem procedimento definido discricionariamente por cada órgão",
+   "B": "serão contratados mediante processo de licitação que assegure igualdade de condições aos concorrentes, ressalvados os casos especificados na legislação",
+   "C": "dispensam licitação quando o valor for inferior ao teto remuneratório",
+   "D": "podem ser contratados livremente, observada a economicidade",
+   "E": "exigem licitação sem qualquer exceção legal"
+  },
+  "gabarito": "B",
+  "justificativa": "A exigência alcança a administração direta e indireta de todos os entes. As hipóteses de dispensa e inexigibilidade são definidas em lei, não pelo administrador.",
+  "nivel": 2,
+  "verbetes": [
+   "administracao-publica-cf"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, XXI"
+ },
+ {
+  "id": "const-149",
+  "materia": "Direito Constitucional",
+  "tema": "Administração pública na Constituição",
+  "assunto": "Estabilidade do servidor",
+  "enunciado": "O servidor nomeado para cargo de provimento efetivo em virtude de concurso público adquire estabilidade:",
+  "alternativas": {
+   "A": "após o término do período de validade do concurso",
+   "B": "após dois anos de efetivo exercício, independentemente de avaliação",
+   "C": "após cinco anos, mediante requerimento do interessado",
+   "D": "imediatamente após a posse no cargo",
+   "E": "após três anos de efetivo exercício, sendo obrigatória avaliação especial de desempenho por comissão instituída para essa finalidade"
+  },
+  "gabarito": "E",
+  "justificativa": "O servidor estável perde o cargo por sentença judicial transitada em julgado, processo administrativo com ampla defesa ou procedimento de avaliação periódica de desempenho, na forma de lei complementar.",
+  "nivel": 3,
+  "verbetes": [
+   "administracao-publica-cf"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 41, caput, §1º e §4º"
+ },
+ {
+  "id": "const-150",
+  "materia": "Direito Constitucional",
+  "tema": "Administração pública na Constituição",
+  "assunto": "Vedação ao nepotismo",
+  "enunciado": "A vedação ao nepotismo na administração pública:",
+  "alternativas": {
+   "A": "alcança apenas os cargos de provimento efetivo",
+   "B": "decorre diretamente dos princípios constitucionais, dispensando lei formal que a discipline, conforme entendimento sumulado com efeito vinculante",
+   "C": "foi revogada pela Emenda Constitucional 19/1998",
+   "D": "aplica-se exclusivamente ao Poder Executivo federal",
+   "E": "depende de lei específica de cada ente federativo"
+  },
+  "gabarito": "B",
+  "justificativa": "A súmula alcança a nomeação de parentes até o terceiro grau para cargo em comissão, função de confiança e contratação por designação, inclusive mediante ajuste recíproco entre autoridades.",
+  "nivel": 3,
+  "verbetes": [
+   "administracao-publica-cf"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 37, caput; Súmula Vinculante 13"
+ },
+ {
+  "id": "const-151",
+  "materia": "Direito Constitucional",
+  "tema": "Poderes e controle de constitucionalidade",
+  "assunto": "Espécies normativas",
+  "enunciado": "Integram o processo legislativo a elaboração de:",
+  "alternativas": {
+   "A": "emendas à Constituição, leis complementares, leis ordinárias, leis delegadas, medidas provisórias, decretos legislativos e resoluções",
+   "B": "leis ordinárias, medidas provisórias e súmulas vinculantes",
+   "C": "emendas constitucionais, portarias e instruções normativas",
+   "D": "decretos autônomos, resoluções e regimentos internos",
+   "E": "leis complementares, leis ordinárias e decretos regulamentares"
+  },
+  "gabarito": "A",
+  "justificativa": "Decretos regulamentares, portarias e instruções normativas são atos administrativos, e não espécies do processo legislativo. Súmulas vinculantes são atos do Poder Judiciário.",
+  "nivel": 1,
+  "verbetes": [
+   "processo-legislativo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 59, I a VII"
+ },
+ {
+  "id": "const-152",
+  "materia": "Direito Constitucional",
+  "tema": "Poderes e controle de constitucionalidade",
+  "assunto": "Controle difuso e concentrado",
+  "enunciado": "A distinção entre controle difuso e controle concentrado de constitucionalidade reside em que o difuso:",
+  "alternativas": {
+   "A": "pode ser exercido por qualquer órgão do Poder Judiciário, incidentalmente, no julgamento de caso concreto",
+   "B": "somente pode ser suscitado pelos legitimados do artigo 103",
+   "C": "é exercido exclusivamente pelo Supremo Tribunal Federal",
+   "D": "tem por objeto principal a declaração de inconstitucionalidade em tese",
+   "E": "produz sempre efeitos erga omnes e vinculantes"
+  },
+  "gabarito": "A",
+  "justificativa": "No controle difuso a questão constitucional é prejudicial ao julgamento do pedido, e os efeitos alcançam, em regra, apenas as partes do processo.",
+  "nivel": 1,
+  "verbetes": [
+   "controle-de-constitucionalidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 97; CF, art. 102, I, a, e III"
+ },
+ {
+  "id": "const-153",
+  "materia": "Direito Constitucional",
+  "tema": "Poderes e controle de constitucionalidade",
+  "assunto": "Medidas provisórias",
+  "enunciado": "As medidas provisórias, adotadas pelo Presidente da República em caso de relevância e urgência:",
+  "alternativas": {
+   "A": "vigoram por cento e vinte dias, improrrogáveis",
+   "B": "vigoram por sessenta dias, prorrogáveis uma vez por igual período, e não podem versar sobre matéria reservada a lei complementar",
+   "C": "convertem-se automaticamente em lei se não apreciadas no prazo",
+   "D": "dispensam apreciação pelo Congresso Nacional",
+   "E": "podem disciplinar qualquer matéria de competência legislativa da União"
+  },
+  "gabarito": "B",
+  "justificativa": "As vedações materiais alcançam ainda direito penal e processual, nacionalidade, cidadania, direitos políticos, planos plurianuais e matéria já disciplinada em projeto aprovado e pendente de sanção.",
+  "nivel": 2,
+  "verbetes": [
+   "processo-legislativo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 62, caput, §1º e §3º"
+ },
+ {
+  "id": "const-154",
+  "materia": "Direito Constitucional",
+  "tema": "Poderes e controle de constitucionalidade",
+  "assunto": "Lei complementar e lei ordinária",
+  "enunciado": "A distinção entre lei complementar e lei ordinária apoia-se em critérios:",
+  "alternativas": {
+   "A": "exclusivamente formal, quanto ao quórum de aprovação",
+   "B": "temporal, prevalecendo sempre a norma mais recente",
+   "C": "material, pois a complementar trata de matérias expressamente reservadas pela Constituição, e formal, por exigir maioria absoluta para aprovação",
+   "D": "hierárquico, sendo a complementar superior à ordinária em qualquer matéria",
+   "E": "de iniciativa, reservada ao Presidente da República na complementar"
+  },
+  "gabarito": "C",
+  "justificativa": "Não há hierarquia entre as espécies: cada uma opera em seu campo material próprio. Lei complementar que trate de matéria não reservada é materialmente ordinária e pode ser revogada por lei ordinária.",
+  "nivel": 2,
+  "verbetes": [
+   "processo-legislativo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 69; jurisprudência do STF"
+ },
+ {
+  "id": "const-155",
+  "materia": "Direito Constitucional",
+  "tema": "Poderes e controle de constitucionalidade",
+  "assunto": "Legitimados para a ação direta",
+  "enunciado": "Podem propor ação direta de inconstitucionalidade, entre outros legitimados:",
+  "alternativas": {
+   "A": "qualquer juiz ou tribunal, de ofício",
+   "B": "o Presidente da República, as Mesas do Senado e da Câmara, o Procurador-Geral da República, o Conselho Federal da Ordem dos Advogados do Brasil e partido político com representação no Congresso Nacional",
+   "C": "qualquer cidadão no gozo dos direitos políticos",
+   "D": "exclusivamente o Procurador-Geral da República",
+   "E": "as entidades de classe de âmbito estadual"
+  },
+  "gabarito": "B",
+  "justificativa": "Alguns legitimados sujeitam-se à pertinência temática, como as Mesas de Assembleia Legislativa, os Governadores e as confederações sindicais e entidades de classe de âmbito nacional.",
+  "nivel": 2,
+  "verbetes": [
+   "controle-de-constitucionalidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 103, I a IX"
+ },
+ {
+  "id": "const-156",
+  "materia": "Direito Constitucional",
+  "tema": "Poderes e controle de constitucionalidade",
+  "assunto": "Cláusula de reserva de plenário",
+  "enunciado": "Somente pelo voto da maioria absoluta de seus membros ou dos membros do respectivo órgão especial poderão os tribunais:",
+  "alternativas": {
+   "A": "editar súmulas de jurisprudência dominante",
+   "B": "declarar a inconstitucionalidade de lei ou ato normativo do poder público",
+   "C": "julgar qualquer recurso de natureza constitucional",
+   "D": "aplicar precedente já firmado pelo Supremo Tribunal Federal",
+   "E": "interpretar lei federal em sentido diverso do adotado em primeira instância"
+  },
+  "gabarito": "B",
+  "justificativa": "A reserva de plenário não se aplica quando já houver pronunciamento do plenário do STF sobre a matéria, nem nos casos de não recepção de norma anterior à Constituição.",
+  "nivel": 2,
+  "verbetes": [
+   "controle-de-constitucionalidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 97; Súmula Vinculante 10"
+ },
+ {
+  "id": "const-157",
+  "materia": "Direito Constitucional",
+  "tema": "Poderes e controle de constitucionalidade",
+  "assunto": "Efeitos da decisão em controle concentrado",
+  "enunciado": "A decisão que declara a inconstitucionalidade em ação direta produz, em regra, efeitos:",
+  "alternativas": {
+   "A": "prospectivos, alcançando apenas situações futuras",
+   "B": "restritos às partes que integraram o processo",
+   "C": "retroativos e absolutos, vedada qualquer modulação",
+   "D": "condicionados à suspensão da execução da lei pelo Senado Federal",
+   "E": "retroativos, erga omnes e vinculantes, admitida a modulação temporal por maioria de dois terços dos ministros, por razões de segurança jurídica ou excepcional interesse social"
+  },
+  "gabarito": "E",
+  "justificativa": "A suspensão pelo Senado é instituto do controle difuso. No concentrado, a eficácia contra todos decorre da própria decisão, sem necessidade de ato do Legislativo.",
+  "nivel": 3,
+  "verbetes": [
+   "controle-de-constitucionalidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 102, §2º; Lei 9.868/1999, art. 27; CF, art. 52, X"
+ },
+ {
+  "id": "const-158",
+  "materia": "Direito Constitucional",
+  "tema": "Poderes e controle de constitucionalidade",
+  "assunto": "Arguição de descumprimento de preceito fundamental",
+  "enunciado": "A arguição de descumprimento de preceito fundamental caracteriza-se por:",
+  "alternativas": {
+   "A": "alcançar apenas leis federais posteriores à Constituição de 1988",
+   "B": "produzir efeitos limitados às partes do processo",
+   "C": "ter cabimento amplo, concorrente com a ação direta de inconstitucionalidade",
+   "D": "ser cabível somente quando não houver outro meio eficaz de sanar a lesividade, admitindo por objeto atos normativos municipais e normas anteriores à Constituição",
+   "E": "ser proposta por qualquer pessoa lesada em preceito fundamental"
+  },
+  "gabarito": "D",
+  "justificativa": "A subsidiariedade é o traço distintivo. Justamente por isso a arguição alcança situações inacessíveis à ação direta, como o direito pré-constitucional e os atos municipais.",
+  "nivel": 3,
+  "verbetes": [
+   "controle-de-constitucionalidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 102, §1º; Lei 9.882/1999, arts. 1º e 4º, §1º"
+ },
+ {
+  "id": "const-159",
+  "materia": "Direito Constitucional",
+  "tema": "Poderes e controle de constitucionalidade",
+  "assunto": "Controle da omissão inconstitucional",
+  "enunciado": "Declarada a inconstitucionalidade por omissão de medida para tornar efetiva norma constitucional:",
+  "alternativas": {
+   "A": "será dada ciência ao Poder competente para a adoção das providências necessárias e, em se tratando de órgão administrativo, para fazê-lo em trinta dias",
+   "B": "a decisão produz efeitos apenas entre as partes do processo",
+   "C": "o prazo de trinta dias aplica-se igualmente ao Poder Legislativo",
+   "D": "a norma constitucional perde a eficácia até a supressão da omissão",
+   "E": "o Supremo Tribunal Federal editará a norma faltante"
+  },
+  "gabarito": "A",
+  "justificativa": "Ao Legislativo dá-se apenas ciência, sem prazo, em razão da separação dos Poderes. No mandado de injunção, ao contrário, admite-se a formulação de solução para o caso concreto.",
+  "nivel": 3,
+  "verbetes": [
+   "controle-de-constitucionalidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 103, §2º; CF, art. 5º, LXXI"
+ },
+ {
+  "id": "const-160",
+  "materia": "Direito Constitucional",
+  "tema": "Poderes e controle de constitucionalidade",
+  "assunto": "Limites materiais ao poder de reforma",
+  "enunciado": "Quanto às limitações materiais ao poder de emenda, entende-se que:",
+  "alternativas": {
+   "A": "as matérias protegidas são absolutamente imutáveis, vedada qualquer alteração",
+   "B": "a limitação vincula somente o poder constituinte derivado decorrente",
+   "C": "as cláusulas pétreas podem ser suprimidas por emenda aprovada por três quintos",
+   "D": "as cláusulas pétreas vedam propostas tendentes a abolir os núcleos protegidos, sem impedir alterações que não os suprimam ou esvaziem",
+   "E": "a proteção alcança apenas os direitos previstos no artigo 5º"
+  },
+  "gabarito": "D",
+  "justificativa": "A vedação alcança a tendência a abolir, e não toda modificação. Emendas que ampliem ou reorganizem sem esvaziar o núcleo essencial das matérias protegidas são admitidas.",
+  "nivel": 3,
+  "verbetes": [
+   "controle-de-constitucionalidade",
+   "clausulas-petreas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 60, §4º, I a IV"
+ },
+ {
+  "id": "const-161",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Legislativo e processo legislativo",
+  "assunto": "Estrutura do Poder Legislativo federal",
+  "enunciado": "O Poder Legislativo federal é exercido:",
+  "alternativas": {
+   "A": "por assembleia unicameral de representantes do povo",
+   "B": "pelo Senado Federal, com apoio das assembleias estaduais",
+   "C": "pelo Congresso Nacional e pelo Tribunal de Contas da União, em conjunto",
+   "D": "pelo Congresso Nacional, composto pela Câmara dos Deputados e pelo Senado Federal",
+   "E": "exclusivamente pela Câmara dos Deputados"
+  },
+  "gabarito": "D",
+  "justificativa": "O bicameralismo federal reúne a representação do povo, na Câmara, e a dos estados e do Distrito Federal, no Senado. O Tribunal de Contas auxilia o Congresso, sem integrá-lo.",
+  "nivel": 1,
+  "verbetes": [
+   "poder-legislativo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 44, caput; CF, art. 71, caput"
+ },
+ {
+  "id": "const-162",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Legislativo e processo legislativo",
+  "assunto": "Composição da Câmara dos Deputados",
+  "enunciado": "A Câmara dos Deputados compõe-se de representantes do povo, eleitos:",
+  "alternativas": {
+   "A": "por indicação das assembleias legislativas estaduais",
+   "B": "pelo sistema majoritário, em cada unidade federativa, para mandato de oito anos",
+   "C": "pelo sistema proporcional, em cada estado, território e no Distrito Federal, para mandato de quatro anos",
+   "D": "em número igual por unidade federativa, independentemente da população",
+   "E": "para mandato de cinco anos, vedada a reeleição"
+  },
+  "gabarito": "C",
+  "justificativa": "O número de deputados por unidade federativa é proporcional à população, observados os limites mínimo de oito e máximo de setenta representantes.",
+  "nivel": 1,
+  "verbetes": [
+   "poder-legislativo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 45, caput e §1º"
+ },
+ {
+  "id": "const-163",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Legislativo e processo legislativo",
+  "assunto": "Composição do Senado Federal",
+  "enunciado": "O Senado Federal compõe-se de representantes dos estados e do Distrito Federal, eleitos:",
+  "alternativas": {
+   "A": "dois por unidade federativa, com renovação integral a cada eleição",
+   "B": "pelo sistema proporcional, em número variável conforme a população",
+   "C": "três por unidade federativa, para mandato de quatro anos",
+   "D": "pelo princípio majoritário, três por unidade federativa, para mandato de oito anos, com renovação alternada de um e dois terços",
+   "E": "por indicação dos governadores, com aprovação das assembleias"
+  },
+  "gabarito": "D",
+  "justificativa": "A igualdade de representação entre as unidades federativas expressa o princípio federativo. Cada senador é eleito com dois suplentes.",
+  "nivel": 1,
+  "verbetes": [
+   "poder-legislativo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 46, caput, §§1º, 2º e 3º"
+ },
+ {
+  "id": "const-164",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Legislativo e processo legislativo",
+  "assunto": "Espécies normativas sem sanção presidencial",
+  "enunciado": "As matérias de competência exclusiva do Congresso Nacional são veiculadas por:",
+  "alternativas": {
+   "A": "lei complementar aprovada por maioria absoluta",
+   "B": "resolução de cada Casa isoladamente",
+   "C": "lei ordinária, submetida a sanção ou veto",
+   "D": "medida provisória convertida em lei",
+   "E": "decreto legislativo, espécie normativa que não se sujeita a sanção presidencial"
+  },
+  "gabarito": "E",
+  "justificativa": "Resoluções veiculam matérias de competência privativa de cada Casa. Ambas dispensam sanção, o que preserva a autonomia do Legislativo nessas deliberações.",
+  "nivel": 1,
+  "verbetes": [
+   "poder-legislativo",
+   "processo-legislativo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, arts. 49 e 59, VI e VII"
+ },
+ {
+  "id": "const-165",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Legislativo e processo legislativo",
+  "assunto": "Competências privativas do Senado Federal",
+  "enunciado": "Compete privativamente ao Senado Federal:",
+  "alternativas": {
+   "A": "autorizar a instauração de processo contra o Presidente da República",
+   "B": "julgar anualmente as contas prestadas pelo Presidente da República",
+   "C": "processar e julgar o Presidente da República nos crimes de responsabilidade e aprovar previamente a escolha de Ministros do Supremo Tribunal Federal",
+   "D": "aprovar o plano plurianual e o orçamento anual",
+   "E": "eleger a Mesa do Congresso Nacional"
+  },
+  "gabarito": "C",
+  "justificativa": "A autorização para instauração de processo contra o Presidente cabia à Câmara dos Deputados; o julgamento das contas e a aprovação orçamentária são atribuições do Congresso Nacional.",
+  "nivel": 2,
+  "verbetes": [
+   "poder-legislativo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 52, I e III, a; CF, arts. 49, IX, e 51, I"
+ },
+ {
+  "id": "const-166",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Legislativo e processo legislativo",
+  "assunto": "Comissões parlamentares de inquérito",
+  "enunciado": "A criação de comissão parlamentar de inquérito exige:",
+  "alternativas": {
+   "A": "requerimento de um terço dos membros da Casa respectiva, indicação de fato determinado e fixação de prazo certo",
+   "B": "autorização prévia do Poder Judiciário",
+   "C": "requerimento da maioria simples, sem indicação de objeto específico",
+   "D": "deliberação conjunta das duas Casas do Congresso Nacional",
+   "E": "aprovação por maioria absoluta do plenário da Casa"
+  },
+  "gabarito": "A",
+  "justificativa": "Os três requisitos são cumulativos. Preenchidos, a criação é direito das minorias parlamentares, não dependendo de deliberação da maioria.",
+  "nivel": 2,
+  "verbetes": [
+   "poder-legislativo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 58, §3º"
+ },
+ {
+  "id": "const-167",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Legislativo e processo legislativo",
+  "assunto": "Imunidade material",
+  "enunciado": "A imunidade material dos parlamentares:",
+  "alternativas": {
+   "A": "torna-os invioláveis civil e penalmente por quaisquer de suas opiniões, palavras e votos, desde que relacionados ao exercício do mandato",
+   "B": "condiciona o processo criminal à autorização da Casa respectiva",
+   "C": "impede sua prisão em qualquer hipótese durante o mandato",
+   "D": "alcança quaisquer manifestações, ainda que sem relação com a função",
+   "E": "aplica-se apenas às manifestações proferidas em plenário"
+  },
+  "gabarito": "A",
+  "justificativa": "A jurisprudência exige nexo com o exercício do mandato, ainda que a manifestação ocorra fora do recinto parlamentar. A imunidade formal, distinta, trata de prisão e processo.",
+  "nivel": 2,
+  "verbetes": [
+   "poder-legislativo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 53, caput"
+ },
+ {
+  "id": "const-168",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Legislativo e processo legislativo",
+  "assunto": "Imunidade formal",
+  "enunciado": "Desde a expedição do diploma, os membros do Congresso Nacional:",
+  "alternativas": {
+   "A": "não poderão ser presos, salvo em flagrante de crime inafiançável, hipótese em que os autos serão remetidos à Casa respectiva para deliberação sobre a prisão",
+   "B": "poderão ser presos livremente, sem qualquer restrição",
+   "C": "não poderão ser presos em nenhuma hipótese durante o mandato",
+   "D": "estarão sujeitos a prisão apenas após condenação em primeira instância",
+   "E": "somente poderão ser presos mediante autorização judicial específica"
+  },
+  "gabarito": "A",
+  "justificativa": "A deliberação da Casa ocorre pelo voto da maioria de seus membros, em até vinte e quatro horas. O recebimento de denúncia por crime praticado após a diplomação permite a sustação do processo por iniciativa de partido político.",
+  "nivel": 2,
+  "verbetes": [
+   "poder-legislativo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 53, §§2º e 3º"
+ },
+ {
+  "id": "const-169",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Legislativo e processo legislativo",
+  "assunto": "Perda do mandato parlamentar",
+  "enunciado": "Quanto à perda do mandato parlamentar, a Constituição estabelece que:",
+  "alternativas": {
+   "A": "compete exclusivamente ao Poder Judiciário decretar a perda",
+   "B": "a perda depende de referendo dos eleitores da circunscrição",
+   "C": "em determinadas hipóteses a perda é decidida pela Casa respectiva, e em outras apenas declarada pela Mesa, conforme a causa que a motiva",
+   "D": "a perda é sempre decidida pelo plenário da Casa respectiva",
+   "E": "a perda é sempre declarada de ofício pela Mesa"
+  },
+  "gabarito": "C",
+  "justificativa": "A distinção é decisiva: infração ao decoro parlamentar e condenação criminal transitada em julgado sujeitam-se a decisão da Casa; a ausência às sessões e a perda dos direitos políticos são apenas declaradas.",
+  "nivel": 2,
+  "verbetes": [
+   "poder-legislativo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 55, §§2º e 3º"
+ },
+ {
+  "id": "const-170",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Legislativo e processo legislativo",
+  "assunto": "Limites dos poderes das comissões de inquérito",
+  "enunciado": "As comissões parlamentares de inquérito, embora dotadas de poderes de investigação próprios das autoridades judiciais:",
+  "alternativas": {
+   "A": "podem adotar quaisquer medidas investigativas, sem limitação",
+   "B": "não podem produzir relatório com indiciamento de investigados",
+   "C": "não podem determinar interceptação telefônica, busca domiciliar nem decretar prisão fora do flagrante, por se tratar de matérias sujeitas à reserva de jurisdição",
+   "D": "dependem de autorização judicial para convocar testemunhas",
+   "E": "estão impedidas de quebrar sigilos bancário, fiscal e de dados"
+  },
+  "gabarito": "C",
+  "justificativa": "A quebra de sigilos bancário, fiscal e de dados é admitida, desde que fundamentada. A interceptação telefônica e a busca domiciliar permanecem privativas do Judiciário.",
+  "nivel": 3,
+  "verbetes": [
+   "poder-legislativo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, arts. 58, §3º, e 5º, XI e XII; jurisprudência do STF"
+ },
+ {
+  "id": "const-171",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Legislativo e processo legislativo",
+  "assunto": "Veto presidencial",
+  "enunciado": "O veto oposto pelo Presidente da República a projeto de lei:",
+  "alternativas": {
+   "A": "pode ser total ou parcial, deve ser motivado e é apreciado em sessão conjunta do Congresso Nacional, sendo rejeitado pelo voto da maioria absoluta dos deputados e senadores",
+   "B": "é definitivo, não comportando apreciação pelo Legislativo",
+   "C": "é rejeitado por maioria simples dos presentes à sessão",
+   "D": "pode incidir sobre palavras isoladas de um dispositivo",
+   "E": "dispensa motivação, por ser ato político discricionário"
+  },
+  "gabarito": "A",
+  "justificativa": "O veto parcial deve abranger texto integral de artigo, parágrafo, inciso ou alínea, o que impede a supressão de palavras que altere o sentido do dispositivo aprovado.",
+  "nivel": 3,
+  "verbetes": [
+   "processo-legislativo",
+   "poder-legislativo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 66, §§1º, 2º e 4º"
+ },
+ {
+  "id": "const-172",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Legislativo e processo legislativo",
+  "assunto": "Vício de iniciativa",
+  "enunciado": "A lei que trata de matéria de iniciativa privativa do Chefe do Executivo, mas foi deflagrada por parlamentar:",
+  "alternativas": {
+   "A": "somente é inválida se houver aumento de despesa",
+   "B": "padece de inconstitucionalidade formal, não sendo o vício sanado pela sanção do projeto",
+   "C": "padece de inconstitucionalidade material, não formal",
+   "D": "é convalidada pela sanção presidencial",
+   "E": "é válida, por prevalecer a vontade do Legislativo"
+  },
+  "gabarito": "B",
+  "justificativa": "A superação da antiga súmula que admitia a convalidação consolidou o entendimento de que o vício de iniciativa é insanável, por comprometer o próprio processo de formação da lei.",
+  "nivel": 3,
+  "verbetes": [
+   "processo-legislativo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 61, §1º; jurisprudência do STF"
+ },
+ {
+  "id": "const-173",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Executivo",
+  "assunto": "Eleição do Presidente da República",
+  "enunciado": "A eleição do Presidente da República:",
+  "alternativas": {
+   "A": "realiza-se pelo sistema majoritário, considerando-se eleito o candidato que obtiver a maioria absoluta dos votos, não computados os em branco e os nulos",
+   "B": "é indireta, cabendo ao Congresso Nacional a escolha",
+   "C": "computa os votos em branco e nulos no cálculo da maioria",
+   "D": "adota o sistema proporcional entre os partidos concorrentes",
+   "E": "considera eleito quem obtiver maioria simples em turno único"
+  },
+  "gabarito": "A",
+  "justificativa": "Não alcançada a maioria absoluta, realiza-se segundo turno entre os dois candidatos mais votados. A eleição do Vice-Presidente decorre da do titular, com quem concorre em chapa única.",
+  "nivel": 1,
+  "verbetes": [
+   "poder-executivo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 77, §§2º e 3º; CF, art. 77, §1º"
+ },
+ {
+  "id": "const-174",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Executivo",
+  "assunto": "Substituição e sucessão presidencial",
+  "enunciado": "Em caso de impedimento ou vacância dos cargos de Presidente e Vice-Presidente da República, serão sucessivamente chamados ao exercício da Presidência:",
+  "alternativas": {
+   "A": "o Presidente da Câmara dos Deputados, o Presidente do Senado Federal e o Presidente do Supremo Tribunal Federal",
+   "B": "o Ministro de Estado da Justiça e Segurança Pública",
+   "C": "o Ministro de Estado mais antigo em exercício",
+   "D": "o Presidente do Senado Federal, o Presidente da Câmara e o Procurador-Geral da República",
+   "E": "o Presidente do Supremo Tribunal Federal, exclusivamente"
+  },
+  "gabarito": "A",
+  "justificativa": "A ordem é taxativa e explica por que esses três cargos são privativos de brasileiro nato: seus ocupantes podem vir a exercer a Presidência da República.",
+  "nivel": 1,
+  "verbetes": [
+   "poder-executivo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 80; CF, art. 12, §3º"
+ },
+ {
+  "id": "const-175",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Executivo",
+  "assunto": "Competências privativas do Presidente da República",
+  "enunciado": "Compete privativamente ao Presidente da República:",
+  "alternativas": {
+   "A": "julgar anualmente as contas da administração federal",
+   "B": "fixar o subsídio dos Ministros do Supremo Tribunal Federal",
+   "C": "aprovar previamente a escolha de Ministros dos tribunais superiores",
+   "D": "autorizar referendo e convocar plebiscito",
+   "E": "sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e regulamentos para sua fiel execução"
+  },
+  "gabarito": "E",
+  "justificativa": "As demais alternativas descrevem competências do Congresso Nacional ou do Senado Federal, distinção regularmente explorada em prova.",
+  "nivel": 2,
+  "verbetes": [
+   "poder-executivo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 84, IV; CF, arts. 49, XV, e 52, III"
+ },
+ {
+  "id": "const-176",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Executivo",
+  "assunto": "Delegação de competências presidenciais",
+  "enunciado": "Determinadas atribuições privativas do Presidente da República podem ser delegadas:",
+  "alternativas": {
+   "A": "exclusivamente ao Vice-Presidente da República",
+   "B": "aos Ministros de Estado, ao Procurador-Geral da República ou ao Advogado-Geral da União, nas hipóteses expressamente indicadas na Constituição",
+   "C": "a qualquer autoridade da administração federal, sem restrição",
+   "D": "aos Governadores de Estado, mediante convênio",
+   "E": "a nenhuma autoridade, por serem indelegáveis em sua totalidade"
+  },
+  "gabarito": "B",
+  "justificativa": "A delegação alcança hipóteses restritas, entre elas a concessão de indulto e o provimento de cargos públicos federais na forma da lei, e observa os limites fixados no ato delegatório.",
+  "nivel": 2,
+  "verbetes": [
+   "poder-executivo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 84, parágrafo único"
+ },
+ {
+  "id": "const-177",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Executivo",
+  "assunto": "Responsabilização do Presidente da República",
+  "enunciado": "Quanto à responsabilização do Presidente da República:",
+  "alternativas": {
+   "A": "a admissão prévia cabe ao Senado Federal em ambas as hipóteses",
+   "B": "ambos são julgados pelo Supremo Tribunal Federal",
+   "C": "os crimes comuns dispensam qualquer autorização prévia",
+   "D": "ambos são julgados pelo Senado Federal",
+   "E": "os crimes de responsabilidade são julgados pelo Senado Federal e os crimes comuns pelo Supremo Tribunal Federal, exigida em ambos os casos admissão prévia pela Câmara dos Deputados"
+  },
+  "gabarito": "E",
+  "justificativa": "A admissão exige o voto de dois terços dos membros da Câmara. Admitida a acusação, o Presidente fica suspenso de suas funções por até cento e oitenta dias.",
+  "nivel": 2,
+  "verbetes": [
+   "poder-executivo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, arts. 51, I, 52, I, e 86, caput e §1º"
+ },
+ {
+  "id": "const-178",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Executivo",
+  "assunto": "Ministros de Estado",
+  "enunciado": "Os Ministros de Estado:",
+  "alternativas": {
+   "A": "devem ser brasileiros natos, sem exceção",
+   "B": "são aprovados previamente pelo Senado Federal",
+   "C": "são escolhidos entre brasileiros maiores de vinte e um anos e no exercício dos direitos políticos, competindo-lhes referendar os atos e decretos assinados pelo Presidente da República",
+   "D": "possuem mandato fixo de quatro anos",
+   "E": "não respondem por crimes de responsabilidade"
+  },
+  "gabarito": "C",
+  "justificativa": "Apenas o Ministro de Estado da Defesa deve ser brasileiro nato. Os Ministros respondem por crimes de responsabilidade, inclusive os conexos com os do Presidente da República.",
+  "nivel": 2,
+  "verbetes": [
+   "poder-executivo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 87, caput e parágrafo único, I; CF, art. 12, §3º, VII"
+ },
+ {
+  "id": "const-179",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Executivo",
+  "assunto": "Irresponsabilidade relativa do Presidente",
+  "enunciado": "Na vigência de seu mandato, o Presidente da República:",
+  "alternativas": {
+   "A": "somente responde após autorização do Senado Federal",
+   "B": "responde normalmente por quaisquer atos, sem restrição",
+   "C": "não pode ser responsabilizado por atos estranhos ao exercício de suas funções, ficando a persecução suspensa até o término do mandato",
+   "D": "não pode ser responsabilizado por ato algum, seja qual for sua natureza",
+   "E": "está sujeito a prisão preventiva por crime comum"
+  },
+  "gabarito": "C",
+  "justificativa": "Trata-se de imunidade temporária e limitada a atos estranhos à função, que não alcança as esferas civil, administrativa e de improbidade, segundo entendimento do Supremo Tribunal Federal.",
+  "nivel": 3,
+  "verbetes": [
+   "poder-executivo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 86, §§3º e 4º"
+ },
+ {
+  "id": "const-180",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Executivo",
+  "assunto": "Controle dos pressupostos da medida provisória",
+  "enunciado": "Quanto ao controle judicial dos pressupostos de relevância e urgência das medidas provisórias:",
+  "alternativas": {
+   "A": "é admitido em caráter excepcional, quando o abuso do poder de legislar for evidente, sem que o Judiciário substitua o juízo político do Executivo e do Legislativo",
+   "B": "é vedado em qualquer hipótese, por se tratar de matéria interna corporis",
+   "C": "depende de provocação do próprio Presidente da República",
+   "D": "é amplo e irrestrito, cabendo ao Judiciário reavaliar a conveniência da medida",
+   "E": "cabe exclusivamente ao Congresso Nacional, sem controle judicial"
+  },
+  "gabarito": "A",
+  "justificativa": "A excepcionalidade preserva a separação dos Poderes: o exame recai sobre o desvio manifesto, e não sobre o mérito da avaliação de urgência feita pelos órgãos políticos.",
+  "nivel": 3,
+  "verbetes": [
+   "poder-executivo",
+   "processo-legislativo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 62, caput; jurisprudência do STF"
+ },
+ {
+  "id": "const-181",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Judiciário",
+  "assunto": "Órgãos do Poder Judiciário",
+  "enunciado": "São órgãos do Poder Judiciário, entre outros:",
+  "alternativas": {
+   "A": "o Supremo Tribunal Federal, o Conselho Nacional de Justiça, o Superior Tribunal de Justiça e os tribunais e juízes eleitorais",
+   "B": "o Tribunal de Contas da União e as cortes de contas estaduais",
+   "C": "o Ministério Público e a Defensoria Pública",
+   "D": "as agências reguladoras com poder decisório",
+   "E": "a Advocacia-Geral da União e as procuradorias estaduais"
+  },
+  "gabarito": "A",
+  "justificativa": "Ministério Público, Defensoria e Advocacia Pública são funções essenciais à Justiça, não órgãos do Judiciário. Os Tribunais de Contas auxiliam o Legislativo no controle externo.",
+  "nivel": 1,
+  "verbetes": [
+   "poder-judiciario"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 92, I a VII"
+ },
+ {
+  "id": "const-182",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Judiciário",
+  "assunto": "Garantias da magistratura",
+  "enunciado": "Constituem garantias dos membros do Poder Judiciário:",
+  "alternativas": {
+   "A": "a inviolabilidade civil e penal no exercício da função",
+   "B": "a imunidade material por opiniões proferidas em julgamento",
+   "C": "a estabilidade após três anos de exercício e a inamovibilidade absoluta",
+   "D": "o foro por prerrogativa de função ilimitado no tempo",
+   "E": "a vitaliciedade, a inamovibilidade e a irredutibilidade de subsídio"
+  },
+  "gabarito": "E",
+  "justificativa": "As garantias protegem a independência do julgador, não sua pessoa. A inamovibilidade admite exceção por interesse público, mediante decisão por maioria absoluta do tribunal ou do Conselho Nacional de Justiça.",
+  "nivel": 1,
+  "verbetes": [
+   "poder-judiciario"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 95, I a III, e parágrafo único"
+ },
+ {
+  "id": "const-183",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Judiciário",
+  "assunto": "Vedações aos magistrados",
+  "enunciado": "É vedado aos juízes:",
+  "alternativas": {
+   "A": "lecionar em instituição de ensino, ainda que em uma única função",
+   "B": "exercer outro cargo ou função, salvo uma de magistério, dedicar-se a atividade político-partidária e receber auxílios ou contribuições de pessoas físicas e entidades",
+   "C": "residir na comarca em que atuam",
+   "D": "participar de bancas examinadoras de concurso público",
+   "E": "exercer a advocacia após a aposentadoria, em qualquer hipótese"
+  },
+  "gabarito": "B",
+  "justificativa": "A residência na comarca é dever, e não vedação. O exercício da advocacia é vedado no juízo do qual o magistrado se afastou por prazo determinado após a aposentadoria ou exoneração.",
+  "nivel": 1,
+  "verbetes": [
+   "poder-judiciario"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 95, parágrafo único, I a V"
+ },
+ {
+  "id": "const-184",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Judiciário",
+  "assunto": "Quinto constitucional",
+  "enunciado": "O chamado quinto constitucional determina que:",
+  "alternativas": {
+   "A": "um quinto dos processos de cada tribunal seja julgado por órgão especial",
+   "B": "um quinto dos lugares dos tribunais regionais federais e dos tribunais estaduais seja composto por membros do Ministério Público e advogados de notório saber jurídico e reputação ilibada",
+   "C": "um quinto do orçamento do Judiciário seja destinado à formação de magistrados",
+   "D": "um quinto dos ministros do Supremo Tribunal Federal seja indicado pelo Senado",
+   "E": "um quinto dos cargos de juiz de primeiro grau seja reservado a advogados"
+  },
+  "gabarito": "B",
+  "justificativa": "As entidades de classe elaboram lista sêxtupla, o tribunal a reduz a lista tríplice e o Chefe do Executivo escolhe o nomeado, em procedimento que combina participação corporativa e política.",
+  "nivel": 2,
+  "verbetes": [
+   "poder-judiciario"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 94, caput e parágrafo único"
+ },
+ {
+  "id": "const-185",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Judiciário",
+  "assunto": "Conselho Nacional de Justiça",
+  "enunciado": "Ao Conselho Nacional de Justiça compete:",
+  "alternativas": {
+   "A": "julgar recursos contra acórdãos dos tribunais superiores",
+   "B": "fiscalizar a atuação do Supremo Tribunal Federal e de seus ministros",
+   "C": "exercer o controle de constitucionalidade das leis federais",
+   "D": "o controle da atuação administrativa e financeira do Poder Judiciário e do cumprimento dos deveres funcionais dos juízes, sem exercer função jurisdicional",
+   "E": "rever decisões judiciais de mérito proferidas pelos tribunais"
+  },
+  "gabarito": "D",
+  "justificativa": "O controle é administrativo e disciplinar, jamais jurisdicional. O Supremo Tribunal Federal não se submete à fiscalização do conselho, cujas decisões são por ele revisáveis.",
+  "nivel": 2,
+  "verbetes": [
+   "poder-judiciario"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 103-B, §4º"
+ },
+ {
+  "id": "const-186",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Judiciário",
+  "assunto": "Competência do Supremo Tribunal Federal",
+  "enunciado": "Compete ao Supremo Tribunal Federal, precipuamente:",
+  "alternativas": {
+   "A": "apreciar a legalidade dos atos administrativos federais",
+   "B": "uniformizar a interpretação da legislação federal infraconstitucional",
+   "C": "processar e julgar os conflitos entre juízes vinculados a tribunais diversos",
+   "D": "a guarda da Constituição, cabendo-lhe processar e julgar originariamente a ação direta de inconstitucionalidade de lei ou ato normativo federal ou estadual",
+   "E": "julgar em grau de recurso as causas decididas por juízes federais de primeiro grau"
+  },
+  "gabarito": "D",
+  "justificativa": "A uniformização da interpretação da legislação federal cabe ao Superior Tribunal de Justiça, por meio do recurso especial, distinção fundamental entre as duas cortes.",
+  "nivel": 2,
+  "verbetes": [
+   "poder-judiciario",
+   "controle-de-constitucionalidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, arts. 102, caput e I, a, e 105, III"
+ },
+ {
+  "id": "const-187",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Judiciário",
+  "assunto": "Súmula vinculante",
+  "enunciado": "A edição de súmula vinculante pelo Supremo Tribunal Federal exige:",
+  "alternativas": {
+   "A": "decisão unânime do plenário em julgamento único",
+   "B": "provocação exclusiva do Procurador-Geral da República",
+   "C": "referendo do Congresso Nacional após a edição",
+   "D": "aprovação por maioria absoluta dos ministros",
+   "E": "reiteradas decisões sobre matéria constitucional e aprovação por dois terços de seus membros"
+  },
+  "gabarito": "E",
+  "justificativa": "A súmula vincula os demais órgãos do Judiciário e a administração pública direta e indireta, mas não o Poder Legislativo em sua função de legislar nem o próprio Supremo.",
+  "nivel": 2,
+  "verbetes": [
+   "poder-judiciario"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 103-A, caput; Lei 11.417/2006"
+ },
+ {
+  "id": "const-188",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Judiciário",
+  "assunto": "Repercussão geral",
+  "enunciado": "A repercussão geral, requisito de admissibilidade do recurso extraordinário:",
+  "alternativas": {
+   "A": "depende de manifestação prévia do Procurador-Geral da República",
+   "B": "exige a demonstração de questões relevantes do ponto de vista econômico, político, social ou jurídico que ultrapassem os interesses subjetivos da causa, podendo ser recusada por dois terços dos ministros",
+   "C": "é aferida monocraticamente pelo relator, sem participação do plenário",
+   "D": "aplica-se igualmente ao recurso especial dirigido ao Superior Tribunal de Justiça",
+   "E": "é presumida em todos os recursos extraordinários interpostos"
+  },
+  "gabarito": "B",
+  "justificativa": "O filtro busca reservar a corte às questões de alcance geral. A recusa exige quórum qualificado, o que reflete o caráter excepcional da inadmissão.",
+  "nivel": 2,
+  "verbetes": [
+   "poder-judiciario"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 102, §3º; CPC, art. 1.035"
+ },
+ {
+  "id": "const-189",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Judiciário",
+  "assunto": "Regime de precatórios",
+  "enunciado": "Os pagamentos devidos pelas fazendas públicas em virtude de sentença judiciária:",
+  "alternativas": {
+   "A": "seguem a ordem de valor, dos menores para os maiores",
+   "B": "dependem de disponibilidade orçamentária discricionária do ente devedor",
+   "C": "obedecem à ordem de antiguidade do processo em primeira instância",
+   "D": "far-se-ão na ordem cronológica de apresentação dos precatórios, ressalvados os créditos de natureza alimentícia e as obrigações de pequeno valor",
+   "E": "são pagos imediatamente após o trânsito em julgado, sem inscrição"
+  },
+  "gabarito": "D",
+  "justificativa": "Dentro dos créditos alimentícios há preferência adicional para idosos, pessoas com deficiência e portadores de doença grave, até determinado limite fixado constitucionalmente.",
+  "nivel": 3,
+  "verbetes": [
+   "poder-judiciario"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 100, caput, §§1º, 2º e 3º"
+ },
+ {
+  "id": "const-190",
+  "materia": "Direito Constitucional",
+  "tema": "Poder Judiciário",
+  "assunto": "Autonomia do Poder Judiciário",
+  "enunciado": "A autonomia administrativa e financeira do Poder Judiciário manifesta-se:",
+  "alternativas": {
+   "A": "na liberdade de executar despesas sem previsão orçamentária",
+   "B": "na possibilidade de instituir tributos para custear suas atividades",
+   "C": "na fixação autônoma dos subsídios de seus membros, sem lei",
+   "D": "na elaboração de suas propostas orçamentárias dentro dos limites estipulados na lei de diretrizes orçamentárias e na organização de suas secretarias e serviços auxiliares",
+   "E": "na dispensa de submeter suas contas a controle externo"
+  },
+  "gabarito": "D",
+  "justificativa": "A autonomia não afasta o controle externo exercido pelo Legislativo com auxílio dos Tribunais de Contas, nem dispensa a observância dos limites orçamentários e fiscais.",
+  "nivel": 3,
+  "verbetes": [
+   "poder-judiciario"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, arts. 96, I, b, e 99, caput e §1º; CF, art. 71"
+ },
+ {
+  "id": "const-191",
+  "materia": "Direito Constitucional",
+  "tema": "Funções essenciais à Justiça",
+  "assunto": "Princípios institucionais do Ministério Público",
+  "enunciado": "São princípios institucionais do Ministério Público:",
+  "alternativas": {
+   "A": "a legalidade, a impessoalidade e a eficiência",
+   "B": "a unidade, a indivisibilidade e a independência funcional",
+   "C": "a autonomia administrativa, financeira e jurisdicional",
+   "D": "a hierarquia, a disciplina e a subordinação ao Poder Executivo",
+   "E": "a vitaliciedade, a inamovibilidade e a irredutibilidade"
+  },
+  "gabarito": "B",
+  "justificativa": "Vitaliciedade, inamovibilidade e irredutibilidade são garantias dos membros, não princípios da instituição. A independência funcional afasta subordinação hierárquica quanto ao conteúdo das manifestações.",
+  "nivel": 1,
+  "verbetes": [
+   "ministerio-publico"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 127, §1º"
+ },
+ {
+  "id": "const-192",
+  "materia": "Direito Constitucional",
+  "tema": "Funções essenciais à Justiça",
+  "assunto": "Funções institucionais do Ministério Público",
+  "enunciado": "Constitui função institucional do Ministério Público:",
+  "alternativas": {
+   "A": "julgar as contas dos administradores públicos",
+   "B": "prestar assistência jurídica integral aos necessitados",
+   "C": "promover privativamente a ação penal pública, na forma da lei, e exercer o controle externo da atividade policial",
+   "D": "defender os interesses patrimoniais dos entes federativos em juízo",
+   "E": "representar judicialmente a União e suas autarquias"
+  },
+  "gabarito": "C",
+  "justificativa": "A representação judicial dos entes cabe à Advocacia Pública, e a assistência aos necessitados, à Defensoria Pública. A privatividade da ação penal pública é ressalvada pela ação privada subsidiária.",
+  "nivel": 1,
+  "verbetes": [
+   "ministerio-publico"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 129, I e VII; CF, art. 5º, LIX"
+ },
+ {
+  "id": "const-193",
+  "materia": "Direito Constitucional",
+  "tema": "Funções essenciais à Justiça",
+  "assunto": "Defensoria Pública",
+  "enunciado": "A Defensoria Pública é instituição:",
+  "alternativas": {
+   "A": "vinculada ao Ministério Público, com atuação subsidiária",
+   "B": "destinada exclusivamente à defesa criminal de acusados pobres",
+   "C": "de natureza privada, conveniada com o poder público",
+   "D": "permanente, essencial à função jurisdicional do Estado, incumbida da orientação jurídica, da promoção dos direitos humanos e da defesa dos necessitados, em todos os graus",
+   "E": "integrante do Poder Judiciário, com função de assessoramento"
+  },
+  "gabarito": "D",
+  "justificativa": "A atuação abrange as esferas judicial e extrajudicial e alcança a tutela coletiva, não se restringindo à defesa criminal individual.",
+  "nivel": 1,
+  "verbetes": [
+   "funcoes-essenciais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 134, caput"
+ },
+ {
+  "id": "const-194",
+  "materia": "Direito Constitucional",
+  "tema": "Funções essenciais à Justiça",
+  "assunto": "Advocacia Pública",
+  "enunciado": "À Advocacia-Geral da União compete:",
+  "alternativas": {
+   "A": "promover a ação penal pública em nome da União",
+   "B": "defender os interesses dos administrados perante a administração",
+   "C": "representar a União judicial e extrajudicialmente e prestar consultoria e assessoramento jurídico ao Poder Executivo",
+   "D": "julgar recursos administrativos contra atos de ministérios",
+   "E": "exercer o controle externo da administração federal"
+  },
+  "gabarito": "C",
+  "justificativa": "A representação das autarquias e fundações federais cabe aos órgãos vinculados, na forma da lei complementar que organiza a instituição.",
+  "nivel": 2,
+  "verbetes": [
+   "funcoes-essenciais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 131, caput"
+ },
+ {
+  "id": "const-195",
+  "materia": "Direito Constitucional",
+  "tema": "Funções essenciais à Justiça",
+  "assunto": "Procurador-Geral da República",
+  "enunciado": "O Procurador-Geral da República é:",
+  "alternativas": {
+   "A": "eleito diretamente pelos membros da carreira, sem participação de outros Poderes",
+   "B": "nomeado para mandato de quatro anos, vedada a recondução",
+   "C": "escolhido pelo Supremo Tribunal Federal entre seus ministros",
+   "D": "nomeado pelo Presidente da República entre integrantes da carreira maiores de trinta e cinco anos, após aprovação pela maioria absoluta do Senado Federal, para mandato de dois anos, permitida a recondução",
+   "E": "nomeado livremente pelo Presidente da República, sem aprovação legislativa"
+  },
+  "gabarito": "D",
+  "justificativa": "A destituição antes do término do mandato depende de autorização da maioria absoluta do Senado, garantia que reforça a independência do cargo.",
+  "nivel": 2,
+  "verbetes": [
+   "ministerio-publico"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 128, §§1º e 2º"
+ },
+ {
+  "id": "const-196",
+  "materia": "Direito Constitucional",
+  "tema": "Funções essenciais à Justiça",
+  "assunto": "Vedações aos membros do Ministério Público",
+  "enunciado": "É vedado aos membros do Ministério Público:",
+  "alternativas": {
+   "A": "exercer o magistério, ainda que em uma única função",
+   "B": "receber remuneração por participação em bancas de concurso",
+   "C": "exercer a advocacia, participar de sociedade comercial na forma da lei e exercer atividade político-partidária",
+   "D": "residir fora da comarca em qualquer hipótese, sem exceção",
+   "E": "manifestar-se publicamente sobre matérias jurídicas"
+  },
+  "gabarito": "C",
+  "justificativa": "O exercício de uma função de magistério é ressalvado, tal como ocorre com os magistrados. As vedações protegem a imparcialidade da atuação institucional.",
+  "nivel": 2,
+  "verbetes": [
+   "ministerio-publico"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 128, §5º, II"
+ },
+ {
+  "id": "const-197",
+  "materia": "Direito Constitucional",
+  "tema": "Funções essenciais à Justiça",
+  "assunto": "Autonomia da Defensoria Pública",
+  "enunciado": "Às Defensorias Públicas dos estados são asseguradas:",
+  "alternativas": {
+   "A": "vinculação orçamentária à Procuradoria-Geral do Estado",
+   "B": "subordinação ao Poder Executivo estadual em matéria administrativa",
+   "C": "autonomia funcional e administrativa e a iniciativa de sua proposta orçamentária dentro dos limites da lei de diretrizes orçamentárias",
+   "D": "autonomia apenas funcional, sem repercussão administrativa",
+   "E": "competência para julgar conflitos entre assistidos"
+  },
+  "gabarito": "C",
+  "justificativa": "A autonomia foi assegurada por emendas constitucionais sucessivas e estendida também à Defensoria Pública da União e do Distrito Federal.",
+  "nivel": 3,
+  "verbetes": [
+   "funcoes-essenciais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "TCE/MA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 134, §§2º, 3º e 4º"
+ },
+ {
+  "id": "const-198",
+  "materia": "Direito Constitucional",
+  "tema": "Funções essenciais à Justiça",
+  "assunto": "Poder investigatório do Ministério Público",
+  "enunciado": "Quanto ao poder de investigação criminal do Ministério Público, prevalece o entendimento de que:",
+  "alternativas": {
+   "A": "é legítimo, em caráter subsidiário e sujeito a controle, sem que isso afaste a atribuição investigativa própria da polícia judiciária",
+   "B": "é vedado, por caber a investigação exclusivamente à polícia judiciária",
+   "C": "substitui integralmente o inquérito policial",
+   "D": "depende de autorização judicial em cada caso concreto",
+   "E": "é ilimitado, dispensando qualquer forma de controle externo"
+  },
+  "gabarito": "A",
+  "justificativa": "A tese foi firmada em repercussão geral e sujeita a atuação a requisitos de formalização, documentação e fiscalização, sem esvaziar as atribuições da autoridade policial.",
+  "nivel": 3,
+  "verbetes": [
+   "ministerio-publico"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 129, I, VI, VIII e IX; RE 593.727, Tema 184"
+ },
+ {
+  "id": "const-199",
+  "materia": "Direito Constitucional",
+  "tema": "Controle externo e Tribunais de Contas",
+  "assunto": "Titularidade do controle externo",
+  "enunciado": "O controle externo da administração pública federal é exercido:",
+  "alternativas": {
+   "A": "pelo Ministério Público Federal, no exercício da fiscalização",
+   "B": "pela Controladoria-Geral da União, como órgão central",
+   "C": "pelo Poder Judiciário, mediante provocação",
+   "D": "pelo Tribunal de Contas da União, com exclusividade",
+   "E": "pelo Congresso Nacional, com o auxílio do Tribunal de Contas da União"
+  },
+  "gabarito": "E",
+  "justificativa": "A titularidade é do Legislativo; o Tribunal de Contas atua como órgão auxiliar técnico, sem integrar a estrutura daquele Poder nem se subordinar a ele.",
+  "nivel": 1,
+  "verbetes": [
+   "controle-externo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 71, caput"
+ },
+ {
+  "id": "const-200",
+  "materia": "Direito Constitucional",
+  "tema": "Controle externo e Tribunais de Contas",
+  "assunto": "Composição do Tribunal de Contas da União",
+  "enunciado": "O Tribunal de Contas da União é integrado por:",
+  "alternativas": {
+   "A": "cinco ministros escolhidos entre magistrados federais",
+   "B": "quinze membros, com mandato de dois anos",
+   "C": "sete conselheiros indicados pelo Congresso Nacional",
+   "D": "nove ministros, com sede no Distrito Federal e jurisdição em todo o território nacional",
+   "E": "onze ministros, nomeados exclusivamente pelo Presidente da República"
+  },
+  "gabarito": "D",
+  "justificativa": "Um terço é escolhido pelo Presidente da República com aprovação do Senado, sendo dois alternadamente entre auditores e membros do Ministério Público junto ao Tribunal; dois terços, pelo Congresso Nacional.",
+  "nivel": 1,
+  "verbetes": [
+   "controle-externo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 73, caput e §2º"
+ },
+ {
+  "id": "const-201",
+  "materia": "Direito Constitucional",
+  "tema": "Controle externo e Tribunais de Contas",
+  "assunto": "Dever de prestar contas",
+  "enunciado": "Sujeita-se ao dever de prestar contas:",
+  "alternativas": {
+   "A": "exclusivamente os órgãos do Poder Executivo federal",
+   "B": "apenas os ordenadores de despesa da administração direta",
+   "C": "qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais a União responda",
+   "D": "as pessoas jurídicas de direito público, com exclusão das privadas",
+   "E": "somente as entidades que recebam transferências voluntárias"
+  },
+  "gabarito": "C",
+  "justificativa": "O critério é a gestão de recursos públicos, não a natureza jurídica do gestor. Entidades privadas que recebem repasses submetem-se ao mesmo dever.",
+  "nivel": 1,
+  "verbetes": [
+   "controle-externo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 70, parágrafo único"
+ },
+ {
+  "id": "const-202",
+  "materia": "Direito Constitucional",
+  "tema": "Controle externo e Tribunais de Contas",
+  "assunto": "Contas do Chefe do Executivo",
+  "enunciado": "Quanto às contas anuais prestadas pelo Presidente da República, compete ao Tribunal de Contas da União:",
+  "alternativas": {
+   "A": "julgá-las definitivamente, com eficácia de coisa julgada",
+   "B": "aprová-las tacitamente, se não houver impugnação",
+   "C": "encaminhá-las ao Supremo Tribunal Federal para julgamento",
+   "D": "apreciá-las mediante parecer prévio, cabendo o julgamento ao Congresso Nacional",
+   "E": "apenas registrá-las, sem manifestação de mérito"
+  },
+  "gabarito": "D",
+  "justificativa": "A distinção é central: o Tribunal julga as contas dos demais administradores, mas em relação ao Chefe do Executivo emite apenas parecer prévio, no prazo de sessenta dias.",
+  "nivel": 2,
+  "verbetes": [
+   "controle-externo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, arts. 71, I e II, e 49, IX"
+ },
+ {
+  "id": "const-203",
+  "materia": "Direito Constitucional",
+  "tema": "Controle externo e Tribunais de Contas",
+  "assunto": "Sustação de atos e contratos",
+  "enunciado": "Verificada ilegalidade não sanada, o Tribunal de Contas da União:",
+  "alternativas": {
+   "A": "encaminha o caso ao Judiciário, sem poder de sustação",
+   "B": "susta a execução do ato impugnado, mas em relação a contratos a sustação cabe ao Congresso Nacional, que solicitará de imediato as medidas cabíveis ao Executivo",
+   "C": "declara a nulidade do ato com eficácia de decisão judicial",
+   "D": "limita-se a recomendar providências ao órgão responsável",
+   "E": "susta diretamente atos e contratos, sem intervenção do Legislativo"
+  },
+  "gabarito": "B",
+  "justificativa": "Se o Congresso ou o Executivo não adotarem as medidas cabíveis em noventa dias, o Tribunal decidirá a respeito, o que lhe devolve a competência de forma subsidiária.",
+  "nivel": 2,
+  "verbetes": [
+   "controle-externo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 71, IX, X, §1º e §2º"
+ },
+ {
+  "id": "const-204",
+  "materia": "Direito Constitucional",
+  "tema": "Controle externo e Tribunais de Contas",
+  "assunto": "Registro de atos de pessoal",
+  "enunciado": "Compete ao Tribunal de Contas apreciar, para fins de registro, a legalidade:",
+  "alternativas": {
+   "A": "apenas dos atos de aposentadoria de servidores civis",
+   "B": "dos atos de admissão, com exclusão das concessões previdenciárias",
+   "C": "de quaisquer atos administrativos praticados pelos órgãos federais",
+   "D": "de todos os atos de nomeação, inclusive para cargos em comissão",
+   "E": "dos atos de admissão de pessoal na administração direta e indireta, excetuadas as nomeações para cargo de provimento em comissão, e das concessões de aposentadorias, reformas e pensões"
+  },
+  "gabarito": "E",
+  "justificativa": "A ressalva quanto aos cargos em comissão decorre da natureza precária desses vínculos. Melhorias posteriores que não alterem o fundamento legal do ato concessório dispensam novo registro.",
+  "nivel": 2,
+  "verbetes": [
+   "controle-externo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, art. 71, III"
+ },
+ {
+  "id": "const-205",
+  "materia": "Direito Constitucional",
+  "tema": "Controle externo e Tribunais de Contas",
+  "assunto": "Tribunais de Contas estaduais e municipais",
+  "enunciado": "Quanto à organização dos Tribunais de Contas no âmbito subnacional:",
+  "alternativas": {
+   "A": "as cortes estaduais subordinam-se hierarquicamente ao Tribunal de Contas da União",
+   "B": "a fiscalização dos municípios cabe exclusivamente ao Tribunal de Contas da União",
+   "C": "os estados estão impedidos de criar tribunais de contas próprios",
+   "D": "cada município deve instituir seu próprio tribunal de contas",
+   "E": "as normas do Tribunal de Contas da União aplicam-se, no que couber, às cortes estaduais e municipais, sendo vedada a criação de novos tribunais ou conselhos de contas municipais"
+  },
+  "gabarito": "E",
+  "justificativa": "Os tribunais de contas municipais preexistentes foram preservados, mas a vedação impede novas criações. Os tribunais estaduais são integrados por sete conselheiros.",
+  "nivel": 2,
+  "verbetes": [
+   "controle-externo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "TCE/MA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-24",
+  "base_legal": "CF, arts. 31, §4º, e 75, caput e parágrafo único"
+ }
+]

@@ -1,0 +1,1986 @@
+[
+ {
+  "id": "lpe-001",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei de Drogas (11.343/2006)",
+  "assunto": "Consequências do porte para consumo pessoal",
+  "enunciado": "Nos termos da Lei de Drogas, a quem adquire, guarda ou traz consigo droga para consumo pessoal aplicam-se:",
+  "alternativas": {
+   "A": "prisão em flagrante seguida de conversão em preventiva",
+   "B": "internação compulsória em estabelecimento de saúde",
+   "C": "advertência sobre os efeitos das drogas, prestação de serviços à comunidade e medida educativa de comparecimento a programa ou curso educativo",
+   "D": "pena de reclusão de um a três anos e multa",
+   "E": "pena de detenção de seis meses a dois anos"
+  },
+  "gabarito": "C",
+  "justificativa": "A lei afastou a pena privativa de liberdade para essa conduta. Ao autor do fato encaminhado ao juizado ou que assuma compromisso de comparecer não se impõe prisão em flagrante, lavrando-se termo circunstanciado.",
+  "nivel": 1,
+  "verbetes": [
+   "lei-de-drogas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-002",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei de Drogas (11.343/2006)",
+  "assunto": "Pena do tráfico",
+  "enunciado": "A pena cominada ao tráfico de drogas em sua modalidade fundamental é de:",
+  "alternativas": {
+   "A": "detenção de 2 a 5 anos e pagamento de multa",
+   "B": "reclusão de 3 a 10 anos e pagamento de multa",
+   "C": "reclusão de 4 a 12 anos, sem previsão de multa",
+   "D": "reclusão de 8 a 20 anos e pagamento de multa",
+   "E": "reclusão de 5 a 15 anos e pagamento de multa"
+  },
+  "gabarito": "E",
+  "justificativa": "A faixa de 3 a 10 anos corresponde à associação para o tráfico, tipo autônomo previsto em dispositivo distinto da mesma lei.",
+  "nivel": 1,
+  "verbetes": [
+   "lei-de-drogas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-003",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei de Drogas (11.343/2006)",
+  "assunto": "Critérios de distinção entre consumo e tráfico",
+  "enunciado": "Para determinar se a droga destinava-se a consumo pessoal, a autoridade deve considerar:",
+  "alternativas": {
+   "A": "a natureza e a quantidade da substância, o local e as condições da ação, as circunstâncias sociais e pessoais, bem como a conduta e os antecedentes do agente",
+   "B": "apenas a existência de antecedentes criminais do agente",
+   "C": "unicamente o valor de mercado da substância apreendida",
+   "D": "somente a declaração prestada pelo próprio agente",
+   "E": "exclusivamente a quantidade de droga apreendida"
+  },
+  "gabarito": "A",
+  "justificativa": "A lei impõe análise conjunta e contextual dos elementos, o que afasta a suficiência de critério isolado. A ausência dessa ponderação é fundamento recorrente de desclassificação em juízo.",
+  "nivel": 1,
+  "verbetes": [
+   "lei-de-drogas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-004",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei de Drogas (11.343/2006)",
+  "assunto": "Associação para o tráfico",
+  "enunciado": "O crime de associação para o tráfico exige o concurso de:",
+  "alternativas": {
+   "A": "três ou mais pessoas, com divisão formal de tarefas",
+   "B": "cinco ou mais pessoas, com atuação transnacional",
+   "C": "duas ou mais pessoas, para o fim de praticar reiteradamente as condutas de tráfico",
+   "D": "quatro ou mais pessoas, estruturalmente ordenadas",
+   "E": "duas ou mais pessoas, ainda que para uma única prática ocasional"
+  },
+  "gabarito": "C",
+  "justificativa": "O número mínimo de quatro pessoas com estrutura ordenada caracteriza a organização criminosa, prevista em lei própria. A associação para o tráfico exige estabilidade e permanência do vínculo.",
+  "nivel": 1,
+  "verbetes": [
+   "lei-de-drogas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-005",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei de Drogas (11.343/2006)",
+  "assunto": "Laudo de constatação",
+  "enunciado": "Para a lavratura do auto de prisão em flagrante por tráfico de drogas, exige-se:",
+  "alternativas": {
+   "A": "laudo toxicológico definitivo, sob pena de nulidade do flagrante",
+   "B": "parecer prévio do Ministério Público",
+   "C": "confissão do conduzido quanto à propriedade da substância",
+   "D": "autorização judicial específica para a apreensão",
+   "E": "laudo de constatação da natureza e da quantidade da droga, firmado por perito oficial ou, na falta deste, por pessoa idônea"
+  },
+  "gabarito": "E",
+  "justificativa": "O laudo preliminar autoriza a lavratura do flagrante e o oferecimento da denúncia; o laudo definitivo é exigido para a condenação. O perito que firma o laudo preliminar não fica impedido de elaborar o definitivo.",
+  "nivel": 1,
+  "verbetes": [
+   "lei-de-drogas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-006",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei de Drogas (11.343/2006)",
+  "assunto": "Tráfico privilegiado",
+  "enunciado": "A causa de diminuição de pena aplicável ao tráfico exige que o agente seja:",
+  "alternativas": {
+   "A": "reincidente que confesse espontaneamente a autoria",
+   "B": "primário, de bons antecedentes, não se dedique a atividades criminosas nem integre organização criminosa",
+   "C": "portador de pequena quantidade de droga, independentemente de sua condição pessoal",
+   "D": "primário, ainda que integre organização criminosa",
+   "E": "menor de vinte e um anos na data do fato"
+  },
+  "gabarito": "B",
+  "justificativa": "Os quatro requisitos são cumulativos, e a redução varia de um sexto a dois terços. A ausência de qualquer deles afasta o benefício, ainda que a quantidade apreendida seja reduzida.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-de-drogas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-007",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei de Drogas (11.343/2006)",
+  "assunto": "Natureza do tráfico privilegiado",
+  "enunciado": "Segundo entendimento consolidado dos tribunais superiores, o tráfico de drogas com incidência da causa de diminuição de pena:",
+  "alternativas": {
+   "A": "mantém a natureza hedionda, com todas as restrições daí decorrentes",
+   "B": "torna-se insuscetível de substituição por pena restritiva de direitos",
+   "C": "converte-se automaticamente em crime de menor potencial ofensivo",
+   "D": "não é equiparado a crime hediondo",
+   "E": "passa a admitir transação penal"
+  },
+  "gabarito": "D",
+  "justificativa": "O afastamento da hediondez repercute sobre progressão de regime, livramento condicional e concessão de indulto, aproximando o tratamento do dispensado aos crimes comuns.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-de-drogas",
+   "crimes-hediondos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-008",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei de Drogas (11.343/2006)",
+  "assunto": "Causas de aumento de pena",
+  "enunciado": "Constitui causa de aumento de pena nos crimes de tráfico previstos na Lei de Drogas:",
+  "alternativas": {
+   "A": "a ausência de emprego de violência ou grave ameaça",
+   "B": "a prática do delito nas dependências ou imediações de estabelecimentos de ensino, hospitalares ou de recolhimento coletivo",
+   "C": "a confissão espontânea perante a autoridade policial",
+   "D": "a apreensão de quantidade inferior a cem gramas",
+   "E": "a primariedade do agente"
+  },
+  "gabarito": "B",
+  "justificativa": "Somam-se, entre outras majorantes, a natureza transnacional do delito, a prática por agente com abuso de função pública, o envolvimento de criança ou adolescente e o financiamento da atividade.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-de-drogas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-009",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei de Drogas (11.343/2006)",
+  "assunto": "Prazos do inquérito na Lei de Drogas",
+  "enunciado": "Nos crimes disciplinados pela Lei de Drogas, o inquérito policial deve ser concluído em:",
+  "alternativas": {
+   "A": "15 dias, se preso, e 30 dias, se solto",
+   "B": "10 dias, se preso, e 30 dias, se solto",
+   "C": "60 dias em qualquer hipótese",
+   "D": "45 dias, se preso, e 120 dias, se solto",
+   "E": "30 dias, se o indiciado estiver preso, e 90 dias, se solto, prazos duplicáveis mediante pedido justificado"
+  },
+  "gabarito": "E",
+  "justificativa": "Os prazos ampliados justificam-se pela complexidade das investigações e pela necessidade de perícias. A duplicação depende de pedido fundamentado da autoridade policial, ouvido o Ministério Público.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-de-drogas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-010",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei de Drogas (11.343/2006)",
+  "assunto": "Condutas equiparadas ao tráfico",
+  "enunciado": "Responde por conduta equiparada ao tráfico, na Lei de Drogas, quem:",
+  "alternativas": {
+   "A": "comunica à autoridade a existência de plantação irregular",
+   "B": "adquire pequena quantidade de droga para consumo próprio",
+   "C": "presta socorro a usuário em situação de risco",
+   "D": "semeia, cultiva ou faz a colheita de plantas destinadas à preparação de drogas, sem autorização legal",
+   "E": "solicita tratamento em razão de dependência química"
+  },
+  "gabarito": "D",
+  "justificativa": "O cultivo destinado à preparação de drogas equipara-se ao tráfico. Quando o cultivo se destina a consumo pessoal, aplica-se o tratamento previsto para o usuário, sujeito às mesmas medidas.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-de-drogas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-011",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei de Drogas (11.343/2006)",
+  "assunto": "Maquinário e petrechos",
+  "enunciado": "Fabricar, adquirir ou fornecer maquinário, aparelho ou instrumento destinado à produção de drogas configura:",
+  "alternativas": {
+   "A": "mero ato preparatório impunível",
+   "B": "crime de menor potencial ofensivo sujeito a transação penal",
+   "C": "contravenção penal punida apenas com multa",
+   "D": "conduta equiparada ao porte para consumo pessoal",
+   "E": "tipo penal autônomo previsto na Lei de Drogas, com pena inferior à do tráfico"
+  },
+  "gabarito": "E",
+  "justificativa": "A antecipação da tutela penal alcança condutas anteriores à produção da droga, o que amplia a possibilidade de intervenção investigativa em etapas iniciais da cadeia.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-de-drogas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-012",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei de Drogas (11.343/2006)",
+  "assunto": "Destinação de bens apreendidos",
+  "enunciado": "Quanto aos bens e valores apreendidos em decorrência dos crimes de tráfico, a Lei de Drogas prevê:",
+  "alternativas": {
+   "A": "a destruição obrigatória de todos os bens apreendidos",
+   "B": "a devolução imediata ao investigado, salvo condenação transitada em julgado",
+   "C": "a vedação a qualquer utilização dos bens antes da sentença",
+   "D": "a incorporação automática ao patrimônio da autoridade apreensora",
+   "E": "a possibilidade de alienação antecipada dos bens sujeitos a deterioração ou depreciação, com depósito do produto em conta judicial"
+  },
+  "gabarito": "E",
+  "justificativa": "A alienação antecipada evita a perda de valor de bens durante o processo. A lei também admite a utilização de bens apreendidos por órgãos de segurança pública, mediante autorização judicial.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-de-drogas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-013",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei de Drogas (11.343/2006)",
+  "assunto": "Natureza jurídica do porte para consumo",
+  "enunciado": "Em julgamento com repercussão geral sobre o porte de maconha para consumo pessoal, o Supremo Tribunal Federal decidiu que a conduta:",
+  "alternativas": {
+   "A": "passa a ser punida com pena privativa de liberdade",
+   "B": "deixa de gerar qualquer consequência jurídica",
+   "C": "somente é lícita mediante autorização judicial individual",
+   "D": "não configura ilícito penal, mantendo-se as sanções de natureza administrativa previstas na lei, fixado parâmetro objetivo de quantidade para presunção de uso pessoal",
+   "E": "equipara-se ao tráfico para todos os efeitos"
+  },
+  "gabarito": "D",
+  "justificativa": "O parâmetro quantitativo fixado gera presunção relativa, que pode ser afastada por outros elementos indicativos de destinação comercial. A decisão alcançou especificamente a maconha.",
+  "nivel": 3,
+  "verbetes": [
+   "lei-de-drogas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-014",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei de Drogas (11.343/2006)",
+  "assunto": "Meios especiais de investigação",
+  "enunciado": "A Lei de Drogas admite, mediante autorização judicial e ouvido o Ministério Público:",
+  "alternativas": {
+   "A": "o interrogatório do investigado sem presença de defensor",
+   "B": "a não atuação policial sobre os portadores de drogas, a fim de identificar e responsabilizar maior número de integrantes de operações de tráfico",
+   "C": "a apreensão de bens sem qualquer registro formal",
+   "D": "a busca domiciliar noturna sem mandado",
+   "E": "a divulgação prévia da operação aos investigados"
+  },
+  "gabarito": "B",
+  "justificativa": "Trata-se da ação controlada, também chamada flagrante retardado. A infiltração de agentes é igualmente admitida, sempre com autorização judicial e prévia oitiva do Ministério Público.",
+  "nivel": 3,
+  "verbetes": [
+   "lei-de-drogas",
+   "organizacao-criminosa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-015",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei de Drogas (11.343/2006)",
+  "assunto": "Restrições aplicáveis ao tráfico",
+  "enunciado": "Quanto às restrições processuais aplicáveis aos crimes de tráfico previstos na Lei de Drogas, é correto afirmar que:",
+  "alternativas": {
+   "A": "o regime inicial de cumprimento de pena deve ser obrigatoriamente fechado",
+   "B": "a liberdade provisória permanece vedada em termos absolutos",
+   "C": "a vedação legal e abstrata à concessão de liberdade provisória foi declarada inconstitucional, cabendo ao juiz analisar o caso concreto",
+   "D": "a substituição por pena restritiva de direitos é vedada em qualquer hipótese",
+   "E": "a fiança é sempre admitida nesses delitos"
+  },
+  "gabarito": "C",
+  "justificativa": "O Supremo Tribunal Federal também afastou a obrigatoriedade do regime inicial fechado e a vedação abstrata à substituição por pena restritiva de direitos, exigindo em ambos os casos fundamentação concreta.",
+  "nivel": 3,
+  "verbetes": [
+   "lei-de-drogas",
+   "crimes-hediondos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-016",
+  "materia": "Legislação Penal Especial",
+  "tema": "Estatuto do Desarmamento (10.826/2003)",
+  "assunto": "Distinção entre posse e porte",
+  "enunciado": "No Estatuto do Desarmamento, a conduta de manter arma de fogo de uso permitido no interior da própria residência configura:",
+  "alternativas": {
+   "A": "omissão de cautela",
+   "B": "conduta atípica em qualquer hipótese",
+   "C": "comércio ilegal de arma de fogo",
+   "D": "posse irregular de arma de fogo, quando ausente o registro",
+   "E": "porte ilegal de arma de fogo"
+  },
+  "gabarito": "D",
+  "justificativa": "A posse alcança o interior da residência ou o local de trabalho, quando o agente é titular ou responsável pelo estabelecimento. Fora desses limites, a conduta configura porte, com pena mais severa.",
+  "nivel": 1,
+  "verbetes": [
+   "estatuto-do-desarmamento"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-017",
+  "materia": "Legislação Penal Especial",
+  "tema": "Estatuto do Desarmamento (10.826/2003)",
+  "assunto": "Pena do porte ilegal",
+  "enunciado": "A pena cominada ao porte ilegal de arma de fogo de uso permitido é de:",
+  "alternativas": {
+   "A": "detenção de 6 meses a 2 anos e multa",
+   "B": "detenção de 1 a 3 anos e multa",
+   "C": "reclusão de 2 a 4 anos e multa",
+   "D": "reclusão de 4 a 8 anos e multa",
+   "E": "reclusão de 3 a 6 anos e multa"
+  },
+  "gabarito": "C",
+  "justificativa": "A posse irregular de arma de uso permitido é punida com detenção de um a três anos e multa. Quando a arma é de uso restrito ou proibido, a pena é substancialmente agravada.",
+  "nivel": 1,
+  "verbetes": [
+   "estatuto-do-desarmamento"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-018",
+  "materia": "Legislação Penal Especial",
+  "tema": "Estatuto do Desarmamento (10.826/2003)",
+  "assunto": "Omissão de cautela",
+  "enunciado": "Deixar de observar as cautelas necessárias para impedir que menor de dezoito anos ou pessoa com deficiência mental se apodere de arma de fogo que esteja sob a posse do agente configura:",
+  "alternativas": {
+   "A": "o crime de omissão de cautela, punido com detenção",
+   "B": "posse irregular de arma de fogo",
+   "C": "porte ilegal de arma de fogo",
+   "D": "conduta atípica, por ausência de dolo",
+   "E": "disparo de arma de fogo"
+  },
+  "gabarito": "A",
+  "justificativa": "Trata-se do único tipo culposo do estatuto. O dispositivo também alcança o proprietário ou diretor de empresa de segurança que deixa de registrar ocorrência de extravio de arma sob sua guarda.",
+  "nivel": 1,
+  "verbetes": [
+   "estatuto-do-desarmamento"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-019",
+  "materia": "Legislação Penal Especial",
+  "tema": "Estatuto do Desarmamento (10.826/2003)",
+  "assunto": "Disparo de arma de fogo",
+  "enunciado": "Disparar arma de fogo em lugar habitado ou em suas adjacências, em via pública ou em direção a ela, configura crime autônomo:",
+  "alternativas": {
+   "A": "somente quando resultar lesão corporal em terceiro",
+   "B": "exclusivamente durante o período noturno",
+   "C": "apenas se a arma for de uso restrito",
+   "D": "ainda que praticado como meio de execução de homicídio",
+   "E": "desde que a conduta não tenha como finalidade a prática de outro crime"
+  },
+  "gabarito": "E",
+  "justificativa": "A ressalva legal evita a dupla punição: se o disparo é meio de execução de crime mais grave, resta absorvido por este, aplicando-se o princípio da consunção.",
+  "nivel": 1,
+  "verbetes": [
+   "estatuto-do-desarmamento"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-020",
+  "materia": "Legislação Penal Especial",
+  "tema": "Estatuto do Desarmamento (10.826/2003)",
+  "assunto": "Arma desmuniciada",
+  "enunciado": "Segundo entendimento consolidado dos tribunais superiores, o porte de arma de fogo desmuniciada:",
+  "alternativas": {
+   "A": "somente é típico se houver munição nas proximidades",
+   "B": "caracteriza tentativa do crime de porte",
+   "C": "configura apenas infração administrativa",
+   "D": "configura o crime, por se tratar de delito de perigo abstrato que tutela a segurança coletiva",
+   "E": "é conduta atípica, por ausência de lesividade"
+  },
+  "gabarito": "D",
+  "justificativa": "O mesmo raciocínio aplica-se ao porte isolado de munição. O bem jurídico protegido é a incolumidade pública, o que dispensa a demonstração de risco concreto no caso específico.",
+  "nivel": 2,
+  "verbetes": [
+   "estatuto-do-desarmamento"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-021",
+  "materia": "Legislação Penal Especial",
+  "tema": "Estatuto do Desarmamento (10.826/2003)",
+  "assunto": "Arma de uso restrito",
+  "enunciado": "A posse ou o porte de arma de fogo de uso restrito, em relação às condutas envolvendo arma de uso permitido:",
+  "alternativas": {
+   "A": "recebe idêntico tratamento penal",
+   "B": "configura mera causa de aumento de pena do tipo básico",
+   "C": "é punido apenas administrativamente",
+   "D": "somente é típico quando a arma estiver municiada",
+   "E": "constitui tipo autônomo, com pena significativamente mais grave"
+  },
+  "gabarito": "E",
+  "justificativa": "O tipo autônomo também alcança condutas como suprimir ou alterar sinal de identificação da arma e portar arma com numeração raspada, hipóteses equiparadas pelo próprio dispositivo.",
+  "nivel": 2,
+  "verbetes": [
+   "estatuto-do-desarmamento"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-022",
+  "materia": "Legislação Penal Especial",
+  "tema": "Estatuto do Desarmamento (10.826/2003)",
+  "assunto": "Registro e porte",
+  "enunciado": "No sistema do Estatuto do Desarmamento, o registro e o porte de arma de fogo distinguem-se porque:",
+  "alternativas": {
+   "A": "o registro autoriza o transporte da arma em via pública",
+   "B": "o porte dispensa o prévio registro da arma",
+   "C": "ambos são concedidos automaticamente ao adquirente",
+   "D": "o registro tem validade vitalícia e o porte, mensal",
+   "E": "o registro autoriza a propriedade e a manutenção da arma no interior da residência ou local de trabalho, ao passo que o porte permite trazê-la consigo fora desses locais"
+  },
+  "gabarito": "E",
+  "justificativa": "As armas de uso permitido são registradas em sistema nacional gerido pela Polícia Federal, enquanto as das Forças Armadas e instituições correlatas seguem sistema próprio de gerenciamento militar.",
+  "nivel": 2,
+  "verbetes": [
+   "estatuto-do-desarmamento"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-023",
+  "materia": "Legislação Penal Especial",
+  "tema": "Estatuto do Desarmamento (10.826/2003)",
+  "assunto": "Comércio ilegal e tráfico internacional",
+  "enunciado": "A distinção entre comércio ilegal de arma de fogo e tráfico internacional de arma de fogo reside em que o tráfico internacional pressupõe:",
+  "alternativas": {
+   "A": "a quantidade superior a dez unidades apreendidas",
+   "B": "a venda de armas em estabelecimento comercial irregular",
+   "C": "a utilização de armas de uso restrito, exclusivamente",
+   "D": "a importação, exportação ou facilitação da entrada ou saída de arma, acessório ou munição do território nacional, sem autorização da autoridade competente",
+   "E": "o envolvimento de organização criminosa estruturada"
+  },
+  "gabarito": "D",
+  "justificativa": "O elemento transnacional é o critério distintivo e atrai a competência da Justiça Federal, ao contrário do comércio ilegal praticado inteiramente em território nacional.",
+  "nivel": 2,
+  "verbetes": [
+   "estatuto-do-desarmamento"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-024",
+  "materia": "Legislação Penal Especial",
+  "tema": "Estatuto do Desarmamento (10.826/2003)",
+  "assunto": "Causas de aumento",
+  "enunciado": "Nos crimes de comércio ilegal e de tráfico internacional de arma de fogo, a pena é aumentada da metade quando:",
+  "alternativas": {
+   "A": "o agente for primário e de bons antecedentes",
+   "B": "houver confissão espontânea do agente",
+   "C": "a apreensão ocorrer em via pública",
+   "D": "a arma de fogo, acessório ou munição forem de uso proibido ou restrito",
+   "E": "a arma estiver desmuniciada"
+  },
+  "gabarito": "D",
+  "justificativa": "Há também aumento quando os crimes do estatuto são praticados por integrante dos órgãos e empresas de segurança pública ou privada, em razão da maior reprovabilidade da conduta.",
+  "nivel": 2,
+  "verbetes": [
+   "estatuto-do-desarmamento"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-025",
+  "materia": "Legislação Penal Especial",
+  "tema": "Estatuto do Desarmamento (10.826/2003)",
+  "assunto": "Abolitio criminis temporária",
+  "enunciado": "Os prazos concedidos por lei para regularização ou entrega espontânea de armas de fogo produziram, quanto à posse irregular praticada nesse período:",
+  "alternativas": {
+   "A": "mera causa de diminuição de pena",
+   "B": "atipicidade que abrange igualmente o porte em via pública",
+   "C": "atipicidade temporária da conduta, sem alcançar o porte ilegal",
+   "D": "extinção definitiva de todos os crimes previstos no estatuto",
+   "E": "nenhum efeito sobre a responsabilidade penal"
+  },
+  "gabarito": "C",
+  "justificativa": "A jurisprudência restringiu o benefício à posse, por ser esta a conduta que o prazo de regularização visava alcançar. O porte permaneceu típico durante todo o período.",
+  "nivel": 3,
+  "verbetes": [
+   "estatuto-do-desarmamento"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-026",
+  "materia": "Legislação Penal Especial",
+  "tema": "Estatuto do Desarmamento (10.826/2003)",
+  "assunto": "Porte por agentes de segurança",
+  "enunciado": "O porte de arma de fogo por integrantes dos órgãos de segurança pública, nos termos do estatuto:",
+  "alternativas": {
+   "A": "decorre da própria função, condicionado ao preenchimento dos requisitos legais e regulamentares, inclusive quanto à comprovação periódica de capacidade técnica e aptidão psicológica",
+   "B": "aplica-se somente a servidores da esfera federal",
+   "C": "independe de qualquer requisito ou comprovação",
+   "D": "exige autorização judicial individual",
+   "E": "é vedado fora do horário de serviço em qualquer hipótese"
+  },
+  "gabarito": "A",
+  "justificativa": "A comprovação periódica é exigência do próprio estatuto e sua ausência pode acarretar a suspensão da autorização, ainda que preservado o vínculo funcional do agente.",
+  "nivel": 3,
+  "verbetes": [
+   "estatuto-do-desarmamento"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-027",
+  "materia": "Legislação Penal Especial",
+  "tema": "Estatuto do Desarmamento (10.826/2003)",
+  "assunto": "Concurso entre posse e porte",
+  "enunciado": "O agente que é surpreendido portando arma de fogo em via pública e, na sequência, tem outra arma apreendida no interior de sua residência, ambas sem registro:",
+  "alternativas": {
+   "A": "responde apenas pelo porte, que absorve a posse",
+   "B": "responde pelos dois crimes em concurso, por se tratar de condutas com núcleos e contextos distintos",
+   "C": "responde por crime único, independentemente do número de armas",
+   "D": "responde apenas pela posse, por ser conduta permanente",
+   "E": "não responde criminalmente, por se tratar de bem jurídico único"
+  },
+  "gabarito": "B",
+  "justificativa": "A solução difere da hipótese de apreensão simultânea de várias armas no mesmo contexto fático, situação em que se reconhece crime único, dada a unidade de conduta e de bem jurídico atingido.",
+  "nivel": 3,
+  "verbetes": [
+   "estatuto-do-desarmamento"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-028",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei Maria da Penha (11.340/2006)",
+  "assunto": "Âmbito de aplicação",
+  "enunciado": "A Lei Maria da Penha aplica-se à violência praticada contra a mulher:",
+  "alternativas": {
+   "A": "somente quando o agressor for cônjuge ou companheiro",
+   "B": "exclusivamente quando houver coabitação entre agressor e vítima",
+   "C": "unicamente quando a vítima for economicamente dependente do agressor",
+   "D": "apenas nos casos de violência física com lesão comprovada",
+   "E": "no âmbito da unidade doméstica, da família ou em qualquer relação íntima de afeto, independentemente de coabitação"
+  },
+  "gabarito": "E",
+  "justificativa": "A dispensa de coabitação é expressa na lei e permite alcançar relações já encerradas, como as de ex-namorados, desde que a violência decorra da relação íntima de afeto.",
+  "nivel": 1,
+  "verbetes": [
+   "lei-maria-da-penha"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-029",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei Maria da Penha (11.340/2006)",
+  "assunto": "Formas de violência",
+  "enunciado": "A destruição de objetos pessoais e a retenção de documentos da vítima pelo agressor configuram violência:",
+  "alternativas": {
+   "A": "sexual",
+   "B": "física",
+   "C": "patrimonial",
+   "D": "psicológica, exclusivamente",
+   "E": "moral"
+  },
+  "gabarito": "C",
+  "justificativa": "A violência patrimonial abrange a retenção, subtração ou destruição de bens, instrumentos de trabalho, documentos pessoais e recursos econômicos, inclusive os destinados a satisfazer necessidades da vítima.",
+  "nivel": 1,
+  "verbetes": [
+   "lei-maria-da-penha"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-030",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei Maria da Penha (11.340/2006)",
+  "assunto": "Vedação à aplicação dos juizados especiais",
+  "enunciado": "Aos crimes praticados com violência doméstica e familiar contra a mulher:",
+  "alternativas": {
+   "A": "não se aplica a Lei dos Juizados Especiais Criminais, independentemente da pena cominada",
+   "B": "cabe composição civil dos danos como causa extintiva da punibilidade",
+   "C": "é possível a substituição por pena de prestação pecuniária ou cesta básica",
+   "D": "admite-se a suspensão condicional do processo em qualquer hipótese",
+   "E": "aplica-se a transação penal quando a pena máxima não exceder dois anos"
+  },
+  "gabarito": "A",
+  "justificativa": "A vedação afasta transação penal e suspensão condicional do processo. A lei também proíbe expressamente a aplicação de penas de cesta básica, prestação pecuniária ou multa isolada.",
+  "nivel": 1,
+  "verbetes": [
+   "lei-maria-da-penha"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-031",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei Maria da Penha (11.340/2006)",
+  "assunto": "Medidas protetivas de urgência",
+  "enunciado": "Constitui medida protetiva de urgência que obriga o agressor:",
+  "alternativas": {
+   "A": "a inclusão da ofendida em programa de proteção ou de atendimento",
+   "B": "a separação de corpos entre as partes",
+   "C": "a restituição de bens indevidamente subtraídos pelo agressor",
+   "D": "o afastamento do lar, domicílio ou local de convivência com a ofendida",
+   "E": "a recondução da ofendida ao seu domicílio, após afastamento do agressor"
+  },
+  "gabarito": "D",
+  "justificativa": "As demais alternativas descrevem medidas protetivas dirigidas à ofendida, previstas em dispositivos distintos. A lei distingue as medidas que impõem obrigações ao agressor das que asseguram proteção à vítima.",
+  "nivel": 1,
+  "verbetes": [
+   "lei-maria-da-penha"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-032",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei Maria da Penha (11.340/2006)",
+  "assunto": "Prazo para apreciação das medidas protetivas",
+  "enunciado": "Recebido o expediente com o pedido de medidas protetivas de urgência, o juiz deverá decidir no prazo de:",
+  "alternativas": {
+   "A": "24 horas",
+   "B": "48 horas",
+   "C": "10 dias",
+   "D": "72 horas",
+   "E": "5 dias"
+  },
+  "gabarito": "B",
+  "justificativa": "No mesmo prazo o juiz determina o encaminhamento da ofendida ao órgão de assistência judiciária e comunica o Ministério Público para as providências cabíveis.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-maria-da-penha"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-033",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei Maria da Penha (11.340/2006)",
+  "assunto": "Renúncia à representação",
+  "enunciado": "Nos crimes de ação penal pública condicionada abrangidos pela Lei Maria da Penha, a renúncia à representação:",
+  "alternativas": {
+   "A": "independe de manifestação do Ministério Público",
+   "B": "é vedada em qualquer hipótese",
+   "C": "pode ser manifestada perante a autoridade policial a qualquer tempo",
+   "D": "pode ocorrer até a prolação da sentença",
+   "E": "somente é admitida perante o juiz, em audiência especialmente designada para esse fim, antes do recebimento da denúncia e ouvido o Ministério Público"
+  },
+  "gabarito": "E",
+  "justificativa": "A exigência de audiência específica busca assegurar que a manifestação da vítima seja livre de pressão do agressor ou do ambiente familiar, garantindo autonomia real da decisão.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-maria-da-penha"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-034",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei Maria da Penha (11.340/2006)",
+  "assunto": "Natureza da ação penal na lesão corporal",
+  "enunciado": "Nos casos de lesão corporal praticada com violência doméstica e familiar contra a mulher, a ação penal é:",
+  "alternativas": {
+   "A": "pública condicionada à representação da ofendida",
+   "B": "pública condicionada à requisição do Ministro da Justiça",
+   "C": "privada, mediante queixa-crime",
+   "D": "pública incondicionada, independentemente da extensão da lesão",
+   "E": "privada subsidiária da pública"
+  },
+  "gabarito": "D",
+  "justificativa": "O entendimento foi firmado pelo Supremo Tribunal Federal em controle concentrado e consolidado em súmula do Superior Tribunal de Justiça, retirando da vítima o ônus de sustentar a persecução penal.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-maria-da-penha"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-035",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei Maria da Penha (11.340/2006)",
+  "assunto": "Descumprimento de medida protetiva",
+  "enunciado": "O descumprimento de decisão judicial que defere medidas protetivas de urgência previstas na Lei Maria da Penha:",
+  "alternativas": {
+   "A": "constitui mero incidente processual, sem repercussão penal",
+   "B": "configura crime autônomo previsto na própria lei, sem prejuízo da decretação de prisão preventiva",
+   "C": "acarreta apenas a revogação das medidas anteriormente deferidas",
+   "D": "caracteriza o crime de desobediência previsto no Código Penal",
+   "E": "sujeita o agressor exclusivamente a multa administrativa"
+  },
+  "gabarito": "B",
+  "justificativa": "A criação do tipo autônomo superou a controvérsia sobre o enquadramento como desobediência. A lei também admite a prisão preventiva para garantir a execução das medidas protetivas.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-maria-da-penha"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-036",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei Maria da Penha (11.340/2006)",
+  "assunto": "Concessão de medida protetiva pela autoridade policial",
+  "enunciado": "Verificada a existência de risco atual ou iminente à vida ou à integridade física da mulher em situação de violência doméstica, a legislação admite que:",
+  "alternativas": {
+   "A": "o afastamento do agressor do lar seja determinado pelo delegado de polícia, quando o município não for sede de comarca, com comunicação ao juiz em prazo legal",
+   "B": "a medida seja aplicada apenas após oitiva do agressor",
+   "C": "o agressor seja recolhido preventivamente por ato do delegado",
+   "D": "o afastamento somente seja determinado por decisão judicial, em qualquer circunstância",
+   "E": "a própria ofendida promova o afastamento com auxílio de terceiros"
+  },
+  "gabarito": "A",
+  "justificativa": "A previsão busca superar a demora em localidades sem estrutura judiciária permanente. A decisão da autoridade policial é submetida a apreciação judicial em prazo curto, com ciência do Ministério Público.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-maria-da-penha"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-037",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei Maria da Penha (11.340/2006)",
+  "assunto": "Violência psicológica",
+  "enunciado": "Condutas de vigilância constante, perseguição contumaz, insultos reiterados e manipulação que causem dano emocional e diminuição da autoestima da mulher caracterizam:",
+  "alternativas": {
+   "A": "violência psicológica, forma expressamente prevista na lei e também tipificada de modo autônomo no Código Penal",
+   "B": "violência moral, restrita a calúnia, difamação e injúria",
+   "C": "conduta atípica, por ausência de resultado material",
+   "D": "mero conflito familiar sem relevância penal",
+   "E": "violência patrimonial"
+  },
+  "gabarito": "A",
+  "justificativa": "A violência moral abrange especificamente os crimes contra a honra. A tipificação autônoma da violência psicológica no Código Penal reforçou a resposta penal a condutas antes tratadas apenas como circunstância.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-maria-da-penha",
+   "violencia-de-genero"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-038",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei Maria da Penha (11.340/2006)",
+  "assunto": "Sujeito passivo e identidade de gênero",
+  "enunciado": "Quanto ao sujeito passivo da violência doméstica e familiar disciplinada pela Lei Maria da Penha, é correto afirmar que:",
+  "alternativas": {
+   "A": "a proteção depende da existência de vínculo conjugal formal",
+   "B": "a proteção alcança qualquer vítima de violência doméstica, independentemente do gênero",
+   "C": "exige-se que o agressor seja necessariamente do sexo masculino",
+   "D": "a lei não se aplica quando agressor e vítima forem do mesmo sexo",
+   "E": "a proteção alcança a mulher em razão da condição de gênero, admitindo a jurisprudência sua aplicação a mulheres transexuais"
+  },
+  "gabarito": "E",
+  "justificativa": "A lei não exige que o agressor seja homem: relações entre mulheres também podem configurar violência doméstica quando presente a motivação de gênero e o contexto de vulnerabilidade que a norma visa proteger.",
+  "nivel": 3,
+  "verbetes": [
+   "lei-maria-da-penha",
+   "violencia-de-genero"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-039",
+  "materia": "Legislação Penal Especial",
+  "tema": "Lei Maria da Penha (11.340/2006)",
+  "assunto": "Feminicídio",
+  "enunciado": "O feminicídio, no ordenamento penal brasileiro:",
+  "alternativas": {
+   "A": "consiste na morte de mulher por razões da condição do sexo feminino, envolvendo violência doméstica e familiar ou menosprezo e discriminação à condição de mulher, e integra o rol dos crimes hediondos",
+   "B": "somente se configura quando o autor for cônjuge ou companheiro da vítima",
+   "C": "corresponde a qualquer homicídio cuja vítima seja mulher",
+   "D": "é crime de menor potencial ofensivo",
+   "E": "constitui circunstância atenuante da pena do homicídio"
+  },
+  "gabarito": "A",
+  "justificativa": "A motivação de gênero é elemento essencial: não basta que a vítima seja mulher. A legislação recente ampliou a resposta penal ao delito, mantendo sua natureza hedionda.",
+  "nivel": 3,
+  "verbetes": [
+   "lei-maria-da-penha",
+   "crimes-hediondos",
+   "violencia-de-genero"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-040",
+  "materia": "Legislação Penal Especial",
+  "tema": "Organização criminosa (12.850/2013)",
+  "assunto": "Conceito legal",
+  "enunciado": "Considera-se organização criminosa a associação de:",
+  "alternativas": {
+   "A": "2 ou mais pessoas, com vínculo estável e permanente",
+   "B": "5 ou mais pessoas, necessariamente com atuação internacional",
+   "C": "qualquer número de pessoas, desde que pratiquem crime hediondo",
+   "D": "4 ou mais pessoas, estruturalmente ordenada e caracterizada pela divisão de tarefas, ainda que informalmente, com objetivo de obter vantagem mediante a prática de infrações penais cujas penas máximas sejam superiores a 4 anos, ou de caráter transnacional",
+   "E": "3 ou mais pessoas, com divisão formal e documentada de tarefas"
+  },
+  "gabarito": "D",
+  "justificativa": "Todos os elementos são cumulativos. A ausência de estrutura ordenada ou de divisão de tarefas remete a conduta ao tipo de associação criminosa do Código Penal, que exige apenas três pessoas.",
+  "nivel": 1,
+  "verbetes": [
+   "organizacao-criminosa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-041",
+  "materia": "Legislação Penal Especial",
+  "tema": "Organização criminosa (12.850/2013)",
+  "assunto": "Meios de obtenção de prova",
+  "enunciado": "Constituem meios de obtenção de prova expressamente previstos na Lei de Organizações Criminosas:",
+  "alternativas": {
+   "A": "a prisão temporária por prazo indeterminado",
+   "B": "o interrogatório do investigado sem defensor",
+   "C": "a colaboração premiada, a ação controlada e a infiltração de agentes",
+   "D": "a busca pessoal e a apreensão de bens, exclusivamente",
+   "E": "a delação anônima como prova autônoma de autoria"
+  },
+  "gabarito": "C",
+  "justificativa": "A lei enumera ainda a captação ambiental de sinais, o acesso a registros e bancos de dados, a interceptação de comunicações, o afastamento de sigilos e a cooperação entre instituições.",
+  "nivel": 1,
+  "verbetes": [
+   "organizacao-criminosa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-042",
+  "materia": "Legislação Penal Especial",
+  "tema": "Organização criminosa (12.850/2013)",
+  "assunto": "Ação controlada",
+  "enunciado": "A ação controlada prevista na Lei de Organizações Criminosas consiste em:",
+  "alternativas": {
+   "A": "retardar a intervenção policial ou administrativa relativa à ação praticada por organização criminosa, para que a medida se concretize no momento mais eficaz à formação de provas",
+   "B": "autorizar a prática de crimes por agentes públicos infiltrados",
+   "C": "dispensar o registro formal das diligências realizadas",
+   "D": "antecipar a intervenção policial antes da consumação de qualquer delito",
+   "E": "conceder imunidade penal aos investigados monitorados"
+  },
+  "gabarito": "A",
+  "justificativa": "A medida depende de prévia comunicação ao juiz competente, que poderá estabelecer limites, e não de autorização judicial prévia, diferentemente do que ocorre na infiltração de agentes.",
+  "nivel": 2,
+  "verbetes": [
+   "organizacao-criminosa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-043",
+  "materia": "Legislação Penal Especial",
+  "tema": "Organização criminosa (12.850/2013)",
+  "assunto": "Requisitos da colaboração premiada",
+  "enunciado": "Para que o colaborador faça jus aos benefícios da colaboração premiada, exige-se que dela resulte:",
+  "alternativas": {
+   "A": "o depoimento em audiência pública transmitida ao vivo",
+   "B": "a condenação de todos os demais investigados",
+   "C": "ao menos um dos resultados legalmente previstos, como a identificação dos demais coautores, a revelação da estrutura hierárquica, a prevenção de infrações, a recuperação do produto do crime ou a localização de eventual vítima com sua integridade preservada",
+   "D": "a confissão do colaborador, independentemente de qualquer resultado prático",
+   "E": "a devolução integral e imediata dos valores desviados"
+  },
+  "gabarito": "C",
+  "justificativa": "A efetividade da colaboração é condição do benefício. A lei também exige que a proposta seja voluntária e veda condenação fundada exclusivamente nas declarações do colaborador.",
+  "nivel": 2,
+  "verbetes": [
+   "organizacao-criminosa",
+   "colaboracao-premiada"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-044",
+  "materia": "Legislação Penal Especial",
+  "tema": "Organização criminosa (12.850/2013)",
+  "assunto": "Valor probatório da colaboração",
+  "enunciado": "Segundo a Lei de Organizações Criminosas, nenhuma sentença condenatória será proferida:",
+  "alternativas": {
+   "A": "quando houver mais de um colaborador no mesmo processo",
+   "B": "com fundamento apenas nas declarações do agente colaborador",
+   "C": "se o colaborador tiver obtido perdão judicial",
+   "D": "sem a confissão expressa do acusado",
+   "E": "antes do encerramento das investigações policiais"
+  },
+  "gabarito": "B",
+  "justificativa": "A exigência de corroboração externa protege contra o risco de imputações falsas motivadas pelo interesse do colaborador em obter benefícios processuais.",
+  "nivel": 2,
+  "verbetes": [
+   "colaboracao-premiada",
+   "organizacao-criminosa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-045",
+  "materia": "Legislação Penal Especial",
+  "tema": "Organização criminosa (12.850/2013)",
+  "assunto": "Infiltração de agentes",
+  "enunciado": "A infiltração de agentes de polícia em tarefas de investigação:",
+  "alternativas": {
+   "A": "é admitida apenas em crimes de competência da Justiça Federal",
+   "B": "prescinde de prazo, podendo perdurar indefinidamente",
+   "C": "depende de autorização judicial circunstanciada e motivada, com prazo determinado e possibilidade de renovação, admitida quando a prova não puder ser produzida por outros meios disponíveis",
+   "D": "autoriza o agente a praticar qualquer conduta, sem limites",
+   "E": "pode ser determinada diretamente pelo delegado de polícia"
+  },
+  "gabarito": "C",
+  "justificativa": "A subsidiariedade é requisito expresso. O agente infiltrado não responde pelos crimes que praticar quando inexigível conduta diversa, observado o critério de proporcionalidade com a finalidade da investigação.",
+  "nivel": 2,
+  "verbetes": [
+   "organizacao-criminosa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-046",
+  "materia": "Legislação Penal Especial",
+  "tema": "Organização criminosa (12.850/2013)",
+  "assunto": "Benefícios da colaboração",
+  "enunciado": "Entre os benefícios que podem ser concedidos ao colaborador, a lei prevê:",
+  "alternativas": {
+   "A": "a manutenção do sigilo absoluto sobre o acordo mesmo após o recebimento da denúncia",
+   "B": "a garantia de absolvição ao final do processo",
+   "C": "a isenção de reparação do dano causado",
+   "D": "a extinção automática da punibilidade em qualquer hipótese",
+   "E": "o perdão judicial, a redução da pena em até dois terços ou a substituição por pena restritiva de direitos"
+  },
+  "gabarito": "E",
+  "justificativa": "Se a colaboração for posterior à sentença, admite-se redução até a metade ou progressão de regime ainda que ausentes os requisitos objetivos. O acordo deixa de ser sigiloso com o recebimento da denúncia.",
+  "nivel": 3,
+  "verbetes": [
+   "colaboracao-premiada"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-047",
+  "materia": "Legislação Penal Especial",
+  "tema": "Organização criminosa (12.850/2013)",
+  "assunto": "Natureza jurídica do acordo",
+  "enunciado": "A colaboração premiada tem sido qualificada pela jurisprudência como:",
+  "alternativas": {
+   "A": "meio de prova autônomo, suficiente para embasar condenação",
+   "B": "contrato civil sujeito às regras do direito privado",
+   "C": "ato administrativo discricionário do Ministério Público",
+   "D": "negócio jurídico processual e meio de obtenção de prova, cuja homologação limita-se ao exame de regularidade, legalidade e voluntariedade",
+   "E": "modalidade de transação penal aplicável a qualquer delito"
+  },
+  "gabarito": "D",
+  "justificativa": "A distinção entre meio de obtenção de prova e meio de prova é decisiva: a colaboração conduz a elementos probatórios, mas não os substitui, o que justifica a exigência de corroboração.",
+  "nivel": 3,
+  "verbetes": [
+   "colaboracao-premiada",
+   "organizacao-criminosa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-048",
+  "materia": "Legislação Penal Especial",
+  "tema": "Organização criminosa (12.850/2013)",
+  "assunto": "Causas de aumento",
+  "enunciado": "A pena do crime de integrar organização criminosa é aumentada quando:",
+  "alternativas": {
+   "A": "não há divisão de tarefas entre os integrantes",
+   "B": "o número de integrantes é inferior a dez pessoas",
+   "C": "o agente é primário e de bons antecedentes",
+   "D": "a organização atua em uma única unidade da federação",
+   "E": "há emprego de arma de fogo na atuação da organização ou participação de criança ou adolescente"
+  },
+  "gabarito": "E",
+  "justificativa": "Também majoram a pena a conexão com outras organizações criminosas independentes, o caráter transnacional e a participação de funcionário público valendo-se da função. A liderança acarreta agravamento próprio.",
+  "nivel": 3,
+  "verbetes": [
+   "organizacao-criminosa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-049",
+  "materia": "Legislação Penal Especial",
+  "tema": "Organização criminosa (12.850/2013)",
+  "assunto": "Condutas equiparadas",
+  "enunciado": "Nas mesmas penas do crime de organização criminosa incorre quem:",
+  "alternativas": {
+   "A": "deixa de comunicar à autoridade a existência da organização",
+   "B": "impede ou, de qualquer forma, embaraça a investigação de infração penal que envolva organização criminosa",
+   "C": "adquire bens de integrante da organização, ainda que de boa-fé",
+   "D": "reside em área de atuação da organização criminosa",
+   "E": "presta depoimento como testemunha em processo relacionado à organização"
+  },
+  "gabarito": "B",
+  "justificativa": "O tipo de embaraço à investigação alcança condutas que dificultam a apuração, tendo a jurisprudência reconhecido sua aplicação inclusive à fase de inquérito, e não apenas ao processo judicial.",
+  "nivel": 2,
+  "verbetes": [
+   "organizacao-criminosa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-050",
+  "materia": "Legislação Penal Especial",
+  "tema": "Tortura, abuso de autoridade e racismo",
+  "assunto": "Modalidades do crime de tortura",
+  "enunciado": "Constitui crime de tortura, nos termos da lei específica:",
+  "alternativas": {
+   "A": "constranger alguém com emprego de violência ou grave ameaça, causando-lhe sofrimento físico ou mental, com o fim de obter informação, declaração ou confissão",
+   "B": "conduzir coercitivamente testemunha regularmente intimada",
+   "C": "realizar busca pessoal mediante fundada suspeita",
+   "D": "utilizar algemas em conduzido que oferece resistência",
+   "E": "aplicar sanção disciplinar prevista em regulamento a preso faltoso"
+  },
+  "gabarito": "A",
+  "justificativa": "A lei prevê ainda a tortura para provocar ação ou omissão criminosa, a tortura discriminatória e a tortura-castigo, praticada contra pessoa sob guarda, poder ou autoridade do agente.",
+  "nivel": 1,
+  "verbetes": [
+   "lei-de-tortura"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-051",
+  "materia": "Legislação Penal Especial",
+  "tema": "Tortura, abuso de autoridade e racismo",
+  "assunto": "Sujeito ativo do crime de tortura",
+  "enunciado": "Quanto ao sujeito ativo do crime de tortura na legislação brasileira:",
+  "alternativas": {
+   "A": "pode ser qualquer pessoa, sendo a condição de agente público causa de aumento de pena",
+   "B": "apenas superiores hierárquicos podem figurar como autores",
+   "C": "exige-se a qualidade de policial ou agente penitenciário",
+   "D": "somente agentes públicos podem praticá-lo",
+   "E": "restringe-se a militares em serviço"
+  },
+  "gabarito": "A",
+  "justificativa": "A opção brasileira difere de definições internacionais que exigem participação de agente estatal. A condenação de agente público acarreta perda do cargo e interdição para seu exercício pelo dobro do prazo da pena.",
+  "nivel": 1,
+  "verbetes": [
+   "lei-de-tortura"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-052",
+  "materia": "Legislação Penal Especial",
+  "tema": "Tortura, abuso de autoridade e racismo",
+  "assunto": "Tortura por omissão",
+  "enunciado": "Aquele que se omite diante da prática de tortura, quando tinha o dever de evitá-la ou apurá-la:",
+  "alternativas": {
+   "A": "responde por conduta própria prevista na lei, punida com detenção",
+   "B": "não responde criminalmente, por ausência de conduta positiva",
+   "C": "responde como coautor do crime de tortura, com a mesma pena",
+   "D": "responde por prevaricação",
+   "E": "responde apenas administrativamente"
+  },
+  "gabarito": "A",
+  "justificativa": "A previsão específica dirige-se a quem detém posição de garantidor, como chefias e responsáveis por estabelecimentos de custódia, e sanciona tanto a omissão em impedir quanto a omissão em apurar.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-de-tortura"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-053",
+  "materia": "Legislação Penal Especial",
+  "tema": "Tortura, abuso de autoridade e racismo",
+  "assunto": "Regime jurídico do crime de tortura",
+  "enunciado": "O crime de tortura é, por determinação constitucional e legal:",
+  "alternativas": {
+   "A": "imprescritível e inafiançável",
+   "B": "sujeito a regime integralmente fechado, sem progressão",
+   "C": "inafiançável e insuscetível de graça ou anistia",
+   "D": "de menor potencial ofensivo quando não houver lesão grave",
+   "E": "afiançável, mas insuscetível de indulto"
+  },
+  "gabarito": "C",
+  "justificativa": "A imprescritibilidade alcança apenas o racismo e a ação de grupos armados contra a ordem constitucional. A tortura é equiparada aos crimes hediondos, com progressão de regime submetida a percentuais próprios.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-de-tortura",
+   "crimes-hediondos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-054",
+  "materia": "Legislação Penal Especial",
+  "tema": "Tortura, abuso de autoridade e racismo",
+  "assunto": "Elemento subjetivo no abuso de autoridade",
+  "enunciado": "Os crimes definidos na Lei de Abuso de Autoridade somente se configuram quando o agente pratica a conduta:",
+  "alternativas": {
+   "A": "somente quando houver resultado lesivo comprovado",
+   "B": "exclusivamente no exercício de função policial",
+   "C": "independentemente de qualquer finalidade especial",
+   "D": "por negligência ou imprudência no exercício da função",
+   "E": "com a finalidade específica de prejudicar outrem, beneficiar a si mesmo ou a terceiro, ou por mero capricho ou satisfação pessoal"
+  },
+  "gabarito": "E",
+  "justificativa": "A lei ressalva expressamente que a divergência na interpretação de lei ou na avaliação de fatos e provas não configura abuso de autoridade, o que protege o exercício regular da atividade funcional.",
+  "nivel": 2,
+  "verbetes": [
+   "abuso-de-autoridade-lei"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-055",
+  "materia": "Legislação Penal Especial",
+  "tema": "Tortura, abuso de autoridade e racismo",
+  "assunto": "Condutas típicas de abuso de autoridade",
+  "enunciado": "Constitui crime previsto na Lei de Abuso de Autoridade:",
+  "alternativas": {
+   "A": "submeter o preso a interrogatório policial durante o repouso noturno, salvo se capturado em flagrante ou com sua concordância",
+   "B": "indeferir pedido de vista de autos ainda não documentados",
+   "C": "cumprir mandado de busca domiciliar durante o dia",
+   "D": "conduzir preso algemado quando houver risco de fuga devidamente justificado",
+   "E": "manter em sigilo diligência investigativa em andamento"
+  },
+  "gabarito": "A",
+  "justificativa": "A lei também tipifica condutas como decretar prisão fora das hipóteses legais, constranger preso a produzir prova contra si e impedir o acesso do advogado aos autos já documentados.",
+  "nivel": 2,
+  "verbetes": [
+   "abuso-de-autoridade-lei"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-056",
+  "materia": "Legislação Penal Especial",
+  "tema": "Tortura, abuso de autoridade e racismo",
+  "assunto": "Ação penal no abuso de autoridade",
+  "enunciado": "Nos crimes de abuso de autoridade, a ação penal é:",
+  "alternativas": {
+   "A": "pública incondicionada, admitindo-se ação privada subsidiária se não intentada no prazo legal",
+   "B": "privada, mediante queixa-crime",
+   "C": "condicionada à conclusão de processo administrativo disciplinar",
+   "D": "pública condicionada à representação do ofendido",
+   "E": "pública condicionada à requisição do Ministro da Justiça"
+  },
+  "gabarito": "A",
+  "justificativa": "A ação subsidiária é cabível quando o Ministério Público não oferece denúncia no prazo legal, prerrogativa que reforça o controle sobre a inércia na apuração de abusos praticados por agentes estatais.",
+  "nivel": 2,
+  "verbetes": [
+   "abuso-de-autoridade-lei"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-057",
+  "materia": "Legislação Penal Especial",
+  "tema": "Tortura, abuso de autoridade e racismo",
+  "assunto": "Crimes resultantes de discriminação",
+  "enunciado": "A lei que define os crimes resultantes de preconceito de raça ou de cor pune, entre outras condutas:",
+  "alternativas": {
+   "A": "recusar ou impedir acesso a estabelecimento comercial, negando-se a atender cliente em razão de discriminação",
+   "B": "coletar dados sobre cor ou raça em pesquisa domiciliar oficial",
+   "C": "estabelecer critérios técnicos objetivos em processo seletivo",
+   "D": "adotar programa de ações afirmativas em instituição de ensino",
+   "E": "manifestar opinião desfavorável sobre política pública de cotas"
+  },
+  "gabarito": "A",
+  "justificativa": "A lei alcança condutas de segregação em escolas, estabelecimentos comerciais, transportes e locais de trabalho, além da prática de induzir ou incitar a discriminação, inclusive por meios de comunicação.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-de-racismo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-058",
+  "materia": "Legislação Penal Especial",
+  "tema": "Tortura, abuso de autoridade e racismo",
+  "assunto": "Injúria racial",
+  "enunciado": "Após alteração legislativa recente, a injúria praticada mediante utilização de elementos referentes a raça, cor, etnia ou procedência nacional:",
+  "alternativas": {
+   "A": "permanece exclusivamente no Código Penal como crime contra a honra",
+   "B": "passou a ser infração de menor potencial ofensivo",
+   "C": "passou a integrar a lei que define os crimes de racismo, sujeitando-se ao regime constitucional de imprescritibilidade e inafiançabilidade",
+   "D": "somente é punível quando praticada por agente público",
+   "E": "deixou de constituir infração penal"
+  },
+  "gabarito": "C",
+  "justificativa": "A mudança superou a distinção anterior entre ofender a honra de indivíduo determinado e discriminar coletividade, tratamento criticado por reduzir a resposta penal a condutas racistas dirigidas a pessoa certa.",
+  "nivel": 3,
+  "verbetes": [
+   "crimes-de-racismo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-059",
+  "materia": "Legislação Penal Especial",
+  "tema": "Tortura, abuso de autoridade e racismo",
+  "assunto": "Distinção entre tortura e lesão corporal",
+  "enunciado": "O elemento que distingue o crime de tortura da lesão corporal praticada por agente público é:",
+  "alternativas": {
+   "A": "o local em que a conduta é praticada",
+   "B": "a duração do procedimento adotado pelo agente",
+   "C": "a extensão da lesão corporal produzida na vítima",
+   "D": "a finalidade especial da conduta, voltada a obter informação, provocar ação criminosa, discriminar ou aplicar castigo pessoal, somada à intensidade do sofrimento imposto",
+   "E": "a existência de vínculo funcional entre agente e vítima"
+  },
+  "gabarito": "D",
+  "justificativa": "Sem a finalidade específica, a agressão praticada por agente público pode configurar lesão corporal com abuso de poder ou os tipos da lei de abuso de autoridade, mas não tortura.",
+  "nivel": 3,
+  "verbetes": [
+   "lei-de-tortura",
+   "abuso-de-autoridade-lei"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-060",
+  "materia": "Legislação Penal Especial",
+  "tema": "Crimes hediondos (8.072/1990)",
+  "assunto": "Crimes equiparados",
+  "enunciado": "São equiparados a crimes hediondos, por determinação constitucional:",
+  "alternativas": {
+   "A": "a corrupção passiva e a lavagem de dinheiro",
+   "B": "a associação criminosa e a organização criminosa",
+   "C": "os crimes contra a ordem tributária",
+   "D": "a tortura, o tráfico ilícito de entorpecentes e drogas afins e o terrorismo",
+   "E": "o roubo simples, o furto qualificado e a receptação"
+  },
+  "gabarito": "D",
+  "justificativa": "Os equiparados não integram o rol de hediondos, mas recebem o mesmo tratamento quanto às restrições de anistia, graça, indulto e fiança.",
+  "nivel": 1,
+  "verbetes": [
+   "crimes-hediondos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-061",
+  "materia": "Legislação Penal Especial",
+  "tema": "Crimes hediondos (8.072/1990)",
+  "assunto": "Restrições aplicáveis",
+  "enunciado": "Os crimes hediondos e equiparados são insuscetíveis de:",
+  "alternativas": {
+   "A": "recurso em liberdade e revisão criminal",
+   "B": "progressão de regime e livramento condicional, em qualquer hipótese",
+   "C": "anistia, graça, indulto e fiança",
+   "D": "substituição por pena restritiva de direitos e suspensão condicional da pena, sem exceção",
+   "E": "prescrição e liberdade provisória"
+  },
+  "gabarito": "C",
+  "justificativa": "A progressão de regime é admitida, com percentuais mais rigorosos previstos na lei de execução penal. Esses crimes são prescritíveis, ao contrário do racismo e da ação de grupos armados.",
+  "nivel": 1,
+  "verbetes": [
+   "crimes-hediondos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-062",
+  "materia": "Legislação Penal Especial",
+  "tema": "Crimes hediondos (8.072/1990)",
+  "assunto": "Prisão temporária",
+  "enunciado": "Nos crimes hediondos e equiparados, a prisão temporária poderá ser decretada pelo prazo de:",
+  "alternativas": {
+   "A": "15 dias, prorrogáveis por mais 15",
+   "B": "10 dias, improrrogáveis",
+   "C": "60 dias, sem possibilidade de prorrogação",
+   "D": "30 dias, prorrogável por igual período em caso de extrema e comprovada necessidade",
+   "E": "5 dias, prorrogável por igual período"
+  },
+  "gabarito": "D",
+  "justificativa": "O prazo de cinco dias, prorrogável por igual período, é o previsto na regra geral da lei de prisão temporária, aplicável aos demais delitos que a admitem.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-hediondos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-063",
+  "materia": "Legislação Penal Especial",
+  "tema": "Crimes hediondos (8.072/1990)",
+  "assunto": "Progressão de regime",
+  "enunciado": "Quanto à progressão de regime nos crimes hediondos, a legislação em vigor estabelece:",
+  "alternativas": {
+   "A": "vedação absoluta à progressão, com cumprimento integral em regime fechado",
+   "B": "percentuais diferenciados de cumprimento da pena, variáveis conforme a primariedade ou reincidência do apenado e a ocorrência de resultado morte",
+   "C": "percentual único de um sexto da pena para todos os casos",
+   "D": "progressão condicionada exclusivamente a exame criminológico",
+   "E": "progressão automática após o cumprimento de metade da pena"
+  },
+  "gabarito": "B",
+  "justificativa": "A vedação integral à progressão foi declarada inconstitucional pelo Supremo Tribunal Federal, e a legislação posterior instituiu o sistema de percentuais escalonados hoje aplicável.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-hediondos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-064",
+  "materia": "Legislação Penal Especial",
+  "tema": "Crimes hediondos (8.072/1990)",
+  "assunto": "Livramento condicional",
+  "enunciado": "Nos crimes hediondos e equiparados, o livramento condicional exige o cumprimento de:",
+  "alternativas": {
+   "A": "um sexto da pena, como nos crimes comuns",
+   "B": "mais de dois terços da pena, vedado o benefício ao reincidente específico em crimes dessa natureza",
+   "C": "a integralidade da pena imposta",
+   "D": "metade da pena, independentemente de reincidência",
+   "E": "mais de um terço da pena, para réus primários"
+  },
+  "gabarito": "B",
+  "justificativa": "A fração de um terço para primários e metade para reincidentes aplica-se aos crimes comuns. A vedação ao reincidente específico é restrição própria dos hediondos e equiparados.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-hediondos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-065",
+  "materia": "Legislação Penal Especial",
+  "tema": "Crimes hediondos (8.072/1990)",
+  "assunto": "Rol taxativo",
+  "enunciado": "A definição dos crimes hediondos no ordenamento brasileiro adota:",
+  "alternativas": {
+   "A": "critério legal, mediante enumeração taxativa dos delitos considerados hediondos",
+   "B": "critério aberto, aplicável a qualquer crime punido com reclusão",
+   "C": "critério doutrinário, conforme a repercussão social do delito",
+   "D": "critério misto, combinando enumeração legal e valoração judicial",
+   "E": "critério judicial, cabendo ao juiz avaliar a gravidade concreta do fato"
+  },
+  "gabarito": "A",
+  "justificativa": "A taxatividade impede que o julgador amplie o rol por analogia. Alterações legislativas sucessivas incluíram novos delitos, entre eles o feminicídio e o furto qualificado com emprego de explosivo.",
+  "nivel": 1,
+  "verbetes": [
+   "crimes-hediondos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-066",
+  "materia": "Legislação Penal Especial",
+  "tema": "Crimes hediondos (8.072/1990)",
+  "assunto": "Delação nos crimes hediondos",
+  "enunciado": "A Lei de Crimes Hediondos prevê que o participante ou associado que denunciar à autoridade o bando ou quadrilha, possibilitando seu desmantelamento:",
+  "alternativas": {
+   "A": "terá a pena substituída por prestação pecuniária",
+   "B": "será isento de pena em qualquer hipótese",
+   "C": "terá a pena reduzida de um a dois terços",
+   "D": "não sofrerá qualquer consequência penal",
+   "E": "obterá perdão judicial obrigatório"
+  },
+  "gabarito": "C",
+  "justificativa": "Trata-se de causa de diminuição de pena, e não de causa extintiva da punibilidade. A efetividade da informação, medida pelo desmantelamento do grupo, é condição do benefício.",
+  "nivel": 2,
+  "verbetes": [
+   "crimes-hediondos",
+   "colaboracao-premiada"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-067",
+  "materia": "Legislação Penal Especial",
+  "tema": "Crimes hediondos (8.072/1990)",
+  "assunto": "Indulto e hediondez",
+  "enunciado": "A vedação constitucional à graça nos crimes hediondos, segundo entendimento do Supremo Tribunal Federal:",
+  "alternativas": {
+   "A": "não alcança o indulto, que possui natureza jurídica autônoma",
+   "B": "restringe-se à graça individual concedida por decreto",
+   "C": "alcança o indulto, individual ou coletivo, por se tratar de espécie do mesmo gênero de clemência estatal",
+   "D": "foi revogada por legislação posterior",
+   "E": "aplica-se apenas aos crimes com resultado morte"
+  },
+  "gabarito": "C",
+  "justificativa": "A interpretação evita que a vedação seja contornada por decreto de indulto coletivo. A discussão sobre os limites do poder de indultar do Presidente da República já foi objeto de sucessivos julgamentos.",
+  "nivel": 3,
+  "verbetes": [
+   "crimes-hediondos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-068",
+  "materia": "Legislação Penal Especial",
+  "tema": "ECA: atos infracionais",
+  "assunto": "Conceito de ato infracional",
+  "enunciado": "Considera-se ato infracional, nos termos do Estatuto da Criança e do Adolescente:",
+  "alternativas": {
+   "A": "somente as condutas descritas como crime hediondo",
+   "B": "qualquer conduta indisciplinada praticada por adolescente",
+   "C": "a infração administrativa cometida por menor de dezoito anos",
+   "D": "o descumprimento de dever escolar ou familiar",
+   "E": "a conduta descrita como crime ou contravenção penal praticada por criança ou adolescente"
+  },
+  "gabarito": "E",
+  "justificativa": "A tipicidade é pressuposto: não há ato infracional sem correspondência a crime ou contravenção. À criança aplicam-se apenas medidas de proteção; ao adolescente, também medidas socioeducativas.",
+  "nivel": 1,
+  "verbetes": [
+   "ato-infracional"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-069",
+  "materia": "Legislação Penal Especial",
+  "tema": "ECA: atos infracionais",
+  "assunto": "Medidas socioeducativas",
+  "enunciado": "Constituem medidas socioeducativas previstas no Estatuto da Criança e do Adolescente:",
+  "alternativas": {
+   "A": "multa, prestação pecuniária e perda de bens",
+   "B": "matrícula obrigatória em escola e inclusão em programa de auxílio à família",
+   "C": "advertência, obrigação de reparar o dano, prestação de serviços à comunidade, liberdade assistida, inserção em regime de semiliberdade e internação",
+   "D": "prisão simples, detenção e reclusão",
+   "E": "suspensão condicional do processo e transação penal"
+  },
+  "gabarito": "C",
+  "justificativa": "A matrícula obrigatória e a inclusão em programa de auxílio são medidas de proteção, e não socioeducativas. As socioeducativas pressupõem a prática de ato infracional por adolescente.",
+  "nivel": 1,
+  "verbetes": [
+   "ato-infracional",
+   "medidas-socioeducativas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "lpe-070",
+  "materia": "Legislação Penal Especial",
+  "tema": "ECA: atos infracionais",
+  "assunto": "Hipóteses de internação",
+  "enunciado": "A internação de adolescente somente pode ser aplicada quando:",
+  "alternativas": {
+   "A": "o ato infracional corresponder a crime punido com reclusão",
+   "B": "tratar-se de ato infracional cometido mediante grave ameaça ou violência a pessoa, por reiteração no cometimento de outras infrações graves, ou por descumprimento reiterado e injustificável de medida anteriormente imposta",
+   "C": "houver requerimento da autoridade policial",
+   "D": "o adolescente for reincidente em qualquer ato infracional",
+   "E": "a família não dispuser de condições de acompanhamento"
+  },
+  "gabarito": "B",
+  "justificativa": "As hipóteses são taxativas. Na última delas, a internação não pode exceder três meses, prazo substancialmente inferior ao aplicável às demais situações.",
+  "nivel": 2,
+  "verbetes": [
+   "medidas-socioeducativas",
+   "ato-infracional"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "PC BA",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ }
+]

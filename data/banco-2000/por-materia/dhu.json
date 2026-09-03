@@ -1,0 +1,2245 @@
+[
+ {
+  "id": "dhu-001",
+  "materia": "Direitos Humanos",
+  "tema": "Teoria geral e gerações de direitos",
+  "assunto": "Fundamento dos direitos humanos",
+  "enunciado": "A Constituição Federal de 1988 elenca, entre os fundamentos da República Federativa do Brasil, o valor que serve de base axiológica aos direitos humanos, qual seja:",
+  "alternativas": {
+   "A": "a supremacia do interesse público",
+   "B": "a dignidade da pessoa humana",
+   "C": "a segurança jurídica das relações privadas",
+   "D": "a autonomia da vontade contratual",
+   "E": "a eficiência da administração pública"
+  },
+  "gabarito": "B",
+  "justificativa": "A dignidade da pessoa humana opera como fundamento e como critério interpretativo do ordenamento, servindo de núcleo do qual se irradiam os demais direitos fundamentais.",
+  "nivel": 1,
+  "verbetes": [
+   "dignidade-humana",
+   "teoria-dos-direitos-humanos"
+  ],
+  "banca_estilo": "neutro",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-002",
+  "materia": "Direitos Humanos",
+  "tema": "Teoria geral e gerações de direitos",
+  "assunto": "Características dos direitos humanos",
+  "enunciado": "A característica dos direitos humanos segundo a qual eles pertencem a todas as pessoas, independentemente de nacionalidade, origem, condição social ou qualquer outro critério, é a:",
+  "alternativas": {
+   "A": "historicidade",
+   "B": "imprescritibilidade",
+   "C": "relatividade",
+   "D": "universalidade",
+   "E": "inalienabilidade"
+  },
+  "gabarito": "D",
+  "justificativa": "A universalidade decorre da titularidade fundada na simples condição humana. A imprescritibilidade impede a perda pelo decurso do tempo, e a inalienabilidade veda a transferência ou renúncia.",
+  "nivel": 1,
+  "verbetes": [
+   "caracteristicas-dos-dh",
+   "teoria-dos-direitos-humanos"
+  ],
+  "banca_estilo": "neutro",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-003",
+  "materia": "Direitos Humanos",
+  "tema": "Teoria geral e gerações de direitos",
+  "assunto": "Direitos de primeira dimensão",
+  "enunciado": "Os direitos de primeira dimensão, associados ao valor liberdade, compreendem:",
+  "alternativas": {
+   "A": "os direitos difusos, como o meio ambiente e a paz",
+   "B": "os direitos decorrentes das novas tecnologias da informação",
+   "C": "os direitos civis e políticos, que exigem primordialmente uma abstenção do Estado",
+   "D": "os direitos sociais, econômicos e culturais, que demandam prestações positivas",
+   "E": "os direitos relativos à democracia e ao pluralismo"
+  },
+  "gabarito": "C",
+  "justificativa": "A primeira dimensão surge no contexto das revoluções liberais e impõe ao Estado dever de não intervenção. A segunda, ligada à igualdade, exige atuação positiva; a terceira, à solidariedade, tutela interesses difusos.",
+  "nivel": 1,
+  "verbetes": [
+   "geracoes-de-direitos",
+   "teoria-dos-direitos-humanos"
+  ],
+  "banca_estilo": "neutro",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-004",
+  "materia": "Direitos Humanos",
+  "tema": "Teoria geral e gerações de direitos",
+  "assunto": "Direitos de segunda dimensão",
+  "enunciado": "São exemplos de direitos de segunda dimensão:",
+  "alternativas": {
+   "A": "os direitos à propriedade e à inviolabilidade de domicílio",
+   "B": "os direitos à vida, à liberdade de expressão e ao voto",
+   "C": "os direitos ao meio ambiente equilibrado e à autodeterminação dos povos",
+   "D": "os direitos à saúde, à educação, ao trabalho e à previdência social",
+   "E": "os direitos ao devido processo legal e à ampla defesa"
+  },
+  "gabarito": "D",
+  "justificativa": "A segunda dimensão consolida-se com o constitucionalismo social do início do século XX e caracteriza-se por exigir prestações estatais que assegurem condições materiais de exercício da liberdade.",
+  "nivel": 1,
+  "verbetes": [
+   "geracoes-de-direitos"
+  ],
+  "banca_estilo": "neutro",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-005",
+  "materia": "Direitos Humanos",
+  "tema": "Teoria geral e gerações de direitos",
+  "assunto": "Direitos de terceira dimensão",
+  "enunciado": "Os direitos de terceira dimensão, associados ao valor solidariedade ou fraternidade, caracterizam-se por:",
+  "alternativas": {
+   "A": "ter titularidade coletiva ou difusa, transcendendo o indivíduo isoladamente considerado",
+   "B": "aplicar-se apenas às relações entre particulares",
+   "C": "depender de reconhecimento individual em cada caso concreto",
+   "D": "restringir-se aos direitos de participação política",
+   "E": "exigir exclusivamente abstenção do poder público"
+  },
+  "gabarito": "A",
+  "justificativa": "Direito ao desenvolvimento, ao meio ambiente, à paz, ao patrimônio comum da humanidade e à autodeterminação dos povos são exemplos típicos, todos marcados pela titularidade transindividual.",
+  "nivel": 1,
+  "verbetes": [
+   "geracoes-de-direitos"
+  ],
+  "banca_estilo": "neutro",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-006",
+  "materia": "Direitos Humanos",
+  "tema": "Teoria geral e gerações de direitos",
+  "assunto": "Crítica à expressão gerações",
+  "enunciado": "A preferência doutrinária pela expressão dimensões, em lugar de gerações de direitos, fundamenta-se no argumento de que:",
+  "alternativas": {
+   "A": "as categorias mais recentes revogam as anteriores",
+   "B": "somente a primeira categoria possui eficácia jurídica",
+   "C": "a classificação perdeu utilidade após a Constituição de 1988",
+   "D": "as categorias são mutuamente excludentes",
+   "E": "as categorias não se sucedem substituindo umas às outras, mas se acumulam e se complementam ao longo do tempo"
+  },
+  "gabarito": "E",
+  "justificativa": "O termo gerações sugere sucessão e superação. A crítica articula-se à ideia de indivisibilidade: os direitos formam um conjunto interdependente, e não etapas que se substituem.",
+  "nivel": 2,
+  "verbetes": [
+   "geracoes-de-direitos",
+   "caracteristicas-dos-dh"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-007",
+  "materia": "Direitos Humanos",
+  "tema": "Teoria geral e gerações de direitos",
+  "assunto": "Indivisibilidade e interdependência",
+  "enunciado": "Os princípios da indivisibilidade e da interdependência dos direitos humanos implicam que:",
+  "alternativas": {
+   "A": "a violação de um direito compromete a realização dos demais, não havendo hierarquia entre direitos civis e políticos e direitos sociais, econômicos e culturais",
+   "B": "os direitos civis e políticos têm precedência sobre os direitos sociais",
+   "C": "cada direito pode ser realizado isoladamente, sem repercussão sobre os outros",
+   "D": "os direitos sociais somente se tornam exigíveis após a plena realização dos civis",
+   "E": "compete ao Estado escolher quais categorias de direitos pretende garantir"
+  },
+  "gabarito": "A",
+  "justificativa": "A Declaração e Programa de Ação de Viena, de 1993, reafirmou expressamente que todos os direitos humanos são universais, indivisíveis, interdependentes e inter-relacionados.",
+  "nivel": 2,
+  "verbetes": [
+   "caracteristicas-dos-dh",
+   "teoria-dos-direitos-humanos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-008",
+  "materia": "Direitos Humanos",
+  "tema": "Teoria geral e gerações de direitos",
+  "assunto": "Direitos humanos e direitos fundamentais",
+  "enunciado": "A distinção usualmente adotada entre direitos humanos e direitos fundamentais assenta-se em que:",
+  "alternativas": {
+   "A": "as duas expressões designam institutos juridicamente incompatíveis",
+   "B": "direitos fundamentais são reconhecidos apenas por tratados internacionais",
+   "C": "direitos fundamentais possuem titularidade coletiva e direitos humanos, individual",
+   "D": "direitos humanos referem-se ao plano internacional, ao passo que direitos fundamentais designam os direitos positivados na ordem constitucional de determinado Estado",
+   "E": "direitos humanos aplicam-se somente a estrangeiros"
+  },
+  "gabarito": "D",
+  "justificativa": "A distinção é de plano normativo, não de conteúdo. Um mesmo direito pode figurar simultaneamente como direito humano em tratado e como direito fundamental no texto constitucional.",
+  "nivel": 2,
+  "verbetes": [
+   "teoria-dos-direitos-humanos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-009",
+  "materia": "Direitos Humanos",
+  "tema": "Teoria geral e gerações de direitos",
+  "assunto": "Relatividade dos direitos fundamentais",
+  "enunciado": "Segundo entendimento consolidado, os direitos fundamentais:",
+  "alternativas": {
+   "A": "são absolutos e não admitem qualquer limitação",
+   "B": "somente se aplicam nas relações entre o cidadão e o Estado",
+   "C": "cedem automaticamente diante de qualquer alegação de segurança pública",
+   "D": "não são absolutos, podendo sofrer restrições quando em colisão com outros direitos ou valores constitucionalmente protegidos",
+   "E": "podem ser suprimidos por lei ordinária quando houver interesse público"
+  },
+  "gabarito": "D",
+  "justificativa": "A relatividade não autoriza supressão do núcleo essencial nem restrição arbitrária: as limitações devem observar proporcionalidade e ser justificadas em face do caso concreto.",
+  "nivel": 2,
+  "verbetes": [
+   "caracteristicas-dos-dh",
+   "teoria-dos-direitos-humanos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-010",
+  "materia": "Direitos Humanos",
+  "tema": "Teoria geral e gerações de direitos",
+  "assunto": "Historicidade",
+  "enunciado": "A característica da historicidade dos direitos humanos indica que:",
+  "alternativas": {
+   "A": "eles decorrem de atributos naturais imutáveis, alheios ao tempo",
+   "B": "eles resultam de processos históricos de lutas e conquistas sociais, ampliando-se progressivamente ao longo do tempo",
+   "C": "somente valem enquanto vigente o regime político que os proclamou",
+   "D": "seu conteúdo permanece idêntico desde sua formulação original",
+   "E": "sua aplicação restringe-se a fatos ocorridos no passado"
+  },
+  "gabarito": "B",
+  "justificativa": "A historicidade convive com a universalidade: o reconhecimento é construído historicamente, mas, uma vez consagrado, o direito vale para todos, o que fundamenta a vedação ao retrocesso.",
+  "nivel": 2,
+  "verbetes": [
+   "caracteristicas-dos-dh"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-011",
+  "materia": "Direitos Humanos",
+  "tema": "Teoria geral e gerações de direitos",
+  "assunto": "Vedação ao retrocesso",
+  "enunciado": "O princípio da vedação ao retrocesso social sustenta que:",
+  "alternativas": {
+   "A": "níveis de proteção já alcançados em matéria de direitos sociais não podem ser suprimidos ou reduzidos arbitrariamente pelo legislador",
+   "B": "cabe ao Judiciário definir o conteúdo de todas as políticas sociais",
+   "C": "toda alteração legislativa em matéria social é inconstitucional",
+   "D": "os direitos sociais somente podem ser ampliados por emenda constitucional",
+   "E": "as políticas públicas não podem ser revistas em nenhuma hipótese"
+  },
+  "gabarito": "A",
+  "justificativa": "O princípio não congela a legislação social, mas impõe ônus argumentativo reforçado a medidas que reduzam proteção já consolidada, especialmente quando atingem o mínimo existencial.",
+  "nivel": 2,
+  "verbetes": [
+   "teoria-dos-direitos-humanos",
+   "caracteristicas-dos-dh"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-012",
+  "materia": "Direitos Humanos",
+  "tema": "Teoria geral e gerações de direitos",
+  "assunto": "Universalismo e relativismo cultural",
+  "enunciado": "No debate entre universalismo e relativismo cultural em matéria de direitos humanos, a posição relativista sustenta que:",
+  "alternativas": {
+   "A": "os direitos humanos são idênticos e imutáveis em todas as culturas",
+   "B": "os tratados internacionais devem ser aplicados sem qualquer mediação interpretativa",
+   "C": "a diversidade cultural é irrelevante para a interpretação dos direitos",
+   "D": "apenas as culturas ocidentais produzem concepções válidas de dignidade",
+   "E": "os direitos devem ser compreendidos à luz dos contextos culturais em que se inserem, questionando a pretensão de validade universal de padrões formulados em determinada tradição"
+  },
+  "gabarito": "E",
+  "justificativa": "A crítica ao relativismo aponta o risco de que ele legitime violações sob invocação de tradição. Posições intermediárias propõem um universalismo construído dialogicamente entre culturas.",
+  "nivel": 3,
+  "verbetes": [
+   "universalismo-e-relativismo",
+   "teoria-dos-direitos-humanos"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-013",
+  "materia": "Direitos Humanos",
+  "tema": "Teoria geral e gerações de direitos",
+  "assunto": "Eficácia horizontal",
+  "enunciado": "A eficácia horizontal dos direitos fundamentais refere-se à:",
+  "alternativas": {
+   "A": "vinculação dos tratados internacionais aos órgãos do Poder Judiciário",
+   "B": "aplicação uniforme dos direitos em todos os entes federados",
+   "C": "hierarquia entre normas constitucionais de mesmo nível",
+   "D": "distribuição de competências entre os poderes da República",
+   "E": "aplicação desses direitos também nas relações entre particulares, e não apenas nas relações entre o indivíduo e o Estado"
+  },
+  "gabarito": "E",
+  "justificativa": "A eficácia vertical opera na relação com o poder público. A horizontal fundamenta, por exemplo, a exigência de contraditório em processo de exclusão de associado por entidade privada.",
+  "nivel": 3,
+  "verbetes": [
+   "teoria-dos-direitos-humanos"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-014",
+  "materia": "Direitos Humanos",
+  "tema": "Teoria geral e gerações de direitos",
+  "assunto": "Mínimo existencial e reserva do possível",
+  "enunciado": "A tensão entre mínimo existencial e reserva do possível, na efetivação dos direitos sociais, expressa-se na ideia de que:",
+  "alternativas": {
+   "A": "a insuficiência de recursos afasta integralmente a exigibilidade dos direitos sociais",
+   "B": "o mínimo existencial coincide com a totalidade dos direitos previstos na Constituição",
+   "C": "todo direito social é imediatamente exigível em sua máxima extensão",
+   "D": "o Judiciário está impedido de apreciar questões que envolvam alocação orçamentária",
+   "E": "a limitação orçamentária pode condicionar a implementação progressiva de políticas, mas não serve de justificativa para a negação do núcleo essencial indispensável à existência digna"
+  },
+  "gabarito": "E",
+  "justificativa": "A reserva do possível não é cláusula genérica de exoneração: exige demonstração concreta da impossibilidade e cede diante das prestações que compõem o mínimo existencial.",
+  "nivel": 3,
+  "verbetes": [
+   "teoria-dos-direitos-humanos",
+   "dignidade-humana"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-015",
+  "materia": "Direitos Humanos",
+  "tema": "Teoria geral e gerações de direitos",
+  "assunto": "Dimensões da dignidade humana",
+  "enunciado": "A dignidade da pessoa humana, como princípio jurídico, opera simultaneamente como:",
+  "alternativas": {
+   "A": "norma aplicável somente na ausência de regra específica",
+   "B": "limite à atuação estatal e tarefa prestacional, impondo tanto abstenções quanto deveres de promoção",
+   "C": "exclusivamente limite negativo à atuação do Estado",
+   "D": "critério de hierarquização entre pessoas segundo seus méritos",
+   "E": "apenas diretriz política sem eficácia normativa"
+  },
+  "gabarito": "B",
+  "justificativa": "A dupla dimensão explica por que a dignidade fundamenta tanto a vedação à tortura, que exige abstenção, quanto o direito ao mínimo existencial, que exige prestação positiva do Estado.",
+  "nivel": 3,
+  "verbetes": [
+   "dignidade-humana",
+   "teoria-dos-direitos-humanos"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-016",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema global de proteção (ONU)",
+  "assunto": "Declaração Universal dos Direitos Humanos",
+  "enunciado": "A Declaração Universal dos Direitos Humanos foi proclamada pela Assembleia Geral das Nações Unidas em:",
+  "alternativas": {
+   "A": "1945",
+   "B": "1993",
+   "C": "1948",
+   "D": "1966",
+   "E": "1969"
+  },
+  "gabarito": "C",
+  "justificativa": "A Carta das Nações Unidas é de 1945; os Pactos Internacionais, de 1966; o Pacto de San José da Costa Rica, de 1969; e a Declaração e Programa de Ação de Viena, de 1993.",
+  "nivel": 1,
+  "verbetes": [
+   "dudh",
+   "onu"
+  ],
+  "banca_estilo": "neutro",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-017",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema global de proteção (ONU)",
+  "assunto": "Carta Internacional dos Direitos Humanos",
+  "enunciado": "A chamada Carta Internacional dos Direitos Humanos é composta pela Declaração Universal e por:",
+  "alternativas": {
+   "A": "um único tratado geral adotado em 1966",
+   "B": "pela Convenção de Genebra sobre refugiados",
+   "C": "dois pactos internacionais adotados em 1966, um sobre direitos civis e políticos e outro sobre direitos econômicos, sociais e culturais",
+   "D": "pelo Estatuto de Roma do Tribunal Penal Internacional",
+   "E": "pela Convenção Americana sobre Direitos Humanos"
+  },
+  "gabarito": "C",
+  "justificativa": "A divisão em dois pactos refletiu o contexto da Guerra Fria e a divergência entre blocos quanto à exigibilidade imediata dos direitos econômicos, sociais e culturais.",
+  "nivel": 1,
+  "verbetes": [
+   "pactos-de-1966",
+   "dudh"
+  ],
+  "banca_estilo": "neutro",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-018",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema global de proteção (ONU)",
+  "assunto": "Órgão de direitos humanos da ONU",
+  "enunciado": "O órgão intergovernamental das Nações Unidas responsável pela promoção e proteção dos direitos humanos, criado em 2006 em substituição à antiga Comissão, é:",
+  "alternativas": {
+   "A": "o Conselho de Direitos Humanos",
+   "B": "o Conselho de Segurança",
+   "C": "o Conselho Econômico e Social",
+   "D": "o Tribunal Penal Internacional",
+   "E": "a Corte Internacional de Justiça"
+  },
+  "gabarito": "A",
+  "justificativa": "O Conselho de Direitos Humanos é subsidiário da Assembleia Geral e conduz a Revisão Periódica Universal, mecanismo pelo qual todos os Estados-membros têm sua situação examinada periodicamente.",
+  "nivel": 1,
+  "verbetes": [
+   "conselho-de-direitos-humanos",
+   "onu"
+  ],
+  "banca_estilo": "neutro",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-019",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema global de proteção (ONU)",
+  "assunto": "Convenções temáticas",
+  "enunciado": "Integra o sistema especial de proteção das Nações Unidas a convenção destinada a:",
+  "alternativas": {
+   "A": "eliminar todas as formas de discriminação contra a mulher",
+   "B": "disciplinar o comércio internacional de mercadorias",
+   "C": "regular a navegação em águas internacionais",
+   "D": "estabelecer as regras de imunidade diplomática",
+   "E": "criar o sistema monetário internacional"
+  },
+  "gabarito": "A",
+  "justificativa": "O sistema especial complementa o sistema geral protegendo sujeitos em situação de vulnerabilidade específica, como mulheres, crianças, pessoas com deficiência e vítimas de discriminação racial.",
+  "nivel": 1,
+  "verbetes": [
+   "convencoes-tematicas",
+   "onu"
+  ],
+  "banca_estilo": "neutro",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-020",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema global de proteção (ONU)",
+  "assunto": "Natureza jurídica da DUDH",
+  "enunciado": "Quanto à natureza jurídica da Declaração Universal dos Direitos Humanos, é correto afirmar que:",
+  "alternativas": {
+   "A": "possui força vinculante idêntica à da Carta das Nações Unidas desde sua adoção",
+   "B": "foi adotada como resolução da Assembleia Geral, sem forma de tratado, embora se reconheça hoje que muitos de seus dispositivos integram o costume internacional",
+   "C": "nunca produziu qualquer efeito jurídico",
+   "D": "foi revogada pelos Pactos Internacionais de 1966",
+   "E": "constitui tratado internacional ratificado individualmente por cada Estado"
+  },
+  "gabarito": "B",
+  "justificativa": "A ausência de forma de tratado explica a posterior elaboração dos pactos, destinados a conferir força obrigatória e mecanismos de monitoramento ao conteúdo declarado em 1948.",
+  "nivel": 2,
+  "verbetes": [
+   "dudh",
+   "onu"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-021",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema global de proteção (ONU)",
+  "assunto": "Pacto Internacional sobre Direitos Civis e Políticos",
+  "enunciado": "O Pacto Internacional sobre Direitos Civis e Políticos caracteriza-se por:",
+  "alternativas": {
+   "A": "condicionar sua vigência à adesão do Conselho de Segurança",
+   "B": "prever apenas obrigações de realização progressiva",
+   "C": "dispensar qualquer forma de supervisão internacional",
+   "D": "estabelecer obrigações de aplicação imediata aos Estados-partes, com órgão próprio de monitoramento por meio de relatórios periódicos",
+   "E": "aplicar-se exclusivamente aos Estados do continente europeu"
+  },
+  "gabarito": "D",
+  "justificativa": "A distinção é relevante: o pacto sobre direitos econômicos, sociais e culturais adota a lógica da realização progressiva conforme o máximo de recursos disponíveis, ao passo que o de direitos civis e políticos impõe obrigações imediatas.",
+  "nivel": 2,
+  "verbetes": [
+   "pactos-de-1966",
+   "onu"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-022",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema global de proteção (ONU)",
+  "assunto": "Realização progressiva dos DESC",
+  "enunciado": "A cláusula de realização progressiva prevista no Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais significa que os Estados:",
+  "alternativas": {
+   "A": "devem adotar medidas até o máximo de seus recursos disponíveis para assegurar progressivamente o pleno exercício desses direitos, sem autorizar inércia ou retrocesso deliberado",
+   "B": "devem implementar todos os direitos integralmente no ato da ratificação",
+   "C": "estão dispensados de qualquer obrigação imediata em relação a esses direitos",
+   "D": "podem adiar indefinidamente a implementação sem justificativa",
+   "E": "podem reduzir livremente os níveis de proteção já alcançados"
+  },
+  "gabarito": "A",
+  "justificativa": "A progressividade não afasta obrigações imediatas, como a não discriminação e a adoção de medidas concretas. Medidas regressivas exigem justificação rigorosa perante o órgão de monitoramento.",
+  "nivel": 2,
+  "verbetes": [
+   "pactos-de-1966"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-023",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema global de proteção (ONU)",
+  "assunto": "Revisão Periódica Universal",
+  "enunciado": "A Revisão Periódica Universal, conduzida no âmbito do Conselho de Direitos Humanos, caracteriza-se por:",
+  "alternativas": {
+   "A": "substituir os mecanismos de monitoramento dos comitês de tratados",
+   "B": "produzir sentenças condenatórias com força executiva",
+   "C": "restringir-se aos Estados que ratificaram todos os tratados temáticos",
+   "D": "avaliar apenas os Estados denunciados por violações graves",
+   "E": "submeter todos os Estados-membros das Nações Unidas, sem exceção, a exame periódico de sua situação de direitos humanos"
+  },
+  "gabarito": "E",
+  "justificativa": "A universalidade do exame foi concebida para superar a seletividade atribuída à antiga Comissão. O resultado consiste em recomendações, sem natureza jurisdicional.",
+  "nivel": 2,
+  "verbetes": [
+   "conselho-de-direitos-humanos",
+   "onu"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-024",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema global de proteção (ONU)",
+  "assunto": "Convenção sobre os Direitos das Pessoas com Deficiência",
+  "enunciado": "A Convenção sobre os Direitos das Pessoas com Deficiência e seu Protocolo Facultativo ocupam, no ordenamento jurídico brasileiro, posição de:",
+  "alternativas": {
+   "A": "lei ordinária federal",
+   "B": "norma supralegal, mas infraconstitucional",
+   "C": "norma de mesma hierarquia que os decretos regulamentares",
+   "D": "recomendação sem força normativa interna",
+   "E": "emenda constitucional, por terem sido aprovados pelo rito qualificado previsto na Constituição"
+  },
+  "gabarito": "E",
+  "justificativa": "Trata-se do primeiro tratado internalizado pelo rito do parágrafo terceiro do artigo quinto, que exige aprovação em dois turnos, nas duas casas do Congresso, por três quintos dos votos.",
+  "nivel": 2,
+  "verbetes": [
+   "convencoes-tematicas",
+   "status-dos-tratados"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-025",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema global de proteção (ONU)",
+  "assunto": "Convenção contra a Tortura",
+  "enunciado": "A Convenção das Nações Unidas contra a Tortura e Outros Tratamentos ou Penas Cruéis, Desumanos ou Degradantes estabelece que:",
+  "alternativas": {
+   "A": "a ordem de autoridade superior exclui a responsabilidade do executor",
+   "B": "nenhuma circunstância excepcional, como estado de guerra, instabilidade política interna ou ordem de superior hierárquico, pode ser invocada como justificativa para a tortura",
+   "C": "a proibição alcança apenas agentes militares",
+   "D": "a tortura é admissível em situações de grave ameaça à segurança nacional",
+   "E": "cada Estado define livremente o conceito de tortura em sua legislação"
+  },
+  "gabarito": "B",
+  "justificativa": "A vedação à tortura é norma imperativa de direito internacional, insuscetível de derrogação. A convenção também obriga os Estados a tipificar a conduta e a investigar denúncias de ofício.",
+  "nivel": 2,
+  "verbetes": [
+   "convencoes-tematicas",
+   "onu"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-026",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema global de proteção (ONU)",
+  "assunto": "Proteção internacional dos refugiados",
+  "enunciado": "O princípio do non-refoulement, central na proteção internacional dos refugiados, veda:",
+  "alternativas": {
+   "A": "a concessão de refúgio a pessoas sem documentação regular",
+   "B": "a naturalização de refugiados reconhecidos",
+   "C": "o ingresso de solicitantes de refúgio em território estrangeiro",
+   "D": "a atuação de organismos internacionais em território nacional",
+   "E": "a devolução ou expulsão de pessoa para território em que sua vida ou liberdade esteja ameaçada em razão dos motivos que fundamentam o refúgio"
+  },
+  "gabarito": "E",
+  "justificativa": "O princípio impede que a proteção seja esvaziada pela devolução ao país de perseguição e alcança inclusive o solicitante cujo pedido ainda não foi apreciado em definitivo.",
+  "nivel": 2,
+  "verbetes": [
+   "refugio",
+   "onu"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-027",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema global de proteção (ONU)",
+  "assunto": "Tribunal Penal Internacional",
+  "enunciado": "A jurisdição do Tribunal Penal Internacional, instituído pelo Estatuto de Roma, rege-se pelo princípio da:",
+  "alternativas": {
+   "A": "exclusividade, afastando por completo a competência dos tribunais internos",
+   "B": "complementaridade, atuando apenas quando o Estado com jurisdição não puder ou não quiser efetivamente investigar ou processar",
+   "C": "primazia sobre as jurisdições nacionais em qualquer hipótese",
+   "D": "subsidiariedade em relação ao Conselho de Segurança, que decide todos os casos",
+   "E": "universalidade automática, independentemente de ratificação"
+  },
+  "gabarito": "B",
+  "justificativa": "A complementaridade preserva a soberania e estimula a atuação interna. A competência material do Tribunal abrange genocídio, crimes contra a humanidade, crimes de guerra e o crime de agressão.",
+  "nivel": 3,
+  "verbetes": [
+   "tpi",
+   "onu"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-028",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema global de proteção (ONU)",
+  "assunto": "Comitês de tratados",
+  "enunciado": "Os comitês instituídos pelos tratados de direitos humanos das Nações Unidas caracterizam-se por:",
+  "alternativas": {
+   "A": "exercer função jurisdicional, proferindo sentenças vinculantes",
+   "B": "integrar a estrutura do Conselho de Segurança",
+   "C": "reunir delegados designados pelos governos para defender posições nacionais",
+   "D": "ter composição definida anualmente pela Assembleia Geral",
+   "E": "ser compostos por peritos independentes que atuam a título pessoal, e não como representantes de seus Estados de origem"
+  },
+  "gabarito": "E",
+  "justificativa": "A independência dos peritos distingue os comitês dos órgãos intergovernamentais. Suas manifestações têm natureza quase judicial, com relevante autoridade interpretativa, mas sem força executiva direta.",
+  "nivel": 3,
+  "verbetes": [
+   "onu",
+   "convencoes-tematicas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-029",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema global de proteção (ONU)",
+  "assunto": "Declaração de Viena de 1993",
+  "enunciado": "A Declaração e Programa de Ação de Viena, adotada em 1993, é relevante por ter:",
+  "alternativas": {
+   "A": "reafirmado a universalidade, indivisibilidade, interdependência e inter-relação de todos os direitos humanos, superando a divisão rígida entre categorias de direitos",
+   "B": "revogado a Declaração Universal dos Direitos Humanos",
+   "C": "estabelecido o sistema interamericano de proteção",
+   "D": "consagrado a primazia dos direitos civis sobre os direitos sociais",
+   "E": "criado o Tribunal Penal Internacional"
+  },
+  "gabarito": "A",
+  "justificativa": "A conferência ocorreu no contexto pós-Guerra Fria e buscou superar a clivagem ideológica que havia motivado a separação do conteúdo da Declaração Universal em dois pactos distintos.",
+  "nivel": 3,
+  "verbetes": [
+   "onu",
+   "caracteristicas-dos-dh"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-030",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema global de proteção (ONU)",
+  "assunto": "Crimes contra a humanidade",
+  "enunciado": "Configuram crimes contra a humanidade, nos termos do Estatuto de Roma, atos como homicídio, escravidão, tortura e desaparecimento forçado quando cometidos:",
+  "alternativas": {
+   "A": "somente quando dirigidos contra grupo nacional, étnico, racial ou religioso, com intenção de destruí-lo",
+   "B": "apenas quando praticados por agentes estatais",
+   "C": "unicamente em território de Estado que não ratificou o Estatuto",
+   "D": "no quadro de um ataque generalizado ou sistemático contra população civil, com conhecimento desse ataque",
+   "E": "exclusivamente durante conflito armado internacional"
+  },
+  "gabarito": "D",
+  "justificativa": "A alternativa que menciona a intenção de destruir grupo específico descreve o genocídio, tipo autônomo. Crimes contra a humanidade não exigem contexto de conflito armado nem autoria estatal.",
+  "nivel": 3,
+  "verbetes": [
+   "tpi"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-031",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema interamericano",
+  "assunto": "Convenção Americana sobre Direitos Humanos",
+  "enunciado": "A Convenção Americana sobre Direitos Humanos, adotada em 1969, é também conhecida como:",
+  "alternativas": {
+   "A": "Carta de Bogotá",
+   "B": "Pacto de San José da Costa Rica",
+   "C": "Declaração Americana dos Direitos e Deveres do Homem",
+   "D": "Protocolo de San Salvador",
+   "E": "Convenção de Belém do Pará"
+  },
+  "gabarito": "B",
+  "justificativa": "A Carta de Bogotá instituiu a OEA; o Protocolo de San Salvador trata dos direitos econômicos, sociais e culturais; e a Convenção de Belém do Pará versa sobre violência contra a mulher.",
+  "nivel": 1,
+  "verbetes": [
+   "convencao-americana",
+   "oea"
+  ],
+  "banca_estilo": "neutro",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-032",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema interamericano",
+  "assunto": "Órgãos do sistema interamericano",
+  "enunciado": "São órgãos competentes para conhecer de assuntos relacionados ao cumprimento dos compromissos assumidos na Convenção Americana:",
+  "alternativas": {
+   "A": "a Secretaria-Geral da OEA e o Conselho de Segurança",
+   "B": "a Assembleia Geral da OEA e o Tribunal Penal Internacional",
+   "C": "a Comissão Interamericana de Direitos Humanos e a Corte Interamericana de Direitos Humanos",
+   "D": "o Conselho de Direitos Humanos e a Corte Internacional de Justiça",
+   "E": "o Comitê de Direitos Humanos e a Corte Europeia"
+  },
+  "gabarito": "C",
+  "justificativa": "A Comissão tem sede em Washington e a Corte, em San José da Costa Rica. Ambas integram a estrutura da Organização dos Estados Americanos.",
+  "nivel": 1,
+  "verbetes": [
+   "comissao-interamericana",
+   "corte-interamericana"
+  ],
+  "banca_estilo": "neutro",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-033",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema interamericano",
+  "assunto": "Petição individual",
+  "enunciado": "A petição que denuncia violação de direitos previstos na Convenção Americana deve ser dirigida inicialmente:",
+  "alternativas": {
+   "A": "à Comissão Interamericana de Direitos Humanos",
+   "B": "ao Conselho de Segurança das Nações Unidas",
+   "C": "à Assembleia Geral da OEA",
+   "D": "diretamente à Corte Interamericana de Direitos Humanos",
+   "E": "ao Supremo Tribunal Federal do Estado denunciado"
+  },
+  "gabarito": "A",
+  "justificativa": "O indivíduo não tem acesso direto à Corte. Somente a Comissão e os Estados-partes podem submeter casos à jurisdição contenciosa do tribunal.",
+  "nivel": 1,
+  "verbetes": [
+   "comissao-interamericana",
+   "convencao-americana"
+  ],
+  "banca_estilo": "neutro",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-034",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema interamericano",
+  "assunto": "Jurisdição da Corte Interamericana",
+  "enunciado": "A competência contenciosa da Corte Interamericana de Direitos Humanos em relação a determinado Estado depende de:",
+  "alternativas": {
+   "A": "autorização da Assembleia Geral da OEA em cada caso",
+   "B": "reconhecimento expresso dessa competência pelo Estado, por declaração específica ou convenção especial",
+   "C": "decisão unilateral da Comissão Interamericana",
+   "D": "simples ratificação da Convenção Americana",
+   "E": "aprovação prévia do parlamento do Estado demandado"
+  },
+  "gabarito": "B",
+  "justificativa": "Ratificar a Convenção e reconhecer a jurisdição da Corte são atos distintos. O Brasil ratificou a Convenção em 1992 e reconheceu a competência contenciosa da Corte somente em 1998.",
+  "nivel": 1,
+  "verbetes": [
+   "corte-interamericana",
+   "convencao-americana"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-035",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema interamericano",
+  "assunto": "Esgotamento dos recursos internos",
+  "enunciado": "O requisito do prévio esgotamento dos recursos da jurisdição interna, exigido para admissibilidade de petição perante a Comissão Interamericana:",
+  "alternativas": {
+   "A": "foi suprimido pela Convenção Americana",
+   "B": "é absoluto e não admite qualquer exceção",
+   "C": "comporta exceções, entre elas a inexistência de devido processo legal para proteção do direito violado e a demora injustificada na decisão",
+   "D": "exige o esgotamento inclusive das vias administrativas facultativas",
+   "E": "aplica-se somente a petições apresentadas por organizações não governamentais"
+  },
+  "gabarito": "C",
+  "justificativa": "Também se dispensa o esgotamento quando o interessado é impedido de acessar os recursos internos ou de esgotá-los. As exceções evitam que a exigência formal inviabilize a proteção internacional.",
+  "nivel": 2,
+  "verbetes": [
+   "comissao-interamericana",
+   "convencao-americana"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-036",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema interamericano",
+  "assunto": "Atribuições da Comissão",
+  "enunciado": "Entre as atribuições da Comissão Interamericana de Direitos Humanos inclui-se:",
+  "alternativas": {
+   "A": "proferir sentenças condenatórias com força executiva",
+   "B": "revogar decisões judiciais internas dos Estados",
+   "C": "solicitar aos Estados a adoção de medidas cautelares em situações de gravidade e urgência para evitar danos irreparáveis a pessoas",
+   "D": "aplicar sanções econômicas aos Estados-membros",
+   "E": "julgar individualmente agentes públicos responsáveis por violações"
+  },
+  "gabarito": "C",
+  "justificativa": "As medidas cautelares da Comissão distinguem-se das medidas provisórias, que são determinadas pela Corte. A Comissão também realiza visitas in loco, elabora relatórios e busca soluções amistosas.",
+  "nivel": 2,
+  "verbetes": [
+   "comissao-interamericana"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-037",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema interamericano",
+  "assunto": "Competências da Corte",
+  "enunciado": "A Corte Interamericana de Direitos Humanos exerce competências de natureza:",
+  "alternativas": {
+   "A": "exclusivamente contenciosa",
+   "B": "contenciosa, julgando casos de violação submetidos por Estados ou pela Comissão, e consultiva, interpretando a Convenção e outros tratados",
+   "C": "penal individual, condenando pessoas físicas responsáveis",
+   "D": "arbitral, mediante compromisso firmado pelas partes em cada caso",
+   "E": "exclusivamente consultiva"
+  },
+  "gabarito": "B",
+  "justificativa": "A Corte julga a responsabilidade internacional do Estado, não a responsabilidade penal de indivíduos, o que a diferencia do Tribunal Penal Internacional.",
+  "nivel": 2,
+  "verbetes": [
+   "corte-interamericana"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-038",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema interamericano",
+  "assunto": "Eficácia das sentenças da Corte",
+  "enunciado": "As sentenças proferidas pela Corte Interamericana em sua competência contenciosa são:",
+  "alternativas": {
+   "A": "meras recomendações sem caráter obrigatório",
+   "B": "sujeitas a recurso perante a Assembleia Geral da OEA",
+   "C": "definitivas e inapeláveis, obrigando o Estado condenado a cumpri-las, inclusive quanto à reparação às vítimas",
+   "D": "aplicáveis apenas quando confirmadas pela Comissão",
+   "E": "dependentes de homologação pelo Poder Judiciário do Estado condenado para produzir efeitos"
+  },
+  "gabarito": "C",
+  "justificativa": "A obrigatoriedade decorre do compromisso assumido pelo Estado ao reconhecer a jurisdição. As reparações costumam combinar indenização, medidas de satisfação e garantias de não repetição.",
+  "nivel": 2,
+  "verbetes": [
+   "corte-interamericana",
+   "convencao-americana"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-039",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema interamericano",
+  "assunto": "Status dos tratados de direitos humanos no Brasil",
+  "enunciado": "Segundo entendimento firmado pelo Supremo Tribunal Federal, os tratados internacionais de direitos humanos ratificados pelo Brasil e não aprovados pelo rito das emendas constitucionais possuem status:",
+  "alternativas": {
+   "A": "meramente programático, sem eficácia interna",
+   "B": "de lei ordinária federal",
+   "C": "de emenda constitucional, em qualquer hipótese",
+   "D": "de norma constitucional originária",
+   "E": "supralegal, situando-se acima da legislação ordinária e abaixo da Constituição"
+  },
+  "gabarito": "E",
+  "justificativa": "Essa orientação levou à paralisação da eficácia das normas internas sobre prisão civil do depositário infiel, tema consolidado em súmula vinculante do próprio Tribunal.",
+  "nivel": 2,
+  "verbetes": [
+   "status-dos-tratados",
+   "convencao-americana"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-040",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema interamericano",
+  "assunto": "Prisão civil por dívida",
+  "enunciado": "Em razão da adesão do Brasil ao Pacto de San José da Costa Rica, é lícita a prisão civil por dívida apenas na hipótese de:",
+  "alternativas": {
+   "A": "inadimplemento de qualquer obrigação contratual",
+   "B": "descumprimento de obrigação tributária",
+   "C": "inadimplemento voluntário e inescusável de obrigação alimentícia",
+   "D": "depositário judicial nomeado em execução",
+   "E": "depositário infiel em contrato de alienação fiduciária"
+  },
+  "gabarito": "C",
+  "justificativa": "A exceção alimentar consta expressamente da própria Convenção. O Supremo Tribunal Federal consolidou em súmula vinculante a ilicitude da prisão do depositário infiel, qualquer que seja a modalidade do depósito.",
+  "nivel": 2,
+  "verbetes": [
+   "convencao-americana",
+   "status-dos-tratados"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-041",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema interamericano",
+  "assunto": "Protocolo de San Salvador",
+  "enunciado": "O Protocolo Adicional à Convenção Americana em matéria de Direitos Econômicos, Sociais e Culturais, conhecido como Protocolo de San Salvador:",
+  "alternativas": {
+   "A": "substitui integralmente a Convenção Americana",
+   "B": "assegura acesso direto do indivíduo à Corte para todos os direitos nele previstos",
+   "C": "complementa a Convenção Americana, que trata predominantemente de direitos civis e políticos, prevendo mecanismo de petição individual restrito a determinados direitos",
+   "D": "trata exclusivamente de direitos civis e políticos",
+   "E": "foi adotado antes da Convenção Americana"
+  },
+  "gabarito": "C",
+  "justificativa": "A possibilidade de petição individual perante o sistema restringe-se, no protocolo, aos direitos sindicais e ao direito à educação, o que revela a assimetria de proteção entre categorias de direitos.",
+  "nivel": 2,
+  "verbetes": [
+   "convencao-americana",
+   "oea"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-042",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema interamericano",
+  "assunto": "Controle de convencionalidade",
+  "enunciado": "O controle de convencionalidade consiste na:",
+  "alternativas": {
+   "A": "comparação entre as constituições dos Estados-membros da OEA",
+   "B": "análise da constitucionalidade dos tratados internacionais antes da ratificação",
+   "C": "revisão das decisões da Corte Interamericana pelos tribunais nacionais",
+   "D": "verificação da compatibilidade das normas e práticas internas com os tratados internacionais de direitos humanos ratificados pelo Estado e com a interpretação que deles faz a Corte Interamericana",
+   "E": "aferição da regularidade formal do processo legislativo interno"
+  },
+  "gabarito": "D",
+  "justificativa": "A jurisprudência interamericana sustenta que o controle deve ser exercido de ofício também pelos juízes nacionais, e não apenas pela Corte, o que amplia a incorporação dos parâmetros convencionais ao direito interno.",
+  "nivel": 3,
+  "verbetes": [
+   "controle-de-convencionalidade",
+   "corte-interamericana"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-043",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema interamericano",
+  "assunto": "Condenações do Brasil",
+  "enunciado": "A primeira condenação do Brasil perante a Corte Interamericana de Direitos Humanos envolveu:",
+  "alternativas": {
+   "A": "trabalho análogo ao de escravo em propriedade rural no Pará",
+   "B": "execuções extrajudiciais em operações policiais no Rio de Janeiro",
+   "C": "violência doméstica e omissão estatal na apuração do caso",
+   "D": "maus-tratos e morte de pessoa com transtorno mental em instituição de saúde vinculada ao sistema público",
+   "E": "desaparecimentos ocorridos durante a repressão à guerrilha no Araguaia"
+  },
+  "gabarito": "D",
+  "justificativa": "As demais alternativas referem-se a casos posteriores, também julgados pela Corte ou apreciados pela Comissão, que consolidaram a responsabilização internacional do Estado brasileiro em distintas matérias.",
+  "nivel": 3,
+  "verbetes": [
+   "corte-interamericana"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-044",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema interamericano",
+  "assunto": "Incidente de deslocamento de competência",
+  "enunciado": "O incidente de deslocamento de competência para a Justiça Federal, previsto na Constituição Federal, pode ser suscitado:",
+  "alternativas": {
+   "A": "pelo Procurador-Geral da República, perante o Superior Tribunal de Justiça, em hipóteses de grave violação de direitos humanos, com a finalidade de assegurar o cumprimento de obrigações decorrentes de tratados internacionais",
+   "B": "pelo Ministro da Justiça, mediante ato administrativo",
+   "C": "pela Comissão Interamericana, diretamente",
+   "D": "de ofício pelo juiz estadual competente",
+   "E": "por qualquer cidadão, perante o Supremo Tribunal Federal"
+  },
+  "gabarito": "A",
+  "justificativa": "O instituto foi introduzido pela reforma do Judiciário de 2004 e busca evitar a responsabilização internacional do Brasil por omissão ou ineficiência na apuração de graves violações.",
+  "nivel": 3,
+  "verbetes": [
+   "status-dos-tratados",
+   "controle-de-convencionalidade"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-045",
+  "materia": "Direitos Humanos",
+  "tema": "Sistema interamericano",
+  "assunto": "Comparação entre sistemas global e regional",
+  "enunciado": "A coexistência entre o sistema global das Nações Unidas e o sistema regional interamericano de proteção dos direitos humanos deve ser compreendida como:",
+  "alternativas": {
+   "A": "hierarquia, prevalecendo sempre o sistema global sobre o regional",
+   "B": "hierarquia, prevalecendo sempre o sistema regional sobre o global",
+   "C": "relação de exclusão, sendo vedado recorrer a mais de um sistema",
+   "D": "relação de complementaridade, cabendo ao indivíduo valer-se do instrumento mais favorável à proteção do direito violado",
+   "E": "sobreposição integral, com idênticos órgãos e procedimentos"
+  },
+  "gabarito": "D",
+  "justificativa": "O princípio pro homine ou pro persona orienta a escolha da norma e do foro mais protetivos. A vedação existente é apenas à litispendência internacional sobre a mesma matéria e entre as mesmas partes.",
+  "nivel": 3,
+  "verbetes": [
+   "oea",
+   "onu",
+   "teoria-dos-direitos-humanos"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-046",
+  "materia": "Direitos Humanos",
+  "tema": "Grupos vulnerabilizados e políticas de inclusão",
+  "assunto": "Igualdade formal e igualdade material",
+  "enunciado": "A distinção entre igualdade formal e igualdade material assenta-se em que a igualdade material:",
+  "alternativas": {
+   "A": "restringe-se à igualdade perante a lei, sem repercussão sobre a realidade social",
+   "B": "exige tratamento diferenciado a quem se encontra em situação desigual, de modo a assegurar equiparação real de oportunidades",
+   "C": "impõe tratamento idêntico a todas as pessoas em qualquer circunstância",
+   "D": "aplica-se apenas às relações de natureza patrimonial",
+   "E": "veda qualquer forma de política diferenciada"
+  },
+  "gabarito": "B",
+  "justificativa": "A fórmula clássica é tratar igualmente os iguais e desigualmente os desiguais, na medida de sua desigualdade. É o fundamento teórico das ações afirmativas.",
+  "nivel": 1,
+  "verbetes": [
+   "igualdade-material",
+   "acoes-afirmativas"
+  ],
+  "banca_estilo": "neutro",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-047",
+  "materia": "Direitos Humanos",
+  "tema": "Grupos vulnerabilizados e políticas de inclusão",
+  "assunto": "Ações afirmativas",
+  "enunciado": "As ações afirmativas caracterizam-se por:",
+  "alternativas": {
+   "A": "constituir medidas temporárias e especiais destinadas a corrigir desigualdades historicamente acumuladas, cessando quando alcançados seus objetivos",
+   "B": "aplicar-se exclusivamente ao acesso ao ensino superior",
+   "C": "violar necessariamente o princípio da igualdade",
+   "D": "instituir privilégios permanentes a grupos determinados",
+   "E": "depender de autorização de organismos internacionais"
+  },
+  "gabarito": "A",
+  "justificativa": "A temporariedade é elemento constitutivo do conceito e consta expressamente de convenções internacionais, que não consideram tais medidas discriminatórias enquanto perdurarem as desigualdades que as motivaram.",
+  "nivel": 1,
+  "verbetes": [
+   "acoes-afirmativas",
+   "igualdade-material"
+  ],
+  "banca_estilo": "neutro",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-048",
+  "materia": "Direitos Humanos",
+  "tema": "Grupos vulnerabilizados e políticas de inclusão",
+  "assunto": "Racismo na Constituição",
+  "enunciado": "A Constituição Federal estabelece que a prática do racismo constitui crime:",
+  "alternativas": {
+   "A": "inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei",
+   "B": "punível apenas com pena de multa",
+   "C": "afiançável, mas insuscetível de graça ou anistia",
+   "D": "de menor potencial ofensivo, sujeito a transação penal",
+   "E": "prescritível em vinte anos"
+  },
+  "gabarito": "A",
+  "justificativa": "Racismo e ação de grupos armados contra a ordem constitucional são as duas hipóteses de imprescritibilidade previstas na Constituição, o que revela a gravidade que o constituinte atribuiu a essas condutas.",
+  "nivel": 1,
+  "verbetes": [
+   "racismo",
+   "direitos-fundamentais-cf"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-049",
+  "materia": "Direitos Humanos",
+  "tema": "Grupos vulnerabilizados e políticas de inclusão",
+  "assunto": "Estatuto da Igualdade Racial",
+  "enunciado": "O Estatuto da Igualdade Racial tem por objetivo:",
+  "alternativas": {
+   "A": "garantir à população negra a efetivação da igualdade de oportunidades, a defesa dos direitos étnicos individuais, coletivos e difusos e o combate à discriminação e às demais formas de intolerância étnica",
+   "B": "regulamentar apenas a titulação de terras quilombolas",
+   "C": "instituir exclusivamente cotas em concursos públicos federais",
+   "D": "tipificar novas condutas criminais relacionadas à discriminação",
+   "E": "substituir a legislação penal sobre crimes de racismo"
+  },
+  "gabarito": "A",
+  "justificativa": "O estatuto tem natureza predominantemente promocional e organiza políticas em áreas como saúde, educação, cultura, trabalho e acesso à terra, sem substituir a legislação penal de combate ao racismo.",
+  "nivel": 1,
+  "verbetes": [
+   "estatuto-igualdade-racial",
+   "racismo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-050",
+  "materia": "Direitos Humanos",
+  "tema": "Grupos vulnerabilizados e políticas de inclusão",
+  "assunto": "Formas de violência na Lei Maria da Penha",
+  "enunciado": "A Lei Maria da Penha reconhece como formas de violência doméstica e familiar contra a mulher:",
+  "alternativas": {
+   "A": "unicamente a violência ocorrida no interior da residência",
+   "B": "somente as condutas tipificadas como crime no Código Penal",
+   "C": "exclusivamente a violência física com lesão corporal comprovada",
+   "D": "a violência física, psicológica, sexual, patrimonial e moral",
+   "E": "apenas a violência praticada por cônjuge ou companheiro"
+  },
+  "gabarito": "D",
+  "justificativa": "A abrangência das cinco formas permite alcançar condutas que não configuram lesão física, como o controle financeiro, a destruição de bens e a humilhação reiterada.",
+  "nivel": 1,
+  "verbetes": [
+   "lei-maria-da-penha",
+   "violencia-contra-a-mulher"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-051",
+  "materia": "Direitos Humanos",
+  "tema": "Grupos vulnerabilizados e políticas de inclusão",
+  "assunto": "Estatuto da Pessoa Idosa",
+  "enunciado": "Segundo a legislação brasileira, considera-se pessoa idosa aquela com idade igual ou superior a:",
+  "alternativas": {
+   "A": "sessenta e cinco anos",
+   "B": "setenta anos",
+   "C": "cinquenta e cinco anos",
+   "D": "sessenta anos",
+   "E": "cinquenta anos"
+  },
+  "gabarito": "D",
+  "justificativa": "Alguns direitos específicos, como a gratuidade no transporte coletivo urbano assegurada constitucionalmente, têm marco etário próprio de sessenta e cinco anos, o que não altera a definição legal geral.",
+  "nivel": 1,
+  "verbetes": [
+   "pessoa-idosa"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-052",
+  "materia": "Direitos Humanos",
+  "tema": "Grupos vulnerabilizados e políticas de inclusão",
+  "assunto": "Modelo social de deficiência",
+  "enunciado": "A Convenção sobre os Direitos das Pessoas com Deficiência define pessoa com deficiência como aquela que tem:",
+  "alternativas": {
+   "A": "doença crônica que exija tratamento continuado",
+   "B": "impedimento de longo prazo de natureza física, mental, intelectual ou sensorial que, em interação com diversas barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições",
+   "C": "incapacidade permanente e irreversível para os atos da vida civil",
+   "D": "redução de capacidade laborativa superior a determinado percentual",
+   "E": "limitação funcional aferida exclusivamente por perícia médica"
+  },
+  "gabarito": "B",
+  "justificativa": "A definição adota o modelo social: a deficiência resulta da interação entre o impedimento e as barreiras do ambiente, e não apenas da condição individual da pessoa.",
+  "nivel": 1,
+  "verbetes": [
+   "pessoa-com-deficiencia"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-053",
+  "materia": "Direitos Humanos",
+  "tema": "Grupos vulnerabilizados e políticas de inclusão",
+  "assunto": "Discriminação direta e indireta",
+  "enunciado": "Configura discriminação indireta a situação em que:",
+  "alternativas": {
+   "A": "a diferença de tratamento é imposta por decisão judicial",
+   "B": "norma, critério ou prática aparentemente neutra produz desvantagem desproporcional a integrantes de determinado grupo, sem justificativa objetiva e razoável",
+   "C": "a distinção decorre de ação afirmativa legalmente instituída",
+   "D": "o tratamento diferenciado resulta de exigência técnica essencial à função",
+   "E": "há tratamento explicitamente desfavorável fundado em característica protegida"
+  },
+  "gabarito": "B",
+  "justificativa": "A discriminação indireta prescinde de intenção discriminatória e se afere pelo resultado. Sua identificação costuma exigir análise de dados sobre o impacto diferenciado da medida.",
+  "nivel": 2,
+  "verbetes": [
+   "discriminacao",
+   "igualdade-material"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-054",
+  "materia": "Direitos Humanos",
+  "tema": "Grupos vulnerabilizados e políticas de inclusão",
+  "assunto": "Interseccionalidade",
+  "enunciado": "O conceito de interseccionalidade, aplicado à análise de desigualdades, indica que:",
+  "alternativas": {
+   "A": "apenas um marcador social é relevante em cada situação concreta",
+   "B": "cada forma de discriminação deve ser analisada separadamente das demais",
+   "C": "as políticas públicas devem eleger um único grupo prioritário",
+   "D": "a desigualdade de classe explica integralmente as demais formas de discriminação",
+   "E": "marcadores como raça, gênero, classe e deficiência se sobrepõem e produzem experiências de discriminação qualitativamente distintas da soma isolada de cada um"
+  },
+  "gabarito": "E",
+  "justificativa": "A formulação evidencia que políticas desenhadas para um único eixo podem deixar desprotegidas pessoas situadas na intersecção de vários deles, exigindo desenho mais sensível das intervenções.",
+  "nivel": 2,
+  "verbetes": [
+   "discriminacao",
+   "igualdade-material"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-055",
+  "materia": "Direitos Humanos",
+  "tema": "Grupos vulnerabilizados e políticas de inclusão",
+  "assunto": "Medidas protetivas de urgência",
+  "enunciado": "As medidas protetivas de urgência previstas na Lei Maria da Penha:",
+  "alternativas": {
+   "A": "somente podem ser deferidas após conclusão do inquérito policial",
+   "B": "são aplicáveis apenas quando houver lesão corporal grave",
+   "C": "podem ser concedidas de imediato, independentemente de audiência das partes e de manifestação do Ministério Público, cabendo comunicação posterior a este",
+   "D": "exigem prévia instauração de ação penal",
+   "E": "dependem de audiência de justificação com as partes"
+  },
+  "gabarito": "C",
+  "justificativa": "A urgência justifica a concessão inaudita altera parte. As medidas abrangem tanto obrigações ao agressor, como afastamento do lar e proibição de aproximação, quanto proteção patrimonial à ofendida.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-maria-da-penha",
+   "violencia-contra-a-mulher"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-056",
+  "materia": "Direitos Humanos",
+  "tema": "Grupos vulnerabilizados e políticas de inclusão",
+  "assunto": "Convenção de Belém do Pará",
+  "enunciado": "A Convenção Interamericana para Prevenir, Punir e Erradicar a Violência contra a Mulher, conhecida como Convenção de Belém do Pará, define violência contra a mulher como:",
+  "alternativas": {
+   "A": "apenas os atos que resultem em incapacidade laborativa",
+   "B": "qualquer ato ou conduta baseada no gênero que cause morte, dano ou sofrimento físico, sexual ou psicológico à mulher, tanto na esfera pública como na privada",
+   "C": "somente as condutas praticadas por agentes do Estado",
+   "D": "exclusivamente as agressões físicas ocorridas no âmbito doméstico",
+   "E": "unicamente as violências de natureza sexual"
+  },
+  "gabarito": "B",
+  "justificativa": "A menção expressa à esfera privada foi decisiva para superar a doutrina que restringia a responsabilidade internacional do Estado às violações praticadas diretamente por seus agentes.",
+  "nivel": 2,
+  "verbetes": [
+   "violencia-contra-a-mulher"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-057",
+  "materia": "Direitos Humanos",
+  "tema": "Grupos vulnerabilizados e políticas de inclusão",
+  "assunto": "Reserva de vagas em concursos públicos",
+  "enunciado": "A reserva de vagas para candidatos negros em concursos públicos federais, instituída por lei específica:",
+  "alternativas": {
+   "A": "veda qualquer procedimento de verificação da autodeclaração",
+   "B": "aplica-se a qualquer concurso, independentemente do número de vagas",
+   "C": "aplica-se aos certames cujo número de vagas oferecidas seja igual ou superior a três, com autodeclaração no ato da inscrição e possibilidade de verificação por comissão",
+   "D": "tem caráter permanente, sem previsão de vigência determinada",
+   "E": "dispensa a autodeclaração do candidato"
+  },
+  "gabarito": "C",
+  "justificativa": "O critério do número mínimo de vagas evita a inviabilidade prática da reserva em certames de vaga única. A verificação por heteroidentificação foi admitida pela jurisprudência como forma de coibir fraudes.",
+  "nivel": 2,
+  "verbetes": [
+   "acoes-afirmativas",
+   "racismo"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-058",
+  "materia": "Direitos Humanos",
+  "tema": "Grupos vulnerabilizados e políticas de inclusão",
+  "assunto": "Direitos da população LGBTQIA+",
+  "enunciado": "Ao julgar ação direta sobre a omissão legislativa em matéria de homofobia e transfobia, o Supremo Tribunal Federal decidiu:",
+  "alternativas": {
+   "A": "enquadrar tais condutas nos tipos previstos na lei que define os crimes resultantes de discriminação, até que sobrevenha legislação específica editada pelo Congresso Nacional",
+   "B": "determinar prazo para que o Congresso legislasse, sem qualquer efeito imediato",
+   "C": "criar novo tipo penal autônomo por decisão judicial",
+   "D": "remeter a matéria à competência exclusiva dos Estados",
+   "E": "declarar que tais condutas são penalmente atípicas"
+  },
+  "gabarito": "A",
+  "justificativa": "A decisão foi de interpretação conforme, e não de criação de tipo penal, o que preservaria o princípio da legalidade. O enquadramento tem caráter provisório até deliberação legislativa.",
+  "nivel": 2,
+  "verbetes": [
+   "populacao-lgbti",
+   "discriminacao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-059",
+  "materia": "Direitos Humanos",
+  "tema": "Grupos vulnerabilizados e políticas de inclusão",
+  "assunto": "Nome social",
+  "enunciado": "O direito ao uso do nome social por pessoas travestis e transexuais na administração pública federal significa:",
+  "alternativas": {
+   "A": "a faculdade do órgão público de aceitar ou recusar a designação",
+   "B": "a criação de cadastro separado para essas pessoas",
+   "C": "a exigência de prévia autorização judicial em todos os casos",
+   "D": "o reconhecimento da designação pela qual a pessoa se identifica e é socialmente reconhecida, para registros e atendimentos, independentemente de alteração no registro civil",
+   "E": "a substituição automática do nome no registro civil"
+  },
+  "gabarito": "D",
+  "justificativa": "O nome social opera no plano do tratamento e dos registros administrativos. A alteração do registro civil segue via própria, admitida pela jurisprudência sem exigência de cirurgia ou decisão judicial.",
+  "nivel": 2,
+  "verbetes": [
+   "populacao-lgbti",
+   "dignidade-humana"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-060",
+  "materia": "Direitos Humanos",
+  "tema": "Grupos vulnerabilizados e políticas de inclusão",
+  "assunto": "População em situação de rua",
+  "enunciado": "A Política Nacional para a População em Situação de Rua estabelece como diretriz:",
+  "alternativas": {
+   "A": "a internação compulsória como medida preferencial de atendimento",
+   "B": "a remoção dessas pessoas para municípios de origem",
+   "C": "o respeito à dignidade da pessoa humana e à não discriminação por condição social, vedadas ações de recolhimento compulsório e de retirada forçada como política de gestão urbana",
+   "D": "a restrição do atendimento a pessoas com vínculo empregatício formal",
+   "E": "o condicionamento do acesso a serviços à apresentação de comprovante de residência"
+  },
+  "gabarito": "C",
+  "justificativa": "A exigência de comprovante de residência como condição de acesso a serviços públicos configura barreira discriminatória incompatível com a política, que se orienta pela superação da situação de rua.",
+  "nivel": 2,
+  "verbetes": [
+   "discriminacao",
+   "dignidade-humana"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-061",
+  "materia": "Direitos Humanos",
+  "tema": "Grupos vulnerabilizados e políticas de inclusão",
+  "assunto": "Estado de coisas inconstitucional",
+  "enunciado": "A tese do estado de coisas inconstitucional, acolhida pelo Supremo Tribunal Federal em relação ao sistema penitenciário brasileiro, caracteriza-se por reconhecer:",
+  "alternativas": {
+   "A": "necessidade de imediata liberação de todos os presos provisórios",
+   "B": "violação pontual atribuível a um único agente público",
+   "C": "inconstitucionalidade formal de determinada lei penal",
+   "D": "impossibilidade de qualquer intervenção judicial em políticas públicas",
+   "E": "violação massiva e persistente de direitos fundamentais decorrente de falhas estruturais e da omissão reiterada de múltiplos órgãos, exigindo providências coordenadas de diversos poderes"
+  },
+  "gabarito": "E",
+  "justificativa": "A tese justifica decisões estruturais, de execução complexa e prolongada, que ultrapassam a lógica do litígio bilateral e dialogam com o desenho de políticas públicas.",
+  "nivel": 3,
+  "verbetes": [
+   "pessoas-privadas-de-liberdade",
+   "dignidade-humana"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-062",
+  "materia": "Direitos Humanos",
+  "tema": "Grupos vulnerabilizados e políticas de inclusão",
+  "assunto": "Direitos dos povos indígenas",
+  "enunciado": "A consulta prévia, livre e informada aos povos indígenas e tribais, prevista em convenção da Organização Internacional do Trabalho ratificada pelo Brasil:",
+  "alternativas": {
+   "A": "confere às comunidades poder de veto absoluto sobre políticas nacionais",
+   "B": "deve ser realizada antes da adoção de medidas legislativas ou administrativas suscetíveis de afetá-los diretamente, mediante procedimentos apropriados e por meio de suas instituições representativas",
+   "C": "pode ser substituída por audiência pública convocada pelo empreendedor",
+   "D": "aplica-se apenas a projetos de infraestrutura de grande porte",
+   "E": "consiste em mera comunicação posterior à decisão adotada"
+  },
+  "gabarito": "B",
+  "justificativa": "A consulta é anterior e processual, não se confundindo com informação posterior nem com audiência pública genérica. Deve observar as formas próprias de organização e decisão de cada povo.",
+  "nivel": 3,
+  "verbetes": [
+   "povos-tradicionais-dh"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-063",
+  "materia": "Direitos Humanos",
+  "tema": "Grupos vulnerabilizados e políticas de inclusão",
+  "assunto": "Injúria racial e racismo",
+  "enunciado": "Após alteração legislativa recente, a injúria consistente na utilização de elementos referentes a raça, cor, etnia ou procedência nacional:",
+  "alternativas": {
+   "A": "deixou de constituir conduta criminosa",
+   "B": "passou a ser tratada como crime de racismo, incorporada à lei específica sobre o tema, com as consequências daí decorrentes",
+   "C": "permanece exclusivamente no Código Penal como crime contra a honra comum",
+   "D": "passou a ser considerada infração de menor potencial ofensivo",
+   "E": "somente é punível quando praticada por agente público"
+  },
+  "gabarito": "B",
+  "justificativa": "A mudança tem efeitos práticos relevantes, entre eles a submissão ao regime constitucional de imprescritibilidade e inafiançabilidade aplicável aos crimes de racismo.",
+  "nivel": 3,
+  "verbetes": [
+   "racismo",
+   "discriminacao"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-064",
+  "materia": "Direitos Humanos",
+  "tema": "Grupos vulnerabilizados e políticas de inclusão",
+  "assunto": "Migrantes e refugiados",
+  "enunciado": "A distinção entre migrante e refugiado, para fins de proteção internacional, reside em que o refugiado:",
+  "alternativas": {
+   "A": "não tem direito a documento de identificação no país receptor",
+   "B": "desloca-se voluntariamente em busca de melhores condições econômicas",
+   "C": "está impedido de exercer atividade remunerada no país de acolhida",
+   "D": "encontra-se fora de seu país em razão de fundado temor de perseguição ou de grave e generalizada violação de direitos humanos, não podendo a ele retornar",
+   "E": "possui autorização de residência concedida por prazo determinado"
+  },
+  "gabarito": "D",
+  "justificativa": "A involuntariedade do deslocamento e a impossibilidade de retorno seguro caracterizam o refúgio e justificam o regime de proteção específico, do qual decorre o princípio do non-refoulement.",
+  "nivel": 3,
+  "verbetes": [
+   "migrantes-e-refugiados"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-065",
+  "materia": "Direitos Humanos",
+  "tema": "Grupos vulnerabilizados e políticas de inclusão",
+  "assunto": "Trabalho análogo ao de escravo",
+  "enunciado": "A caracterização de trabalho em condições análogas às de escravo, no ordenamento brasileiro:",
+  "alternativas": {
+   "A": "exige necessariamente restrição da liberdade de locomoção do trabalhador",
+   "B": "aplica-se somente ao meio rural",
+   "C": "depende de ausência total de remuneração",
+   "D": "restringe-se a situações de cerceamento físico por vigilância armada",
+   "E": "abrange, além do trabalho forçado, a servidão por dívida, a jornada exaustiva e as condições degradantes de trabalho"
+  },
+  "gabarito": "E",
+  "justificativa": "A ampliação do conceito para além da restrição de liberdade, alcançando a dignidade e as condições de trabalho, é traço distintivo da legislação brasileira e foi reconhecida internacionalmente.",
+  "nivel": 3,
+  "verbetes": [
+   "dignidade-humana",
+   "discriminacao"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-066",
+  "materia": "Direitos Humanos",
+  "tema": "Direitos humanos na CF/1988",
+  "assunto": "Objetivos fundamentais da República",
+  "enunciado": "Constitui objetivo fundamental da República Federativa do Brasil, nos termos da Constituição:",
+  "alternativas": {
+   "A": "promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação",
+   "B": "priorizar o desenvolvimento das regiões mais industrializadas",
+   "C": "restringir a imigração para preservar o mercado de trabalho",
+   "D": "garantir a uniformidade cultural do território",
+   "E": "assegurar a supremacia do interesse econômico nacional"
+  },
+  "gabarito": "A",
+  "justificativa": "Somam-se os objetivos de construir uma sociedade livre, justa e solidária, garantir o desenvolvimento nacional e erradicar a pobreza e a marginalização, reduzindo as desigualdades sociais e regionais.",
+  "nivel": 1,
+  "verbetes": [
+   "direitos-fundamentais-cf",
+   "igualdade-material"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-067",
+  "materia": "Direitos Humanos",
+  "tema": "Direitos humanos na CF/1988",
+  "assunto": "Prevalência dos direitos humanos",
+  "enunciado": "A Constituição Federal estabelece que a República Federativa do Brasil rege-se, nas suas relações internacionais, entre outros princípios, pela:",
+  "alternativas": {
+   "A": "prevalência dos direitos humanos",
+   "B": "neutralidade em matéria de conflitos internacionais",
+   "C": "vedação à adesão a organismos supranacionais",
+   "D": "primazia dos acordos bilaterais sobre os multilaterais",
+   "E": "supremacia dos interesses comerciais nacionais"
+  },
+  "gabarito": "A",
+  "justificativa": "O princípio orientou a adesão brasileira aos principais tratados de direitos humanos após a redemocratização e fundamenta doutrinariamente a abertura do texto constitucional ao direito internacional dessa matéria.",
+  "nivel": 1,
+  "verbetes": [
+   "direitos-fundamentais-cf",
+   "status-dos-tratados"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-068",
+  "materia": "Direitos Humanos",
+  "tema": "Direitos humanos na CF/1988",
+  "assunto": "Aplicabilidade imediata",
+  "enunciado": "Segundo a Constituição Federal, as normas definidoras dos direitos e garantias fundamentais têm aplicação:",
+  "alternativas": {
+   "A": "diferida para o exercício financeiro seguinte",
+   "B": "imediata",
+   "C": "restrita aos brasileiros natos",
+   "D": "condicionada à edição de lei regulamentadora em todos os casos",
+   "E": "dependente de deliberação do Congresso Nacional"
+  },
+  "gabarito": "B",
+  "justificativa": "A aplicabilidade imediata não elimina a necessidade de regulamentação de alguns direitos, mas impede que a inércia legislativa esvazie por completo o comando constitucional, o que fundamenta remédios como o mandado de injunção.",
+  "nivel": 1,
+  "verbetes": [
+   "direitos-fundamentais-cf"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-069",
+  "materia": "Direitos Humanos",
+  "tema": "Direitos humanos na CF/1988",
+  "assunto": "Vedações constitucionais em matéria penal",
+  "enunciado": "A Constituição Federal veda a existência de penas:",
+  "alternativas": {
+   "A": "de multa cumuladas com privação de liberdade",
+   "B": "aplicadas a réus primários",
+   "C": "restritivas de direitos em crimes dolosos",
+   "D": "privativas de liberdade superiores a vinte anos",
+   "E": "de morte, salvo em caso de guerra declarada, de caráter perpétuo, de trabalhos forçados, de banimento e cruéis"
+  },
+  "gabarito": "E",
+  "justificativa": "As vedações integram o rol de direitos e garantias individuais e, portanto, constituem cláusulas pétreas, insuscetíveis de supressão por emenda constitucional.",
+  "nivel": 1,
+  "verbetes": [
+   "direitos-fundamentais-cf",
+   "clausulas-petreas"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-070",
+  "materia": "Direitos Humanos",
+  "tema": "Direitos humanos na CF/1988",
+  "assunto": "Garantias da pessoa presa",
+  "enunciado": "A Constituição Federal assegura ao preso:",
+  "alternativas": {
+   "A": "a comunicação da prisão exclusivamente ao Ministério Público",
+   "B": "o direito de escolher o estabelecimento prisional em que ficará custodiado",
+   "C": "o respeito à integridade física e moral, a identificação dos responsáveis por sua prisão ou interrogatório e a assistência da família e de advogado",
+   "D": "a dispensa de audiência de apresentação ao juiz",
+   "E": "o direito de recusar identificação civil"
+  },
+  "gabarito": "C",
+  "justificativa": "Somam-se a comunicação imediata da prisão ao juiz competente e à família ou pessoa indicada, e o direito de permanecer calado, sem que o silêncio seja interpretado em prejuízo do preso.",
+  "nivel": 1,
+  "verbetes": [
+   "garantias-do-preso",
+   "direitos-fundamentais-cf"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-071",
+  "materia": "Direitos Humanos",
+  "tema": "Direitos humanos na CF/1988",
+  "assunto": "Rol não taxativo de direitos",
+  "enunciado": "Ao dispor que os direitos e garantias expressos na Constituição não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que a República seja parte, o texto constitucional:",
+  "alternativas": {
+   "A": "atribui aos tratados internacionais status superior ao da Constituição",
+   "B": "limita os direitos fundamentais aos expressamente listados",
+   "C": "veda a incorporação de tratados de direitos humanos ao ordenamento interno",
+   "D": "condiciona o reconhecimento de novos direitos a emenda constitucional",
+   "E": "consagra a não taxatividade do rol de direitos fundamentais, admitindo direitos materialmente fundamentais fora do catálogo expresso"
+  },
+  "gabarito": "E",
+  "justificativa": "A cláusula de abertura permite que direitos previstos em tratados ou decorrentes de princípios constitucionais sejam reconhecidos como fundamentais, ainda que não constem literalmente do artigo quinto.",
+  "nivel": 2,
+  "verbetes": [
+   "direitos-fundamentais-cf",
+   "status-dos-tratados"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-072",
+  "materia": "Direitos Humanos",
+  "tema": "Direitos humanos na CF/1988",
+  "assunto": "Habeas data",
+  "enunciado": "O habeas data é o remédio constitucional cabível para:",
+  "alternativas": {
+   "A": "proteger direito líquido e certo não amparado por habeas corpus",
+   "B": "viabilizar o exercício de direito inviabilizado por omissão normativa",
+   "C": "assegurar o conhecimento de informações relativas à pessoa do impetrante constantes de registros ou bancos de dados de entidades governamentais ou de caráter público, bem como para retificação de dados",
+   "D": "tutelar a liberdade de locomoção ameaçada por ilegalidade",
+   "E": "anular ato lesivo ao patrimônio público"
+  },
+  "gabarito": "C",
+  "justificativa": "As demais alternativas descrevem, respectivamente, mandado de segurança, habeas corpus, mandado de injunção e ação popular, cada qual com objeto e legitimação próprios.",
+  "nivel": 2,
+  "verbetes": [
+   "remedios-constitucionais",
+   "direitos-fundamentais-cf"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-073",
+  "materia": "Direitos Humanos",
+  "tema": "Direitos humanos na CF/1988",
+  "assunto": "Mandado de injunção",
+  "enunciado": "O mandado de injunção será concedido sempre que:",
+  "alternativas": {
+   "A": "se pretender anular ato lesivo à moralidade administrativa",
+   "B": "houver lesão a direito líquido e certo por autoridade pública",
+   "C": "a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania",
+   "D": "for necessária a obtenção de certidões em repartições públicas",
+   "E": "houver ameaça à liberdade de locomoção"
+  },
+  "gabarito": "C",
+  "justificativa": "O remédio combate a omissão normativa, e não o ato comissivo ilegal. A jurisprudência evoluiu da simples declaração da mora para a formulação de solução aplicável ao caso concreto.",
+  "nivel": 2,
+  "verbetes": [
+   "remedios-constitucionais"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-074",
+  "materia": "Direitos Humanos",
+  "tema": "Direitos humanos na CF/1988",
+  "assunto": "Crimes hediondos e equiparados",
+  "enunciado": "A Constituição Federal determina que a prática da tortura, o tráfico ilícito de entorpecentes, o terrorismo e os crimes definidos como hediondos são:",
+  "alternativas": {
+   "A": "afiançáveis mediante caução elevada",
+   "B": "inafiançáveis e insuscetíveis de graça ou anistia, respondendo por eles os mandantes, os executores e os que, podendo evitá-los, se omitirem",
+   "C": "punidos exclusivamente com pena de reclusão em regime integralmente fechado",
+   "D": "excluídos da possibilidade de progressão de regime",
+   "E": "imprescritíveis e insuscetíveis de liberdade provisória em qualquer hipótese"
+  },
+  "gabarito": "B",
+  "justificativa": "A imprescritibilidade não figura entre essas restrições, aplicando-se apenas ao racismo e à ação de grupos armados contra a ordem constitucional. A responsabilização de quem se omite é elemento expresso do dispositivo.",
+  "nivel": 2,
+  "verbetes": [
+   "direitos-fundamentais-cf",
+   "vedacao-a-tortura"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-075",
+  "materia": "Direitos Humanos",
+  "tema": "Direitos humanos na CF/1988",
+  "assunto": "Direitos sociais",
+  "enunciado": "São direitos sociais expressamente enumerados na Constituição Federal:",
+  "alternativas": {
+   "A": "a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância e a assistência aos desamparados",
+   "B": "a vida, a liberdade, a igualdade, a segurança e a propriedade",
+   "C": "o meio ambiente equilibrado, a paz e o desenvolvimento",
+   "D": "a nacionalidade, a cidadania e os direitos políticos",
+   "E": "a livre iniciativa, a propriedade privada e a livre concorrência"
+  },
+  "gabarito": "A",
+  "justificativa": "Alimentação, moradia e transporte foram incorporados ao rol por emendas constitucionais posteriores à promulgação, o que ilustra a historicidade e a expansão progressiva dos direitos.",
+  "nivel": 2,
+  "verbetes": [
+   "direitos-fundamentais-cf",
+   "geracoes-de-direitos"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-076",
+  "materia": "Direitos Humanos",
+  "tema": "Direitos humanos na CF/1988",
+  "assunto": "Cláusulas pétreas",
+  "enunciado": "Não será objeto de deliberação a proposta de emenda constitucional tendente a abolir:",
+  "alternativas": {
+   "A": "unicamente as normas de organização administrativa",
+   "B": "exclusivamente a forma republicana de governo",
+   "C": "apenas os direitos sociais previstos no artigo sexto",
+   "D": "somente as competências tributárias dos entes federados",
+   "E": "a forma federativa de Estado, o voto direto, secreto, universal e periódico, a separação dos Poderes e os direitos e garantias individuais"
+  },
+  "gabarito": "E",
+  "justificativa": "A proteção alcança os direitos e garantias individuais, e não apenas os listados no artigo quinto: a jurisprudência já reconheceu caráter pétreo a garantias localizadas em outros pontos do texto constitucional.",
+  "nivel": 2,
+  "verbetes": [
+   "clausulas-petreas",
+   "direitos-fundamentais-cf"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-077",
+  "materia": "Direitos Humanos",
+  "tema": "Direitos humanos na CF/1988",
+  "assunto": "Titularidade dos direitos fundamentais",
+  "enunciado": "Quanto à titularidade dos direitos fundamentais, o entendimento consolidado é o de que:",
+  "alternativas": {
+   "A": "a titularidade depende de reconhecimento individual por ato administrativo",
+   "B": "estrangeiros estão excluídos de qualquer proteção constitucional",
+   "C": "estrangeiros não residentes também são destinatários dos direitos compatíveis com sua condição, apesar da literalidade do caput do artigo quinto",
+   "D": "somente brasileiros natos são titulares de direitos fundamentais",
+   "E": "pessoas jurídicas jamais podem titularizar direitos fundamentais"
+  },
+  "gabarito": "C",
+  "justificativa": "A interpretação literal restringiria a proteção a residentes, resultado incompatível com a universalidade dos direitos humanos. Pessoas jurídicas também titularizam direitos compatíveis com sua natureza.",
+  "nivel": 2,
+  "verbetes": [
+   "direitos-fundamentais-cf",
+   "caracteristicas-dos-dh"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC MA",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-078",
+  "materia": "Direitos Humanos",
+  "tema": "Direitos humanos na CF/1988",
+  "assunto": "Restrição de direitos no estado de sítio",
+  "enunciado": "Durante a vigência do estado de sítio decretado com fundamento em comoção grave de repercussão nacional:",
+  "alternativas": {
+   "A": "as medidas restritivas independem de prazo determinado",
+   "B": "o Poder Executivo pode restringir direitos sem qualquer controle",
+   "C": "todos os direitos e garantias fundamentais ficam integralmente suspensos",
+   "D": "somente podem ser tomadas contra as pessoas as medidas expressamente autorizadas pela Constituição, permanecendo vedadas a tortura e a incomunicabilidade do preso",
+   "E": "fica autorizada a aplicação de pena de morte a crimes comuns"
+  },
+  "gabarito": "D",
+  "justificativa": "O regime de exceção é constitucionalmente delimitado quanto a hipóteses, prazo, medidas admitidas e controle político pelo Congresso Nacional, além do controle jurisdicional dos abusos.",
+  "nivel": 3,
+  "verbetes": [
+   "direitos-fundamentais-cf",
+   "vedacao-a-tortura"
+  ],
+  "banca_estilo": "cebraspe",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "dhu-079",
+  "materia": "Direitos Humanos",
+  "tema": "Direitos humanos na CF/1988",
+  "assunto": "Colisão de direitos fundamentais",
+  "enunciado": "Na hipótese de colisão entre direitos fundamentais, a técnica geralmente adotada consiste em:",
+  "alternativas": {
+   "A": "remessa da decisão ao Poder Legislativo",
+   "B": "declaração de invalidade do direito de menor hierarquia",
+   "C": "aplicação automática do critério cronológico entre as normas",
+   "D": "ponderação orientada pelo princípio da proporcionalidade, buscando a máxima realização possível de ambos os direitos no caso concreto",
+   "E": "afastamento definitivo de um dos direitos do ordenamento"
+  },
+  "gabarito": "D",
+  "justificativa": "Não há hierarquia abstrata entre direitos fundamentais. A precedência é estabelecida para o caso concreto, sem que o direito preterido seja invalidado para situações futuras.",
+  "nivel": 3,
+  "verbetes": [
+   "direitos-fundamentais-cf",
+   "teoria-dos-direitos-humanos"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "PC PR"
+  ],
+  "criado_em": "2026-08-20"
+ }
+]

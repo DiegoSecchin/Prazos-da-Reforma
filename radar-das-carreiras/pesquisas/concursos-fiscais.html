@@ -1,0 +1,1342 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatório de Inteligência: Panorama Nacional de Concursos Fiscais</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            50: '#f0f5ff',
+                            100: '#e0ebff',
+                            700: '#1d3557',
+                            800: '#0f172a',
+                            900: '#0a0f1d',
+                        },
+                        accent: {
+                            blue: '#2563eb',
+                            teal: '#0d9488',
+                            amber: '#d97706',
+                            rose: '#e11d48',
+                            emerald: '#059669',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        <!-- Chosen Palette: Warm Professional Neutral with Slate Navy and Vibrant Accent Indicators -->
+        
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 380px;
+        }
+
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+
+        /* Custom scrollbars */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+
+        .tab-active {
+            border-bottom: 3px solid #2563eb;
+            color: #2563eb;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col"><div class="radar-reader-tools" style="position:relative;z-index:9999;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 16px;background:#031632;color:#dff5ff;border-bottom:1px solid rgba(138,216,255,.35);font-family:Segoe UI,Arial,sans-serif;font-size:13px"><a href="/radar-das-carreiras/" style="display:inline-flex;align-items:center;gap:7px;padding:8px 12px;background:#0a5bff;color:#fff;border:1px solid #b8e9ff;border-radius:8px;font-weight:800;text-decoration:none;box-shadow:0 0 18px rgba(10,91,255,.35)">← Voltar ao Radar das Carreiras</a><span style="color:#b8cce4">Comece por: vagas, concorrência, remuneração e o que estudar primeiro.</span></div>
+
+    <!-- Mandatory Specification Comments -->
+    <!-- Application Structure Plan:
+        1. Navigation & Header: Interactive tab navigation (Dashboard & Analytics, Matriz de Certames, Análise Analítica, Bancas e Discursivas, Ciclo Básico Fiscal, Comparador Analítico) facilitating linear or fluid exploration.
+        2. Dashboard (KPI Cards + Dynamic Chart.js Grid): Live visualization of vacancies by region, max remuneration distribution, status breakdown, and academic requirement split.
+        3. Dynamic Filter Matrix: Unified multi-parameter filter engine (Esfera, Região, Escolaridade, Status, Search Query) updating both the data table and KPI counters in real-time.
+        4. Analytical Deep Dive Sections: Narrative analysis covering Tax Reform (EC 132/2023), national & macro-regional vectors with collapsible detailed accordions for Exam Boards and Core Knowledge Cycle.
+        5. Interactive Side-by-Side Comparison Modal/Tool allowing custom candidate decision support across national jurisdictions.
+    -->
+    <!-- Visualization & Content Choices:
+        - Vacancies by Region: Chart.js Bar Chart -> Clear visual comparison across North, Northeast, Center-West, Southeast, South & Federal.
+        - Status Breakdown: Chart.js Doughnut Chart -> Instant visual indicator of exam readiness pipeline (Banca Definida, Autorizado, Comissão, etc.).
+        - Salary Ceiling Comparison: Chart.js Horizontal Bar Chart -> Visualizes top remuneration tiers.
+        - Requirement Breakdown: Chart.js Pie Chart -> Distinguishes General vs. Specific Degree requirements.
+        - NO SVG/Mermaid used. Standard Canvas API via Chart.js and styled HTML/CSS Unicode badges.
+    -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+
+    <!-- TOP HEADER -->
+    <header class="bg-navy-900 text-white shadow-xl border-b-4 border-blue-600">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                <div>
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-blue-900/80 text-blue-200 border border-blue-700/50 mb-3">
+                        <span>&#128269; RADAR DE CONCURSOS PÚBLICOS</span>
+                        <span>•</span>
+                        <span>CICLO 2026-2027</span>
+                    </div>
+                    <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white">
+                        Panorama Nacional de Concursos Fiscais
+                    </h1>
+                    <p class="mt-2 text-slate-300 text-sm sm:text-base max-w-3xl leading-relaxed">
+                        Vagas, salários, requisitos, bancas e preparação para fiscos federais, estaduais e municipais de todo o Brasil.
+                    </p>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-3 self-start md:self-auto">
+                    <div class="bg-navy-800 border border-slate-700/80 rounded-xl p-3 px-4 text-center">
+                        <span class="block text-xs uppercase tracking-wider text-slate-400 font-medium">Abrangência</span>
+                        <span class="text-sm font-bold text-amber-400">&#127758; Âmbito Nacional / Brasil</span>
+                    </div>
+                    <div class="bg-navy-800 border border-slate-700/80 rounded-xl p-3 px-4 text-center">
+                        <span class="block text-xs uppercase tracking-wider text-slate-400 font-medium">Status de Dados</span>
+                        <span class="text-sm font-bold text-emerald-400">&#9989; Atualizado (2026)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- NAVIGATION TABS -->
+        <div class="bg-navy-800 border-t border-slate-700/60 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-7xl mx-auto flex space-x-2 sm:space-x-8 overflow-x-auto text-xs sm:text-sm font-medium">
+                <button onclick="switchTab('dashboard')" id="tab-dashboard" class="py-4 px-2 tab-active border-b-2 whitespace-nowrap transition-colors flex items-center gap-2">
+                    <span>&#128200;</span> Visão geral
+                </button>
+                <button onclick="switchTab('matrix')" id="tab-matrix" class="py-4 px-2 text-slate-300 hover:text-white border-b-2 border-transparent whitespace-nowrap transition-colors flex items-center gap-2">
+                    <span>&#128451;</span> Concursos e vagas
+                </button>
+                <button onclick="switchTab('analytics')" id="tab-analytics" class="py-4 px-2 text-slate-300 hover:text-white border-b-2 border-transparent whitespace-nowrap transition-colors flex items-center gap-2">
+                    <span>&#128221;</span> Cenário atual
+                </button>
+                <button onclick="switchTab('boards')" id="tab-boards" class="py-4 px-2 text-slate-300 hover:text-white border-b-2 border-transparent whitespace-nowrap transition-colors flex items-center gap-2">
+                    <span>&#127891;</span> Bancas e Discursivas
+                </button>
+                <button onclick="switchTab('core')" id="tab-core" class="py-4 px-2 text-slate-300 hover:text-white border-b-2 border-transparent whitespace-nowrap transition-colors flex items-center gap-2">
+                    <span>&#128218;</span> O que estudar
+                </button>
+                <button onclick="switchTab('comparator')" id="tab-comparator" class="py-4 px-2 text-slate-300 hover:text-white border-b-2 border-transparent whitespace-nowrap transition-colors flex items-center gap-2">
+                    <span>&#9878;</span> Comparar concursos
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+
+        <section class="radar-beginner-summary rounded-2xl border border-blue-200 bg-white p-5 shadow-sm">
+            <p class="text-xs font-black uppercase tracking-wider text-blue-700">Resumo para começar</p>
+            <h2 class="mt-1 text-xl font-black text-slate-900">Como comparar concursos fiscais</h2>
+            <div class="mt-4 grid grid-cols-1 gap-3 md:grid-cols-3">
+                <div class="rounded-xl bg-blue-50 p-4 border border-blue-100"><strong class="block text-blue-900">Veja o requisito do cargo</strong><span class="text-sm text-slate-600">Alguns fiscos aceitam qualquer graduação; outros exigem formação específica.</span></div>
+                <div class="rounded-xl bg-emerald-50 p-4 border border-emerald-100"><strong class="block text-emerald-900">Edital mais próximo facilita o foco</strong><span class="text-sm text-slate-600">Banca contratada ou comissão formada costuma indicar uma oportunidade mais próxima.</span></div>
+                <div class="rounded-xl bg-amber-50 p-4 border border-amber-100"><strong class="block text-amber-900">Construa a base comum</strong><span class="text-sm text-slate-600">Tributário, contabilidade, português e raciocínio lógico aparecem em muitos editais.</span></div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SECTION 1: DASHBOARD & INDICADORES (KPIs & CHARTS) -->
+        <!-- ========================================== -->
+        <section id="sec-dashboard" class="space-y-8">
+            <!-- Section Introductory Paragraph -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200/80">
+                <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 mb-2">
+                    <span class="text-blue-600">&#128200;</span> Visão geral das oportunidades fiscais
+                </h2>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    Veja onde estão as vagas fiscais mapeadas para 2026-2027, quais concursos já têm banca ou comissão e que formação cada cargo exige. Os gráficos ajudam a comparar regiões, salários e proximidade do edital.
+                </p>
+            </div>
+
+            <!-- KPI CARDS GRID -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <div class="bg-white p-5 rounded-2xl border-t-4 border-blue-600 shadow-sm border-x border-b border-slate-200">
+                    <div class="flex items-center justify-between text-slate-500 text-xs font-bold uppercase tracking-wider">
+                        <span>Total Vagas Mapeadas</span>
+                        <span class="text-blue-600 text-base">&#128101;</span>
+                    </div>
+                    <div class="mt-3 flex items-baseline">
+                        <span id="kpi-vagas" class="text-3xl font-extrabold text-slate-900">1.341+</span>
+                        <span class="ml-2 text-xs font-semibold text-emerald-600">Imediatas + CR</span>
+                    </div>
+                    <p class="mt-2 text-xs text-slate-500">Distribuídas em certames federais, estaduais e municipais prioritários.</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl border-t-4 border-teal-600 shadow-sm border-x border-b border-slate-200">
+                    <div class="flex items-center justify-between text-slate-500 text-xs font-bold uppercase tracking-wider">
+                        <span>Certames Ativos/Iminentes</span>
+                        <span class="text-teal-600 text-base">&#9889;</span>
+                    </div>
+                    <div class="mt-3 flex items-baseline">
+                        <span id="kpi-certames" class="text-3xl font-extrabold text-slate-900">18</span>
+                        <span class="ml-2 text-xs font-semibold text-slate-600">Oportunidades</span>
+                    </div>
+                    <p class="mt-2 text-xs text-slate-500">Com comissão, banca contratada ou inscrições abertas/recentes.</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl border-t-4 border-amber-500 shadow-sm border-x border-b border-slate-200">
+                    <div class="flex items-center justify-between text-slate-500 text-xs font-bold uppercase tracking-wider">
+                        <span>Teto Remuneratório Inicial</span>
+                        <span class="text-amber-500 text-base">&#128178;</span>
+                    </div>
+                    <div class="mt-3 flex items-baseline">
+                        <span id="kpi-teto" class="text-3xl font-extrabold text-slate-900">R$ 45.264</span>
+                        <span class="ml-2 text-xs font-semibold text-slate-600">SEFAZ/RS</span>
+                    </div>
+                    <p class="mt-2 text-xs text-slate-500">Composto por vencimento base, produtividade e verbas indenizatórias.</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl border-t-4 border-purple-600 shadow-sm border-x border-b border-slate-200">
+                    <div class="flex items-center justify-between text-slate-500 text-xs font-bold uppercase tracking-wider">
+                        <span>Perfil de Escolaridade</span>
+                        <span class="text-purple-600 text-base">&#127891;</span>
+                    </div>
+                    <div class="mt-3 flex items-baseline">
+                        <span id="kpi-escolaridade" class="text-3xl font-extrabold text-slate-900">65%</span>
+                        <span class="ml-2 text-xs font-semibold text-indigo-600">Qualquer Área</span>
+                    </div>
+                    <p class="mt-2 text-xs text-slate-500">Aceitam qualquer diploma de nível superior (incluindo tecnólogos).</p>
+                </div>
+            </div>
+
+            <!-- CHARTS GRID -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Chart 1: Vagas por Região -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="font-bold text-slate-900 text-base flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-full bg-blue-600 inline-block"></span>
+                            Distribuição Regional de Vagas Mapeadas
+                        </h3>
+                        <span class="text-xs text-slate-400">Total por Macroregião</span>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="chartRegiao"></canvas>
+                    </div>
+                    <p class="mt-3 text-xs text-slate-500 text-center">Foco em quantitativos imediatos e estimativa de Cadastro de Reserva (CR).</p>
+                </div>
+
+                <!-- Chart 2: Status Processual dos Certames -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="font-bold text-slate-900 text-base flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-full bg-teal-600 inline-block"></span>
+                            Estágio de Maturação dos Concursos
+                        </h3>
+                        <span class="text-xs text-slate-400">Status do Fluxo</span>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="chartStatus"></canvas>
+                    </div>
+                    <p class="mt-3 text-xs text-slate-500 text-center">Indica a proximidade de publicação de editais e realização de provas.</p>
+                </div>
+
+                <!-- Chart 3: Maiores Remunerações Iniciais -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="font-bold text-slate-900 text-base flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-full bg-amber-500 inline-block"></span>
+                            Comparativo do Teto Remuneratório Inicial (R$)
+                        </h3>
+                        <span class="text-xs text-slate-400">Principais Fiscos</span>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="chartSalarios"></canvas>
+                    </div>
+                    <p class="mt-3 text-xs text-slate-500 text-center">Valores brutos aproximados incluindo gratificações e produtividade.</p>
+                </div>
+
+                <!-- Chart 4: Requisito de Formação Acadêmica -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="font-bold text-slate-900 text-base flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-full bg-purple-600 inline-block"></span>
+                            Distribuição por Requisito de Escolaridade
+                        </h3>
+                        <span class="text-xs text-slate-400">Exigência Formal</span>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="chartEscolaridade"></canvas>
+                    </div>
+                    <p class="mt-3 text-xs text-slate-500 text-center">Qualquer Área vs. Formações Específicas (Direito, Contábeis, Econ., TI, Eng.).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SECTION 2: MATRIZ FILTRÁVEL DE CERTAMES -->
+        <!-- ========================================== -->
+        <section id="sec-matrix" class="space-y-6 hidden">
+            <!-- Section Introductory Paragraph -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 mb-2">
+                    <span class="text-blue-600">&#128451;</span> Encontre e compare concursos fiscais
+                </h2>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    Use os filtros para escolher esfera, região, escolaridade e situação do edital. Clique nos títulos das colunas para ordenar os resultados e encontrar as opções mais adequadas ao seu perfil.
+                </p>
+            </div>
+
+            <!-- FILTER CONTROLS BAR -->
+            <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200 space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <!-- Search Input -->
+                    <div>
+                        <label for="filterSearch" class="block text-xs font-bold text-slate-700 uppercase mb-1">Buscar Órgão / Cargo</label>
+                        <input type="text" id="filterSearch" placeholder="Ex: Receita, SEFAZ, ISS, Manaus..." class="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition">
+                    </div>
+
+                    <!-- Esfera Filter -->
+                    <div>
+                        <label for="filterEsfera" class="block text-xs font-bold text-slate-700 uppercase mb-1">Esfera Jurisdicional</label>
+                        <select id="filterEsfera" class="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition">
+                            <option value="all">Todas as Esferas</option>
+                            <option value="Federal">Federal</option>
+                            <option value="Estadual">Estadual (SEFAZ)</option>
+                            <option value="Municipal">Municipal (ISS)</option>
+                        </select>
+                    </div>
+
+                    <!-- Região Filter -->
+                    <div>
+                        <label for="filterRegiao" class="block text-xs font-bold text-slate-700 uppercase mb-1">Região Geográfica</label>
+                        <select id="filterRegiao" class="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition">
+                            <option value="all">Todas as Regiões</option>
+                            <option value="Nacional">Nacional (Federal)</option>
+                            <option value="Norte">Norte</option>
+                            <option value="Nordeste">Nordeste</option>
+                            <option value="Centro-Oeste">Centro-Oeste</option>
+                            <option value="Sudeste">Sudeste</option>
+                            <option value="Sul">Sul</option>
+                        </select>
+                    </div>
+
+                    <!-- Escolaridade Filter -->
+                    <div>
+                        <label for="filterEscolaridade" class="block text-xs font-bold text-slate-700 uppercase mb-1">Requisito de Formação</label>
+                        <select id="filterEscolaridade" class="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition">
+                            <option value="all">Todas as Formações</option>
+                            <option value="Qualquer Área">Qualquer Formação Superior</option>
+                            <option value="Formação Específica">Formação Específica (CADE/TI)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-between border-t border-slate-100 pt-3">
+                    <span id="table-count" class="text-xs font-semibold text-slate-500">Exibindo <strong class="text-slate-800">18</strong> certames</span>
+                    <button onclick="resetMatrixFilters()" class="text-xs font-bold text-blue-600 hover:text-blue-800 hover:underline flex items-center gap-1">
+                        <span>&#8634;</span> Restaurar Filtros
+                    </button>
+                </div>
+            </div>
+
+            <!-- TABLE CONTAINER -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table id="mainDataTable" class="w-full text-left text-xs sm:text-sm">
+                        <thead class="bg-navy-900 text-white font-semibold uppercase text-xs tracking-wider">
+                            <tr>
+                                <th onclick="sortTable(0)" class="py-3.5 px-4 cursor-pointer hover:bg-navy-800 transition">Órgão / Cargo &#8645;</th>
+                                <th onclick="sortTable(1)" class="py-3.5 px-3 cursor-pointer hover:bg-navy-800 transition">Esfera &#8645;</th>
+                                <th onclick="sortTable(2)" class="py-3.5 px-3 cursor-pointer hover:bg-navy-800 transition">Região &#8645;</th>
+                                <th onclick="sortTable(3)" class="py-3.5 px-3 cursor-pointer hover:bg-navy-800 transition">Escolaridade &#8645;</th>
+                                <th onclick="sortTable(4)" class="py-3.5 px-3 cursor-pointer hover:bg-navy-800 transition">Status &#8645;</th>
+                                <th onclick="sortTable(5)" class="py-3.5 px-3 cursor-pointer hover:bg-navy-800 transition">Banca &#8645;</th>
+                                <th class="py-3.5 px-3">Vagas</th>
+                                <th onclick="sortTable(7)" class="py-3.5 px-3 cursor-pointer hover:bg-navy-800 transition">Remuneração Inicial &#8645;</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableBody" class="divide-y divide-slate-200 text-slate-700">
+                            <!-- Rows injected dynamically via JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SECTION 3: ANÁLISE DE CONJUNTURA NARRATIVA -->
+        <!-- ========================================== -->
+        <section id="sec-analytics" class="space-y-8 hidden">
+            <!-- Section Introductory Paragraph -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 mb-2">
+                    <span class="text-blue-600">&#128221;</span> O que está movimentando os concursos fiscais
+                </h2>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    Entenda, em linguagem direta, como a Reforma Tributária, a falta de servidores e as necessidades de cada região podem abrir novas vagas entre 2026 e 2027.
+                </p>
+            </div>
+
+            <!-- ANALYTICAL CONTENT CARDS -->
+            <div class="space-y-6 text-slate-700 leading-relaxed text-sm sm:text-base">
+                <article class="bg-white p-6 sm:p-8 rounded-2xl shadow-sm border border-slate-200 space-y-4">
+                    <h3 class="text-lg font-bold text-navy-900 border-b-2 border-blue-600 pb-2 flex items-center gap-2">
+                        <span>1.</span> A Reforma Tributária e a Renovação Geracional dos Fiscos
+                    </h3>
+                    <p>
+                        O ecossistema brasileiro de fiscalização tributária passa por uma transição sem precedentes. A homologação da Emenda Constitucional nº 132/2023, complementada pela regulamentação do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS) através da LC 214/2025, transformou substancialmente as competências funcionais das Receitas Federais, Estaduais e Municipais.
+                    </p>
+                    <p>
+                        A substituição progressiva do ICMS e do ISS pelo modelo dual de IVA exige que as administrações tributárias reorganizem seus quadros funcionais. Adicionalmente, observa-se uma onda severa de aposentadorias de servidores admitidos nos grandes concursos das décadas de 1980 e 1990, criando um déficit de vacância represado que obriga governadores e prefeitos em todas as regiões a autorizarem certames em ritmo acelerado.
+                    </p>
+                </article>
+
+                <article class="bg-white p-6 sm:p-8 rounded-2xl shadow-sm border border-slate-200 space-y-4">
+                    <h3 class="text-lg font-bold text-navy-900 border-b-2 border-blue-600 pb-2 flex items-center gap-2">
+                        <span>2.</span> Onde estão as oportunidades por região
+                    </h3>
+                    <p>
+                        Analisando a distribuição territorial das vagas no cenário nacional, percebe-se a emergência de polos regionais analíticos de contratação com alta atratividade remuneratória:
+                    </p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 my-4">
+                        <div class="bg-blue-50 border border-blue-200 p-4 rounded-xl">
+                            <h4 class="font-bold text-blue-900 text-sm mb-1">&#128205; Vetor Norte & Nordeste</h4>
+                            <p class="text-xs text-blue-800">
+                                Destaque para a SEFAZ TO (200 vagas / R$ 33 mil iniciais), SEFAZ AL (100 vagas / Cebraspe), SEFAZ BA (200 vagas / Comissão Formada), ISS Manaus e ISS São Luís. Oferta de concursos com forte apelo de remuneração e estabilidade.
+                            </p>
+                        </div>
+
+                        <div class="bg-emerald-50 border border-emerald-200 p-4 rounded-xl">
+                            <h4 class="font-bold text-emerald-900 text-sm mb-1">&#127963; Vetor Sul & Sudeste</h4>
+                            <p class="text-xs text-emerald-800">
+                                Fiscos de alta complexidade técnica e elevados tetos, como a SEFAZ RS (até R$ 45 mil), SEFAZ SC (banca FCC), SEFAZ PR (660 vagas estimadas em planejamento) e polos municipais em expansão (ISS Curitiba, ISS Santos e ISS Guarulhos).
+                            </p>
+                        </div>
+
+                        <div class="bg-amber-50 border border-amber-200 p-4 rounded-xl">
+                            <h4 class="font-bold text-amber-900 text-sm mb-1">&#128640; Vetor Centro-Oeste & Federal</h4>
+                            <p class="text-xs text-amber-800">
+                                A Receita Federal do Brasil (RFB) com 146 vagas autorizadas lidera a demanda nacional, acompanhada da SEFAZ DF (265 vagas / Cebraspe) e fiscos municipais do Centro-Oeste como o ISS Rio Verde (GO).
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="bg-white p-6 sm:p-8 rounded-2xl shadow-sm border border-slate-200 space-y-4">
+                    <h3 class="text-lg font-bold text-navy-900 border-b-2 border-blue-600 pb-2 flex items-center gap-2">
+                        <span>3.</span> Que formação os cargos exigem?
+                    </h3>
+                    <p>
+                        O mercado de concursos fiscais está nitidamente segregado quanto ao requisito de formação universitária:
+                    </p>
+                    <ul class="list-disc pl-5 space-y-2 text-sm">
+                        <li><strong>Diploma Universal (Qualquer Área):</strong> Adotado pela Receita Federal, SEFAZ AL, SEFAZ TO, SEFAZ DF, ISS Manaus e ISS São Luís. Permite ampla participação de graduados em Licenciaturas, Tecnólogos e Bacharelandos de diversas áreas. As bancas tendem a elevar a dificuldade em disciplinas quantitativas para promover o filtro.</li>
+                        <li><strong>Formação Específica (CADE + TI + Engenharias):</strong> Exigido por Fiscos como SEFAZ RS, SEFAZ SC, SEFAZ BA (cargo de Auditor) e ISS Curitiba. O afunilamento reduz o quantitativo total de inscritos, focando a disputa entre especialistas técnicos das áreas de Ciências Contábeis, Administração, Direito, Economia e Ciência da Computação.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SECTION 4: BANCAS E DISCURSIVAS -->
+        <!-- ========================================== -->
+        <section id="sec-boards" class="space-y-6 hidden">
+            <!-- Section Introductory Paragraph -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 mb-2">
+                    <span class="text-blue-600">&#127891;</span> Como cada banca cobra e como são as discursivas
+                </h2>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    O domínio do perfil da banca organizadora e da estrutura de provas discursivas (peças práticas e estudos de caso) é o divisor de águas entre a aprovação na lista classificatória e a nomeação dentro do número de vagas. Clique nas bancas abaixo para expandir a análise técnica de cobrança e os padrões de provas dissertativas.
+                </p>
+            </div>
+
+            <!-- ACCORDIONS FOR BOARDS -->
+            <div class="space-y-4">
+                <!-- FCC -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                    <button onclick="toggleAccordion('acc-fcc')" class="w-full px-6 py-4 text-left font-bold text-slate-900 bg-slate-50 hover:bg-slate-100 flex items-center justify-between transition">
+                        <div class="flex items-center gap-3">
+                            <span class="px-2.5 py-1 rounded-md bg-blue-100 text-blue-800 text-xs font-extrabold">FCC</span>
+                            <span>Fundação Carlos Chagas — Rigor Normativo, CPCs e Peças Práticas Fiscais</span>
+                        </div>
+                        <span id="acc-fcc-icon" class="text-slate-400 font-bold">&#43;</span>
+                    </button>
+                    <div id="acc-fcc" class="hidden p-6 space-y-4 border-t border-slate-200 text-sm text-slate-700">
+                        <p>
+                            <strong>Perfil de Cobrança Objetiva:</strong> A FCC consolidou-se como a banca de maior tradição na Área Fiscal (organizando certames como SEFAZ SC e ISS Manaus). Suas provas exigem precisão absoluta na interpretação de demonstrativos contábeis alinhados aos Pronunciamentos Técnicos (CPCs), além da literalidade exata da Legislação Tributária Estadual/Municipal.
+                        </p>
+                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                            <h4 class="font-bold text-slate-900 text-xs uppercase mb-2">Arquitetura de Discursivas (Ex: ISS Manaus)</h4>
+                            <p class="text-xs leading-relaxed text-slate-600">
+                                Exige redação de Peça Prática Fiscal (Pareceres de Julgamento Tributário ou Autos de Infração) valendo até 300 pontos, aliada a questões dissertativas de resposta direta. Pontua severamente o emprego da linguagem formal jurídica, citação de dispositivos do Código Tributário e estruturação formal do ato administrativo.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CEBRASPE -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                    <button onclick="toggleAccordion('acc-cebraspe')" class="w-full px-6 py-4 text-left font-bold text-slate-900 bg-slate-50 hover:bg-slate-100 flex items-center justify-between transition">
+                        <div class="flex items-center gap-3">
+                            <span class="px-2.5 py-1 rounded-md bg-teal-100 text-teal-800 text-xs font-extrabold">Cebraspe</span>
+                            <span>Centro de Seleção (Cespe) — Psicometria Certo/Errado e Estudos de Caso</span>
+                        </div>
+                        <span id="acc-cebraspe-icon" class="text-slate-400 font-bold">&#43;</span>
+                    </button>
+                    <div id="acc-cebraspe" class="hidden p-6 space-y-4 border-t border-slate-200 text-sm text-slate-700">
+                        <p>
+                            <strong>Perfil de Cobrança Objetiva:</strong> Responsável pelos certames da SEFAZ AL, SEFAZ DF e histórico da SEFAZ RS. Opera predominantemente pelo método Certo/Errado (120 a 160 itens), no qual um erro anula um acerto. Exige raciocínio crítico, jurisprudência atualizada do STF e STJ e forte domínio de Auditoria Contábil.
+                        </p>
+                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                            <h4 class="font-bold text-slate-900 text-xs uppercase mb-2">Arquitetura de Discursivas (Estudos de Caso)</h4>
+                            <p class="text-xs leading-relaxed text-slate-600">
+                                Aplicação de Estudos de Caso práticos fracionados em tópicos específicos (a, b, c). A correção é highly objetiva, pautada no espelho de resposta que atribui frações de pontos ao acerto de conceitos-chave do Direito Tributário, Súmulas Vinculantes e aplicação de alíquotas.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IBAM -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                    <button onclick="toggleAccordion('acc-ibam')" class="w-full px-6 py-4 text-left font-bold text-slate-900 bg-slate-50 hover:bg-slate-100 flex items-center justify-between transition">
+                        <div class="flex items-center gap-3">
+                            <span class="px-2.5 py-1 rounded-md bg-amber-100 text-amber-800 text-xs font-extrabold">IBAM</span>
+                            <span>Instituto Brasileiro de Administração Municipal — Foco na Legislação Local</span>
+                        </div>
+                        <span id="acc-ibam-icon" class="text-slate-400 font-bold">&#43;</span>
+                    </button>
+                    <div id="acc-ibam" class="hidden p-6 space-y-4 border-t border-slate-200 text-sm text-slate-700">
+                        <p>
+                            <strong>Perfil de Cobrança Objetiva:</strong> Dominante em fiscos municipais paulistas e catarinenses (ISS Guarulhos, ISS Santos, ISS Taubaté, ISS Balneário Piçarras). Provas de múltipla escolha tradicional (40 a 80 questões) com forte viés de memorização seca dos Códigos Tributários Municipais.
+                        </p>
+                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                            <h4 class="font-bold text-slate-900 text-xs uppercase mb-2">Arquitetura de Discursivas</h4>
+                            <p class="text-xs leading-relaxed text-slate-600">
+                                Em grande parte dos certames de porte médio (ex: Guarulhos), o IBAM opta por fase única objetiva. Quando aplica discursivas (ex: Taubaté), limita-se a um Estudo de Caso de até 30 linhas abordando infrações ao CTM local ou retenções de ISS na fonte.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAFIPA & FGV -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                    <button onclick="toggleAccordion('acc-outras')" class="w-full px-6 py-4 text-left font-bold text-slate-900 bg-slate-50 hover:bg-slate-100 flex items-center justify-between transition">
+                        <div class="flex items-center gap-3">
+                            <span class="px-2.5 py-1 rounded-md bg-purple-100 text-purple-800 text-xs font-extrabold">FGV / FAFIPA</span>
+                            <span>Fundação Getulio Vargas & Bancas Regionais</span>
+                        </div>
+                        <span id="acc-outras-icon" class="text-slate-400 font-bold">&#43;</span>
+                    </button>
+                    <div id="acc-outras" class="hidden p-6 space-y-4 border-t border-slate-200 text-sm text-slate-700">
+                        <p>
+                            <strong>FGV:</strong> Reconhecida pelo grau de exigência atípico em Português e TI/Ciência de Dados (como demonstrado na Receita Federal). Exige interpretação sofisticada e raciocínio lógico avançado.<br>
+                            <strong>FAFIPA / UniRV:</strong> Bancas regionais responsáveis por fiscos como Curitiba (PR) e Rio Verde (GO), aplicando provas diretas combinadas com avaliação de títulos acadêmicos.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SECTION 5: CICLO BÁSICO FISCAL -->
+        <!-- ========================================== -->
+        <section id="sec-core" class="space-y-6 hidden">
+            <!-- Section Introductory Paragraph -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 mb-2">
+                    <span class="text-blue-600">&#128218;</span> O que estudar primeiro para a área fiscal
+                </h2>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    Independente do edital específico de preferência (RFB, SEFAZ ou ISS), cerca de 75% a 80% dos pontos da primeira fase concentram-se nas chamadas "Disciplinas do Ciclo Básico". Esta seção detalha o peso relativo, o perfil de profundidade exigido pelas bancas e os tópicos mais recorrentes em cada matéria basilar.
+                </p>
+            </div>
+
+            <!-- CORE SUBJECTS CARDS GRID -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Subject 1 -->
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-3">
+                    <div class="flex items-center justify-between border-b border-slate-100 pb-2">
+                        <h3 class="font-bold text-slate-900 text-sm flex items-center gap-2">
+                            <span class="text-blue-600 font-extrabold">01.</span> Direito Tributário & STN
+                        </h3>
+                        <span class="px-2 py-0.5 rounded text-[10px] font-extrabold bg-red-100 text-red-800 uppercase">Peso Máximo</span>
+                    </div>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Espinha dorsal do cargo fiscal. Exige domínio do Código Tributário Nacional (CTN), Emenda Constitucional 132/2023 (Reforma Tributária), Lei Complementar 214/2025 (IBS/CBS), garantias do crédito e jurisprudência do STF.
+                    </p>
+                </div>
+
+                <!-- Subject 2 -->
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-3">
+                    <div class="flex items-center justify-between border-b border-slate-100 pb-2">
+                        <h3 class="font-bold text-slate-900 text-sm flex items-center gap-2">
+                            <span class="text-blue-600 font-extrabold">02.</span> Contabilidade Geral & Avançada
+                        </h3>
+                        <span class="px-2 py-0.5 rounded text-[10px] font-extrabold bg-red-100 text-red-800 uppercase">Peso Máximo</span>
+                    </div>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Principal filtro técnico. Foco total nas normas do Comitê de Pronunciamentos Contábeis (CPCs): Demonstração dos Fluxos de Caixa (DFC), Equivalência Patrimonial, Impairment e Combinação de Negócios.
+                    </p>
+                </div>
+
+                <!-- Subject 3 -->
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-3">
+                    <div class="flex items-center justify-between border-b border-slate-100 pb-2">
+                        <h3 class="font-bold text-slate-900 text-sm flex items-center gap-2">
+                            <span class="text-blue-600 font-extrabold">03.</span> Tecnologia da Informação & Dados
+                        </h3>
+                        <span class="px-2 py-0.5 rounded text-[10px] font-extrabold bg-amber-100 text-amber-800 uppercase">Crescimento Rápido</span>
+                    </div>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Matéria de maior expansão recente (responsável por 60 questões na SEFAZ SC). Abrange Banco de Dados Relacionais (SQL), Python/R conceitual, Data Mining, Governança (COBIT/ITIL) e LGPD.
+                    </p>
+                </div>
+
+                <!-- Subject 4 -->
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-3">
+                    <div class="flex items-center justify-between border-b border-slate-100 pb-2">
+                        <h3 class="font-bold text-slate-900 text-sm flex items-center gap-2">
+                            <span class="text-blue-600 font-extrabold">04.</span> Auditoria Fiscal & Contábil
+                        </h3>
+                        <span class="px-2 py-0.5 rounded text-[10px] font-extrabold bg-blue-100 text-blue-800 uppercase">Peso Alto</span>
+                    </div>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Fundamentação operacional. Normas Brasileiras de Contabilidade (NBC TA), amostragem estatística em auditoria, testes de observância, procedimentos fiscais e cruzamento de arquivos SPED.
+                    </p>
+                </div>
+
+                <!-- Subject 5 -->
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-3">
+                    <div class="flex items-center justify-between border-b border-slate-100 pb-2">
+                        <h3 class="font-bold text-slate-900 text-sm flex items-center gap-2">
+                            <span class="text-blue-600 font-extrabold">05.</span> Exatas (Estatística & Mat. Fin.)
+                        </h3>
+                        <span class="px-2 py-0.5 rounded text-[10px] font-extrabold bg-blue-100 text-blue-800 uppercase">Filtro de Desempate</span>
+                    </div>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Matemática Financeira (equivalência de taxas, SAC e Price, VPL, TIR) e Estatística Inferencial (intervalos de confiança, testes de hipóteses, regressão linear simples e múltipla).
+                    </p>
+                </div>
+
+                <!-- Subject 6 -->
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-3">
+                    <div class="flex items-center justify-between border-b border-slate-100 pb-2">
+                        <h3 class="font-bold text-slate-900 text-sm flex items-center gap-2">
+                            <span class="text-blue-600 font-extrabold">06.</span> Constitucional, Admin. & Português
+                        </h3>
+                        <span class="px-2 py-0.5 rounded text-[10px] font-extrabold bg-slate-100 text-slate-800 uppercase">Base Mínima</span>
+                    </div>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Direito Público básico (Repartição de Competências, Nova Lei de Licitações 14.133/21, Atos Administrativos) e interpretação avançada de textos com foco nos perfis de banca.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SECTION 6: COMPARADOR ANALÍTICO -->
+        <!-- ========================================== -->
+        <section id="sec-comparator" class="space-y-6 hidden">
+            <!-- Section Introductory Paragraph -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2 mb-2">
+                    <span class="text-blue-600">&#9878;</span> Compare dois concursos lado a lado
+                </h2>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    Selecione dois concursos para comparar salário, escolaridade exigida, localização e proximidade do edital.
+                </p>
+            </div>
+
+            <!-- COMPARATOR CONTROLS -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="compSelect1" class="block text-xs font-bold text-slate-700 uppercase mb-2">Selecione o Primeiro Certame (A)</label>
+                        <select id="compSelect1" class="w-full px-3 py-2.5 text-sm bg-slate-50 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            <!-- Populated via JS -->
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="compSelect2" class="block text-xs font-bold text-slate-700 uppercase mb-2">Selecione o Segundo Certame (B)</label>
+                        <select id="compSelect2" class="w-full px-3 py-2.5 text-sm bg-slate-50 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            <!-- Populated via JS -->
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- COMPARISON RESULTS GRID -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="comparatorOutput">
+                <!-- Injected via JS -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-navy-900 text-slate-400 text-xs py-8 border-t border-slate-800 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-3">
+            <p class="font-medium text-slate-300">
+                Relatório de Inteligência Analítica em Concursos Fiscais — Edição Biênio 2026-2027
+            </p>
+            <p>
+                Análise Coordenada de Inteligência em Concursos Públicos — Abrangência Nacional (União, Estados e Municípios).
+            </p>
+            <p class="text-slate-500 text-[11px]">
+                Nota de Isenção: As estimativas salariais, cronogramas e quantitativos de vagas estão sujeitos a alterações normativas e orçamentárias dos entes federativos.
+            </p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT CORE APPLICATION LOGIC -->
+    <script>
+        // BASE EMPÍRICA DE DADOS (18 Certames Principais extraídos e complementados)
+        const certamesData = [
+            {
+                id: 'rfb',
+                orgao: 'Receita Federal do Brasil (RFB)',
+                cargo: 'Auditor-Fiscal e Analista-Tributário',
+                esfera: 'Federal',
+                regiao: 'Nacional',
+                escolaridade: 'Qualquer Área',
+                status: 'Autorizado',
+                banca: 'A definir (Histórico: FGV)',
+                vagas: '146 (30 AF / 116 AT)',
+                vagasNum: 146,
+                salario: 'R$ 24.113,71 (AF) / R$ 13.927,99 (AT)',
+                salarioNum: 24113,
+                detalhes: 'Edital limite até Jan/2027. Provas em todas as capitais. Exige Comércio Internacional e Leg. Aduaneira.'
+            },
+            {
+                id: 'sefaz-ma',
+                orgao: 'SEFAZ Maranhão (MA)',
+                cargo: 'Analista Executivo Fazendário',
+                esfera: 'Estadual',
+                regiao: 'Nordeste',
+                escolaridade: 'Qualquer Área',
+                status: 'Previsto (LOA)',
+                banca: 'A definir (Autorização direta)',
+                vagas: '10 (Solicitação p/ 35)',
+                vagasNum: 10,
+                salario: 'R$ 17.996,03 (Auditor) / R$ 4.725,94 (Analista)',
+                salarioNum: 17996,
+                detalhes: 'Previsão na LOA 2026. Histórico FCC. R$ 7 milhões previstos para contrato de banca.'
+            },
+            {
+                id: 'iss-saoluis',
+                orgao: 'ISS São Luís (MA)',
+                cargo: 'Auditor Fiscal de Tributos Municipais',
+                esfera: 'Municipal',
+                regiao: 'Nordeste',
+                escolaridade: 'Qualquer Área',
+                status: 'Comissão Formada',
+                banca: 'A definir',
+                vagas: 'A definir (>100 vagos)',
+                vagasNum: 50,
+                salario: 'R$ 21.255,88',
+                salarioNum: 21255,
+                detalhes: 'Edital iminente na capital maranhense. Foco em CTM de São Luís, Contabilidade e Direito Tributário.'
+            },
+            {
+                id: 'sefaz-al',
+                orgao: 'SEFAZ Alagoas (AL)',
+                cargo: 'Auditor Fiscal da Receita Estadual (AFTE)',
+                esfera: 'Estadual',
+                regiao: 'Nordeste',
+                escolaridade: 'Qualquer Área',
+                status: 'Banca Definida',
+                banca: 'Cebraspe',
+                vagas: '100 (40 + 60 CR)',
+                vagasNum: 100,
+                salario: 'Até R$ 32.300,00',
+                salarioNum: 32300,
+                detalhes: 'Banca Cebraspe definida pela PGE-AL. Modelo Certo/Errado com Estudos de Caso discursivos.'
+            },
+            {
+                id: 'sefaz-ba',
+                orgao: 'SEFAZ Bahia (BA)',
+                cargo: 'Auditor Fiscal e Agente de Tributos',
+                esfera: 'Estadual',
+                regiao: 'Nordeste',
+                escolaridade: 'Formação Específica',
+                status: 'Comissão Formada',
+                banca: 'A definir (Histórico: FCC/FGV)',
+                vagas: '200 (100 AF / 100 AT)',
+                vagasNum: 200,
+                salario: 'R$ 33.820,39 (AF) / R$ 24.102,21 (AT)',
+                salarioNum: 33820,
+                detalhes: 'Comissão formada em 2026. Vagas para Auditor restritas a formações CADE/TI.'
+            },
+            {
+                id: 'iss-manaus',
+                orgao: 'ISS Manaus (AM)',
+                cargo: 'Auditor Fiscal de Tributos Municipais',
+                esfera: 'Municipal',
+                regiao: 'Norte',
+                escolaridade: 'Qualquer Área',
+                status: 'Inscrições Encerradas / Em Andamento',
+                banca: 'FCC',
+                vagas: '20 + CR',
+                vagasNum: 20,
+                salario: 'R$ 27.270,61',
+                salarioNum: 27270,
+                detalhes: 'Provas Objetiva e Discursiva (Peça Prática valendo 300 pts). Organização FCC.'
+            },
+            {
+                id: 'sefaz-to',
+                orgao: 'SEFAZ Tocantins (TO)',
+                cargo: 'Auditor Fiscal da Receita Estadual',
+                esfera: 'Estadual',
+                regiao: 'Norte',
+                escolaridade: 'Qualquer Área',
+                status: 'Autorizado',
+                banca: 'A definir',
+                vagas: '200 (100 + 100 CR)',
+                vagasNum: 200,
+                salario: 'R$ 33.000,00',
+                salarioNum: 33000,
+                detalhes: 'Primeiro concurso em 30 anos (desde 1993). Altíssima atratividade no Norte.'
+            },
+            {
+                id: 'sefaz-sc',
+                orgao: 'SEFAZ Santa Catarina (SC)',
+                cargo: 'Auditor Estadual de Finanças Públicas',
+                esfera: 'Estadual',
+                regiao: 'Sul',
+                escolaridade: 'Formação Específica',
+                status: 'Banca Definida',
+                banca: 'FCC',
+                vagas: '50 + CR',
+                vagasNum: 50,
+                salario: 'R$ 15.112,36 (Base s/ gratificações)',
+                salarioNum: 15112,
+                detalhes: 'FCC contratada. Prova objetiva com 180 questões, incluindo 60 questões de Tecnologia da Informação.'
+            },
+            {
+                id: 'sefaz-rs',
+                orgao: 'SEFAZ Rio Grande do Sul (RS)',
+                cargo: 'Auditor-Fiscal e Analista Tributário',
+                esfera: 'Estadual',
+                regiao: 'Sul',
+                escolaridade: 'Formação Específica',
+                status: 'Comissão Formada',
+                banca: 'A definir (Histórico: Cebraspe)',
+                vagas: '100+ (Estimado)',
+                vagasNum: 100,
+                salario: 'R$ 45.264,91 (AF) / R$ 16.942,33 (AT)',
+                salarioNum: 45264,
+                detalhes: 'Teto remuneratório nacional. Histórico de 3 blocos de provas com eliminações por disciplinas.'
+            },
+            {
+                id: 'sefaz-df',
+                orgao: 'SEFAZ Distrito Federal (DF)',
+                cargo: 'Auditor Fiscal da Receita do DF',
+                esfera: 'Estadual',
+                regiao: 'Centro-Oeste',
+                escolaridade: 'Qualquer Área',
+                status: 'Banca Definida',
+                banca: 'Cebraspe',
+                vagas: '265 (115 + 150 CR)',
+                vagasNum: 265,
+                salario: 'Até R$ 37.000,00',
+                salarioNum: 37000,
+                detalhes: 'Banca Cebraspe contratada. Exige conhecimentos cumulativos de ICMS e ISS.'
+            },
+            {
+                id: 'iss-curitiba',
+                orgao: 'ISS Curitiba (PR)',
+                cargo: 'Auditor Fiscal de Tributos Municipais',
+                esfera: 'Municipal',
+                regiao: 'Sul',
+                escolaridade: 'Formação Específica',
+                status: 'Banca Definida',
+                banca: 'FAFIPA',
+                vagas: '10',
+                vagasNum: 10,
+                salario: 'R$ 16.815,41',
+                salarioNum: 16815,
+                detalhes: 'Banca FAFIPA definida. Prova objetiva (40 Q) e prova de títulos.'
+            },
+            {
+                id: 'iss-rio-verde',
+                orgao: 'ISS Rio Verde (GO)',
+                cargo: 'Auditor Fiscal da Receita Municipal',
+                esfera: 'Municipal',
+                regiao: 'Centro-Oeste',
+                escolaridade: 'Qualquer Área',
+                status: 'Banca Definida',
+                banca: 'UniRV',
+                vagas: '30 (5 + 25 CR)',
+                vagasNum: 30,
+                salario: 'R$ 4.809,00 + Produtividade',
+                salarioNum: 12000,
+                detalhes: 'Retorno de concursos no município após hiato de 20 anos.'
+            },
+            {
+                id: 'iss-guarulhos',
+                orgao: 'ISS Guarulhos (SP)',
+                cargo: 'Auditor Fiscal VI',
+                esfera: 'Municipal',
+                regiao: 'Sudeste',
+                escolaridade: 'Qualquer Área',
+                status: 'Inscrições Encerradas / Em Andamento',
+                banca: 'IBAM',
+                vagas: '10',
+                vagasNum: 10,
+                salario: 'R$ 7.213,33 + Gratificação (~R$ 20k)',
+                salarioNum: 20000,
+                detalhes: 'Banca IBAM. 80 questões objetivas, sem fase discursiva.'
+            },
+            {
+                id: 'iss-santos',
+                orgao: 'ISS Santos (SP)',
+                cargo: 'Auditor Fiscal de Tributos Municipais',
+                esfera: 'Municipal',
+                regiao: 'Sudeste',
+                escolaridade: 'Formação Específica',
+                status: 'Inscrições Encerradas / Em Andamento',
+                banca: 'IBAM',
+                vagas: '2',
+                vagasNum: 2,
+                salario: 'R$ 12.171,25',
+                salarioNum: 12171,
+                detalhes: 'Banca IBAM. 80 questões objetivas + prova de títulos.'
+            },
+            {
+                id: 'iss-taubate',
+                orgao: 'ISS Taubaté (SP)',
+                cargo: 'Auditor Fiscal de Tributos Municipais',
+                esfera: 'Municipal',
+                regiao: 'Sudeste',
+                escolaridade: 'Qualquer Área',
+                status: 'Inscrições Encerradas / Em Andamento',
+                banca: 'IBAM',
+                vagas: '2',
+                vagasNum: 2,
+                salario: 'R$ 10.653,91',
+                salarioNum: 10653,
+                detalhes: 'Banca IBAM. Objetiva + Estudo de Caso discursivo de 30 linhas.'
+            },
+            {
+                id: 'iss-picarras',
+                orgao: 'ISS Balneário Piçarras (SC)',
+                cargo: 'Fiscal Fazendário II',
+                esfera: 'Municipal',
+                regiao: 'Sul',
+                escolaridade: 'Formação Específica',
+                status: 'Inscrições Encerradas / Em Andamento',
+                banca: 'IBAM',
+                vagas: '1 + CR',
+                vagasNum: 1,
+                salario: 'R$ 7.506,69',
+                salarioNum: 7506,
+                detalhes: 'Banca IBAM. Prova objetiva direta de 40 questões.'
+            },
+            {
+                id: 'iss-juizfora',
+                orgao: 'ISS Juiz de Fora (MG)',
+                cargo: 'Auditor Fiscal do Município',
+                esfera: 'Municipal',
+                regiao: 'Sudeste',
+                escolaridade: 'Qualquer Área',
+                status: 'Comissão Formada',
+                banca: 'A definir',
+                vagas: 'A definir',
+                vagasNum: 15,
+                salario: 'R$ 22.520,23',
+                salarioNum: 22520,
+                detalhes: 'Avanço decisivo em 2026. Retorno de certame após 10 anos de vacância.'
+            },
+            {
+                id: 'sefaz-pr',
+                orgao: 'SEFAZ Paraná (PR)',
+                cargo: 'Auditor Fiscal da Receita Estadual',
+                esfera: 'Estadual',
+                regiao: 'Sul',
+                escolaridade: 'Qualquer Área',
+                status: 'Planejamento Iniciado',
+                banca: 'A definir',
+                vagas: '660 (Previstas)',
+                vagasNum: 660,
+                salario: 'R$ 25.000,00 (Estimado)',
+                salarioNum: 25000,
+                detalhes: 'Aguardado para horizonte de médio prazo com alto volume de reposições.'
+            }
+        ];
+
+        // CHART INSTANCES
+        let chartRegiaoInstance = null;
+        let chartStatusInstance = null;
+        let chartSalariosInstance = null;
+        let chartEscolaridadeInstance = null;
+
+        // TAB SWITCHER
+        function switchTab(tabId) {
+            const tabs = ['dashboard', 'matrix', 'analytics', 'boards', 'core', 'comparator'];
+            tabs.forEach(t => {
+                const sec = document.getElementById(`sec-${t}`);
+                const btn = document.getElementById(`tab-${t}`);
+                if (t === tabId) {
+                    sec.classList.remove('hidden');
+                    btn.classList.add('tab-active');
+                    btn.classList.remove('text-slate-300');
+                    btn.classList.add('text-blue-600');
+                } else {
+                    sec.classList.add('hidden');
+                    btn.classList.remove('tab-active');
+                    btn.classList.add('text-slate-300');
+                    btn.classList.remove('text-blue-600');
+                }
+            });
+
+            // Re-render charts if entering dashboard
+            if (tabId === 'dashboard') {
+                setTimeout(renderCharts, 50);
+            }
+        }
+
+        // ACCORDION TOGGLE
+        function toggleAccordion(accId) {
+            const content = document.getElementById(accId);
+            const icon = document.getElementById(`${accId}-icon`);
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.innerHTML = '&#8722;';
+            } else {
+                content.classList.add('hidden');
+                icon.innerHTML = '&#43;';
+            }
+        }
+
+        // RENDER DATA TABLE
+        function renderTable(data) {
+            const tbody = document.getElementById('tableBody');
+            tbody.innerHTML = '';
+
+            data.forEach(item => {
+                let badgeClass = 'bg-slate-100 text-slate-700';
+                if (item.status.includes('Autorizado')) badgeClass = 'bg-amber-100 text-amber-800';
+                else if (item.status.includes('Banca Definida')) badgeClass = 'bg-blue-100 text-blue-800';
+                else if (item.status.includes('Comissão')) badgeClass = 'bg-purple-100 text-purple-800';
+                else if (item.status.includes('Inscrições') || item.status.includes('Andamento')) badgeClass = 'bg-emerald-100 text-emerald-800';
+                else if (item.status.includes('Previsto') || item.status.includes('Planejamento')) badgeClass = 'bg-slate-200 text-slate-800';
+
+                const tr = document.createElement('tr');
+                tr.className = 'hover:bg-slate-50 transition border-b border-slate-100';
+                tr.innerHTML = `
+                    <td class="py-3 px-4 font-bold text-slate-900">
+                        ${item.orgao}
+                        <span class="block text-[11px] font-normal text-slate-500 mt-0.5">${item.cargo}</span>
+                    </td>
+                    <td class="py-3 px-3">${item.esfera}</td>
+                    <td class="py-3 px-3"><span class="px-2 py-0.5 rounded text-xs bg-slate-100 text-slate-700">${item.regiao}</span></td>
+                    <td class="py-3 px-3 font-medium text-xs">${item.escolaridade}</td>
+                    <td class="py-3 px-3"><span class="px-2.5 py-1 rounded-full text-[11px] font-bold ${badgeClass}">${item.status}</span></td>
+                    <td class="py-3 px-3 font-semibold text-slate-800">${item.banca}</td>
+                    <td class="py-3 px-3 font-bold text-blue-700">${item.vagas}</td>
+                    <td class="py-3 px-3 font-extrabold text-slate-900">${item.salario}</td>
+                `;
+                tbody.appendChild(tr);
+            });
+
+            document.getElementById('table-count').innerHTML = `Exibindo <strong class="text-slate-800">${data.length}</strong> certames`;
+        }
+
+        // FILTER MATRIX FUNCTION
+        function applyMatrixFilters() {
+            const searchVal = document.getElementById('filterSearch').value.toLowerCase();
+            const esferaVal = document.getElementById('filterEsfera').value;
+            const regiaoVal = document.getElementById('filterRegiao').value;
+            const escolaridadeVal = document.getElementById('filterEscolaridade').value;
+
+            const filtered = certamesData.filter(item => {
+                const matchesSearch = item.orgao.toLowerCase().includes(searchVal) || item.cargo.toLowerCase().includes(searchVal) || item.banca.toLowerCase().includes(searchVal);
+                const matchesEsfera = (esferaVal === 'all') || (item.esfera === esferaVal);
+                const matchesRegiao = (regiaoVal === 'all') || (item.regiao === regiaoVal);
+                const matchesEscolaridade = (escolaridadeVal === 'all') || 
+                    (escolaridadeVal === 'Qualquer Área' && item.escolaridade.includes('Qualquer')) ||
+                    (escolaridadeVal === 'Formação Específica' && item.escolaridade.includes('Específica'));
+
+                return matchesSearch && matchesEsfera && matchesRegiao && matchesEscolaridade;
+            });
+
+            renderTable(filtered);
+        }
+
+        function resetMatrixFilters() {
+            document.getElementById('filterSearch').value = '';
+            document.getElementById('filterEsfera').value = 'all';
+            document.getElementById('filterRegiao').value = 'all';
+            document.getElementById('filterEscolaridade').value = 'all';
+            renderTable(certamesData);
+        }
+
+        // SORT TABLE
+        let sortDirections = {};
+        function sortTable(colIndex) {
+            const keys = ['orgao', 'esfera', 'regiao', 'escolaridade', 'status', 'banca', 'vagasNum', 'salarioNum'];
+            const key = keys[colIndex];
+            
+            sortDirections[colIndex] = !sortDirections[colIndex];
+            const asc = sortDirections[colIndex];
+
+            const sorted = [...certamesData].sort((a, b) => {
+                let valA = a[key];
+                let valB = b[key];
+                
+                if (typeof valA === 'string') {
+                    return asc ? valA.localeCompare(valB) : valB.localeCompare(valA);
+                } else {
+                    return asc ? valA - valB : valB - valA;
+                }
+            });
+
+            renderTable(sorted);
+        }
+
+        // INITIALIZE COMPARATOR OPTIONS
+        function initComparator() {
+            const sel1 = document.getElementById('compSelect1');
+            const sel2 = document.getElementById('compSelect2');
+
+            sel1.innerHTML = '';
+            sel2.innerHTML = '';
+
+            certamesData.forEach((item, idx) => {
+                const opt1 = document.createElement('option');
+                opt1.value = item.id;
+                opt1.textContent = `${item.orgao} (${item.esfera})`;
+                if (idx === 0) opt1.selected = true;
+                sel1.appendChild(opt1);
+
+                const opt2 = document.createElement('option');
+                opt2.value = item.id;
+                opt2.textContent = `${item.orgao} (${item.esfera})`;
+                if (idx === 3) opt2.selected = true; // Default second selection
+                sel2.appendChild(opt2);
+            });
+
+            renderComparator();
+        }
+
+        function renderComparator() {
+            const id1 = document.getElementById('compSelect1').value;
+            const id2 = document.getElementById('compSelect2').value;
+
+            const item1 = certamesData.find(x => x.id === id1);
+            const item2 = certamesData.find(x => x.id === id2);
+
+            const out = document.getElementById('comparatorOutput');
+            out.innerHTML = `
+                ${createComparatorCard(item1, 'Certame A')}
+                ${createComparatorCard(item2, 'Certame B')}
+            `;
+        }
+
+        function createComparatorCard(item, label) {
+            if (!item) return '';
+            return `
+                <div class="bg-white p-6 rounded-2xl border-2 border-blue-500/30 shadow-sm space-y-4">
+                    <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+                        <span class="px-2.5 py-1 rounded bg-blue-100 text-blue-800 text-xs font-bold uppercase">${label}</span>
+                        <span class="text-xs font-semibold text-slate-500">${item.esfera} • ${item.regiao}</span>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-extrabold text-slate-900">${item.orgao}</h3>
+                        <p class="text-xs text-slate-500">${item.cargo}</p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3 pt-2">
+                        <div class="bg-slate-50 p-3 rounded-xl border border-slate-100">
+                            <span class="block text-[10px] text-slate-400 font-bold uppercase">Remuneração Inicial</span>
+                            <span class="text-sm font-extrabold text-emerald-600">${item.salario}</span>
+                        </div>
+                        <div class="bg-slate-50 p-3 rounded-xl border border-slate-100">
+                            <span class="block text-[10px] text-slate-400 font-bold uppercase">Vagas Mapeadas</span>
+                            <span class="text-sm font-extrabold text-blue-600">${item.vagas}</span>
+                        </div>
+                    </div>
+                    <div class="space-y-2 text-xs text-slate-600 pt-2 border-t border-slate-100">
+                        <p><strong>Requisito:</strong> ${item.escolaridade}</p>
+                        <p><strong>Status Processual:</strong> ${item.status}</p>
+                        <p><strong>Banca Organizadora:</strong> ${item.banca}</p>
+                        <p class="bg-slate-50 p-3 rounded-lg border border-slate-200 text-slate-600 text-[11px] leading-relaxed mt-2">${item.detalhes}</p>
+                    </div>
+                </div>
+            `;
+        }
+
+        // CHART.JS RENDERING LOGIC
+        function renderCharts() {
+            // Chart 1: Regiões (Bar)
+            const regiaoCounts = {};
+            certamesData.forEach(c => {
+                regiaoCounts[c.regiao] = (regiaoCounts[c.regiao] || 0) + (c.vagasNum || 10);
+            });
+
+            const ctxReg = document.getElementById('chartRegiao').getContext('2d');
+            if (chartRegiaoInstance) chartRegiaoInstance.destroy();
+            chartRegiaoInstance = new Chart(ctxReg, {
+                type: 'bar',
+                data: {
+                    labels: Object.keys(regiaoCounts),
+                    datasets: [{
+                        label: 'Vagas Estimadas',
+                        data: Object.values(regiaoCounts),
+                        backgroundColor: ['#2563eb', '#0d9488', '#d97706', '#8b5cf6', '#ec4899', '#059669'],
+                        borderRadius: 8
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { display: false } },
+                    scales: {
+                        y: { beginAtZero: true, grid: { color: '#f1f5f9' } },
+                        x: { grid: { display: false } }
+                    }
+                }
+            });
+
+            // Chart 2: Status (Doughnut)
+            const statusCounts = {};
+            certamesData.forEach(c => {
+                let st = 'Em Planejamento';
+                if (c.status.includes('Banca')) st = 'Banca Definida';
+                else if (c.status.includes('Autorizado')) st = 'Autorizado';
+                else if (c.status.includes('Comissão')) st = 'Comissão Formada';
+                else if (c.status.includes('Inscrições') || c.status.includes('Andamento')) st = 'Inscrições / Em Andamento';
+                statusCounts[st] = (statusCounts[st] || 0) + 1;
+            });
+
+            const ctxStatus = document.getElementById('chartStatus').getContext('2d');
+            if (chartStatusInstance) chartStatusInstance.destroy();
+            chartStatusInstance = new Chart(ctxStatus, {
+                type: 'doughnut',
+                data: {
+                    labels: Object.keys(statusCounts),
+                    datasets: [{
+                        data: Object.values(statusCounts),
+                        backgroundColor: ['#2563eb', '#0d9488', '#d97706', '#059669', '#64748b']
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { position: 'bottom', labels: { boxWidth: 12, font: { size: 11 } } }
+                    }
+                }
+            });
+
+            // Chart 3: Salários (Horizontal Bar - Top 6)
+            const topSalarios = [...certamesData]
+                .sort((a,b) => b.salarioNum - a.salarioNum)
+                .slice(0, 6);
+
+            const ctxSal = document.getElementById('chartSalarios').getContext('2d');
+            if (chartSalariosInstance) chartSalariosInstance.destroy();
+            chartSalariosInstance = new Chart(ctxSal, {
+                type: 'bar',
+                data: {
+                    labels: topSalarios.map(s => s.orgao.split('(')[0].trim()),
+                    datasets: [{
+                        label: 'Remuneração Inicial (R$)',
+                        data: topSalarios.map(s => s.salarioNum),
+                        backgroundColor: '#d97706',
+                        borderRadius: 6
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { display: false } },
+                    scales: {
+                        x: { beginAtZero: true, grid: { color: '#f1f5f9' } },
+                        y: { grid: { display: false } }
+                    }
+                }
+            });
+
+            // Chart 4: Escolaridade (Pie)
+            const escCounts = { 'Qualquer Área': 0, 'Formação Específica': 0 };
+            certamesData.forEach(c => {
+                if (c.escolaridade.includes('Qualquer')) escCounts['Qualquer Área']++;
+                else escCounts['Formação Específica']++;
+            });
+
+            const ctxEsc = document.getElementById('chartEscolaridade').getContext('2d');
+            if (chartEscolaridadeInstance) chartEscolaridadeInstance.destroy();
+            chartEscolaridadeInstance = new Chart(ctxEsc, {
+                type: 'pie',
+                data: {
+                    labels: Object.keys(escCounts),
+                    datasets: [{
+                        data: Object.values(escCounts),
+                        backgroundColor: ['#8b5cf6', '#0284c7']
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { position: 'bottom', labels: { boxWidth: 12, font: { size: 11 } } }
+                    }
+                }
+            });
+        }
+
+        // EVENT LISTENERS & INITIALIZATION
+        document.addEventListener('DOMContentLoaded', () => {
+            // Render Table
+            renderTable(certamesData);
+
+            // Filter Event Listeners
+            document.getElementById('filterSearch').addEventListener('input', applyMatrixFilters);
+            document.getElementById('filterEsfera').addEventListener('change', applyMatrixFilters);
+            document.getElementById('filterRegiao').addEventListener('change', applyMatrixFilters);
+            document.getElementById('filterEscolaridade').addEventListener('change', applyMatrixFilters);
+
+            // Comparator Listeners
+            document.getElementById('compSelect1').addEventListener('change', renderComparator);
+            document.getElementById('compSelect2').addEventListener('change', renderComparator);
+
+            // Init Comparator
+            initComparator();
+
+            // Initial Charts Render
+            renderCharts();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,1891 @@
+[
+ {
+  "id": "ppb-001",
+  "materia": "Políticas Públicas",
+  "tema": "Conceitos e ciclo de políticas públicas",
+  "assunto": "Definição de política pública",
+  "enunciado": "Política pública pode ser definida como:",
+  "alternativas": {
+   "A": "o conjunto de normas jurídicas editadas pelo Poder Legislativo",
+   "B": "um conjunto de decisões e ações do Estado, em interação com atores sociais, dirigido ao enfrentamento de um problema considerado público",
+   "C": "a atuação exclusiva de organizações da sociedade civil em áreas sociais",
+   "D": "toda decisão tomada por autoridade governamental, ainda que sem finalidade coletiva",
+   "E": "o orçamento anual aprovado para cada órgão da administração"
+  },
+  "gabarito": "B",
+  "justificativa": "A definição articula três elementos: intencionalidade pública, ação do Estado e existência de um problema socialmente construído como coletivo. A ausência de ação também pode configurar política pública, na modalidade de não decisão.",
+  "nivel": 1,
+  "verbetes": [
+   "politicas-publicas-conceito"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-002",
+  "materia": "Políticas Públicas",
+  "tema": "Conceitos e ciclo de políticas públicas",
+  "assunto": "Etapas do ciclo",
+  "enunciado": "O ciclo de políticas públicas, em sua formulação clássica, compreende as etapas de:",
+  "alternativas": {
+   "A": "planejamento, organização, direção e controle",
+   "B": "elaboração, votação, sanção e publicação",
+   "C": "diagnóstico, prognóstico e prescrição",
+   "D": "identificação do problema, formação da agenda, formulação de alternativas, tomada de decisão, implementação e avaliação",
+   "E": "empenho, liquidação e pagamento"
+  },
+  "gabarito": "D",
+  "justificativa": "O ciclo é modelo analítico, e não descrição fiel do que ocorre na prática: as etapas se sobrepõem, retroalimentam-se e nem sempre seguem a sequência proposta.",
+  "nivel": 1,
+  "verbetes": [
+   "ciclo-de-politicas"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-003",
+  "materia": "Políticas Públicas",
+  "tema": "Conceitos e ciclo de políticas públicas",
+  "assunto": "Problema público",
+  "enunciado": "A caracterização de determinada situação como problema público depende:",
+  "alternativas": {
+   "A": "da existência de recursos orçamentários disponíveis",
+   "B": "exclusivamente da gravidade objetiva da situação",
+   "C": "de previsão expressa em lei que a defina como problema",
+   "D": "de sua construção social como questão que exige resposta coletiva, e não apenas da existência objetiva de uma dificuldade",
+   "E": "da decisão isolada do dirigente máximo do órgão competente"
+  },
+  "gabarito": "D",
+  "justificativa": "Situações graves podem permanecer fora da agenda por décadas, enquanto outras menos severas mobilizam resposta rápida. A diferença está na capacidade de atores em construir a questão como problema coletivo.",
+  "nivel": 1,
+  "verbetes": [
+   "politicas-publicas-conceito",
+   "agenda-governamental"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-004",
+  "materia": "Políticas Públicas",
+  "tema": "Conceitos e ciclo de políticas públicas",
+  "assunto": "Atores das políticas públicas",
+  "enunciado": "Participam do processo de políticas públicas, como atores relevantes:",
+  "alternativas": {
+   "A": "unicamente os beneficiários diretos de cada política",
+   "B": "apenas os parlamentares eleitos",
+   "C": "exclusivamente os ocupantes de cargos no Poder Executivo",
+   "D": "somente os servidores públicos de carreira",
+   "E": "agentes estatais dos três poderes e atores não estatais, como organizações da sociedade civil, movimentos sociais, empresas e meios de comunicação"
+  },
+  "gabarito": "E",
+  "justificativa": "A pluralidade de atores explica por que a formulação e a implementação envolvem negociação e conflito, e não apenas a aplicação técnica de uma decisão previamente definida.",
+  "nivel": 1,
+  "verbetes": [
+   "politicas-publicas-conceito"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-005",
+  "materia": "Políticas Públicas",
+  "tema": "Conceitos e ciclo de políticas públicas",
+  "assunto": "Distinção entre polity, politics e policy",
+  "enunciado": "No estudo das políticas públicas, o termo policy designa:",
+  "alternativas": {
+   "A": "o regime jurídico aplicável aos servidores",
+   "B": "o conteúdo concreto das decisões e programas governamentais",
+   "C": "a organização administrativa dos órgãos públicos",
+   "D": "as instituições e regras que estruturam o sistema político",
+   "E": "os processos de disputa e competição pelo poder"
+  },
+  "gabarito": "B",
+  "justificativa": "Polity refere-se à dimensão institucional; politics, aos processos de disputa política; policy, ao conteúdo substantivo das ações. As três dimensões se influenciam mutuamente.",
+  "nivel": 1,
+  "verbetes": [
+   "politicas-publicas-conceito"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-006",
+  "materia": "Políticas Públicas",
+  "tema": "Conceitos e ciclo de políticas públicas",
+  "assunto": "Avaliação como etapa do ciclo",
+  "enunciado": "No ciclo de políticas públicas, a avaliação cumpre a função de:",
+  "alternativas": {
+   "A": "substituir a etapa de implementação em políticas complexas",
+   "B": "definir os objetivos que a política deveria ter alcançado",
+   "C": "encerrar definitivamente o processo, sem repercussão sobre decisões futuras",
+   "D": "produzir informação sobre desempenho e resultados, retroalimentando as demais etapas e podendo levar à manutenção, ao ajuste ou à extinção da política",
+   "E": "verificar apenas a regularidade formal dos gastos realizados"
+  },
+  "gabarito": "D",
+  "justificativa": "A retroalimentação é o que torna o modelo cíclico, e não linear. Avaliação restrita à conformidade dos gastos é auditoria, função distinta e complementar.",
+  "nivel": 1,
+  "verbetes": [
+   "ciclo-de-politicas",
+   "avaliacao-de-politicas"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-007",
+  "materia": "Políticas Públicas",
+  "tema": "Conceitos e ciclo de políticas públicas",
+  "assunto": "Tipologia de Lowi",
+  "enunciado": "Na tipologia de Theodore Lowi, as políticas redistributivas caracterizam-se por:",
+  "alternativas": {
+   "A": "distribuir benefícios de forma dispersa, com custos difusos e baixo conflito",
+   "B": "estabelecer regras de conduta para setores específicos",
+   "C": "deslocar recursos de um grupo social para outro, gerando conflito mais intenso por envolver perdedores identificáveis",
+   "D": "definir as competências e procedimentos das próprias instituições",
+   "E": "beneficiar exclusivamente grupos organizados de alta renda"
+  },
+  "gabarito": "C",
+  "justificativa": "As distributivas geram baixo conflito por dispersarem custos; as regulatórias impõem obrigações a setores determinados; as constitutivas definem as regras do jogo institucional.",
+  "nivel": 2,
+  "verbetes": [
+   "tipologia-de-politicas"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-008",
+  "materia": "Políticas Públicas",
+  "tema": "Conceitos e ciclo de políticas públicas",
+  "assunto": "Racionalidade limitada",
+  "enunciado": "A crítica de Herbert Simon ao modelo racional de decisão sustenta que o decisor:",
+  "alternativas": {
+   "A": "decide exclusivamente com base em preferências pessoais",
+   "B": "opera sob restrições de informação, tempo e capacidade cognitiva, buscando soluções satisfatórias em vez de ótimas",
+   "C": "elimina a incerteza por meio de modelos quantitativos",
+   "D": "consegue calcular com precisão todas as consequências de suas escolhas",
+   "E": "sempre identifica e compara todas as alternativas disponíveis"
+  },
+  "gabarito": "B",
+  "justificativa": "O conceito de racionalidade limitada fundamenta abordagens posteriores, como o incrementalismo, que descreve a decisão como sucessão de ajustes marginais a partir da situação existente.",
+  "nivel": 2,
+  "verbetes": [
+   "ciclo-de-politicas",
+   "politicas-publicas-conceito"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-009",
+  "materia": "Políticas Públicas",
+  "tema": "Conceitos e ciclo de políticas públicas",
+  "assunto": "Incrementalismo",
+  "enunciado": "O modelo incremental de análise de políticas públicas, associado a Charles Lindblom, sustenta que as decisões governamentais:",
+  "alternativas": {
+   "A": "rompem periodicamente com todo o legado das políticas anteriores",
+   "B": "decorrem de escolha ótima entre alternativas exaustivamente comparadas",
+   "C": "prescindem de qualquer processo de negociação política",
+   "D": "são tomadas de forma isolada por especialistas técnicos",
+   "E": "resultam de ajustes marginais sobre políticas já existentes, produto de negociação entre atores, e não de análise abrangente de todas as alternativas"
+  },
+  "gabarito": "E",
+  "justificativa": "O incrementalismo explica a estabilidade orçamentária observada entre exercícios sucessivos. Sua limitação é não dar conta de mudanças abruptas, lacuna que modelos posteriores buscaram preencher.",
+  "nivel": 2,
+  "verbetes": [
+   "ciclo-de-politicas"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-010",
+  "materia": "Políticas Públicas",
+  "tema": "Conceitos e ciclo de políticas públicas",
+  "assunto": "Modelo de múltiplos fluxos",
+  "enunciado": "No modelo de múltiplos fluxos de John Kingdon, uma questão ascende à agenda decisória quando:",
+  "alternativas": {
+   "A": "há disponibilidade orçamentária declarada pelo órgão central",
+   "B": "convergem os fluxos de problemas, de soluções e da política, abrindo uma janela de oportunidade aproveitada por um empreendedor de políticas",
+   "C": "a solução técnica ideal é identificada por especialistas",
+   "D": "o Poder Legislativo aprova lei específica sobre o tema",
+   "E": "o problema atinge gravidade objetiva suficiente, independentemente de outros fatores"
+  },
+  "gabarito": "B",
+  "justificativa": "Os fluxos correm independentemente e a convergência é episódica. Isso explica por que soluções já formuladas podem aguardar anos até que um evento focalizador ou mudança de governo abra a janela.",
+  "nivel": 2,
+  "verbetes": [
+   "multiplos-fluxos",
+   "agenda-governamental"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-011",
+  "materia": "Políticas Públicas",
+  "tema": "Conceitos e ciclo de políticas públicas",
+  "assunto": "Dependência de trajetória",
+  "enunciado": "O conceito de dependência de trajetória, aplicado às políticas públicas, indica que:",
+  "alternativas": {
+   "A": "decisões tomadas no passado restringem as alternativas viáveis no presente, tornando custosa a mudança de rumo",
+   "B": "as políticas podem ser integralmente redesenhadas a cada mudança de governo",
+   "C": "o desenho institucional não influencia os resultados obtidos",
+   "D": "as escolhas anteriores são irrelevantes para a formulação atual",
+   "E": "toda política tende a produzir os mesmos resultados no longo prazo"
+  },
+  "gabarito": "A",
+  "justificativa": "Investimentos já realizados, expectativas criadas e arranjos institucionais consolidados elevam o custo de reversão, o que ajuda a explicar a resiliência de políticas mesmo diante de avaliações desfavoráveis.",
+  "nivel": 2,
+  "verbetes": [
+   "politicas-publicas-conceito"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-012",
+  "materia": "Políticas Públicas",
+  "tema": "Conceitos e ciclo de políticas públicas",
+  "assunto": "Falhas de mercado",
+  "enunciado": "A justificativa econômica clássica para a intervenção estatal por meio de políticas públicas apoia-se na existência de:",
+  "alternativas": {
+   "A": "excesso de concorrência entre agentes privados",
+   "B": "insuficiência de tributação sobre o consumo",
+   "C": "falhas de mercado, como externalidades, bens públicos, assimetria de informação e poder de monopólio",
+   "D": "ausência de instituições financeiras no território",
+   "E": "predomínio de contratos formais entre particulares"
+  },
+  "gabarito": "C",
+  "justificativa": "A justificativa econômica convive com justificativas de equidade e de direitos: mesmo mercados eficientes podem produzir distribuições socialmente inaceitáveis, o que fundamenta a ação redistributiva.",
+  "nivel": 2,
+  "verbetes": [
+   "politicas-publicas-conceito"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-013",
+  "materia": "Políticas Públicas",
+  "tema": "Conceitos e ciclo de políticas públicas",
+  "assunto": "Equilíbrio pontuado",
+  "enunciado": "O modelo do equilíbrio pontuado, aplicado às políticas públicas, procura explicar:",
+  "alternativas": {
+   "A": "a substituição integral das políticas a cada ciclo eleitoral",
+   "B": "a impossibilidade de qualquer mudança nas políticas consolidadas",
+   "C": "a ocorrência de mudanças graduais e constantes em ritmo uniforme",
+   "D": "a irrelevância das instituições no processo decisório",
+   "E": "a coexistência de longos períodos de estabilidade incremental com momentos episódicos de mudança abrupta"
+  },
+  "gabarito": "E",
+  "justificativa": "O modelo complementa o incrementalismo, que descreve bem a estabilidade mas não as rupturas. Mudanças na imagem da política e no espaço institucional onde ela é discutida ajudam a produzir as pontuações.",
+  "nivel": 2,
+  "verbetes": [
+   "ciclo-de-politicas"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-014",
+  "materia": "Políticas Públicas",
+  "tema": "Conceitos e ciclo de políticas públicas",
+  "assunto": "Não decisão",
+  "enunciado": "O conceito de não decisão, no estudo das políticas públicas, refere-se:",
+  "alternativas": {
+   "A": "à decisão de manter inalterada uma política já avaliada",
+   "B": "à inexistência de autoridade competente para decidir sobre o tema",
+   "C": "à capacidade de atores com poder de impedir que determinadas questões ingressem na agenda ou sejam objeto de deliberação",
+   "D": "ao adiamento formal de uma votação por questão regimental",
+   "E": "à ausência involuntária de informação sobre determinado problema"
+  },
+  "gabarito": "C",
+  "justificativa": "O conceito evidencia uma face menos visível do poder: mais eficaz que vencer uma disputa é impedir que ela seja travada, mantendo a questão fora do debate público.",
+  "nivel": 2,
+  "verbetes": [
+   "agenda-governamental",
+   "politicas-publicas-conceito"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-015",
+  "materia": "Políticas Públicas",
+  "tema": "Conceitos e ciclo de políticas públicas",
+  "assunto": "Coalizões de defesa",
+  "enunciado": "O modelo de coalizões de defesa, formulado por Paul Sabatier, propõe que a mudança em um subsistema de política ocorre:",
+  "alternativas": {
+   "A": "de forma automática após cada avaliação de resultados",
+   "B": "exclusivamente em razão de mudanças na conjuntura econômica",
+   "C": "apenas quando há substituição integral dos servidores envolvidos",
+   "D": "pela disputa entre coalizões que compartilham crenças e recursos, sendo as crenças do núcleo profundo resistentes a alteração no curto prazo",
+   "E": "por decisão unilateral do dirigente máximo do setor"
+  },
+  "gabarito": "D",
+  "justificativa": "O modelo hierarquiza as crenças em núcleo profundo, núcleo da política e aspectos secundários. Aprendizado orientado por evidências tende a alterar apenas os aspectos secundários.",
+  "nivel": 3,
+  "verbetes": [
+   "ciclo-de-politicas"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-016",
+  "materia": "Políticas Públicas",
+  "tema": "Conceitos e ciclo de políticas públicas",
+  "assunto": "Limites do modelo do ciclo",
+  "enunciado": "A principal crítica dirigida ao modelo do ciclo de políticas públicas é a de que ele:",
+  "alternativas": {
+   "A": "impede a comparação entre políticas de setores distintos",
+   "B": "sugere uma sequência linear e ordenada que raramente corresponde ao processo real, no qual as etapas se sobrepõem e interagem",
+   "C": "exclui a etapa de avaliação de seu escopo analítico",
+   "D": "desconsidera a existência de etapas no processo de políticas",
+   "E": "atribui excessiva importância aos atores não estatais"
+  },
+  "gabarito": "B",
+  "justificativa": "A crítica não invalida o modelo como instrumento didático e analítico: sua utilidade está em organizar a observação, desde que não seja tomado como descrição fiel da realidade.",
+  "nivel": 3,
+  "verbetes": [
+   "ciclo-de-politicas"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-017",
+  "materia": "Políticas Públicas",
+  "tema": "Conceitos e ciclo de políticas públicas",
+  "assunto": "Instrumentos de políticas públicas",
+  "enunciado": "A escolha dos instrumentos de uma política pública, entre regulação, gasto direto, incentivos tributários, transferências e informação:",
+  "alternativas": {
+   "A": "independe do problema que a política pretende enfrentar",
+   "B": "é decisão puramente técnica, sem repercussões políticas",
+   "C": "não é neutra, pois cada instrumento distribui custos e benefícios de modo distinto e favorece determinados atores",
+   "D": "é determinada exclusivamente pela legislação orçamentária",
+   "E": "deve recair sempre sobre o gasto direto, por sua maior efetividade"
+  },
+  "gabarito": "C",
+  "justificativa": "Incentivos tributários, por exemplo, produzem renúncia de receita menos visível que o gasto direto e escapam ao debate orçamentário anual, o que os torna politicamente atrativos e menos transparentes.",
+  "nivel": 3,
+  "verbetes": [
+   "politicas-publicas-conceito",
+   "implementacao"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-018",
+  "materia": "Políticas Públicas",
+  "tema": "Conceitos e ciclo de políticas públicas",
+  "assunto": "Políticas de Estado e políticas de governo",
+  "enunciado": "A distinção entre políticas de Estado e políticas de governo apoia-se na ideia de que as políticas de Estado:",
+  "alternativas": {
+   "A": "não admitem qualquer forma de revisão ou aperfeiçoamento",
+   "B": "são definidas exclusivamente pelo Poder Judiciário",
+   "C": "apresentam maior continuidade e institucionalização, atravessando alternâncias de mandato, em geral por estarem ancoradas em normas permanentes e arranjos consolidados",
+   "D": "prescindem de qualquer previsão orçamentária",
+   "E": "possuem vigência limitada ao mandato de quem as instituiu"
+  },
+  "gabarito": "C",
+  "justificativa": "A fronteira entre as duas categorias é gradual, não absoluta. Vinculações constitucionais de recursos e sistemas nacionais com participação social são mecanismos que favorecem a institucionalização.",
+  "nivel": 3,
+  "verbetes": [
+   "politicas-publicas-conceito"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-019",
+  "materia": "Políticas Públicas",
+  "tema": "Formulação e agenda",
+  "assunto": "Agenda governamental",
+  "enunciado": "Denomina-se agenda governamental:",
+  "alternativas": {
+   "A": "a relação de compromissos oficiais dos dirigentes públicos",
+   "B": "o calendário de reuniões dos conselhos setoriais",
+   "C": "a totalidade dos problemas existentes na sociedade",
+   "D": "o conjunto de temas que recebem atenção efetiva dos formuladores de política em determinado momento",
+   "E": "o cronograma de execução orçamentária do exercício"
+  },
+  "gabarito": "D",
+  "justificativa": "A agenda sistêmica reúne os temas percebidos como merecedores de atenção pública; a governamental, os que efetivamente ocupam os formuladores; a decisória, aqueles prestes a ser objeto de decisão.",
+  "nivel": 1,
+  "verbetes": [
+   "agenda-governamental"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-020",
+  "materia": "Políticas Públicas",
+  "tema": "Formulação e agenda",
+  "assunto": "Eventos focalizadores",
+  "enunciado": "Desastres, crises e episódios de grande repercussão atuam, no processo de políticas públicas, como:",
+  "alternativas": {
+   "A": "fatores irrelevantes para a definição de prioridades",
+   "B": "obstáculos que retiram temas da agenda governamental",
+   "C": "elementos que substituem a necessidade de formulação de alternativas",
+   "D": "instrumentos formais de avaliação de políticas",
+   "E": "eventos focalizadores, capazes de deslocar rapidamente um tema para o centro da agenda"
+  },
+  "gabarito": "E",
+  "justificativa": "O efeito costuma ser intenso mas transitório: passada a comoção, a atenção se dispersa, o que explica por que respostas legislativas apressadas nem sempre se traduzem em implementação efetiva.",
+  "nivel": 1,
+  "verbetes": [
+   "agenda-governamental",
+   "multiplos-fluxos"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-021",
+  "materia": "Políticas Públicas",
+  "tema": "Formulação e agenda",
+  "assunto": "Formulação de alternativas",
+  "enunciado": "Na etapa de formulação de alternativas, cabe aos envolvidos:",
+  "alternativas": {
+   "A": "identificar e examinar diferentes cursos de ação capazes de enfrentar o problema, considerando viabilidade técnica, política e orçamentária",
+   "B": "distribuir os recursos entre os órgãos executores",
+   "C": "aferir os resultados alcançados pela política já implantada",
+   "D": "executar diretamente as ações previamente definidas em lei",
+   "E": "eleger os beneficiários que receberão o serviço"
+  },
+  "gabarito": "A",
+  "justificativa": "A viabilidade política costuma ser tão determinante quanto a técnica: alternativas tecnicamente superiores são frequentemente descartadas por enfrentarem resistência de atores com poder de veto.",
+  "nivel": 1,
+  "verbetes": [
+   "formulacao-de-politicas"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-022",
+  "materia": "Políticas Públicas",
+  "tema": "Formulação e agenda",
+  "assunto": "Participação social na formulação",
+  "enunciado": "A participação social na formulação de políticas públicas, por meio de conselhos, conferências e consultas:",
+  "alternativas": {
+   "A": "dispensa a análise técnica das alternativas consideradas",
+   "B": "é vedada nas políticas que envolvam recursos federais",
+   "C": "tem caráter meramente cerimonial, sem efeito sobre o desenho da política",
+   "D": "amplia a legitimidade das decisões e incorpora conhecimento sobre a realidade dos destinatários, sem substituir a responsabilidade decisória dos órgãos competentes",
+   "E": "transfere integralmente a decisão aos participantes convocados"
+  },
+  "gabarito": "D",
+  "justificativa": "O conhecimento situado dos destinatários costuma revelar obstáculos de implementação invisíveis ao formulador central, como barreiras de acesso e incompatibilidades com a rotina do público-alvo.",
+  "nivel": 1,
+  "verbetes": [
+   "formulacao-de-politicas"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-023",
+  "materia": "Políticas Públicas",
+  "tema": "Formulação e agenda",
+  "assunto": "Definição do problema",
+  "enunciado": "A forma como um problema público é definido:",
+  "alternativas": {
+   "A": "deve ser evitada até a conclusão da etapa de avaliação",
+   "B": "cabe exclusivamente aos técnicos do órgão responsável",
+   "C": "é irrelevante para as alternativas posteriormente formuladas",
+   "D": "decorre automaticamente dos dados estatísticos disponíveis",
+   "E": "condiciona o conjunto de soluções consideradas legítimas, razão pela qual a disputa pela definição é parte central do processo político"
+  },
+  "gabarito": "E",
+  "justificativa": "Definir a evasão escolar como problema de desinteresse do estudante ou como problema de inadequação da oferta conduz a políticas inteiramente distintas, ainda que o fenômeno observado seja o mesmo.",
+  "nivel": 2,
+  "verbetes": [
+   "agenda-governamental",
+   "formulacao-de-politicas"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-024",
+  "materia": "Políticas Públicas",
+  "tema": "Formulação e agenda",
+  "assunto": "Empreendedor de políticas",
+  "enunciado": "O empreendedor de políticas, na literatura sobre agenda, caracteriza-se por:",
+  "alternativas": {
+   "A": "investir tempo, reputação e recursos na defesa de determinada solução, aguardando o momento oportuno para associá-la a um problema em ascensão",
+   "B": "representar formalmente os beneficiários da política",
+   "C": "atuar apenas na etapa de implementação da política",
+   "D": "elaborar exclusivamente estudos técnicos, sem atuação política",
+   "E": "ocupar necessariamente cargo de direção no Poder Executivo"
+  },
+  "gabarito": "A",
+  "justificativa": "O empreendedor pode estar dentro ou fora do governo: pesquisadores, dirigentes de organizações civis e parlamentares frequentemente exercem esse papel, cuja marca é a persistência ao longo do tempo.",
+  "nivel": 2,
+  "verbetes": [
+   "multiplos-fluxos",
+   "agenda-governamental"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-025",
+  "materia": "Políticas Públicas",
+  "tema": "Formulação e agenda",
+  "assunto": "Análise de impacto regulatório",
+  "enunciado": "A análise de impacto regulatório, exigida na edição de atos normativos de interesse geral, consiste em:",
+  "alternativas": {
+   "A": "avaliar previamente os possíveis efeitos da proposta e comparar alternativas de ação, inclusive a de não regular",
+   "B": "estimar a arrecadação decorrente da nova regulamentação",
+   "C": "verificar a constitucionalidade formal do ato proposto",
+   "D": "auditar os resultados obtidos após a vigência da norma",
+   "E": "consultar obrigatoriamente o setor econômico afetado, com efeito vinculante"
+  },
+  "gabarito": "A",
+  "justificativa": "A inclusão da alternativa de não regular é elemento central do instrumento: nem todo problema regulatório se resolve pela edição de nova norma, e a sobreposição normativa pode agravá-lo.",
+  "nivel": 2,
+  "verbetes": [
+   "formulacao-de-politicas",
+   "avaliacao-de-politicas"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-026",
+  "materia": "Políticas Públicas",
+  "tema": "Formulação e agenda",
+  "assunto": "Decisão baseada em evidências",
+  "enunciado": "A formulação de políticas baseada em evidências pressupõe que:",
+  "alternativas": {
+   "A": "as preferências dos formuladores sejam irrelevantes",
+   "B": "as evidências determinem automaticamente a decisão a ser tomada",
+   "C": "dados, avaliações e conhecimento acumulado informem as escolhas, sem eliminar a dimensão valorativa e política inerente à decisão",
+   "D": "a decisão deva ser adiada até a obtenção de certeza científica",
+   "E": "apenas estudos experimentais sejam considerados válidos"
+  },
+  "gabarito": "C",
+  "justificativa": "Evidências informam sobre meios e consequências prováveis, mas não resolvem escolhas entre valores concorrentes, como equidade e eficiência, que permanecem no campo da deliberação política.",
+  "nivel": 2,
+  "verbetes": [
+   "formulacao-de-politicas",
+   "avaliacao-de-politicas"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-027",
+  "materia": "Políticas Públicas",
+  "tema": "Formulação e agenda",
+  "assunto": "Público-alvo e focalização",
+  "enunciado": "A opção por políticas focalizadas, em contraste com políticas universais:",
+  "alternativas": {
+   "A": "assegura maior sustentação política que as políticas universais",
+   "B": "produz sempre resultados superiores aos das políticas universais",
+   "C": "concentra recursos em grupos determinados, o que pode ampliar o impacto por unidade de gasto mas gera custos de identificação e risco de exclusão indevida",
+   "D": "dispensa mecanismos de controle e verificação",
+   "E": "elimina a necessidade de critérios de elegibilidade"
+  },
+  "gabarito": "C",
+  "justificativa": "Políticas universais tendem a construir bases de apoio mais amplas, o que favorece sua continuidade. Focalização e universalização são frequentemente combinadas em desenhos híbridos.",
+  "nivel": 2,
+  "verbetes": [
+   "formulacao-de-politicas",
+   "politicas-sociais"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-028",
+  "materia": "Políticas Públicas",
+  "tema": "Formulação e agenda",
+  "assunto": "Janela de oportunidade",
+  "enunciado": "As janelas de oportunidade no processo de políticas públicas caracterizam-se por:",
+  "alternativas": {
+   "A": "permanecer abertas por períodos curtos, exigindo que alternativas já estejam formuladas e disponíveis para serem associadas ao problema em evidência",
+   "B": "permanecer permanentemente abertas para qualquer tema",
+   "C": "abrir-se apenas em razão de mudança de governo",
+   "D": "depender exclusivamente de decisão do chefe do Executivo",
+   "E": "garantir a aprovação da alternativa proposta"
+  },
+  "gabarito": "A",
+  "justificativa": "A brevidade explica por que comunidades de especialistas mantêm soluções em elaboração continuada: quando a janela se abre, não há tempo para formular alternativas do zero.",
+  "nivel": 3,
+  "verbetes": [
+   "multiplos-fluxos",
+   "agenda-governamental"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-029",
+  "materia": "Políticas Públicas",
+  "tema": "Formulação e agenda",
+  "assunto": "Difusão de políticas",
+  "enunciado": "O fenômeno da difusão de políticas públicas entre unidades federativas ou entre países refere-se:",
+  "alternativas": {
+   "A": "à transferência automática de recursos entre jurisdições",
+   "B": "à vedação de aprendizado entre entes federativos",
+   "C": "à adoção de desenhos institucionais inspirados em experiências de outras jurisdições, processo que exige atenção às diferenças de contexto",
+   "D": "à padronização integral das políticas em todo o território nacional",
+   "E": "à imposição obrigatória de modelos por organismos internacionais"
+  },
+  "gabarito": "C",
+  "justificativa": "A transposição acrítica é fonte frequente de insucesso: arranjos que funcionaram em determinado contexto podem falhar onde a capacidade estatal, a cultura administrativa ou o público-alvo sejam distintos.",
+  "nivel": 3,
+  "verbetes": [
+   "formulacao-de-politicas"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-030",
+  "materia": "Políticas Públicas",
+  "tema": "Formulação e agenda",
+  "assunto": "Desenho e implementabilidade",
+  "enunciado": "Considerar a implementabilidade já na etapa de formulação significa:",
+  "alternativas": {
+   "A": "avaliar antecipadamente a capacidade dos executores, os incentivos dos atores envolvidos e as condições operacionais necessárias ao funcionamento da política",
+   "B": "atribuir a formulação exclusivamente aos órgãos executores",
+   "C": "simplificar o desenho até que dispense qualquer estrutura de gestão",
+   "D": "restringir a política a ações já realizadas anteriormente",
+   "E": "postergar todas as decisões de desenho para a fase de execução"
+  },
+  "gabarito": "A",
+  "justificativa": "Boa parte do chamado déficit de implementação tem origem no desenho: metas incompatíveis com a capacidade instalada e incentivos desalinhados produzem resultados aquém do previsto ainda que a execução seja diligente.",
+  "nivel": 3,
+  "verbetes": [
+   "formulacao-de-politicas",
+   "implementacao"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-031",
+  "materia": "Políticas Públicas",
+  "tema": "Implementação e arranjos institucionais",
+  "assunto": "Conceito de implementação",
+  "enunciado": "A implementação de uma política pública corresponde:",
+  "alternativas": {
+   "A": "à edição da norma que institui a política",
+   "B": "à identificação inicial do problema a ser enfrentado",
+   "C": "à seleção dos temas que ingressarão na agenda",
+   "D": "à aferição dos efeitos produzidos pela política",
+   "E": "ao conjunto de ações destinadas a converter as decisões formuladas em resultados concretos junto aos destinatários"
+  },
+  "gabarito": "E",
+  "justificativa": "A edição da norma não encerra o processo: entre a decisão e o resultado existe uma cadeia de ações e decisões operacionais que pode alterar substancialmente o conteúdo efetivo da política.",
+  "nivel": 1,
+  "verbetes": [
+   "implementacao"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-032",
+  "materia": "Políticas Públicas",
+  "tema": "Implementação e arranjos institucionais",
+  "assunto": "Abordagem top-down",
+  "enunciado": "A abordagem top-down da implementação caracteriza-se por:",
+  "alternativas": {
+   "A": "considerar a implementação um processo puramente político",
+   "B": "atribuir aos beneficiários a definição das regras da política",
+   "C": "partir da atuação dos agentes que operam na ponta do sistema",
+   "D": "partir da decisão formulada no topo e analisar em que medida a execução se conforma aos objetivos originalmente definidos",
+   "E": "dispensar a existência de objetivos previamente formulados"
+  },
+  "gabarito": "D",
+  "justificativa": "A abordagem bottom-up inverte o ponto de partida e examina como os agentes de ponta interpretam e adaptam a política, reconhecendo-lhes papel ativo na definição do que efetivamente é entregue.",
+  "nivel": 1,
+  "verbetes": [
+   "implementacao"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-033",
+  "materia": "Políticas Públicas",
+  "tema": "Implementação e arranjos institucionais",
+  "assunto": "Burocracia de nível de rua",
+  "enunciado": "A expressão burocracia de nível de rua, cunhada por Michael Lipsky, designa:",
+  "alternativas": {
+   "A": "os agentes responsáveis pela fiscalização orçamentária",
+   "B": "os agentes públicos que atendem diretamente o público e cujas decisões cotidianas moldam a política efetivamente entregue",
+   "C": "os servidores lotados em atividades administrativas de retaguarda",
+   "D": "os representantes da sociedade civil em conselhos gestores",
+   "E": "os dirigentes máximos dos órgãos formuladores"
+  },
+  "gabarito": "B",
+  "justificativa": "Professores, profissionais de saúde, policiais e atendentes exercem discricionariedade em condições de recursos escassos e demanda elevada, o que os converte em formuladores de fato da política.",
+  "nivel": 1,
+  "verbetes": [
+   "burocracia-de-nivel-de-rua",
+   "implementacao"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-034",
+  "materia": "Políticas Públicas",
+  "tema": "Implementação e arranjos institucionais",
+  "assunto": "Coordenação federativa",
+  "enunciado": "Em políticas públicas executadas de forma compartilhada entre entes federativos, a coordenação:",
+  "alternativas": {
+   "A": "é dispensável quando há repasse de recursos federais",
+   "B": "cabe exclusivamente ao ente que executa o serviço",
+   "C": "é condição para evitar sobreposição, lacunas e desigualdade na oferta, ainda que preservada a autonomia de cada ente",
+   "D": "implica subordinação hierárquica dos municípios à União",
+   "E": "elimina a necessidade de pactuação entre as esferas"
+  },
+  "gabarito": "C",
+  "justificativa": "Instrumentos como comissões intergestores, planos articulados e condicionamento de repasses a contrapartidas são mecanismos usuais de indução da coordenação sem supressão da autonomia federativa.",
+  "nivel": 1,
+  "verbetes": [
+   "coordenacao-federativa",
+   "arranjos-institucionais"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-035",
+  "materia": "Políticas Públicas",
+  "tema": "Implementação e arranjos institucionais",
+  "assunto": "Discricionariedade do implementador",
+  "enunciado": "A discricionariedade exercida pelos agentes que implementam políticas públicas:",
+  "alternativas": {
+   "A": "não produz qualquer efeito sobre os resultados da política",
+   "B": "é inevitável diante da impossibilidade de a norma prever todas as situações, podendo tanto adaptar a política à realidade quanto produzir tratamento desigual",
+   "C": "pode ser integralmente eliminada por regulamentação detalhada",
+   "D": "é vedada em políticas que envolvam direitos sociais",
+   "E": "constitui sempre desvio de finalidade"
+  },
+  "gabarito": "B",
+  "justificativa": "O reconhecimento da ambivalência é o que orienta o desenho de mecanismos de supervisão e de padronização seletiva: eliminar a discricionariedade é inviável, controlar seus riscos é possível.",
+  "nivel": 2,
+  "verbetes": [
+   "burocracia-de-nivel-de-rua",
+   "implementacao"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-036",
+  "materia": "Políticas Públicas",
+  "tema": "Implementação e arranjos institucionais",
+  "assunto": "Parcerias com organizações da sociedade civil",
+  "enunciado": "O regime jurídico das parcerias entre a administração pública e organizações da sociedade civil estabelece como instrumentos:",
+  "alternativas": {
+   "A": "a concessão de serviço público mediante outorga direta",
+   "B": "o convênio firmado sem qualquer procedimento de seleção",
+   "C": "o termo de colaboração, o termo de fomento e o acordo de cooperação, precedidos, em regra, de chamamento público",
+   "D": "o contrato de gestão celebrado apenas com entidades estatais",
+   "E": "exclusivamente o contrato administrativo regido pela lei de licitações"
+  },
+  "gabarito": "C",
+  "justificativa": "A distinção entre os instrumentos leva em conta a origem da iniciativa e a existência de transferência de recursos: o acordo de cooperação, por exemplo, não envolve repasse financeiro.",
+  "nivel": 2,
+  "verbetes": [
+   "arranjos-institucionais",
+   "implementacao"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-037",
+  "materia": "Políticas Públicas",
+  "tema": "Implementação e arranjos institucionais",
+  "assunto": "Capacidade estatal",
+  "enunciado": "O conceito de capacidade estatal, aplicado à implementação de políticas públicas, refere-se:",
+  "alternativas": {
+   "A": "ao conjunto de recursos técnicos, administrativos e políticos que permitem ao Estado formular e executar suas ações com efetividade",
+   "B": "à extensão territorial sob jurisdição do ente federativo",
+   "C": "ao número de servidores lotados em cada órgão",
+   "D": "ao grau de centralização das decisões administrativas",
+   "E": "exclusivamente ao volume de recursos orçamentários disponíveis"
+  },
+  "gabarito": "A",
+  "justificativa": "A dimensão política da capacidade, ligada à articulação com atores e à construção de apoio, é frequentemente negligenciada em diagnósticos centrados apenas em pessoal e orçamento.",
+  "nivel": 2,
+  "verbetes": [
+   "implementacao",
+   "arranjos-institucionais"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-038",
+  "materia": "Políticas Públicas",
+  "tema": "Implementação e arranjos institucionais",
+  "assunto": "Intersetorialidade",
+  "enunciado": "A abordagem intersetorial na implementação de políticas públicas justifica-se porque:",
+  "alternativas": {
+   "A": "reduz a necessidade de coordenação entre órgãos",
+   "B": "transfere a responsabilidade pela política a um único órgão central",
+   "C": "problemas complexos têm determinantes múltiplos que extrapolam a competência de um único setor, exigindo ação articulada",
+   "D": "dispensa a definição de responsabilidades específicas",
+   "E": "permite a supressão das estruturas setoriais existentes"
+  },
+  "gabarito": "C",
+  "justificativa": "A dificuldade prática está em conciliar a lógica setorial das estruturas administrativas e orçamentárias com a natureza transversal do problema, o que exige arranjos e incentivos específicos.",
+  "nivel": 2,
+  "verbetes": [
+   "arranjos-institucionais",
+   "politicas-sociais"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-039",
+  "materia": "Políticas Públicas",
+  "tema": "Implementação e arranjos institucionais",
+  "assunto": "Déficit de implementação",
+  "enunciado": "A expressão déficit de implementação designa:",
+  "alternativas": {
+   "A": "a falta de participação social na etapa de formulação",
+   "B": "a distância entre os resultados previstos na formulação e os efetivamente alcançados na execução",
+   "C": "a insuficiência de dotação orçamentária para o exercício",
+   "D": "a ausência de avaliação ao final do ciclo",
+   "E": "o atraso na publicação da norma que institui a política"
+  },
+  "gabarito": "B",
+  "justificativa": "As causas costumam combinar desenho inadequado, capacidade insuficiente, incentivos desalinhados e resistência de atores, o que torna insuficiente atribuir o déficit apenas à execução.",
+  "nivel": 2,
+  "verbetes": [
+   "implementacao"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-040",
+  "materia": "Políticas Públicas",
+  "tema": "Implementação e arranjos institucionais",
+  "assunto": "Implementação como fase de decisão",
+  "enunciado": "A afirmação de que a implementação é também uma fase decisória significa reconhecer que:",
+  "alternativas": {
+   "A": "as decisões de execução dependem sempre de nova autorização legislativa",
+   "B": "a formulação deve ser refeita a cada exercício financeiro",
+   "C": "a política somente existe após a conclusão da implementação",
+   "D": "os executores apenas aplicam mecanicamente as decisões formuladas",
+   "E": "escolhas relevantes sobre o conteúdo efetivo da política continuam a ser feitas durante a execução, por atores dotados de margem de interpretação"
+  },
+  "gabarito": "E",
+  "justificativa": "Essa constatação levou a literatura a abandonar a separação rígida entre formular e executar, reconhecendo continuidade entre as etapas e a natureza política de ambas.",
+  "nivel": 3,
+  "verbetes": [
+   "implementacao",
+   "burocracia-de-nivel-de-rua"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-041",
+  "materia": "Políticas Públicas",
+  "tema": "Implementação e arranjos institucionais",
+  "assunto": "Indução federativa por transferências",
+  "enunciado": "O condicionamento de transferências federais à adesão de estados e municípios a determinados requisitos constitui:",
+  "alternativas": {
+   "A": "mecanismo de indução que busca alinhar prioridades nacionais e execução descentralizada, sem afronta à autonomia dos entes",
+   "B": "renúncia da União à coordenação da política",
+   "C": "transferência obrigatória prevista no texto constitucional",
+   "D": "forma de intervenção federal em ente subnacional",
+   "E": "imposição hierárquica incompatível com a Constituição"
+  },
+  "gabarito": "A",
+  "justificativa": "A adesão é formalmente voluntária, mas o peso dos recursos torna o incentivo poderoso, o que suscita debate sobre os limites entre indução legítima e constrangimento da autonomia federativa.",
+  "nivel": 3,
+  "verbetes": [
+   "coordenacao-federativa",
+   "arranjos-institucionais"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-042",
+  "materia": "Políticas Públicas",
+  "tema": "Implementação e arranjos institucionais",
+  "assunto": "Redes de implementação",
+  "enunciado": "A implementação por meio de redes que envolvem órgãos públicos, organizações sociais e entes privados:",
+  "alternativas": {
+   "A": "amplia a capacidade de entrega e a capilaridade territorial, mas exige mecanismos robustos de coordenação, monitoramento e prestação de contas",
+   "B": "elimina os custos de transação envolvidos na execução",
+   "C": "transfere integralmente a responsabilidade pela política aos parceiros",
+   "D": "dispensa a definição de metas e indicadores de desempenho",
+   "E": "é vedada em políticas financiadas com recursos públicos"
+  },
+  "gabarito": "A",
+  "justificativa": "A responsabilidade última pela política permanece estatal, o que impõe capacidade de supervisão proporcional à extensão da rede. Redes mal coordenadas fragmentam a oferta e dificultam a responsabilização.",
+  "nivel": 3,
+  "verbetes": [
+   "arranjos-institucionais",
+   "implementacao"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-043",
+  "materia": "Políticas Públicas",
+  "tema": "Monitoramento e avaliação",
+  "assunto": "Distinção entre monitoramento e avaliação",
+  "enunciado": "A distinção entre monitoramento e avaliação de políticas públicas reside em que o monitoramento:",
+  "alternativas": {
+   "A": "prescinde da coleta sistemática de dados",
+   "B": "substitui a necessidade de definir objetivos",
+   "C": "emite juízo de valor sobre os resultados alcançados",
+   "D": "acompanha continuamente a execução por meio de indicadores, enquanto a avaliação emite juízo sobre mérito, valor ou efeitos da política",
+   "E": "ocorre exclusivamente ao final da política"
+  },
+  "gabarito": "D",
+  "justificativa": "O monitoramento informa se a execução ocorre conforme o planejado; a avaliação pergunta se o planejado era adequado e se produziu os efeitos pretendidos. São funções complementares, não alternativas.",
+  "nivel": 1,
+  "verbetes": [
+   "monitoramento",
+   "avaliacao-de-politicas"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-044",
+  "materia": "Políticas Públicas",
+  "tema": "Monitoramento e avaliação",
+  "assunto": "Avaliação ex ante",
+  "enunciado": "A avaliação ex ante de uma política pública realiza-se:",
+  "alternativas": {
+   "A": "antes da implementação, para examinar a consistência do desenho, a viabilidade e os efeitos esperados",
+   "B": "somente quando há indícios de irregularidade na execução",
+   "C": "durante a execução, para corrigir desvios em tempo real",
+   "D": "após o encerramento, para aferir os efeitos produzidos",
+   "E": "exclusivamente por órgãos de controle externo"
+  },
+  "gabarito": "A",
+  "justificativa": "A avaliação in itinere ou formativa acompanha a execução; a ex post ou somativa examina os resultados ao final. A ex ante é a menos praticada e a que apresenta maior potencial de evitar desperdício.",
+  "nivel": 1,
+  "verbetes": [
+   "avaliacao-de-politicas"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-045",
+  "materia": "Políticas Públicas",
+  "tema": "Monitoramento e avaliação",
+  "assunto": "Conceito de indicador",
+  "enunciado": "Indicador, no acompanhamento de políticas públicas, é:",
+  "alternativas": {
+   "A": "meta a ser alcançada ao final do período de execução",
+   "B": "instrumento normativo que institui a política",
+   "C": "recurso financeiro alocado a determinada ação",
+   "D": "relatório de prestação de contas do órgão executor",
+   "E": "medida que quantifica ou qualifica determinado aspecto da realidade, permitindo acompanhar sua evolução e comparar situações"
+  },
+  "gabarito": "E",
+  "justificativa": "Indicador não se confunde com meta: o indicador mede, a meta estabelece o patamar desejado para aquela medida em determinado prazo.",
+  "nivel": 1,
+  "verbetes": [
+   "indicadores",
+   "monitoramento"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-046",
+  "materia": "Políticas Públicas",
+  "tema": "Monitoramento e avaliação",
+  "assunto": "Eficiência, eficácia e efetividade",
+  "enunciado": "Uma política que atinge integralmente as metas previstas, mas não altera a situação-problema que a motivou, pode ser considerada:",
+  "alternativas": {
+   "A": "simultaneamente eficaz e efetiva",
+   "B": "nem eficaz nem eficiente",
+   "C": "efetiva, porém não eficaz",
+   "D": "eficiente, porém não eficaz",
+   "E": "eficaz, porém não efetiva"
+  },
+  "gabarito": "E",
+  "justificativa": "Eficácia é o alcance das metas; efetividade é a transformação da realidade; eficiência é a relação entre resultados e recursos empregados. As três dimensões podem divergir entre si.",
+  "nivel": 1,
+  "verbetes": [
+   "avaliacao-de-politicas",
+   "indicadores"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-047",
+  "materia": "Políticas Públicas",
+  "tema": "Monitoramento e avaliação",
+  "assunto": "Avaliação de processo",
+  "enunciado": "A avaliação de processo de uma política pública destina-se a examinar:",
+  "alternativas": {
+   "A": "como a política vem sendo executada, identificando gargalos operacionais, desvios em relação ao desenho e fatores que dificultam a entrega",
+   "B": "apenas a regularidade contábil das despesas realizadas",
+   "C": "exclusivamente os efeitos de longo prazo sobre os beneficiários",
+   "D": "a pertinência dos objetivos definidos na formulação",
+   "E": "a comparação com políticas similares de outros países"
+  },
+  "gabarito": "A",
+  "justificativa": "A avaliação de processo é especialmente útil quando os resultados são insatisfatórios: permite distinguir se a falha está no desenho da política ou na forma como vem sendo executada.",
+  "nivel": 2,
+  "verbetes": [
+   "avaliacao-de-politicas",
+   "implementacao"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-048",
+  "materia": "Políticas Públicas",
+  "tema": "Monitoramento e avaliação",
+  "assunto": "Resultado e impacto",
+  "enunciado": "A diferença entre avaliação de resultado e avaliação de impacto está em que a avaliação de impacto:",
+  "alternativas": {
+   "A": "limita-se a verificar o alcance das metas estabelecidas",
+   "B": "examina somente a execução orçamentária do programa",
+   "C": "restringe-se à satisfação declarada pelos beneficiários",
+   "D": "mede apenas a quantidade de bens e serviços entregues",
+   "E": "busca isolar os efeitos atribuíveis à política, distinguindo-os de mudanças que teriam ocorrido de qualquer modo"
+  },
+  "gabarito": "E",
+  "justificativa": "Sem essa distinção, atribui-se à política toda a variação observada. Uma queda no desemprego durante a vigência de um programa pode decorrer do ciclo econômico, e não da intervenção.",
+  "nivel": 2,
+  "verbetes": [
+   "avaliacao-de-politicas"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-049",
+  "materia": "Políticas Públicas",
+  "tema": "Monitoramento e avaliação",
+  "assunto": "Cadeia de resultados",
+  "enunciado": "Na cadeia de resultados de um programa, a sequência lógica que ordena seus elementos é:",
+  "alternativas": {
+   "A": "diagnóstico, formulação, decisão e implementação",
+   "B": "planejamento, execução, controle e correção",
+   "C": "impactos, resultados, produtos, atividades e insumos",
+   "D": "insumos, atividades, produtos, resultados e impactos",
+   "E": "metas, indicadores, insumos e avaliação"
+  },
+  "gabarito": "D",
+  "justificativa": "Produtos estão sob controle direto do gestor; resultados dependem também do comportamento dos beneficiários; impactos sofrem influência de fatores externos. O grau de controle diminui ao longo da cadeia.",
+  "nivel": 2,
+  "verbetes": [
+   "teoria-da-mudanca",
+   "indicadores"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-050",
+  "materia": "Políticas Públicas",
+  "tema": "Monitoramento e avaliação",
+  "assunto": "Teoria da mudança",
+  "enunciado": "A explicitação da teoria da mudança de um programa consiste em:",
+  "alternativas": {
+   "A": "tornar explícitas as hipóteses causais que ligam as ações previstas aos resultados esperados, permitindo testá-las na avaliação",
+   "B": "relacionar os órgãos responsáveis por cada etapa",
+   "C": "estabelecer o cronograma físico-financeiro de execução",
+   "D": "definir o público-alvo elegível ao benefício",
+   "E": "descrever o histórico de alterações normativas do programa"
+  },
+  "gabarito": "A",
+  "justificativa": "Quando as hipóteses causais permanecem implícitas, resultados insatisfatórios não permitem distinguir se a teoria estava errada ou se a execução falhou, o que inviabiliza o aprendizado.",
+  "nivel": 2,
+  "verbetes": [
+   "teoria-da-mudanca",
+   "avaliacao-de-politicas"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-051",
+  "materia": "Políticas Públicas",
+  "tema": "Monitoramento e avaliação",
+  "assunto": "Atributos de um bom indicador",
+  "enunciado": "Constituem atributos desejáveis de um indicador de política pública:",
+  "alternativas": {
+   "A": "complexidade metodológica elevada e cálculo restrito a especialistas",
+   "B": "restrição do acesso aos dados que o compõem",
+   "C": "validade em relação ao que pretende medir, confiabilidade, comparabilidade ao longo do tempo e obtenção a custo razoável",
+   "D": "apuração exclusivamente ao final do período de vigência",
+   "E": "alteração periódica da metodologia para refletir novas prioridades"
+  },
+  "gabarito": "C",
+  "justificativa": "A comparabilidade exige estabilidade metodológica: alterar o cálculo a cada período impede a análise de tendência, justamente a informação mais relevante para a gestão.",
+  "nivel": 2,
+  "verbetes": [
+   "indicadores",
+   "monitoramento"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-052",
+  "materia": "Políticas Públicas",
+  "tema": "Monitoramento e avaliação",
+  "assunto": "Avaliação formativa",
+  "enunciado": "A avaliação realizada durante a execução, com a finalidade de subsidiar ajustes no curso da política, é denominada:",
+  "alternativas": {
+   "A": "ex ante ou prospectiva",
+   "B": "metaavaliação",
+   "C": "auditoria de conformidade",
+   "D": "formativa ou in itinere",
+   "E": "somativa ou ex post"
+  },
+  "gabarito": "D",
+  "justificativa": "A distinção entre formativa e somativa é de finalidade, não de momento: a primeira busca aperfeiçoar, a segunda emitir juízo conclusivo sobre continuar, expandir ou encerrar a política.",
+  "nivel": 2,
+  "verbetes": [
+   "avaliacao-de-politicas"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-053",
+  "materia": "Políticas Públicas",
+  "tema": "Monitoramento e avaliação",
+  "assunto": "Distorção induzida por indicadores",
+  "enunciado": "A definição de metas atreladas a indicadores pode produzir comportamentos indesejados nos executores, fenômeno que se manifesta quando:",
+  "alternativas": {
+   "A": "o indicador mede diretamente o impacto da política",
+   "B": "os resultados são divulgados publicamente",
+   "C": "os agentes concentram esforço nas dimensões medidas em detrimento das não medidas, ou manipulam registros para alcançar o resultado aferido",
+   "D": "os indicadores deixam de ser calculados periodicamente",
+   "E": "as metas são estabelecidas de forma participativa"
+  },
+  "gabarito": "C",
+  "justificativa": "O risco é maior quando o indicador tem consequências fortes sobre remuneração ou permanência no cargo. Mitiga-se com conjuntos equilibrados de indicadores e verificação independente dos registros.",
+  "nivel": 2,
+  "verbetes": [
+   "indicadores",
+   "monitoramento"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-054",
+  "materia": "Políticas Públicas",
+  "tema": "Monitoramento e avaliação",
+  "assunto": "Situação contrafactual",
+  "enunciado": "Na avaliação de impacto, o contrafactual corresponde:",
+  "alternativas": {
+   "A": "à estimativa do que teria ocorrido com os beneficiários caso não tivessem sido alcançados pela política",
+   "B": "ao cenário mais otimista projetado na formulação",
+   "C": "ao conjunto de metas originalmente previstas no programa",
+   "D": "ao custo total de execução da política avaliada",
+   "E": "à situação observada nos beneficiários após a intervenção"
+  },
+  "gabarito": "A",
+  "justificativa": "Como a situação contrafactual não é observável para quem recebeu a intervenção, sua estimativa depende da construção de grupo de comparação adequado, problema central do desenho da avaliação.",
+  "nivel": 3,
+  "verbetes": [
+   "avaliacao-de-politicas"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-055",
+  "materia": "Políticas Públicas",
+  "tema": "Monitoramento e avaliação",
+  "assunto": "Desenhos experimentais e quase-experimentais",
+  "enunciado": "A principal vantagem da atribuição aleatória dos participantes entre grupo de tratamento e grupo de controle, na avaliação de impacto, é:",
+  "alternativas": {
+   "A": "tornar os grupos estatisticamente equivalentes em características observáveis e não observáveis, o que permite atribuir à intervenção a diferença posteriormente verificada",
+   "B": "garantir a validade externa dos resultados obtidos",
+   "C": "dispensar a coleta de dados após a intervenção",
+   "D": "ampliar o número de beneficiários atendidos pela política",
+   "E": "reduzir o custo total da avaliação"
+  },
+  "gabarito": "A",
+  "justificativa": "Quando a aleatorização é inviável por razões éticas ou operacionais, recorre-se a desenhos quase-experimentais, que constroem o grupo de comparação por técnicas estatísticas, com hipóteses adicionais.",
+  "nivel": 3,
+  "verbetes": [
+   "avaliacao-de-politicas"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-056",
+  "materia": "Políticas Públicas",
+  "tema": "Monitoramento e avaliação",
+  "assunto": "Validade externa",
+  "enunciado": "A limitação conhecida como problema de validade externa, em avaliações de impacto, refere-se:",
+  "alternativas": {
+   "A": "a erros de cálculo na apuração dos indicadores",
+   "B": "à ausência de dados anteriores à intervenção",
+   "C": "à divergência entre avaliadores quanto ao método adotado",
+   "D": "à dificuldade de generalizar resultados obtidos em determinado contexto para populações, territórios ou escalas distintas",
+   "E": "à impossibilidade de mensurar os efeitos no grupo tratado"
+  },
+  "gabarito": "D",
+  "justificativa": "Programas eficazes em experiências-piloto conduzidas com equipes selecionadas e supervisão intensa frequentemente perdem efeito quando levados à escala, com capacidade operacional média.",
+  "nivel": 3,
+  "verbetes": [
+   "avaliacao-de-politicas"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-057",
+  "materia": "Políticas Públicas",
+  "tema": "Monitoramento e avaliação",
+  "assunto": "Uso dos resultados da avaliação",
+  "enunciado": "A baixa utilização dos resultados de avaliações na tomada de decisão governamental costuma ser atribuída a fatores como:",
+  "alternativas": {
+   "A": "vedação legal ao uso de avaliações no processo decisório",
+   "B": "desalinhamento entre o tempo da avaliação e o tempo da decisão, resistência de atores interessados na continuidade da política e formatos de comunicação pouco acessíveis aos decisores",
+   "C": "ausência de metodologias de avaliação disponíveis",
+   "D": "excesso de recursos destinados à realização de avaliações",
+   "E": "obrigatoriedade de acatar integralmente as recomendações"
+  },
+  "gabarito": "B",
+  "justificativa": "Avaliar não é apenas produzir conhecimento, mas inseri-lo em um processo político. Relatórios extensos e tardios raramente alteram decisões já tomadas por outras razões.",
+  "nivel": 3,
+  "verbetes": [
+   "avaliacao-de-politicas",
+   "ciclo-de-politicas"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-058",
+  "materia": "Políticas Públicas",
+  "tema": "Planejamento governamental, PPA e orçamento",
+  "assunto": "Instrumentos de planejamento orçamentário",
+  "enunciado": "São instrumentos de planejamento e orçamento previstos na Constituição Federal:",
+  "alternativas": {
+   "A": "o plano plurianual, o plano nacional de educação e o orçamento de investimento",
+   "B": "o orçamento participativo, o contrato de gestão e o termo de fomento",
+   "C": "o plano diretor, o plano de metas e o relatório de gestão fiscal",
+   "D": "a lei de responsabilidade fiscal, o balanço geral e a prestação de contas",
+   "E": "o plano plurianual, a lei de diretrizes orçamentárias e a lei orçamentária anual"
+  },
+  "gabarito": "E",
+  "justificativa": "Os três instrumentos articulam-se em sequência: o plano plurianual define diretrizes de médio prazo, a lei de diretrizes seleciona prioridades anuais e a lei orçamentária aloca os recursos.",
+  "nivel": 1,
+  "verbetes": [
+   "ppa",
+   "lei-orcamentaria"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-059",
+  "materia": "Políticas Públicas",
+  "tema": "Planejamento governamental, PPA e orçamento",
+  "assunto": "Conteúdo do plano plurianual",
+  "enunciado": "O plano plurianual estabelece:",
+  "alternativas": {
+   "A": "as metas fiscais e os riscos fiscais do período",
+   "B": "a previsão de receitas e a fixação de despesas para o exercício seguinte",
+   "C": "as normas gerais de direito financeiro aplicáveis aos entes",
+   "D": "a distribuição das transferências constitucionais aos municípios",
+   "E": "as diretrizes, objetivos e metas da administração pública para as despesas de capital e outras delas decorrentes, bem como para os programas de duração continuada"
+  },
+  "gabarito": "E",
+  "justificativa": "A previsão de receitas e fixação de despesas do exercício é conteúdo da lei orçamentária anual, e as metas fiscais integram anexo próprio da lei de diretrizes orçamentárias.",
+  "nivel": 1,
+  "verbetes": [
+   "ppa"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-060",
+  "materia": "Políticas Públicas",
+  "tema": "Planejamento governamental, PPA e orçamento",
+  "assunto": "Composição da lei orçamentária anual",
+  "enunciado": "A lei orçamentária anual compreende:",
+  "alternativas": {
+   "A": "o demonstrativo de riscos fiscais e passivos contingentes",
+   "B": "o orçamento fiscal, o orçamento da seguridade social e o orçamento de investimento das empresas em que o poder público detenha a maioria do capital com direito a voto",
+   "C": "o orçamento fiscal e o plano plurianual consolidados",
+   "D": "apenas o orçamento fiscal dos órgãos da administração direta",
+   "E": "as metas e prioridades da administração para o exercício"
+  },
+  "gabarito": "B",
+  "justificativa": "A separação do orçamento da seguridade social decorre da exigência constitucional de identificar as fontes específicas de financiamento da saúde, previdência e assistência social.",
+  "nivel": 1,
+  "verbetes": [
+   "lei-orcamentaria"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-061",
+  "materia": "Políticas Públicas",
+  "tema": "Planejamento governamental, PPA e orçamento",
+  "assunto": "Função da lei de diretrizes orçamentárias",
+  "enunciado": "Compete à lei de diretrizes orçamentárias:",
+  "alternativas": {
+   "A": "aprovar as contas prestadas pelo chefe do Poder Executivo",
+   "B": "definir a estrutura organizacional dos órgãos públicos",
+   "C": "estabelecer as diretrizes de médio prazo para as despesas de capital",
+   "D": "compreender as metas e prioridades da administração, orientar a elaboração da lei orçamentária anual e dispor sobre alterações na legislação tributária",
+   "E": "fixar as despesas e prever as receitas do exercício financeiro"
+  },
+  "gabarito": "D",
+  "justificativa": "A lei de responsabilidade fiscal ampliou o conteúdo desse instrumento, exigindo os anexos de metas fiscais e de riscos fiscais, o que reforçou sua função de articulação entre planejamento e disciplina fiscal.",
+  "nivel": 1,
+  "verbetes": [
+   "lei-orcamentaria",
+   "ppa"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-062",
+  "materia": "Políticas Públicas",
+  "tema": "Planejamento governamental, PPA e orçamento",
+  "assunto": "Princípio da universalidade",
+  "enunciado": "O princípio orçamentário da universalidade determina que:",
+  "alternativas": {
+   "A": "cada ente deve elaborar orçamentos separados por órgão",
+   "B": "o orçamento deve ser aprovado para período de quatro anos",
+   "C": "as receitas devem ser vinculadas a despesas específicas",
+   "D": "a execução deve observar rigorosamente os valores previstos",
+   "E": "todas as receitas e despesas devem constar da lei orçamentária, pelos seus valores brutos"
+  },
+  "gabarito": "E",
+  "justificativa": "A exigência de valores brutos, sem compensações entre receitas e despesas, é o que permite o controle parlamentar e social sobre a totalidade dos recursos movimentados pelo poder público.",
+  "nivel": 2,
+  "verbetes": [
+   "principios-orcamentarios",
+   "lei-orcamentaria"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-063",
+  "materia": "Políticas Públicas",
+  "tema": "Planejamento governamental, PPA e orçamento",
+  "assunto": "Princípio da exclusividade",
+  "enunciado": "Segundo o princípio da exclusividade, a lei orçamentária anual não conterá dispositivo estranho à previsão da receita e à fixação da despesa, ressalvadas:",
+  "alternativas": {
+   "A": "as metas e prioridades da administração pública",
+   "B": "as alterações na legislação tributária do exercício",
+   "C": "as normas sobre organização administrativa dos órgãos",
+   "D": "as regras sobre concursos públicos e provimento de cargos",
+   "E": "a autorização para abertura de créditos suplementares e a contratação de operações de crédito, ainda que por antecipação de receita"
+  },
+  "gabarito": "E",
+  "justificativa": "O princípio combate as chamadas caudas orçamentárias, prática histórica de inserir na lei do orçamento matérias sem relação com receita e despesa, aproveitando o rito de tramitação.",
+  "nivel": 2,
+  "verbetes": [
+   "principios-orcamentarios"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-064",
+  "materia": "Políticas Públicas",
+  "tema": "Planejamento governamental, PPA e orçamento",
+  "assunto": "Estágios da despesa pública",
+  "enunciado": "Os estágios da despesa pública, na ordem em que ocorrem, são:",
+  "alternativas": {
+   "A": "previsão, arrecadação e recolhimento",
+   "B": "empenho, liquidação e pagamento",
+   "C": "fixação, execução e prestação de contas",
+   "D": "dotação, provisão e repasse",
+   "E": "liquidação, empenho e pagamento"
+  },
+  "gabarito": "B",
+  "justificativa": "O empenho reserva a dotação; a liquidação verifica o direito adquirido do credor mediante conferência da entrega; o pagamento extingue a obrigação. Previsão e arrecadação são estágios da receita.",
+  "nivel": 2,
+  "verbetes": [
+   "ciclo-orcamentario",
+   "lei-orcamentaria"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-065",
+  "materia": "Políticas Públicas",
+  "tema": "Planejamento governamental, PPA e orçamento",
+  "assunto": "Créditos adicionais",
+  "enunciado": "Os créditos adicionais destinados a atender despesas imprevisíveis e urgentes, como as decorrentes de calamidade pública, são classificados como:",
+  "alternativas": {
+   "A": "suplementares",
+   "B": "ordinários",
+   "C": "especiais",
+   "D": "extraordinários",
+   "E": "provisórios"
+  },
+  "gabarito": "D",
+  "justificativa": "Os suplementares reforçam dotação já existente; os especiais atendem despesa sem dotação orçamentária específica. Na esfera federal, os extraordinários são abertos por medida provisória.",
+  "nivel": 2,
+  "verbetes": [
+   "ciclo-orcamentario",
+   "lei-orcamentaria"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU",
+   "INSS"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-066",
+  "materia": "Políticas Públicas",
+  "tema": "Planejamento governamental, PPA e orçamento",
+  "assunto": "Orçamento por programas",
+  "enunciado": "A adoção do orçamento por programas, em substituição ao orçamento tradicional por objeto de gasto, tem como propósito:",
+  "alternativas": {
+   "A": "transferir a decisão alocativa ao órgão central de orçamento",
+   "B": "detalhar exaustivamente cada item de despesa por natureza",
+   "C": "eliminar a necessidade de acompanhamento da execução",
+   "D": "vincular os recursos a objetivos e resultados pretendidos, permitindo associar o gasto às políticas públicas que ele financia",
+   "E": "reduzir o número de unidades orçamentárias existentes"
+  },
+  "gabarito": "D",
+  "justificativa": "A estrutura por programas é o elo que permite integrar plano plurianual e orçamento anual, viabilizando o acompanhamento de indicadores associados a cada programa e não apenas do gasto por categoria.",
+  "nivel": 2,
+  "verbetes": [
+   "ppa",
+   "lei-orcamentaria"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-067",
+  "materia": "Políticas Públicas",
+  "tema": "Planejamento governamental, PPA e orçamento",
+  "assunto": "Rigidez orçamentária",
+  "enunciado": "A elevada proporção de despesas obrigatórias e receitas vinculadas no orçamento público brasileiro produz como efeito:",
+  "alternativas": {
+   "A": "supressão das transferências constitucionais aos entes subnacionais",
+   "B": "redução da margem de escolha alocativa a cada exercício, concentrando o ajuste nas despesas discricionárias",
+   "C": "aumento automático da eficiência do gasto público",
+   "D": "ampliação da liberdade do gestor para redirecionar recursos",
+   "E": "eliminação da necessidade de aprovação legislativa do orçamento"
+  },
+  "gabarito": "B",
+  "justificativa": "A rigidez protege políticas prioritárias contra oscilações de curto prazo, mas concentra os cortes em investimentos e custeio discricionário, muitas vezes justamente onde o ajuste é mais custoso no longo prazo.",
+  "nivel": 2,
+  "verbetes": [
+   "lei-orcamentaria",
+   "ciclo-orcamentario"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-068",
+  "materia": "Políticas Públicas",
+  "tema": "Planejamento governamental, PPA e orçamento",
+  "assunto": "Vigência do plano plurianual",
+  "enunciado": "A vigência do plano plurianual, no modelo constitucional brasileiro, estende-se:",
+  "alternativas": {
+   "A": "por dois exercícios financeiros consecutivos",
+   "B": "por prazo definido em cada lei que o institui",
+   "C": "por dez anos, como o plano nacional de educação",
+   "D": "do primeiro ao quarto ano do mandato do chefe do Executivo",
+   "E": "do início do segundo ano do mandato do chefe do Executivo até o final do primeiro ano do mandato subsequente"
+  },
+  "gabarito": "E",
+  "justificativa": "O desenho impõe continuidade entre governos: o gestor recém-empossado executa no primeiro ano o plano elaborado pelo antecessor, e só então apresenta o seu, o que atenua rupturas no planejamento.",
+  "nivel": 3,
+  "verbetes": [
+   "ppa"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-069",
+  "materia": "Políticas Públicas",
+  "tema": "Planejamento governamental, PPA e orçamento",
+  "assunto": "Princípio da não afetação",
+  "enunciado": "O princípio da não afetação de receitas veda a vinculação de receita de impostos a órgão, fundo ou despesa, ressalvadas hipóteses constitucionais como:",
+  "alternativas": {
+   "A": "a repartição constitucional de receitas, as destinações à saúde e à educação e a prestação de garantias a operações de crédito por antecipação de receita",
+   "B": "todas as despesas classificadas como obrigatórias",
+   "C": "as vinculações previstas na lei de diretrizes orçamentárias",
+   "D": "as transferências voluntárias a entidades privadas",
+   "E": "quaisquer vinculações estabelecidas em lei ordinária"
+  },
+  "gabarito": "A",
+  "justificativa": "A vedação alcança impostos, não contribuições, o que explica por que as contribuições sociais podem ser vinculadas por lei ao financiamento da seguridade social sem afronta ao princípio.",
+  "nivel": 3,
+  "verbetes": [
+   "principios-orcamentarios",
+   "lei-orcamentaria"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "ppb-070",
+  "materia": "Políticas Públicas",
+  "tema": "Planejamento governamental, PPA e orçamento",
+  "assunto": "Orçamento impositivo",
+  "enunciado": "A execução obrigatória de determinadas emendas parlamentares ao orçamento produziu, no processo orçamentário brasileiro:",
+  "alternativas": {
+   "A": "extinção do contingenciamento de despesas discricionárias",
+   "B": "vedação constitucional à apresentação de emendas ao orçamento",
+   "C": "transferência integral da execução orçamentária ao Legislativo",
+   "D": "redução da discricionariedade do Executivo na liberação desses recursos, com deslocamento do debate para a transparência quanto à indicação e ao destino das verbas",
+   "E": "eliminação da participação parlamentar na elaboração orçamentária"
+  },
+  "gabarito": "D",
+  "justificativa": "Antes da impositividade, a liberação funcionava como instrumento de negociação política do Executivo. A mudança alterou esse equilíbrio e trouxe ao centro do debate a rastreabilidade das indicações.",
+  "nivel": 3,
+  "verbetes": [
+   "lei-orcamentaria",
+   "ciclo-orcamentario"
+  ],
+  "banca_estilo": "fgv",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ }
+]

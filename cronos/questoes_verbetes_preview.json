@@ -1,0 +1,2398 @@
+{
+ "versao": "2026-08-06-ux",
+ "descricao": "BUILD DE PREVIEW. rotulos[slug]=titulo; categorias[slug]=classe visual do chip (rt, pt, dt, ct, ec, int). Nao publicar.",
+ "gerado_a_partir_de": "banco-questoes-unificado.json (616 itens) + GLOSS_SITE (135 verbetes)",
+ "cobertura": {
+  "questoes_mapeadas": 474,
+  "verbetes_disponiveis": 407,
+  "questoes_com_verbete": 474,
+  "chips_renderizaveis": 619
+ },
+ "rotulos": {
+  "abuso-do-direito": "Abuso do direito",
+  "acao-declaratoria-de-constitucionalidade": "Ação declaratória de constitucionalidade",
+  "acao-direta-de-inconstitucionalidade": "Ação direta de inconstitucionalidade",
+  "acao-direta-de-inconstitucionalidade-por-omissao": "Ação direta de inconstitucionalidade por omissão",
+  "acao-popular": "Ação popular",
+  "acesso-a-cargos-e-empregos-publicos": "Acesso a cargos e empregos públicos",
+  "acordo-de-nao-persecucao-penal": "Acordo de não persecução penal",
+  "administracao-da-sociedade-anonima": "Administração da sociedade anônima",
+  "administracao-indireta": "Administração indireta",
+  "advocacia-geral-da-uniao": "Advocacia-Geral da União",
+  "agencias-reguladoras": "Agências reguladoras",
+  "agente-de-contratacao": "Agente de contratação",
+  "agentes-politicos": "Agentes políticos",
+  "alienacao-e-desafetacao-de-bens-publicos": "Alienação e desafetação de bens públicos",
+  "alimentos": "Alimentos",
+  "aliquota-teste": "Alíquota-teste",
+  "aliquotas-minima-e-maxima-do-iss": "Alíquotas mínima e máxima do ISS",
+  "alistamento-eleitoral-e-voto": "Alistamento eleitoral e voto",
+  "alteracoes-unilaterais-do-contrato-administrativo": "Alterações unilaterais do contrato administrativo",
+  "ambito-de-aplicacao-da-lei-9784": "Âmbito de aplicação da Lei 9.784/1999",
+  "anterioridade-tributaria": "Anterioridade Tributária",
+  "anulacao-e-revogacao-do-ato-administrativo": "Anulação e revogação do ato administrativo",
+  "aposentadoria-especial": "Aposentadoria especial",
+  "aposentadoria-por-incapacidade-permanente": "Aposentadoria por incapacidade permanente",
+  "arguicao-de-descumprimento-de-preceito-fundamental": "Arguição de descumprimento de preceito fundamental",
+  "ato-ilicito": "Ato ilícito",
+  "atributos-do-ato-administrativo": "Atributos do ato administrativo",
+  "autoexecutoriedade": "Autoexecutoriedade",
+  "autonomia-administrativa-dos-tribunais": "Autonomia administrativa dos tribunais",
+  "autorizacao-para-processo-contra-o-presidente": "Autorização para processo contra o Presidente",
+  "auxilio-acidente": "Auxílio-acidente",
+  "auxilio-inclusao": "Auxílio-inclusão",
+  "auxilio-por-incapacidade-temporaria": "Auxílio por incapacidade temporária",
+  "auxilio-reclusao": "Auxílio-reclusão",
+  "aval-e-endosso": "Aval e endosso",
+  "base-de-calculo": "Base de Cálculo",
+  "benfeitorias": "Benfeitorias",
+  "bens-publicos": "Bens públicos",
+  "bpc-loas": "BPC / LOAS",
+  "calculo-por-dentro": "Cálculo por dentro",
+  "capacidade-contributiva": "Capacidade Contributiva",
+  "capacidade-tributaria-passiva": "Capacidade tributária passiva",
+  "carencia": "Carência",
+  "cargos-em-comissao": "Cargos em comissão",
+  "cargos-privativos-de-brasileiro-nato": "Cargos privativos de brasileiro nato",
+  "causas-de-aumento-nos-crimes-tributarios": "Causas de aumento nos crimes tributários",
+  "cessao-de-quotas": "Cessão de quotas",
+  "cgibs-comite-gestor-do-ibs": "CGIBS (Comitê Gestor do IBS)",
+  "cheque": "Cheque",
+  "citacao-na-execucao-fiscal": "Citação na execução fiscal",
+  "classificacao-dos-bens-publicos": "Classificação dos bens públicos",
+  "classificacao-dos-creditos-na-falencia": "Classificação dos créditos na falência",
+  "clausula-de-nao-restabelecimento": "Cláusula de não restabelecimento",
+  "clausula-de-reserva-de-plenario": "Cláusula de reserva de plenário",
+  "clausulas-petreas": "Cláusulas pétreas",
+  "coacao-irresistivel": "Coação irresistível",
+  "colaboracao-premiada-na-lei-8137": "Colaboração premiada na Lei 8.137",
+  "competencia-legislativa-concorrente": "Competência legislativa concorrente",
+  "competencia-residual-da-uniao": "Competência residual da União",
+  "competencia-tributaria": "Competência Tributária",
+  "competencias-do-distrito-federal": "Competências do Distrito Federal",
+  "competencias-do-tcu": "Competências do TCU",
+  "composicao-do-supremo-tribunal-federal": "Composição do Supremo Tribunal Federal",
+  "comunicabilidade-de-elementares": "Comunicabilidade de elementares",
+  "concurso-de-pessoas": "Concurso de pessoas",
+  "concurso-de-preferencia-entre-entes": "Concurso de preferência entre entes",
+  "concussao": "Concussão",
+  "condicoes-de-elegibilidade": "Condições de elegibilidade",
+  "congresso-nacional-e-bicameralismo": "Congresso Nacional e bicameralismo",
+  "consequencialismo-na-lindb": "Consequencialismo na LINDB",
+  "constituicao-do-credito-pela-declaracao": "Constituição do crédito pela declaração",
+  "contagem-de-prazos-no-processo-administrativo-fiscal": "Contagem de prazos no processo administrativo fiscal",
+  "contagem-reciproca": "Contagem recíproca",
+  "contencioso-administrativo-do-ibs": "Contencioso administrativo do IBS",
+  "contraditorio-nos-processos-do-tcu": "Contraditório nos processos do TCU",
+  "contribuicao-de-melhoria": "Contribuição de melhoria",
+  "contribuicao-previdenciaria": "Contribuição previdenciária",
+  "contribuinte-individual": "Contribuinte individual",
+  "controle-difuso-de-constitucionalidade": "Controle difuso de constitucionalidade",
+  "controle-judicial-e-autotutela": "Controle judicial e autotutela",
+  "convencoes-particulares-em-materia-tributaria": "Convenções particulares em matéria tributária",
+  "corrupcao-ativa": "Corrupção ativa",
+  "corrupcao-passiva": "Corrupção passiva",
+  "cosip-cip": "COSIP / CIP",
+  "credito-de-bens-do-ativo-permanente": "Crédito de bens do ativo permanente",
+  "credito-de-insumos-desonerados": "Crédito de insumos desonerados",
+  "credito-de-mercadorias-de-uso-e-consumo": "Crédito de mercadorias de uso e consumo",
+  "credito-fiscal": "Crédito Fiscal",
+  "credito-tributario": "Crédito Tributário",
+  "creditos-extraconcursais": "Créditos extraconcursais",
+  "creditos-no-simples-nacional": "Créditos no Simples Nacional",
+  "criacao-de-entidades-da-administracao-indireta": "Criação de entidades da administração indireta",
+  "crime-permanente": "Crime permanente",
+  "crimes-contra-a-ordem-tributaria": "Crimes contra a ordem tributária",
+  "crimes-contra-as-financas-publicas": "Crimes contra as finanças públicas",
+  "crimes-em-licitacoes-e-contratos": "Crimes em licitações e contratos",
+  "crimes-formais-contra-a-ordem-tributaria": "Crimes formais contra a ordem tributária",
+  "crimes-funcionais-contra-a-ordem-tributaria": "Crimes funcionais contra a ordem tributária",
+  "crimes-inafiancaveis-e-imprescritiveis": "Crimes inafiançáveis e imprescritíveis",
+  "criterio-de-escolha-da-modalidade-licitatoria": "Critério de escolha da modalidade licitatória",
+  "criterios-de-desempate-na-licitacao": "Critérios de desempate na licitação",
+  "crps-conselho-de-recursos-da-previdencia-social": "CRPS (Conselho de Recursos da Previdência Social)",
+  "dacao-em-pagamento": "Dação em pagamento",
+  "dano-moral": "Dano moral",
+  "decadencia-administrativa": "Decadência administrativa",
+  "decadencia-civil": "Decadência (Código Civil)",
+  "decadencia-do-direito-ao-credito-de-icms": "Decadência do direito ao crédito de ICMS",
+  "decadencia-do-poder-de-autotutela": "Decadência do poder de autotutela",
+  "decadencia-previdenciaria": "Decadência previdenciária",
+  "decadencia-tributaria": "Decadência Tributária",
+  "decreto-autonomo": "Decreto autônomo",
+  "delegacao-do-poder-de-policia": "Delegação do poder de polícia",
+  "denuncia-espontanea": "Denúncia espontânea",
+  "deposito-do-montante-integral": "Depósito do montante integral",
+  "deposito-previo-recursal-sv-21": "Depósito prévio recursal (SV 21)",
+  "desconsideracao-da-personalidade-juridica": "Desconsideração da personalidade jurídica",
+  "descontos-incondicionais-e-condicionais": "Descontos incondicionais e condicionais",
+  "desenho-industrial": "Desenho industrial",
+  "desistencia-voluntaria-e-arrependimento-eficaz": "Desistência voluntária e arrependimento eficaz",
+  "desobediencia": "Desobediência",
+  "dever-de-custodia-do-estado": "Dever de custódia do Estado",
+  "difal": "DIFAL (Diferencial de Alíquotas)",
+  "direito-subjetivo-a-nomeacao": "Direito subjetivo à nomeação",
+  "direitos-reais-de-garantia": "Direitos reais de garantia",
+  "direitos-sociais": "Direitos sociais",
+  "discricionariedade-e-controle-judicial": "Discricionariedade e controle judicial",
+  "dispensa-de-licitacao-em-razao-do-valor": "Dispensa de licitação em razão do valor",
+  "dispensa-e-inexigibilidade-de-licitacao": "Dispensa e inexigibilidade de licitação",
+  "dissolucao-irregular-e-redirecionamento": "Dissolução irregular e redirecionamento",
+  "divida-ativa": "Dívida ativa",
+  "dolo-eventual-e-culpa-consciente": "Dolo eventual e culpa consciente",
+  "domicilio-civil": "Domicílio civil",
+  "domicilio-necessario": "Domicílio necessário",
+  "duplicata": "Duplicata",
+  "elemento-subjetivo-na-improbidade-administrativa": "Elemento subjetivo na improbidade administrativa",
+  "elementos-do-ato-administrativo": "Elementos do ato administrativo",
+  "elisao-fiscal": "Elisão fiscal",
+  "emenda-constitucional": "Emenda constitucional",
+  "empregado-domestico": "Empregado doméstico",
+  "empresario": "Empresário",
+  "empresario-rural": "Empresário rural",
+  "emprestimo-compulsorio": "Empréstimo compulsório",
+  "erro-de-tipo": "Erro de tipo",
+  "erro-substancial": "Erro substancial",
+  "esgotamento-da-via-administrativa-sv-28": "Depósito prévio e acesso à jurisdição (SV 28)",
+  "estabelecimento-empresarial": "Estabelecimento empresarial",
+  "estabelecimento-prestador": "Estabelecimento prestador",
+  "estabilidade-do-servidor-publico": "Estabilidade do servidor público",
+  "estatais-prestadoras-de-servico-publico": "Estatais prestadoras de serviço público",
+  "excesso-punivel": "Excesso punível",
+  "exclusao-do-simples-nacional": "Exclusão do Simples Nacional",
+  "execucao-fiscal": "Execução fiscal",
+  "exportacao-de-servicos-e-o-iss": "Exportação de serviços e o ISS",
+  "extincao-da-concessao": "Extinção da concessão",
+  "extincao-da-punibilidade-pelo-pagamento": "Extinção da punibilidade pelo pagamento",
+  "extradicao": "Extradição",
+  "fase-litigiosa-do-processo-administrativo-fiscal": "Fase litigiosa do processo administrativo fiscal",
+  "fato-gerador": "Fato Gerador",
+  "fianca": "Fiança",
+  "forma-de-estado-federativa": "Forma de Estado federativa",
+  "forma-do-negocio-juridico": "Forma do negócio jurídico",
+  "foro-e-julgamento-do-presidente-da-republica": "Foro e julgamento do Presidente da República",
+  "foro-por-prerrogativa-de-funcao": "Foro por prerrogativa de função",
+  "funcao-social-do-contrato": "Função social do contrato",
+  "fundamentos-da-republica": "Fundamentos da República",
+  "garantia-do-juizo-e-embargos-a-execucao-fiscal": "Garantia do juízo e embargos à execução fiscal",
+  "garantias-e-privilegios-do-credito-tributario": "Garantias e privilégios do crédito tributário",
+  "gestao-quadripartite-da-seguridade-social": "Gestão quadripartite da seguridade social",
+  "grupo-economico": "Grupo econômico",
+  "guerra-fiscal": "Guerra Fiscal",
+  "habeas-corpus": "Habeas corpus",
+  "habeas-data": "Habeas data",
+  "habitualidade-e-sujeicao-passiva-no-icms": "Habitualidade e sujeição passiva no ICMS",
+  "hipoteca": "Hipoteca",
+  "ibs-imposto-sobre-bens-e-servicos": "IBS (Imposto sobre Bens e Serviços)",
+  "icms": "ICMS (Imposto sobre Circulação de Mercadorias e Serviços)",
+  "icms-na-importacao": "ICMS na importação",
+  "impedimento-e-suspensao-da-prescricao": "Impedimento e suspensão da prescrição",
+  "importacao-de-servicos-e-o-iss": "Importação de serviços e o ISS",
+  "imposto-extraordinario-de-guerra": "Imposto extraordinário de guerra",
+  "imprescritibilidade-do-ressarcimento-ao-erario": "Imprescritibilidade do ressarcimento ao erário",
+  "imputabilidade-penal": "Imputabilidade penal",
+  "imunidade-cultural": "Imunidade cultural",
+  "imunidade-das-receitas-de-exportacao": "Imunidade das receitas de exportação",
+  "imunidade-de-entidades-assistenciais": "Imunidade de entidades assistenciais",
+  "imunidade-do-icms-na-exportacao": "Imunidade do ICMS na exportação",
+  "imunidade-dos-templos": "Imunidade dos templos",
+  "imunidade-reciproca": "Imunidade recíproca",
+  "imunidade-temporaria-do-presidente-da-republica": "Imunidade temporária do Presidente da República",
+  "imunidade-tributaria": "Imunidade Tributária",
+  "incapacidade-civil": "Incapacidade civil",
+  "indelegabilidade-da-competencia-tributaria": "Indelegabilidade da competência tributária",
+  "inexigibilidade-de-licitacao": "Inexigibilidade de licitação",
+  "inicio-da-existencia-legal-da-pessoa-juridica": "Início da existência legal da pessoa jurídica",
+  "insercao-de-dados-falsos-em-sistema": "Inserção de dados falsos em sistema",
+  "integracao-da-norma-juridica": "Integração da norma jurídica",
+  "interrupcao-da-prescricao": "Interrupção da prescrição",
+  "intervencao-federal": "Intervenção federal",
+  "inviolabilidade-do-domicilio": "Inviolabilidade do domicílio",
+  "ipi": "IPI (Imposto sobre Produtos Industrializados)",
+  "ipi-na-reforma-tributaria": "IPI na Reforma Tributária",
+  "irretroatividade-e-retroatividade-benigna": "Irretroatividade e retroatividade benigna",
+  "isencao": "Isenção",
+  "isencao-onerosa": "Isenção onerosa",
+  "iss": "ISS (Imposto sobre Serviços de Qualquer Natureza)",
+  "iss-na-construcao-civil": "ISS na construção civil",
+  "juros-legais": "Juros legais",
+  "lancamento-tributario": "Lançamento Tributário",
+  "legislacao-tributaria-ctn": "Legislação tributária",
+  "legitima-defesa": "Legítima defesa",
+  "legitimados-no-controle-concentrado": "Legitimados no controle concentrado",
+  "legitimidade-ativa-na-acao-de-improbidade": "Legitimidade ativa na ação de improbidade",
+  "lei-de-recuperacao-e-falencia": "Lei de Recuperação e Falência",
+  "lesao-e-estado-de-perigo": "Lesão e estado de perigo",
+  "letra-de-cambio": "Letra de câmbio",
+  "lex-tertia": "Lex tertia",
+  "liberdade-de-associacao": "Liberdade de associação",
+  "licenca-a-gestante": "Licença à gestante",
+  "limites-da-revogacao": "Limites da revogação",
+  "locacao-de-bens-moveis-e-o-iss": "Locação de bens móveis e o ISS",
+  "locacao-urbana": "Locação urbana",
+  "local-de-incidencia-do-iss": "Local de incidência do ISS",
+  "lugar-do-pagamento": "Lugar do pagamento",
+  "mandado-de-injuncao": "Mandado de injunção",
+  "mandado-de-seguranca": "Mandado de segurança",
+  "mandato-presidencial": "Mandato presidencial",
+  "marca": "Marca",
+  "medida-cautelar-em-adi": "Medida cautelar em ADI",
+  "medida-provisoria": "Medida provisória",
+  "mei-microempreendedor-individual": "MEI (Microempreendedor Individual)",
+  "meios-de-intimacao-no-processo-administrativo-fiscal": "Meios de intimação no processo administrativo fiscal",
+  "ministerio-publico": "Ministério Público",
+  "modalidades-de-extincao-do-credito-tributario": "Modalidades de extinção do crédito tributário",
+  "modalidades-de-licitacao-na-lei-14133": "Modalidades de licitação na Lei 14.133/2021",
+  "modulacao-de-efeitos": "Modulação de efeitos",
+  "mora": "Mora",
+  "mudanca-de-criterio-juridico": "Mudança de critério jurídico",
+  "mutuo": "Mútuo",
+  "nacionalidade-originaria": "Nacionalidade originária",
+  "nao-cumulatividade": "Não Cumulatividade",
+  "natureza-juridica-especifica-do-tributo": "Natureza jurídica específica do tributo",
+  "negocio-juridico-condicional-no-fato-gerador": "Negócio jurídico condicional no fato gerador",
+  "nepotismo": "Nepotismo",
+  "nexo-causal-e-concausas": "Nexo causal e concausas",
+  "nome-empresarial": "Nome empresarial",
+  "norma-geral-antielisiva": "Norma geral antielisiva",
+  "norma-penal-em-branco": "Norma penal em branco",
+  "normas-complementares": "Normas complementares",
+  "nota-promissoria": "Nota promissória",
+  "nulidade-e-anulabilidade": "Nulidade e anulabilidade",
+  "objetivos-fundamentais-da-republica": "Objetivos fundamentais da República",
+  "obrigacao-de-dar-coisa-incerta": "Obrigação de dar coisa incerta",
+  "obrigacao-tributaria-acessoria": "Obrigação Tributária Acessória",
+  "obrigacao-tributaria-principal": "Obrigação Tributária Principal",
+  "omissao-estatal-e-nexo-causal": "Omissão estatal e nexo causal",
+  "operacoes-interestaduais-com-combustiveis-e-energia": "Operações interestaduais com combustíveis e energia",
+  "ordem-de-penhora-na-execucao-fiscal": "Ordem de penhora na execução fiscal",
+  "organizacao-politico-administrativa": "Organização político-administrativa",
+  "outorga-conjugal": "Outorga conjugal",
+  "pacto-comissorio": "Pacto comissório",
+  "parcelamento-tributario": "Parcelamento tributário",
+  "patente": "Patente",
+  "peculato": "Peculato",
+  "peculato-culposo": "Peculato culposo",
+  "pecunia-non-olet": "Pecunia non olet",
+  "pensao-por-morte": "Pensão por morte",
+  "perda-e-suspensao-dos-direitos-politicos": "Perda e suspensão dos direitos políticos",
+  "periodo-de-graca": "Período de graça",
+  "periodo-de-transicao": "Período de transição",
+  "permissao-de-servico-publico": "Permissão de serviço público",
+  "personalidade-civil-e-nascituro": "Personalidade civil e nascituro",
+  "pertinencia-tematica": "Pertinência temática",
+  "poder-de-policia": "Poder de polícia",
+  "poder-disciplinar": "Poder disciplinar",
+  "poder-hierarquico": "Poder hierárquico",
+  "poder-regulamentar": "Poder regulamentar",
+  "poderes-de-fiscalizacao": "Poderes de fiscalização",
+  "posse": "Posse",
+  "prazo-de-impugnacao": "Prazo de impugnação",
+  "prazo-de-validade-do-concurso-publico": "Prazo de validade do concurso público",
+  "prazo-para-registro-de-aposentadorias-pelo-tcu": "Prazo para registro de aposentadorias pelo TCU",
+  "preclusao-da-prova-documental": "Preclusão da prova documental",
+  "preco-publico-e-tarifa": "Preço público e tarifa",
+  "preferencia-do-credito-tributario-na-falencia": "Preferência do crédito tributário na falência",
+  "pregao": "Pregão",
+  "prescricao-civil": "Prescrição (Código Civil)",
+  "prescricao-intercorrente-civil": "Prescrição intercorrente (civil)",
+  "prescricao-intercorrente-na-execucao-fiscal": "Prescrição intercorrente na execução fiscal",
+  "prescricao-intercorrente-na-improbidade": "Prescrição intercorrente na improbidade",
+  "prescricao-na-improbidade-administrativa": "Prescrição na improbidade administrativa",
+  "prescricao-penal": "Prescrição penal",
+  "prescricao-tributaria": "Prescrição Tributária",
+  "pressupostos-da-falencia": "Pressupostos da falência",
+  "prestacao-e-delegacao-de-servicos-publicos": "Prestação e delegação de serviços públicos",
+  "presuncao-de-fraude-a-execucao-fiscal": "Presunção de fraude à execução fiscal",
+  "presuncao-de-legitimidade": "Presunção de legitimidade",
+  "prevaricacao": "Prevaricação",
+  "previo-requerimento-administrativo": "Prévio requerimento administrativo",
+  "principio-da-eficiencia": "Princípio da eficiência",
+  "principio-da-impessoalidade": "Princípio da impessoalidade",
+  "principio-da-irrepetibilidade": "Princípio da irrepetibilidade",
+  "principio-da-isonomia-tributaria": "Princípio da isonomia tributária",
+  "principio-da-legalidade-administrativa": "Princípio da legalidade administrativa",
+  "principio-da-legalidade-penal": "Princípio da legalidade penal",
+  "principio-da-legalidade-tributaria": "Princípio da legalidade tributária",
+  "principio-da-publicidade-e-sigilo": "Princípio da publicidade e sigilo",
+  "principio-da-saisine": "Princípio da saisine",
+  "principios-da-seguridade-social": "Princípios da seguridade social",
+  "principios-expressos-da-administracao-publica": "Princípios expressos da administração pública",
+  "prisao-civil-do-depositario-infiel": "Prisão civil do depositário infiel",
+  "processo-administrativo-fiscal-federal": "Processo administrativo fiscal federal",
+  "quantificacao-da-indenizacao": "Quantificação da indenização",
+  "quase-nacionalidade-dos-portugueses": "Quase-nacionalidade dos portugueses",
+  "quorum-no-controle-concentrado": "Quórum no controle concentrado",
+  "quoruns-na-sociedade-limitada": "Quóruns na sociedade limitada",
+  "recuperacao-extrajudicial": "Recuperação extrajudicial",
+  "recuperacao-judicial": "Recuperação judicial",
+  "recurso-especial-a-csrf": "Recurso especial à CSRF",
+  "recurso-voluntario-e-carf": "Recurso voluntário e CARF",
+  "recursos-no-processo-administrativo-federal": "Recursos no processo administrativo federal",
+  "regime-de-bens": "Regime de bens",
+  "regime-juridico-das-estatais": "Regime jurídico das estatais",
+  "registro-de-empresas": "Registro de empresas",
+  "regra-constitucional-da-responsabilidade-civil-do-estado": "Regra constitucional da responsabilidade civil do Estado",
+  "regra-da-contrapartida": "Regra da contrapartida",
+  "regras-de-transicao-da-ec-103": "Regras de transição da EC 103",
+  "remedios-constitucionais": "Remédios constitucionais",
+  "repeticao-de-indebito": "Repetição de indébito tributário",
+  "repristinacao": "Repristinação",
+  "requisitos-de-validade-do-negocio-juridico": "Requisitos de validade do negócio jurídico",
+  "responsabilidade-civil-objetiva": "Responsabilidade civil objetiva",
+  "responsabilidade-civil-subjetiva": "Responsabilidade civil subjetiva",
+  "responsabilidade-de-concessionarias-por-terceiros-nao-usuarios": "Responsabilidade de concessionárias por terceiros não usuários",
+  "responsabilidade-de-terceiros": "Responsabilidade de terceiros",
+  "responsabilidade-do-adquirente-de-fundo-de-comercio": "Responsabilidade do adquirente de fundo de comércio",
+  "responsabilidade-dos-sucessores": "Responsabilidade dos sucessores",
+  "responsabilidade-no-transporte-gratuito": "Responsabilidade no transporte gratuito",
+  "responsabilidade-pessoal-do-agente-publico-lindb": "Responsabilidade pessoal do agente público (LINDB)",
+  "responsavel-tributario": "Responsável tributário",
+  "restituicao-na-substituicao-tributaria": "Restituição na substituição tributária",
+  "retroatividade-da-lei-penal-mais-benefica": "Retroatividade da lei penal mais benéfica",
+  "revisao-e-reformatio-in-pejus": "Revisão e reformatio in pejus",
+  "revogacao-da-lei": "Revogação da lei",
+  "salario-de-beneficio": "Salário de benefício",
+  "salario-maternidade": "Salário-maternidade",
+  "salario-paternidade": "Salário-paternidade",
+  "saldo-credor-de-icms-transicao": "Saldo credor de ICMS (transição)",
+  "sancoes-administrativas-em-contratos": "Sanções administrativas em contratos",
+  "sancoes-do-art-11-da-lei-de-improbidade": "Sanções do art. 11 da Lei de Improbidade",
+  "sancoes-politicas": "Sanções políticas",
+  "segurado-especial": "Segurado especial",
+  "segurado-facultativo": "Segurado facultativo",
+  "seguro-garantia-com-clausula-de-retomada": "Seguro-garantia com cláusula de retomada",
+  "seletividade": "Seletividade",
+  "senado-federal": "Senado Federal",
+  "sequencia-das-fases-da-licitacao": "Sequência das fases da licitação",
+  "servicos-tecnicos-especializados": "Serviços técnicos especializados",
+  "sigilo-fiscal": "Sigilo fiscal",
+  "simples-nacional": "Simples Nacional",
+  "simples-nacional-hibrido": "Simples Nacional híbrido",
+  "simulacao": "Simulação",
+  "sinrem": "Sinrem (Sistema Nacional de Registro de Empresas Mercantis)",
+  "soberania-popular": "Soberania popular",
+  "sociedade-anonima": "Sociedade anônima",
+  "sociedade-em-comandita-simples": "Sociedade em comandita simples",
+  "sociedade-em-conta-de-participacao": "Sociedade em conta de participação",
+  "sociedade-em-nome-coletivo": "Sociedade em nome coletivo",
+  "sociedade-empresaria-e-sociedade-simples": "Sociedade empresária e sociedade simples",
+  "sociedade-limitada": "Sociedade limitada",
+  "sociedade-limitada-unipessoal": "Sociedade limitada unipessoal",
+  "solidariedade-civil": "Solidariedade civil",
+  "solidariedade-tributaria": "Solidariedade tributária",
+  "stay-period": "Stay period",
+  "sublimite-do-simples-nacional": "Sublimite do Simples Nacional",
+  "substituicao-da-cda": "Substituição da CDA",
+  "substituicao-tributaria": "Substituição Tributária",
+  "substituicao-tributaria-progressiva": "Substituição tributária progressiva",
+  "sujeito-passivo": "Sujeito passivo",
+  "sumula-vinculante-24": "Súmula Vinculante 24",
+  "suspensao-da-exigibilidade-do-credito-tributario": "Suspensão da Exigibilidade do Crédito Tributário",
+  "suspensao-de-prazos-no-processo-administrativo-fiscal": "Suspensão de prazos no processo administrativo fiscal",
+  "taxa": "Taxa",
+  "taxatividade-da-lista-de-servicos": "Taxatividade da lista de serviços",
+  "tempo-do-crime": "Tempo do crime",
+  "teoria-do-risco-administrativo": "Teoria do risco administrativo",
+  "teoria-dos-motivos-determinantes": "Teoria dos motivos determinantes",
+  "territorios-federais": "Territórios Federais",
+  "tese-da-dupla-garantia": "Tese da dupla garantia",
+  "teto-remuneratorio": "Teto remuneratório",
+  "titulo-emitido-em-branco": "Título emitido em branco",
+  "titulos-de-credito": "Títulos de crédito",
+  "trafico-de-influencia": "Tráfico de influência",
+  "transferencia-de-saldos-credores-acumulados": "Transferência de saldos credores acumulados",
+  "transferencia-entre-estabelecimentos-do-mesmo-titular": "Transferência entre estabelecimentos do mesmo titular",
+  "tratados-internacionais-de-direitos-humanos": "Tratados internacionais de direitos humanos",
+  "trespasse": "Trespasse",
+  "tributo": "Tributo",
+  "tributos-nao-abrangidos-pelo-simples-nacional": "Tributos não abrangidos pelo Simples Nacional",
+  "usucapiao": "Usucapião",
+  "vacatio-legis": "Vacatio legis",
+  "vedacao-a-beneficios-do-iss": "Vedação a benefícios do ISS",
+  "vedacao-ao-confisco": "Vedação ao confisco",
+  "vedacoes-a-delegacao-de-competencia": "Vedações à delegação de competência",
+  "vedacoes-ao-simples-nacional": "Vedações ao Simples Nacional",
+  "venda-de-ascendente-a-descendente": "Venda de ascendente a descendente",
+  "veto-presidencial": "Veto presidencial",
+  "vocacao-hereditaria": "Vocação hereditária"
+ },
+ "ligacoes": {
+  "civ-001": [
+   "vacatio-legis"
+  ],
+  "civ-002": [
+   "revogacao-da-lei"
+  ],
+  "civ-003": [
+   "repristinacao",
+   "revogacao-da-lei"
+  ],
+  "civ-004": [
+   "integracao-da-norma-juridica"
+  ],
+  "civ-005": [
+   "consequencialismo-na-lindb"
+  ],
+  "civ-006": [
+   "responsabilidade-pessoal-do-agente-publico-lindb"
+  ],
+  "civ-007": [
+   "personalidade-civil-e-nascituro"
+  ],
+  "civ-008": [
+   "incapacidade-civil"
+  ],
+  "civ-009": [
+   "domicilio-civil"
+  ],
+  "civ-010": [
+   "domicilio-necessario",
+   "domicilio-civil"
+  ],
+  "civ-011": [
+   "inicio-da-existencia-legal-da-pessoa-juridica"
+  ],
+  "civ-012": [
+   "desconsideracao-da-personalidade-juridica"
+  ],
+  "civ-013": [
+   "desconsideracao-da-personalidade-juridica",
+   "grupo-economico"
+  ],
+  "civ-014": [
+   "benfeitorias"
+  ],
+  "civ-015": [
+   "bens-publicos"
+  ],
+  "civ-016": [
+   "bens-publicos",
+   "usucapiao"
+  ],
+  "civ-017": [
+   "requisitos-de-validade-do-negocio-juridico"
+  ],
+  "civ-018": [
+   "forma-do-negocio-juridico",
+   "requisitos-de-validade-do-negocio-juridico"
+  ],
+  "civ-019": [
+   "erro-substancial"
+  ],
+  "civ-020": [
+   "lesao-e-estado-de-perigo"
+  ],
+  "civ-021": [
+   "simulacao"
+  ],
+  "civ-022": [
+   "nulidade-e-anulabilidade"
+  ],
+  "civ-023": [
+   "decadencia-civil"
+  ],
+  "civ-024": [
+   "decadencia-civil",
+   "nulidade-e-anulabilidade"
+  ],
+  "civ-025": [
+   "prescricao-civil"
+  ],
+  "civ-026": [
+   "prescricao-civil"
+  ],
+  "civ-027": [
+   "prescricao-civil",
+   "responsabilidade-civil-subjetiva"
+  ],
+  "civ-028": [
+   "prescricao-civil"
+  ],
+  "civ-029": [
+   "prescricao-civil",
+   "alimentos"
+  ],
+  "civ-030": [
+   "prescricao-civil"
+  ],
+  "civ-031": [
+   "prescricao-civil"
+  ],
+  "civ-032": [
+   "interrupcao-da-prescricao",
+   "prescricao-civil"
+  ],
+  "civ-033": [
+   "impedimento-e-suspensao-da-prescricao",
+   "prescricao-civil"
+  ],
+  "civ-034": [
+   "decadencia-civil"
+  ],
+  "civ-035": [
+   "decadencia-civil"
+  ],
+  "civ-036": [
+   "prescricao-intercorrente-civil",
+   "prescricao-civil"
+  ],
+  "civ-037": [
+   "obrigacao-de-dar-coisa-incerta"
+  ],
+  "civ-038": [
+   "solidariedade-civil"
+  ],
+  "civ-039": [
+   "lugar-do-pagamento"
+  ],
+  "civ-040": [
+   "mora"
+  ],
+  "civ-041": [
+   "mora",
+   "responsabilidade-civil-subjetiva"
+  ],
+  "civ-042": [
+   "juros-legais"
+  ],
+  "civ-043": [
+   "funcao-social-do-contrato"
+  ],
+  "civ-044": [
+   "venda-de-ascendente-a-descendente"
+  ],
+  "civ-045": [
+   "mutuo"
+  ],
+  "civ-046": [
+   "fianca"
+  ],
+  "civ-047": [
+   "fianca"
+  ],
+  "civ-048": [
+   "fianca"
+  ],
+  "civ-049": [
+   "locacao-urbana"
+  ],
+  "civ-050": [
+   "locacao-urbana"
+  ],
+  "civ-051": [
+   "ato-ilicito",
+   "responsabilidade-civil-subjetiva"
+  ],
+  "civ-052": [
+   "abuso-do-direito",
+   "ato-ilicito"
+  ],
+  "civ-053": [
+   "responsabilidade-civil-objetiva"
+  ],
+  "civ-054": [
+   "quantificacao-da-indenizacao"
+  ],
+  "civ-055": [
+   "mora",
+   "responsabilidade-civil-subjetiva"
+  ],
+  "civ-056": [
+   "dano-moral"
+  ],
+  "civ-057": [
+   "responsabilidade-no-transporte-gratuito",
+   "responsabilidade-civil-subjetiva"
+  ],
+  "civ-058": [
+   "posse"
+  ],
+  "civ-059": [
+   "usucapiao"
+  ],
+  "civ-060": [
+   "usucapiao"
+  ],
+  "civ-061": [
+   "usucapiao"
+  ],
+  "civ-062": [
+   "pacto-comissorio",
+   "direitos-reais-de-garantia"
+  ],
+  "civ-063": [
+   "hipoteca",
+   "direitos-reais-de-garantia"
+  ],
+  "civ-064": [
+   "regime-de-bens"
+  ],
+  "civ-065": [
+   "regime-de-bens"
+  ],
+  "civ-066": [
+   "outorga-conjugal",
+   "regime-de-bens"
+  ],
+  "civ-067": [
+   "alimentos"
+  ],
+  "civ-068": [
+   "principio-da-saisine"
+  ],
+  "civ-069": [
+   "vocacao-hereditaria"
+  ],
+  "da-001": [
+   "principios-expressos-da-administracao-publica"
+  ],
+  "da-002": [
+   "principio-da-legalidade-administrativa"
+  ],
+  "da-003": [
+   "principio-da-eficiencia"
+  ],
+  "da-004": [
+   "principio-da-publicidade-e-sigilo"
+  ],
+  "da-005": [
+   "principio-da-impessoalidade",
+   "nepotismo"
+  ],
+  "da-006": [
+   "nepotismo",
+   "agentes-politicos"
+  ],
+  "da-007": [
+   "elementos-do-ato-administrativo"
+  ],
+  "da-008": [
+   "presuncao-de-legitimidade",
+   "atributos-do-ato-administrativo"
+  ],
+  "da-009": [
+   "autoexecutoriedade"
+  ],
+  "da-010": [
+   "teoria-dos-motivos-determinantes"
+  ],
+  "da-011": [
+   "anulacao-e-revogacao-do-ato-administrativo"
+  ],
+  "da-012": [
+   "decadencia-do-poder-de-autotutela"
+  ],
+  "da-013": [
+   "limites-da-revogacao"
+  ],
+  "da-014": [
+   "poder-de-policia"
+  ],
+  "da-015": [
+   "delegacao-do-poder-de-policia"
+  ],
+  "da-016": [
+   "poder-disciplinar"
+  ],
+  "da-017": [
+   "poder-hierarquico"
+  ],
+  "da-018": [
+   "poder-regulamentar",
+   "decreto-autonomo"
+  ],
+  "da-019": [
+   "discricionariedade-e-controle-judicial"
+  ],
+  "da-020": [
+   "administracao-indireta"
+  ],
+  "da-021": [
+   "criacao-de-entidades-da-administracao-indireta"
+  ],
+  "da-022": [
+   "regime-juridico-das-estatais"
+  ],
+  "da-023": [
+   "imunidade-reciproca",
+   "administracao-indireta"
+  ],
+  "da-024": [
+   "estatais-prestadoras-de-servico-publico"
+  ],
+  "da-025": [
+   "agencias-reguladoras"
+  ],
+  "da-026": [
+   "acesso-a-cargos-e-empregos-publicos"
+  ],
+  "da-028": [
+   "direito-subjetivo-a-nomeacao"
+  ],
+  "da-029": [
+   "cargos-em-comissao"
+  ],
+  "da-030": [
+   "estabilidade-do-servidor-publico"
+  ],
+  "da-031": [
+   "teto-remuneratorio"
+  ],
+  "da-032": [
+   "modalidades-de-licitacao-na-lei-14133"
+  ],
+  "da-033": [
+   "criterio-de-escolha-da-modalidade-licitatoria"
+  ],
+  "da-034": [
+   "pregao",
+   "modalidades-de-licitacao-na-lei-14133"
+  ],
+  "da-035": [
+   "sequencia-das-fases-da-licitacao"
+  ],
+  "da-036": [
+   "dispensa-de-licitacao-em-razao-do-valor"
+  ],
+  "da-037": [
+   "dispensa-e-inexigibilidade-de-licitacao"
+  ],
+  "da-038": [
+   "inexigibilidade-de-licitacao",
+   "servicos-tecnicos-especializados"
+  ],
+  "da-039": [
+   "criterios-de-desempate-na-licitacao"
+  ],
+  "da-040": [
+   "seguro-garantia-com-clausula-de-retomada"
+  ],
+  "da-041": [
+   "alteracoes-unilaterais-do-contrato-administrativo"
+  ],
+  "da-042": [
+   "sancoes-administrativas-em-contratos"
+  ],
+  "da-043": [
+   "agente-de-contratacao"
+  ],
+  "da-044": [
+   "prestacao-e-delegacao-de-servicos-publicos"
+  ],
+  "da-045": [
+   "permissao-de-servico-publico"
+  ],
+  "da-046": [
+   "extincao-da-concessao"
+  ],
+  "da-047": [
+   "classificacao-dos-bens-publicos"
+  ],
+  "da-048": [
+   "usucapiao",
+   "classificacao-dos-bens-publicos"
+  ],
+  "da-049": [
+   "alienacao-e-desafetacao-de-bens-publicos"
+  ],
+  "da-050": [
+   "regra-constitucional-da-responsabilidade-civil-do-estado"
+  ],
+  "da-051": [
+   "teoria-do-risco-administrativo"
+  ],
+  "da-052": [
+   "tese-da-dupla-garantia"
+  ],
+  "da-053": [
+   "responsabilidade-de-concessionarias-por-terceiros-nao-usuarios"
+  ],
+  "da-054": [
+   "dever-de-custodia-do-estado"
+  ],
+  "da-055": [
+   "omissao-estatal-e-nexo-causal"
+  ],
+  "da-056": [
+   "competencias-do-tcu"
+  ],
+  "da-057": [
+   "contraditorio-nos-processos-do-tcu"
+  ],
+  "da-058": [
+   "prazo-para-registro-de-aposentadorias-pelo-tcu"
+  ],
+  "da-059": [
+   "controle-judicial-e-autotutela"
+  ],
+  "da-060": [
+   "elemento-subjetivo-na-improbidade-administrativa"
+  ],
+  "da-061": [
+   "legitimidade-ativa-na-acao-de-improbidade"
+  ],
+  "da-062": [
+   "prescricao-na-improbidade-administrativa"
+  ],
+  "da-063": [
+   "imprescritibilidade-do-ressarcimento-ao-erario"
+  ],
+  "da-064": [
+   "sancoes-do-art-11-da-lei-de-improbidade"
+  ],
+  "da-065": [
+   "prescricao-intercorrente-na-improbidade"
+  ],
+  "da-066": [
+   "ambito-de-aplicacao-da-lei-9784"
+  ],
+  "da-067": [
+   "vedacoes-a-delegacao-de-competencia"
+  ],
+  "da-068": [
+   "recursos-no-processo-administrativo-federal"
+  ],
+  "da-069": [
+   "revisao-e-reformatio-in-pejus"
+  ],
+  "da-217": [
+   "prazo-de-validade-do-concurso-publico"
+  ],
+  "dc-001": [
+   "fundamentos-da-republica",
+   "forma-de-estado-federativa"
+  ],
+  "dc-002": [
+   "objetivos-fundamentais-da-republica",
+   "fundamentos-da-republica"
+  ],
+  "dc-003": [
+   "soberania-popular"
+  ],
+  "dc-004": [
+   "inviolabilidade-do-domicilio"
+  ],
+  "dc-005": [
+   "liberdade-de-associacao"
+  ],
+  "dc-006": [
+   "crimes-inafiancaveis-e-imprescritiveis"
+  ],
+  "dc-007": [
+   "crimes-inafiancaveis-e-imprescritiveis"
+  ],
+  "dc-008": [
+   "extradicao"
+  ],
+  "dc-009": [
+   "tratados-internacionais-de-direitos-humanos"
+  ],
+  "dc-010": [
+   "tratados-internacionais-de-direitos-humanos"
+  ],
+  "dc-011": [
+   "prisao-civil-do-depositario-infiel",
+   "tratados-internacionais-de-direitos-humanos"
+  ],
+  "dc-012": [
+   "direitos-sociais"
+  ],
+  "dc-013": [
+   "licenca-a-gestante",
+   "direitos-sociais"
+  ],
+  "dc-014": [
+   "nacionalidade-originaria"
+  ],
+  "dc-015": [
+   "cargos-privativos-de-brasileiro-nato",
+   "nacionalidade-originaria"
+  ],
+  "dc-016": [
+   "quase-nacionalidade-dos-portugueses"
+  ],
+  "dc-017": [
+   "alistamento-eleitoral-e-voto"
+  ],
+  "dc-018": [
+   "condicoes-de-elegibilidade"
+  ],
+  "dc-019": [
+   "perda-e-suspensao-dos-direitos-politicos"
+  ],
+  "dc-020": [
+   "habeas-corpus"
+  ],
+  "dc-021": [
+   "mandado-de-seguranca"
+  ],
+  "dc-022": [
+   "habeas-data"
+  ],
+  "dc-023": [
+   "acao-popular"
+  ],
+  "dc-024": [
+   "mandado-de-injuncao"
+  ],
+  "dc-025": [
+   "remedios-constitucionais"
+  ],
+  "dc-026": [
+   "organizacao-politico-administrativa"
+  ],
+  "dc-027": [
+   "territorios-federais"
+  ],
+  "dc-028": [
+   "competencia-legislativa-concorrente"
+  ],
+  "dc-029": [
+   "competencia-legislativa-concorrente"
+  ],
+  "dc-030": [
+   "competencias-do-distrito-federal"
+  ],
+  "dc-031": [
+   "intervencao-federal"
+  ],
+  "dc-032": [
+   "intervencao-federal"
+  ],
+  "dc-033": [
+   "intervencao-federal"
+  ],
+  "dc-034": [
+   "congresso-nacional-e-bicameralismo"
+  ],
+  "dc-035": [
+   "senado-federal"
+  ],
+  "dc-036": [
+   "autorizacao-para-processo-contra-o-presidente"
+  ],
+  "dc-037": [
+   "senado-federal",
+   "controle-difuso-de-constitucionalidade"
+  ],
+  "dc-038": [
+   "mandato-presidencial"
+  ],
+  "dc-039": [
+   "foro-e-julgamento-do-presidente-da-republica"
+  ],
+  "dc-040": [
+   "imunidade-temporaria-do-presidente-da-republica"
+  ],
+  "dc-041": [
+   "composicao-do-supremo-tribunal-federal"
+  ],
+  "dc-042": [
+   "clausula-de-reserva-de-plenario",
+   "controle-difuso-de-constitucionalidade"
+  ],
+  "dc-043": [
+   "clausula-de-reserva-de-plenario"
+  ],
+  "dc-044": [
+   "autonomia-administrativa-dos-tribunais"
+  ],
+  "dc-045": [
+   "ministerio-publico"
+  ],
+  "dc-046": [
+   "ministerio-publico"
+  ],
+  "dc-047": [
+   "advocacia-geral-da-uniao"
+  ],
+  "dc-048": [
+   "emenda-constitucional"
+  ],
+  "dc-049": [
+   "emenda-constitucional"
+  ],
+  "dc-050": [
+   "principio-da-irrepetibilidade"
+  ],
+  "dc-051": [
+   "clausulas-petreas",
+   "emenda-constitucional"
+  ],
+  "dc-052": [
+   "medida-provisoria"
+  ],
+  "dc-053": [
+   "medida-provisoria"
+  ],
+  "dc-054": [
+   "veto-presidencial"
+  ],
+  "dc-055": [
+   "legitimados-no-controle-concentrado"
+  ],
+  "dc-056": [
+   "legitimados-no-controle-concentrado"
+  ],
+  "dc-057": [
+   "pertinencia-tematica",
+   "legitimados-no-controle-concentrado"
+  ],
+  "dc-058": [
+   "legitimados-no-controle-concentrado",
+   "pertinencia-tematica"
+  ],
+  "dc-059": [
+   "acao-declaratoria-de-constitucionalidade",
+   "legitimados-no-controle-concentrado"
+  ],
+  "dc-060": [
+   "quorum-no-controle-concentrado"
+  ],
+  "dc-061": [
+   "modulacao-de-efeitos"
+  ],
+  "dc-062": [
+   "medida-cautelar-em-adi"
+  ],
+  "dc-063": [
+   "acao-direta-de-inconstitucionalidade"
+  ],
+  "dc-064": [
+   "arguicao-de-descumprimento-de-preceito-fundamental"
+  ],
+  "dc-065": [
+   "arguicao-de-descumprimento-de-preceito-fundamental",
+   "quorum-no-controle-concentrado"
+  ],
+  "dc-066": [
+   "acao-direta-de-inconstitucionalidade-por-omissao"
+  ],
+  "dc-067": [
+   "principio-da-legalidade-tributaria"
+  ],
+  "dc-068": [
+   "imunidade-tributaria"
+  ],
+  "dc-069": [
+   "ibs-imposto-sobre-bens-e-servicos"
+  ],
+  "dt-001": [
+   "tributo"
+  ],
+  "dt-002": [
+   "natureza-juridica-especifica-do-tributo",
+   "fato-gerador"
+  ],
+  "dt-003": [
+   "pecunia-non-olet",
+   "fato-gerador"
+  ],
+  "dt-004": [
+   "legislacao-tributaria-ctn"
+  ],
+  "dt-005": [
+   "normas-complementares",
+   "legislacao-tributaria-ctn"
+  ],
+  "dt-006": [
+   "indelegabilidade-da-competencia-tributaria",
+   "competencia-tributaria"
+  ],
+  "dt-007": [
+   "competencia-tributaria"
+  ],
+  "dt-008": [
+   "competencia-residual-da-uniao",
+   "competencia-tributaria"
+  ],
+  "dt-009": [
+   "imposto-extraordinario-de-guerra",
+   "competencia-tributaria"
+  ],
+  "dt-010": [
+   "emprestimo-compulsorio"
+  ],
+  "dt-011": [
+   "principio-da-legalidade-tributaria"
+  ],
+  "dt-012": [
+   "anterioridade-tributaria"
+  ],
+  "dt-013": [
+   "anterioridade-tributaria",
+   "base-de-calculo"
+  ],
+  "dt-014": [
+   "principio-da-isonomia-tributaria",
+   "capacidade-contributiva"
+  ],
+  "dt-015": [
+   "irretroatividade-e-retroatividade-benigna"
+  ],
+  "dt-016": [
+   "vedacao-ao-confisco"
+  ],
+  "dt-017": [
+   "sancoes-politicas"
+  ],
+  "dt-018": [
+   "imunidade-reciproca",
+   "imunidade-tributaria"
+  ],
+  "dt-019": [
+   "imunidade-reciproca"
+  ],
+  "dt-020": [
+   "imunidade-de-entidades-assistenciais",
+   "imunidade-tributaria"
+  ],
+  "dt-021": [
+   "imunidade-cultural"
+  ],
+  "dt-022": [
+   "imunidade-dos-templos"
+  ],
+  "dt-023": [
+   "imunidade-tributaria"
+  ],
+  "dt-024": [
+   "taxa",
+   "cosip-cip"
+  ],
+  "dt-025": [
+   "taxa",
+   "base-de-calculo"
+  ],
+  "dt-026": [
+   "contribuicao-de-melhoria"
+  ],
+  "dt-027": [
+   "preco-publico-e-tarifa",
+   "taxa"
+  ],
+  "dt-028": [
+   "cosip-cip"
+  ],
+  "dt-029": [
+   "obrigacao-tributaria-acessoria"
+  ],
+  "dt-030": [
+   "obrigacao-tributaria-acessoria",
+   "obrigacao-tributaria-principal"
+  ],
+  "dt-031": [
+   "obrigacao-tributaria-acessoria",
+   "imunidade-tributaria"
+  ],
+  "dt-032": [
+   "fato-gerador"
+  ],
+  "dt-033": [
+   "norma-geral-antielisiva",
+   "elisao-fiscal"
+  ],
+  "dt-034": [
+   "negocio-juridico-condicional-no-fato-gerador",
+   "fato-gerador"
+  ],
+  "dt-035": [
+   "sujeito-passivo",
+   "responsavel-tributario"
+  ],
+  "dt-036": [
+   "solidariedade-tributaria"
+  ],
+  "dt-037": [
+   "solidariedade-tributaria",
+   "isencao"
+  ],
+  "dt-038": [
+   "capacidade-tributaria-passiva"
+  ],
+  "dt-039": [
+   "convencoes-particulares-em-materia-tributaria"
+  ],
+  "dt-040": [
+   "responsabilidade-dos-sucessores"
+  ],
+  "dt-041": [
+   "responsabilidade-dos-sucessores"
+  ],
+  "dt-042": [
+   "responsabilidade-do-adquirente-de-fundo-de-comercio",
+   "responsabilidade-dos-sucessores"
+  ],
+  "dt-043": [
+   "responsabilidade-de-terceiros"
+  ],
+  "dt-044": [
+   "dissolucao-irregular-e-redirecionamento",
+   "responsabilidade-de-terceiros"
+  ],
+  "dt-045": [
+   "denuncia-espontanea"
+  ],
+  "dt-046": [
+   "denuncia-espontanea"
+  ],
+  "dt-047": [
+   "lancamento-tributario"
+  ],
+  "dt-048": [
+   "lancamento-tributario",
+   "legislacao-tributaria-ctn"
+  ],
+  "dt-049": [
+   "lancamento-tributario"
+  ],
+  "dt-050": [
+   "mudanca-de-criterio-juridico",
+   "lancamento-tributario"
+  ],
+  "dt-051": [
+   "constituicao-do-credito-pela-declaracao",
+   "credito-tributario"
+  ],
+  "dt-052": [
+   "decadencia-tributaria",
+   "lancamento-tributario"
+  ],
+  "dt-053": [
+   "deposito-do-montante-integral",
+   "suspensao-da-exigibilidade-do-credito-tributario"
+  ],
+  "dt-054": [
+   "suspensao-da-exigibilidade-do-credito-tributario",
+   "obrigacao-tributaria-acessoria"
+  ],
+  "dt-055": [
+   "parcelamento-tributario",
+   "suspensao-da-exigibilidade-do-credito-tributario"
+  ],
+  "dt-056": [
+   "dacao-em-pagamento",
+   "modalidades-de-extincao-do-credito-tributario"
+  ],
+  "dt-057": [
+   "prescricao-tributaria"
+  ],
+  "dt-058": [
+   "repeticao-de-indebito"
+  ],
+  "dt-059": [
+   "repeticao-de-indebito"
+  ],
+  "dt-060": [
+   "isencao-onerosa",
+   "isencao"
+  ],
+  "dt-061": [
+   "garantias-e-privilegios-do-credito-tributario"
+  ],
+  "dt-062": [
+   "presuncao-de-fraude-a-execucao-fiscal",
+   "garantias-e-privilegios-do-credito-tributario"
+  ],
+  "dt-063": [
+   "preferencia-do-credito-tributario-na-falencia"
+  ],
+  "dt-064": [
+   "concurso-de-preferencia-entre-entes"
+  ],
+  "dt-065": [
+   "poderes-de-fiscalizacao"
+  ],
+  "dt-066": [
+   "sigilo-fiscal"
+  ],
+  "dt-067": [
+   "divida-ativa"
+  ],
+  "dt-068": [
+   "deposito-previo-recursal-sv-21"
+  ],
+  "dt-069": [
+   "esgotamento-da-via-administrativa-sv-28"
+  ],
+  "dt-070": [
+   "sumula-vinculante-24"
+  ],
+  "emp-001": [
+   "empresario"
+  ],
+  "emp-002": [
+   "empresario"
+  ],
+  "emp-003": [
+   "empresario-rural",
+   "empresario"
+  ],
+  "emp-004": [
+   "empresario-rural"
+  ],
+  "emp-005": [
+   "estabelecimento-empresarial"
+  ],
+  "emp-006": [
+   "trespasse",
+   "estabelecimento-empresarial"
+  ],
+  "emp-007": [
+   "trespasse"
+  ],
+  "emp-008": [
+   "clausula-de-nao-restabelecimento",
+   "trespasse"
+  ],
+  "emp-009": [
+   "nome-empresarial"
+  ],
+  "emp-010": [
+   "nome-empresarial"
+  ],
+  "emp-011": [
+   "nome-empresarial"
+  ],
+  "emp-012": [
+   "nome-empresarial"
+  ],
+  "emp-013": [
+   "registro-de-empresas"
+  ],
+  "emp-014": [
+   "registro-de-empresas"
+  ],
+  "emp-015": [
+   "sinrem"
+  ],
+  "emp-016": [
+   "registro-de-empresas"
+  ],
+  "emp-017": [
+   "registro-de-empresas"
+  ],
+  "emp-018": [
+   "sociedade-empresaria-e-sociedade-simples"
+  ],
+  "emp-019": [
+   "sociedade-em-conta-de-participacao"
+  ],
+  "emp-020": [
+   "sociedade-limitada"
+  ],
+  "emp-021": [
+   "sociedade-limitada"
+  ],
+  "emp-022": [
+   "sociedade-limitada"
+  ],
+  "emp-023": [
+   "quoruns-na-sociedade-limitada",
+   "sociedade-limitada"
+  ],
+  "emp-024": [
+   "quoruns-na-sociedade-limitada"
+  ],
+  "emp-025": [
+   "sociedade-limitada"
+  ],
+  "emp-026": [
+   "cessao-de-quotas",
+   "sociedade-limitada"
+  ],
+  "emp-027": [
+   "sociedade-limitada-unipessoal"
+  ],
+  "emp-028": [
+   "sociedade-limitada-unipessoal"
+  ],
+  "emp-029": [
+   "sociedade-anonima"
+  ],
+  "emp-030": [
+   "sociedade-anonima"
+  ],
+  "emp-031": [
+   "administracao-da-sociedade-anonima",
+   "sociedade-anonima"
+  ],
+  "emp-032": [
+   "administracao-da-sociedade-anonima"
+  ],
+  "emp-033": [
+   "sociedade-em-nome-coletivo"
+  ],
+  "emp-034": [
+   "sociedade-em-comandita-simples"
+  ],
+  "emp-035": [
+   "titulos-de-credito"
+  ],
+  "emp-036": [
+   "titulos-de-credito"
+  ],
+  "emp-037": [
+   "titulos-de-credito"
+  ],
+  "emp-038": [
+   "letra-de-cambio",
+   "titulos-de-credito"
+  ],
+  "emp-039": [
+   "nota-promissoria"
+  ],
+  "emp-040": [
+   "nota-promissoria"
+  ],
+  "emp-041": [
+   "titulo-emitido-em-branco",
+   "titulos-de-credito"
+  ],
+  "emp-042": [
+   "cheque"
+  ],
+  "emp-043": [
+   "cheque"
+  ],
+  "emp-044": [
+   "cheque"
+  ],
+  "emp-045": [
+   "cheque"
+  ],
+  "emp-046": [
+   "duplicata"
+  ],
+  "emp-047": [
+   "duplicata"
+  ],
+  "emp-048": [
+   "aval-e-endosso",
+   "titulos-de-credito"
+  ],
+  "emp-049": [
+   "lei-de-recuperacao-e-falencia"
+  ],
+  "emp-050": [
+   "pressupostos-da-falencia",
+   "lei-de-recuperacao-e-falencia"
+  ],
+  "emp-051": [
+   "recuperacao-judicial"
+  ],
+  "emp-052": [
+   "recuperacao-judicial"
+  ],
+  "emp-053": [
+   "stay-period",
+   "recuperacao-judicial"
+  ],
+  "emp-054": [
+   "classificacao-dos-creditos-na-falencia"
+  ],
+  "emp-055": [
+   "classificacao-dos-creditos-na-falencia"
+  ],
+  "emp-056": [
+   "classificacao-dos-creditos-na-falencia"
+  ],
+  "emp-057": [
+   "classificacao-dos-creditos-na-falencia",
+   "preferencia-do-credito-tributario-na-falencia"
+  ],
+  "emp-058": [
+   "classificacao-dos-creditos-na-falencia"
+  ],
+  "emp-059": [
+   "creditos-extraconcursais",
+   "classificacao-dos-creditos-na-falencia"
+  ],
+  "emp-060": [
+   "recuperacao-extrajudicial"
+  ],
+  "emp-061": [
+   "recuperacao-extrajudicial"
+  ],
+  "emp-062": [
+   "patente"
+  ],
+  "emp-063": [
+   "patente"
+  ],
+  "emp-064": [
+   "patente"
+  ],
+  "emp-065": [
+   "marca"
+  ],
+  "emp-066": [
+   "desenho-industrial"
+  ],
+  "emp-067": [
+   "responsabilidade-de-terceiros"
+  ],
+  "emp-068": [
+   "dissolucao-irregular-e-redirecionamento",
+   "responsabilidade-de-terceiros"
+  ],
+  "lt-001": [
+   "icms",
+   "icms-na-importacao"
+  ],
+  "lt-002": [
+   "transferencia-entre-estabelecimentos-do-mesmo-titular",
+   "icms"
+  ],
+  "lt-003": [
+   "calculo-por-dentro",
+   "base-de-calculo"
+  ],
+  "lt-004": [
+   "credito-de-bens-do-ativo-permanente",
+   "credito-fiscal"
+  ],
+  "lt-005": [
+   "decadencia-do-direito-ao-credito-de-icms"
+  ],
+  "lt-006": [
+   "substituicao-tributaria-progressiva",
+   "substituicao-tributaria"
+  ],
+  "lt-007": [
+   "restituicao-na-substituicao-tributaria",
+   "substituicao-tributaria-progressiva"
+  ],
+  "lt-008": [
+   "restituicao-na-substituicao-tributaria"
+  ],
+  "lt-009": [
+   "imunidade-do-icms-na-exportacao",
+   "credito-fiscal"
+  ],
+  "lt-010": [
+   "operacoes-interestaduais-com-combustiveis-e-energia",
+   "icms"
+  ],
+  "lt-011": [
+   "difal",
+   "icms"
+  ],
+  "lt-012": [
+   "habitualidade-e-sujeicao-passiva-no-icms",
+   "icms"
+  ],
+  "lt-013": [
+   "transferencia-de-saldos-credores-acumulados",
+   "saldo-credor-de-icms-transicao"
+  ],
+  "lt-014": [
+   "descontos-incondicionais-e-condicionais",
+   "base-de-calculo"
+  ],
+  "lt-015": [
+   "credito-de-mercadorias-de-uso-e-consumo",
+   "credito-fiscal"
+  ],
+  "lt-016": [
+   "iss"
+  ],
+  "lt-017": [
+   "exportacao-de-servicos-e-o-iss",
+   "iss"
+  ],
+  "lt-018": [
+   "local-de-incidencia-do-iss",
+   "iss"
+  ],
+  "lt-019": [
+   "iss-na-construcao-civil",
+   "local-de-incidencia-do-iss"
+  ],
+  "lt-020": [
+   "aliquotas-minima-e-maxima-do-iss",
+   "iss"
+  ],
+  "lt-021": [
+   "vedacao-a-beneficios-do-iss",
+   "guerra-fiscal"
+  ],
+  "lt-022": [
+   "estabelecimento-prestador",
+   "local-de-incidencia-do-iss"
+  ],
+  "lt-023": [
+   "importacao-de-servicos-e-o-iss",
+   "iss"
+  ],
+  "lt-024": [
+   "taxatividade-da-lista-de-servicos",
+   "iss"
+  ],
+  "lt-025": [
+   "locacao-de-bens-moveis-e-o-iss",
+   "iss"
+  ],
+  "lt-026": [
+   "seletividade",
+   "ipi"
+  ],
+  "lt-027": [
+   "nao-cumulatividade",
+   "ipi"
+  ],
+  "lt-028": [
+   "credito-de-insumos-desonerados",
+   "ipi"
+  ],
+  "lt-029": [
+   "ipi-na-reforma-tributaria",
+   "periodo-de-transicao"
+  ],
+  "lt-030": [
+   "simples-nacional"
+  ],
+  "lt-031": [
+   "sublimite-do-simples-nacional",
+   "simples-nacional"
+  ],
+  "lt-032": [
+   "mei-microempreendedor-individual",
+   "simples-nacional"
+  ],
+  "lt-033": [
+   "tributos-nao-abrangidos-pelo-simples-nacional",
+   "simples-nacional"
+  ],
+  "lt-034": [
+   "vedacoes-ao-simples-nacional",
+   "simples-nacional"
+  ],
+  "lt-035": [
+   "exclusao-do-simples-nacional",
+   "simples-nacional"
+  ],
+  "lt-036": [
+   "exclusao-do-simples-nacional",
+   "vedacoes-ao-simples-nacional"
+  ],
+  "lt-037": [
+   "creditos-no-simples-nacional",
+   "simples-nacional"
+  ],
+  "lt-038": [
+   "simples-nacional-hibrido",
+   "simples-nacional"
+  ],
+  "lt-039": [
+   "processo-administrativo-fiscal-federal",
+   "prazo-de-impugnacao"
+  ],
+  "lt-040": [
+   "recurso-voluntario-e-carf",
+   "processo-administrativo-fiscal-federal"
+  ],
+  "lt-041": [
+   "contagem-de-prazos-no-processo-administrativo-fiscal"
+  ],
+  "lt-042": [
+   "contagem-de-prazos-no-processo-administrativo-fiscal"
+  ],
+  "lt-043": [
+   "suspensao-de-prazos-no-processo-administrativo-fiscal"
+  ],
+  "lt-044": [
+   "fase-litigiosa-do-processo-administrativo-fiscal",
+   "processo-administrativo-fiscal-federal"
+  ],
+  "lt-045": [
+   "preclusao-da-prova-documental"
+  ],
+  "lt-046": [
+   "meios-de-intimacao-no-processo-administrativo-fiscal"
+  ],
+  "lt-047": [
+   "recurso-especial-a-csrf",
+   "recurso-voluntario-e-carf"
+  ],
+  "lt-048": [
+   "divida-ativa",
+   "execucao-fiscal"
+  ],
+  "lt-049": [
+   "citacao-na-execucao-fiscal",
+   "execucao-fiscal"
+  ],
+  "lt-050": [
+   "citacao-na-execucao-fiscal"
+  ],
+  "lt-051": [
+   "ordem-de-penhora-na-execucao-fiscal",
+   "execucao-fiscal"
+  ],
+  "lt-052": [
+   "garantia-do-juizo-e-embargos-a-execucao-fiscal"
+  ],
+  "lt-053": [
+   "garantia-do-juizo-e-embargos-a-execucao-fiscal"
+  ],
+  "lt-054": [
+   "substituicao-da-cda",
+   "divida-ativa"
+  ],
+  "lt-055": [
+   "prescricao-intercorrente-na-execucao-fiscal"
+  ],
+  "lt-056": [
+   "prescricao-intercorrente-na-execucao-fiscal"
+  ],
+  "lt-057": [
+   "crimes-contra-a-ordem-tributaria"
+  ],
+  "lt-058": [
+   "sumula-vinculante-24",
+   "crimes-contra-a-ordem-tributaria"
+  ],
+  "lt-059": [
+   "crimes-formais-contra-a-ordem-tributaria",
+   "crimes-contra-a-ordem-tributaria"
+  ],
+  "lt-060": [
+   "crimes-funcionais-contra-a-ordem-tributaria"
+  ],
+  "lt-061": [
+   "causas-de-aumento-nos-crimes-tributarios"
+  ],
+  "lt-062": [
+   "colaboracao-premiada-na-lei-8137"
+  ],
+  "lt-063": [
+   "extincao-da-punibilidade-pelo-pagamento"
+  ],
+  "lt-064": [
+   "periodo-de-transicao",
+   "aliquota-teste"
+  ],
+  "lt-065": [
+   "cgibs-comite-gestor-do-ibs"
+  ],
+  "lt-066": [
+   "contencioso-administrativo-do-ibs"
+  ],
+  "lt-067": [
+   "contencioso-administrativo-do-ibs"
+  ],
+  "lt-068": [
+   "contencioso-administrativo-do-ibs"
+  ],
+  "lt-069": [
+   "saldo-credor-de-icms-transicao"
+  ],
+  "pen-001": [
+   "principio-da-legalidade-penal"
+  ],
+  "pen-002": [
+   "norma-penal-em-branco",
+   "principio-da-legalidade-penal"
+  ],
+  "pen-003": [
+   "retroatividade-da-lei-penal-mais-benefica"
+  ],
+  "pen-004": [
+   "crimes-em-licitacoes-e-contratos"
+  ],
+  "pen-005": [
+   "lex-tertia",
+   "retroatividade-da-lei-penal-mais-benefica"
+  ],
+  "pen-006": [
+   "crime-permanente",
+   "tempo-do-crime"
+  ],
+  "pen-007": [
+   "nexo-causal-e-concausas"
+  ],
+  "pen-008": [
+   "dolo-eventual-e-culpa-consciente"
+  ],
+  "pen-009": [
+   "erro-de-tipo"
+  ],
+  "pen-010": [
+   "desistencia-voluntaria-e-arrependimento-eficaz"
+  ],
+  "pen-011": [
+   "legitima-defesa",
+   "excesso-punivel"
+  ],
+  "pen-012": [
+   "imputabilidade-penal"
+  ],
+  "pen-013": [
+   "coacao-irresistivel",
+   "imputabilidade-penal"
+  ],
+  "pen-014": [
+   "concurso-de-pessoas",
+   "comunicabilidade-de-elementares"
+  ],
+  "pen-015": [
+   "peculato"
+  ],
+  "pen-016": [
+   "peculato"
+  ],
+  "pen-017": [
+   "peculato-culposo",
+   "peculato"
+  ],
+  "pen-018": [
+   "insercao-de-dados-falsos-em-sistema"
+  ],
+  "pen-019": [
+   "concussao"
+  ],
+  "pen-020": [
+   "prevaricacao",
+   "corrupcao-passiva"
+  ],
+  "pen-021": [
+   "desobediencia"
+  ],
+  "pen-022": [
+   "corrupcao-ativa",
+   "concussao"
+  ],
+  "pen-023": [
+   "trafico-de-influencia"
+  ],
+  "pen-024": [
+   "crimes-em-licitacoes-e-contratos"
+  ],
+  "pen-025": [
+   "crimes-em-licitacoes-e-contratos"
+  ],
+  "pen-026": [
+   "crimes-em-licitacoes-e-contratos"
+  ],
+  "pen-027": [
+   "crimes-contra-as-financas-publicas"
+  ],
+  "pen-028": [
+   "crimes-contra-as-financas-publicas"
+  ],
+  "pen-029": [
+   "acordo-de-nao-persecucao-penal",
+   "prescricao-penal"
+  ],
+  "pen-030": [
+   "foro-por-prerrogativa-de-funcao"
+  ],
+  "prev-001": [
+   "gestao-quadripartite-da-seguridade-social"
+  ],
+  "prev-002": [
+   "principios-da-seguridade-social"
+  ],
+  "prev-003": [
+   "principios-da-seguridade-social"
+  ],
+  "prev-004": [
+   "regra-da-contrapartida"
+  ],
+  "prev-005": [
+   "imunidade-das-receitas-de-exportacao",
+   "contribuicao-previdenciaria"
+  ],
+  "prev-006": [
+   "contribuinte-individual"
+  ],
+  "prev-007": [
+   "empregado-domestico"
+  ],
+  "prev-008": [
+   "segurado-especial"
+  ],
+  "prev-009": [
+   "segurado-facultativo"
+  ],
+  "prev-010": [
+   "periodo-de-graca"
+  ],
+  "prev-011": [
+   "carencia",
+   "salario-maternidade"
+  ],
+  "prev-012": [
+   "carencia",
+   "auxilio-reclusao"
+  ],
+  "prev-013": [
+   "salario-de-beneficio"
+  ],
+  "prev-014": [
+   "contagem-reciproca",
+   "salario-de-beneficio"
+  ],
+  "prev-015": [
+   "auxilio-acidente"
+  ],
+  "prev-016": [
+   "auxilio-por-incapacidade-temporaria",
+   "salario-de-beneficio"
+  ],
+  "prev-017": [
+   "aposentadoria-por-incapacidade-permanente"
+  ],
+  "prev-018": [
+   "auxilio-acidente"
+  ],
+  "prev-019": [
+   "aposentadoria-especial"
+  ],
+  "prev-020": [
+   "regras-de-transicao-da-ec-103"
+  ],
+  "prev-021": [
+   "regras-de-transicao-da-ec-103"
+  ],
+  "prev-022": [
+   "pensao-por-morte"
+  ],
+  "prev-023": [
+   "pensao-por-morte"
+  ],
+  "prev-024": [
+   "auxilio-inclusao",
+   "bpc-loas"
+  ],
+  "prev-025": [
+   "bpc-loas"
+  ],
+  "prev-026": [
+   "decadencia-previdenciaria"
+  ],
+  "prev-027": [
+   "decadencia-administrativa"
+  ],
+  "prev-028": [
+   "previo-requerimento-administrativo"
+  ],
+  "prev-029": [
+   "crps-conselho-de-recursos-da-previdencia-social"
+  ],
+  "prev-030": [
+   "salario-paternidade"
+  ]
+ },
+ "categorias": {
+  "abuso-do-direito": "int",
+  "acao-declaratoria-de-constitucionalidade": "int",
+  "acao-direta-de-inconstitucionalidade": "int",
+  "acao-direta-de-inconstitucionalidade-por-omissao": "int",
+  "acao-popular": "int",
+  "acesso-a-cargos-e-empregos-publicos": "int",
+  "acordo-de-nao-persecucao-penal": "int",
+  "administracao-da-sociedade-anonima": "int",
+  "administracao-indireta": "int",
+  "advocacia-geral-da-uniao": "int",
+  "agencias-reguladoras": "int",
+  "agente-de-contratacao": "int",
+  "agentes-politicos": "int",
+  "alienacao-e-desafetacao-de-bens-publicos": "int",
+  "alimentos": "int",
+  "aliquota-teste": "rt",
+  "aliquotas-minima-e-maxima-do-iss": "dt",
+  "alistamento-eleitoral-e-voto": "int",
+  "alteracoes-unilaterais-do-contrato-administrativo": "int",
+  "ambito-de-aplicacao-da-lei-9784": "int",
+  "anterioridade-tributaria": "dt",
+  "anulacao-e-revogacao-do-ato-administrativo": "int",
+  "aposentadoria-especial": "int",
+  "aposentadoria-por-incapacidade-permanente": "int",
+  "arguicao-de-descumprimento-de-preceito-fundamental": "int",
+  "ato-ilicito": "int",
+  "atributos-do-ato-administrativo": "int",
+  "autoexecutoriedade": "int",
+  "autonomia-administrativa-dos-tribunais": "int",
+  "autorizacao-para-processo-contra-o-presidente": "int",
+  "auxilio-acidente": "int",
+  "auxilio-inclusao": "int",
+  "auxilio-por-incapacidade-temporaria": "int",
+  "auxilio-reclusao": "int",
+  "aval-e-endosso": "int",
+  "base-de-calculo": "dt",
+  "benfeitorias": "int",
+  "bens-publicos": "int",
+  "bpc-loas": "int",
+  "calculo-por-dentro": "dt",
+  "capacidade-contributiva": "dt",
+  "capacidade-tributaria-passiva": "dt",
+  "carencia": "int",
+  "cargos-em-comissao": "int",
+  "cargos-privativos-de-brasileiro-nato": "int",
+  "causas-de-aumento-nos-crimes-tributarios": "dt",
+  "cessao-de-quotas": "int",
+  "cgibs-comite-gestor-do-ibs": "rt",
+  "cheque": "int",
+  "citacao-na-execucao-fiscal": "pt",
+  "classificacao-dos-bens-publicos": "int",
+  "classificacao-dos-creditos-na-falencia": "dt",
+  "clausula-de-nao-restabelecimento": "int",
+  "clausula-de-reserva-de-plenario": "int",
+  "clausulas-petreas": "int",
+  "coacao-irresistivel": "int",
+  "colaboracao-premiada-na-lei-8137": "dt",
+  "competencia-legislativa-concorrente": "int",
+  "competencia-residual-da-uniao": "dt",
+  "competencia-tributaria": "dt",
+  "competencias-do-distrito-federal": "int",
+  "competencias-do-tcu": "int",
+  "composicao-do-supremo-tribunal-federal": "int",
+  "comunicabilidade-de-elementares": "int",
+  "concurso-de-pessoas": "int",
+  "concurso-de-preferencia-entre-entes": "pt",
+  "concussao": "int",
+  "condicoes-de-elegibilidade": "int",
+  "congresso-nacional-e-bicameralismo": "int",
+  "consequencialismo-na-lindb": "int",
+  "constituicao-do-credito-pela-declaracao": "dt",
+  "contagem-de-prazos-no-processo-administrativo-fiscal": "pt",
+  "contagem-reciproca": "int",
+  "contencioso-administrativo-do-ibs": "rt",
+  "contraditorio-nos-processos-do-tcu": "int",
+  "contribuicao-de-melhoria": "dt",
+  "contribuicao-previdenciaria": "dt",
+  "contribuinte-individual": "int",
+  "controle-difuso-de-constitucionalidade": "int",
+  "controle-judicial-e-autotutela": "int",
+  "convencoes-particulares-em-materia-tributaria": "dt",
+  "corrupcao-ativa": "int",
+  "corrupcao-passiva": "int",
+  "cosip-cip": "rt",
+  "credito-de-bens-do-ativo-permanente": "dt",
+  "credito-de-insumos-desonerados": "dt",
+  "credito-de-mercadorias-de-uso-e-consumo": "dt",
+  "credito-fiscal": "dt",
+  "credito-tributario": "dt",
+  "creditos-extraconcursais": "dt",
+  "creditos-no-simples-nacional": "dt",
+  "criacao-de-entidades-da-administracao-indireta": "int",
+  "crime-permanente": "int",
+  "crimes-contra-a-ordem-tributaria": "dt",
+  "crimes-contra-as-financas-publicas": "int",
+  "crimes-em-licitacoes-e-contratos": "int",
+  "crimes-formais-contra-a-ordem-tributaria": "dt",
+  "crimes-funcionais-contra-a-ordem-tributaria": "dt",
+  "crimes-inafiancaveis-e-imprescritiveis": "int",
+  "criterio-de-escolha-da-modalidade-licitatoria": "int",
+  "criterios-de-desempate-na-licitacao": "int",
+  "crps-conselho-de-recursos-da-previdencia-social": "pt",
+  "dacao-em-pagamento": "dt",
+  "dano-moral": "int",
+  "decadencia-administrativa": "int",
+  "decadencia-civil": "int",
+  "decadencia-do-direito-ao-credito-de-icms": "dt",
+  "decadencia-do-poder-de-autotutela": "int",
+  "decadencia-previdenciaria": "int",
+  "decadencia-tributaria": "dt",
+  "decreto-autonomo": "int",
+  "delegacao-do-poder-de-policia": "int",
+  "denuncia-espontanea": "dt",
+  "deposito-do-montante-integral": "dt",
+  "deposito-previo-recursal-sv-21": "pt",
+  "desconsideracao-da-personalidade-juridica": "int",
+  "descontos-incondicionais-e-condicionais": "rt",
+  "desenho-industrial": "int",
+  "desistencia-voluntaria-e-arrependimento-eficaz": "int",
+  "desobediencia": "int",
+  "dever-de-custodia-do-estado": "int",
+  "difal": "dt",
+  "direito-subjetivo-a-nomeacao": "int",
+  "direitos-reais-de-garantia": "int",
+  "direitos-sociais": "int",
+  "discricionariedade-e-controle-judicial": "int",
+  "dispensa-de-licitacao-em-razao-do-valor": "int",
+  "dispensa-e-inexigibilidade-de-licitacao": "int",
+  "dissolucao-irregular-e-redirecionamento": "pt",
+  "divida-ativa": "pt",
+  "dolo-eventual-e-culpa-consciente": "int",
+  "domicilio-civil": "int",
+  "domicilio-necessario": "int",
+  "duplicata": "int",
+  "elemento-subjetivo-na-improbidade-administrativa": "int",
+  "elementos-do-ato-administrativo": "int",
+  "elisao-fiscal": "dt",
+  "emenda-constitucional": "int",
+  "empregado-domestico": "int",
+  "empresario": "int",
+  "empresario-rural": "int",
+  "emprestimo-compulsorio": "dt",
+  "erro-de-tipo": "int",
+  "erro-substancial": "int",
+  "esgotamento-da-via-administrativa-sv-28": "pt",
+  "estabelecimento-empresarial": "int",
+  "estabelecimento-prestador": "dt",
+  "estabilidade-do-servidor-publico": "int",
+  "estatais-prestadoras-de-servico-publico": "dt",
+  "excesso-punivel": "int",
+  "exclusao-do-simples-nacional": "dt",
+  "execucao-fiscal": "pt",
+  "exportacao-de-servicos-e-o-iss": "dt",
+  "extincao-da-concessao": "int",
+  "extincao-da-punibilidade-pelo-pagamento": "dt",
+  "extradicao": "int",
+  "fase-litigiosa-do-processo-administrativo-fiscal": "pt",
+  "fato-gerador": "dt",
+  "fianca": "int",
+  "forma-de-estado-federativa": "int",
+  "forma-do-negocio-juridico": "int",
+  "foro-e-julgamento-do-presidente-da-republica": "int",
+  "foro-por-prerrogativa-de-funcao": "int",
+  "funcao-social-do-contrato": "int",
+  "fundamentos-da-republica": "int",
+  "garantia-do-juizo-e-embargos-a-execucao-fiscal": "pt",
+  "garantias-e-privilegios-do-credito-tributario": "pt",
+  "gestao-quadripartite-da-seguridade-social": "int",
+  "grupo-economico": "int",
+  "guerra-fiscal": "dt",
+  "habeas-corpus": "int",
+  "habeas-data": "int",
+  "habitualidade-e-sujeicao-passiva-no-icms": "dt",
+  "hipoteca": "int",
+  "ibs-imposto-sobre-bens-e-servicos": "rt",
+  "icms": "rt",
+  "icms-na-importacao": "dt",
+  "impedimento-e-suspensao-da-prescricao": "int",
+  "importacao-de-servicos-e-o-iss": "dt",
+  "imposto-extraordinario-de-guerra": "dt",
+  "imprescritibilidade-do-ressarcimento-ao-erario": "int",
+  "imputabilidade-penal": "int",
+  "imunidade-cultural": "dt",
+  "imunidade-das-receitas-de-exportacao": "dt",
+  "imunidade-de-entidades-assistenciais": "dt",
+  "imunidade-do-icms-na-exportacao": "dt",
+  "imunidade-dos-templos": "dt",
+  "imunidade-reciproca": "dt",
+  "imunidade-temporaria-do-presidente-da-republica": "int",
+  "imunidade-tributaria": "dt",
+  "incapacidade-civil": "int",
+  "indelegabilidade-da-competencia-tributaria": "dt",
+  "inexigibilidade-de-licitacao": "int",
+  "inicio-da-existencia-legal-da-pessoa-juridica": "int",
+  "insercao-de-dados-falsos-em-sistema": "int",
+  "integracao-da-norma-juridica": "int",
+  "interrupcao-da-prescricao": "int",
+  "intervencao-federal": "int",
+  "inviolabilidade-do-domicilio": "int",
+  "ipi": "rt",
+  "ipi-na-reforma-tributaria": "rt",
+  "irretroatividade-e-retroatividade-benigna": "dt",
+  "isencao": "dt",
+  "isencao-onerosa": "dt",
+  "iss": "rt",
+  "iss-na-construcao-civil": "dt",
+  "juros-legais": "int",
+  "lancamento-tributario": "dt",
+  "legislacao-tributaria-ctn": "dt",
+  "legitima-defesa": "int",
+  "legitimados-no-controle-concentrado": "int",
+  "legitimidade-ativa-na-acao-de-improbidade": "int",
+  "lei-de-recuperacao-e-falencia": "int",
+  "lesao-e-estado-de-perigo": "int",
+  "letra-de-cambio": "int",
+  "lex-tertia": "int",
+  "liberdade-de-associacao": "int",
+  "licenca-a-gestante": "int",
+  "limites-da-revogacao": "int",
+  "locacao-de-bens-moveis-e-o-iss": "dt",
+  "locacao-urbana": "int",
+  "local-de-incidencia-do-iss": "dt",
+  "lugar-do-pagamento": "int",
+  "mandado-de-injuncao": "int",
+  "mandado-de-seguranca": "int",
+  "mandato-presidencial": "int",
+  "marca": "int",
+  "medida-cautelar-em-adi": "int",
+  "medida-provisoria": "int",
+  "mei-microempreendedor-individual": "dt",
+  "meios-de-intimacao-no-processo-administrativo-fiscal": "pt",
+  "ministerio-publico": "int",
+  "modalidades-de-extincao-do-credito-tributario": "dt",
+  "modalidades-de-licitacao-na-lei-14133": "int",
+  "modulacao-de-efeitos": "dt",
+  "mora": "int",
+  "mudanca-de-criterio-juridico": "dt",
+  "mutuo": "int",
+  "nacionalidade-originaria": "int",
+  "nao-cumulatividade": "dt",
+  "natureza-juridica-especifica-do-tributo": "dt",
+  "negocio-juridico-condicional-no-fato-gerador": "dt",
+  "nepotismo": "int",
+  "nexo-causal-e-concausas": "int",
+  "nome-empresarial": "int",
+  "norma-geral-antielisiva": "dt",
+  "norma-penal-em-branco": "int",
+  "normas-complementares": "dt",
+  "nota-promissoria": "int",
+  "nulidade-e-anulabilidade": "int",
+  "objetivos-fundamentais-da-republica": "int",
+  "obrigacao-de-dar-coisa-incerta": "int",
+  "obrigacao-tributaria-acessoria": "dt",
+  "obrigacao-tributaria-principal": "dt",
+  "omissao-estatal-e-nexo-causal": "int",
+  "operacoes-interestaduais-com-combustiveis-e-energia": "dt",
+  "ordem-de-penhora-na-execucao-fiscal": "pt",
+  "organizacao-politico-administrativa": "int",
+  "outorga-conjugal": "int",
+  "pacto-comissorio": "int",
+  "parcelamento-tributario": "dt",
+  "patente": "int",
+  "peculato": "int",
+  "peculato-culposo": "int",
+  "pecunia-non-olet": "dt",
+  "pensao-por-morte": "int",
+  "perda-e-suspensao-dos-direitos-politicos": "int",
+  "periodo-de-graca": "int",
+  "periodo-de-transicao": "rt",
+  "permissao-de-servico-publico": "int",
+  "personalidade-civil-e-nascituro": "int",
+  "pertinencia-tematica": "int",
+  "poder-de-policia": "dt",
+  "poder-disciplinar": "int",
+  "poder-hierarquico": "int",
+  "poder-regulamentar": "int",
+  "poderes-de-fiscalizacao": "dt",
+  "posse": "int",
+  "prazo-de-impugnacao": "pt",
+  "prazo-de-validade-do-concurso-publico": "int",
+  "prazo-para-registro-de-aposentadorias-pelo-tcu": "int",
+  "preclusao-da-prova-documental": "pt",
+  "preco-publico-e-tarifa": "dt",
+  "preferencia-do-credito-tributario-na-falencia": "dt",
+  "pregao": "int",
+  "prescricao-civil": "int",
+  "prescricao-intercorrente-civil": "int",
+  "prescricao-intercorrente-na-execucao-fiscal": "pt",
+  "prescricao-intercorrente-na-improbidade": "int",
+  "prescricao-na-improbidade-administrativa": "int",
+  "prescricao-penal": "int",
+  "prescricao-tributaria": "dt",
+  "pressupostos-da-falencia": "int",
+  "prestacao-e-delegacao-de-servicos-publicos": "int",
+  "presuncao-de-fraude-a-execucao-fiscal": "pt",
+  "presuncao-de-legitimidade": "int",
+  "prevaricacao": "int",
+  "previo-requerimento-administrativo": "int",
+  "principio-da-eficiencia": "int",
+  "principio-da-impessoalidade": "int",
+  "principio-da-irrepetibilidade": "int",
+  "principio-da-isonomia-tributaria": "dt",
+  "principio-da-legalidade-administrativa": "int",
+  "principio-da-legalidade-penal": "int",
+  "principio-da-legalidade-tributaria": "dt",
+  "principio-da-publicidade-e-sigilo": "int",
+  "principio-da-saisine": "int",
+  "principios-da-seguridade-social": "int",
+  "principios-expressos-da-administracao-publica": "int",
+  "prisao-civil-do-depositario-infiel": "int",
+  "processo-administrativo-fiscal-federal": "pt",
+  "quantificacao-da-indenizacao": "int",
+  "quase-nacionalidade-dos-portugueses": "int",
+  "quorum-no-controle-concentrado": "int",
+  "quoruns-na-sociedade-limitada": "int",
+  "recuperacao-extrajudicial": "int",
+  "recuperacao-judicial": "int",
+  "recurso-especial-a-csrf": "pt",
+  "recurso-voluntario-e-carf": "pt",
+  "recursos-no-processo-administrativo-federal": "int",
+  "regime-de-bens": "int",
+  "regime-juridico-das-estatais": "int",
+  "registro-de-empresas": "int",
+  "regra-constitucional-da-responsabilidade-civil-do-estado": "int",
+  "regra-da-contrapartida": "int",
+  "regras-de-transicao-da-ec-103": "int",
+  "remedios-constitucionais": "int",
+  "repeticao-de-indebito": "dt",
+  "repristinacao": "int",
+  "requisitos-de-validade-do-negocio-juridico": "int",
+  "responsabilidade-civil-objetiva": "int",
+  "responsabilidade-civil-subjetiva": "int",
+  "responsabilidade-de-concessionarias-por-terceiros-nao-usuarios": "int",
+  "responsabilidade-de-terceiros": "dt",
+  "responsabilidade-do-adquirente-de-fundo-de-comercio": "dt",
+  "responsabilidade-dos-sucessores": "dt",
+  "responsabilidade-no-transporte-gratuito": "int",
+  "responsabilidade-pessoal-do-agente-publico-lindb": "int",
+  "responsavel-tributario": "rt",
+  "restituicao-na-substituicao-tributaria": "dt",
+  "retroatividade-da-lei-penal-mais-benefica": "int",
+  "revisao-e-reformatio-in-pejus": "int",
+  "revogacao-da-lei": "int",
+  "salario-de-beneficio": "int",
+  "salario-maternidade": "int",
+  "salario-paternidade": "int",
+  "saldo-credor-de-icms-transicao": "rt",
+  "sancoes-administrativas-em-contratos": "int",
+  "sancoes-do-art-11-da-lei-de-improbidade": "int",
+  "sancoes-politicas": "dt",
+  "segurado-especial": "int",
+  "segurado-facultativo": "int",
+  "seguro-garantia-com-clausula-de-retomada": "int",
+  "seletividade": "dt",
+  "senado-federal": "int",
+  "sequencia-das-fases-da-licitacao": "int",
+  "servicos-tecnicos-especializados": "int",
+  "sigilo-fiscal": "dt",
+  "simples-nacional": "rt",
+  "simples-nacional-hibrido": "rt",
+  "simulacao": "dt",
+  "sinrem": "int",
+  "soberania-popular": "int",
+  "sociedade-anonima": "int",
+  "sociedade-em-comandita-simples": "int",
+  "sociedade-em-conta-de-participacao": "int",
+  "sociedade-em-nome-coletivo": "int",
+  "sociedade-empresaria-e-sociedade-simples": "int",
+  "sociedade-limitada": "int",
+  "sociedade-limitada-unipessoal": "int",
+  "solidariedade-civil": "int",
+  "solidariedade-tributaria": "dt",
+  "stay-period": "int",
+  "sublimite-do-simples-nacional": "dt",
+  "substituicao-da-cda": "pt",
+  "substituicao-tributaria": "dt",
+  "substituicao-tributaria-progressiva": "dt",
+  "sujeito-passivo": "rt",
+  "sumula-vinculante-24": "dt",
+  "suspensao-da-exigibilidade-do-credito-tributario": "dt",
+  "suspensao-de-prazos-no-processo-administrativo-fiscal": "pt",
+  "taxa": "dt",
+  "taxatividade-da-lista-de-servicos": "dt",
+  "tempo-do-crime": "int",
+  "teoria-do-risco-administrativo": "int",
+  "teoria-dos-motivos-determinantes": "int",
+  "territorios-federais": "int",
+  "tese-da-dupla-garantia": "int",
+  "teto-remuneratorio": "int",
+  "titulo-emitido-em-branco": "int",
+  "titulos-de-credito": "int",
+  "trafico-de-influencia": "int",
+  "transferencia-de-saldos-credores-acumulados": "dt",
+  "transferencia-entre-estabelecimentos-do-mesmo-titular": "dt",
+  "tratados-internacionais-de-direitos-humanos": "int",
+  "trespasse": "int",
+  "tributo": "dt",
+  "tributos-nao-abrangidos-pelo-simples-nacional": "dt",
+  "usucapiao": "int",
+  "vacatio-legis": "int",
+  "vedacao-a-beneficios-do-iss": "dt",
+  "vedacao-ao-confisco": "dt",
+  "vedacoes-a-delegacao-de-competencia": "int",
+  "vedacoes-ao-simples-nacional": "dt",
+  "venda-de-ascendente-a-descendente": "int",
+  "veto-presidencial": "int",
+  "vocacao-hereditaria": "int"
+ }
+}

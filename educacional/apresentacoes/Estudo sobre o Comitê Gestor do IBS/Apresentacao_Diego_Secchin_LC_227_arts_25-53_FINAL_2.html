@@ -1,0 +1,1456 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LC 227/2026 — Arts. 25 a 53 — CGIBS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --white:#ffffff;
+  --black:#0b0c0c;
+  --ink:#0b0c0c;
+  --secondary:#505a5f;
+  --blue:#1d70b8;
+  --blue-dark:#003078;
+  --blue-light:#5694ca;
+  --yellow:#ffdd00;
+  --green:#00703c;
+  --red:#d4351c;
+  --grey-1:#f3f2f1;
+  --grey-2:#b1b4b6;
+  --grey-3:#dee0e2;
+  --sans:Arial,"Helvetica Neue",Helvetica,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%}
+body{
+  background:var(--white);
+  color:var(--ink);
+  font-family:var(--sans);
+  overflow:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+/* ---------- Masthead Gov.UK (barra preta) ---------- */
+#masthead{
+  position:fixed;top:0;left:0;right:0;height:54px;z-index:50;
+  background:var(--black);
+  border-bottom:3px solid var(--blue);
+  display:flex;align-items:center;
+  padding:0 40px;
+}
+#masthead .marca{
+  color:var(--white);font-weight:700;font-size:1.02rem;letter-spacing:.01em;
+}
+#masthead .marca span{font-weight:400;color:#bfc1c3;margin-left:10px}
+#masthead .cont{
+  margin-left:auto;color:#bfc1c3;font-family:var(--mono);
+  font-size:.76rem;letter-spacing:.04em;
+}
+/* régua de artigos, embutida na base do masthead */
+#regua{
+  position:fixed;top:51px;left:0;right:0;height:0;z-index:51;
+  display:flex;gap:2px;padding:0 40px;
+}
+#regua .tick{flex:1;height:3px;background:#3a3f41;transition:background .3s}
+#regua .tick.on{background:var(--yellow)}
+#regua .tick.done{background:var(--blue-light)}
+/* ---------- Slides ---------- */
+#palco{position:absolute;inset:0}
+.slide{
+  position:absolute;inset:0;display:none;flex-direction:column;
+  padding:92px 88px 74px;overflow-y:auto;
+}
+.slide.ativo{display:flex}
+.slide.ativo > *{animation:rise .5s cubic-bezier(.2,.6,.2,1) both}
+.slide.ativo > *:nth-child(1){animation-delay:.02s}
+.slide.ativo > *:nth-child(2){animation-delay:.07s}
+.slide.ativo > *:nth-child(3){animation-delay:.13s}
+.slide.ativo > *:nth-child(4){animation-delay:.2s}
+.slide.ativo > *:nth-child(5){animation-delay:.27s}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  .slide.ativo > *{animation:none}
+  #regua .tick,#progresso{transition:none}
+}
+/* barra lateral azul de seção (assinatura Gov.UK) */
+.slide.artigo{border-left:0}
+.marcador-secao{
+  position:fixed;top:54px;bottom:0;left:0;width:10px;z-index:5;
+  background:var(--blue);display:none;
+}
+.slide.ativo .marcador-secao{display:block}
+/* ---------- Tipografia ---------- */
+.eyebrow{
+  font-size:.8rem;font-weight:700;color:var(--secondary);
+  text-transform:none;margin-bottom:10px;
+  display:flex;align-items:center;gap:12px;letter-spacing:0;
+}
+.eyebrow .badge{
+  background:var(--blue);color:#fff;font-family:var(--mono);
+  font-size:.72rem;font-weight:500;padding:2px 9px;border-radius:0;
+  letter-spacing:.02em;
+}
+.eyebrow .eixo{color:var(--secondary);font-weight:700}
+h1{font-size:clamp(2.3rem,4.6vw,3.5rem);font-weight:700;line-height:1.09;letter-spacing:-.01em;color:var(--black)}
+h2{
+  font-size:clamp(1.5rem,2.7vw,2.15rem);font-weight:700;line-height:1.16;
+  letter-spacing:-.008em;margin-bottom:22px;color:var(--black);max-width:34ch;
+  padding-bottom:0;
+}
+h2 .art-inline{color:var(--blue);font-family:var(--mono);font-size:.8em;font-weight:500}
+p{line-height:1.55}
+.dim{color:var(--secondary)}
+.corpo{display:grid;gap:22px;flex:1;align-content:start;min-height:0}
+/* ---------- Bloco de texto legal (literal) ---------- */
+figure.lei{
+  background:var(--grey-1);
+  border-left:6px solid var(--blue);
+  padding:20px 26px 22px;
+}
+figure.lei figcaption{
+  font-family:var(--mono);font-size:.72rem;font-weight:500;
+  color:var(--secondary);margin-bottom:14px;letter-spacing:.02em;
+  display:flex;align-items:center;gap:10px;
+}
+figure.lei figcaption b{color:var(--black);font-weight:700}
+figure.lei pre{
+  font-family:var(--mono);font-size:.83rem;line-height:1.72;
+  white-space:pre-wrap;color:var(--ink);
+}
+figure.lei.deferido{border-left-color:var(--red)}
+mark.hl{background:var(--yellow);color:var(--black);padding:.02em .16em;font-weight:600;border-radius:0}
+/* ---------- Impacto prático (inset Gov.UK) ---------- */
+.impacto{
+  border-left:6px solid var(--secondary);
+  padding:6px 0 6px 22px;margin-top:4px;
+}
+.impacto .rot{
+  display:block;font-size:.72rem;font-weight:700;color:var(--secondary);
+  text-transform:uppercase;letter-spacing:.1em;margin-bottom:5px;
+}
+.impacto p{font-size:1rem;line-height:1.5;color:var(--ink);max-width:80ch}
+.impacto b{font-weight:700}
+/* nota de vigência diferida */
+.aviso{
+  border-left:6px solid var(--red);background:#fef0ee;
+  padding:12px 20px;margin-top:4px;
+}
+.aviso .rot{display:block;font-size:.72rem;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}
+.aviso p{font-size:.92rem;line-height:1.5;color:var(--ink)}
+.aviso .art{font-family:var(--mono);color:var(--red);font-weight:600;font-size:.9em}
+/* ---------- Tabela (mapa e vigência) ---------- */
+table.gov{width:100%;border-collapse:collapse;font-size:.95rem}
+table.gov caption{text-align:left}
+table.gov th{
+  text-align:left;font-size:.9rem;font-weight:700;color:var(--black);
+  padding:11px 16px 11px 0;border-bottom:2px solid var(--black);
+}
+table.gov td{padding:13px 16px 13px 0;border-bottom:1px solid var(--grey-2);line-height:1.45;vertical-align:top}
+table.gov tr:last-child td{border-bottom:1px solid var(--grey-2)}
+table.gov td.mono{font-family:var(--mono);font-size:.83rem;color:var(--blue);white-space:nowrap;font-weight:500}
+table.gov td.nome{font-weight:700}
+.art{font-family:var(--mono);color:var(--blue);font-weight:500;white-space:nowrap;font-size:.9em}
+b{font-weight:700}
+/* listas Gov.UK */
+ul.gov{list-style:none;display:grid;gap:13px;max-width:90ch}
+ul.gov li{padding-left:26px;position:relative;line-height:1.5;font-size:1.02rem}
+ul.gov li::before{content:"";position:absolute;left:0;top:.66em;width:12px;height:3px;background:var(--blue)}
+ul.gov li b{font-weight:700}
+/* ---------- Navegação ---------- */
+#progresso{position:fixed;bottom:0;left:0;height:4px;width:0;background:var(--blue);z-index:60;transition:width .35s cubic-bezier(.2,.6,.2,1)}
+#dica-nav{position:fixed;bottom:12px;left:40px;font-size:.7rem;color:var(--grey-2);z-index:55}
+button.navbtn{
+  position:fixed;top:calc(50% + 27px);transform:translateY(-50%);
+  background:var(--white);border:2px solid var(--grey-2);color:var(--secondary);
+  width:42px;height:60px;cursor:pointer;z-index:55;font-size:1.4rem;font-family:var(--sans);
+  transition:border-color .2s,color .2s,background .2s;
+}
+button.navbtn:hover,button.navbtn:focus-visible{border-color:var(--blue);color:var(--blue)}
+button.navbtn:focus-visible{outline:3px solid var(--yellow);outline-offset:0;box-shadow:inset 0 0 0 2px var(--black)}
+#btn-prev{left:14px}
+#btn-next{right:14px}
+/* ---------- Capa ---------- */
+.slide.capa{justify-content:center;padding-left:120px}
+.slide.capa .faixa{
+  display:inline-block;background:var(--black);color:var(--white);
+  font-weight:700;font-size:.82rem;letter-spacing:.02em;
+  padding:6px 14px;margin-bottom:30px;
+}
+.slide.capa h1{max-width:20ch}
+.slide.capa h1 .num{font-weight:400;color:var(--secondary);display:block;font-size:.5em;letter-spacing:0;margin-bottom:10px}
+.slide.capa .subtitulo{font-size:clamp(1.05rem,1.8vw,1.35rem);color:var(--ink);margin-top:26px;max-width:52ch;line-height:1.5}
+.slide.capa .placa{
+  margin-top:44px;padding-top:20px;border-top:4px solid var(--blue);
+  font-family:var(--mono);font-size:.82rem;color:var(--secondary);display:grid;gap:6px;line-height:1.5;
+}
+/* ---------- Encerramento ---------- */
+.slide.fim h2{max-width:38ch}
+
+/* ============================================================
+   COMPONENTES ACRESCENTADOS NA RODADA 2 (agosto/2026)
+   ============================================================ */
+/* --- Impacto verificado: substitui/complementa o impacto prático
+       quando há ato do CGIBS aplicando o dispositivo --- */
+.verificado{
+  border-left:6px solid var(--green);
+  padding:8px 0 8px 22px;margin-top:4px;
+}
+.verificado .rot{
+  display:block;font-size:.72rem;font-weight:700;color:var(--green);
+  text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px;
+}
+.verificado > p{font-size:1rem;line-height:1.5;color:var(--ink);max-width:80ch}
+.verificado .fonte{
+  font-family:var(--mono);font-size:.74rem;color:var(--secondary);
+  margin-top:9px;line-height:1.6;letter-spacing:.01em;
+}
+.verificado .fonte b{color:var(--black);font-weight:700}
+blockquote.consid{
+  background:var(--grey-1);border-left:3px solid var(--grey-2);
+  font-family:var(--mono);font-size:.755rem;line-height:1.68;
+  padding:11px 16px;margin-top:10px;color:var(--ink);max-width:96ch;
+}
+blockquote.consid + blockquote.consid{margin-top:7px}
+blockquote.consid cite{
+  display:block;font-style:normal;font-size:.7rem;color:var(--secondary);
+  margin-top:7px;letter-spacing:.02em;
+}
+/* --- Marcador mínimo (usado nas nove diretorias) --- */
+.verif-min{
+  display:flex;align-items:baseline;gap:9px;margin-top:2px;
+  font-family:var(--mono);font-size:.735rem;color:var(--secondary);line-height:1.55;
+}
+.verif-min::before{
+  content:"";flex:0 0 auto;width:9px;height:9px;background:var(--green);
+  transform:translateY(-1px);
+}
+.verif-min b{color:var(--black);font-weight:700}
+/* --- Registro de fonte institucional (não é ato do CGIBS) --- */
+.registro{
+  border-left:6px solid var(--blue-light);padding:8px 0 8px 22px;margin-top:4px;
+}
+.registro .rot{
+  display:block;font-size:.72rem;font-weight:700;color:var(--blue-dark);
+  text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px;
+}
+.registro p{font-size:.98rem;line-height:1.5;max-width:82ch}
+.registro .fonte{font-family:var(--mono);font-size:.73rem;color:var(--secondary);margin-top:8px}
+/* --- Chips tipográficos --- */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+.chips span{
+  font-family:var(--mono);font-size:.73rem;font-weight:500;letter-spacing:.02em;
+  border:2px solid var(--grey-2);color:var(--secondary);padding:3px 10px;
+}
+.chips span.forte{border-color:var(--black);color:var(--black)}
+.eyebrow .cad{
+  margin-left:auto;font-family:var(--mono);font-weight:500;font-size:.72rem;
+  color:var(--black);background:var(--yellow);padding:2px 9px;letter-spacing:.02em;
+}
+/* --- Número de destaque (art. 40) --- */
+.numerao{display:flex;align-items:center;gap:26px;flex-wrap:wrap;margin-top:2px}
+.numerao .cifra{
+  font-family:var(--mono);font-weight:500;font-size:clamp(2.4rem,5vw,3.6rem);
+  line-height:1;color:var(--blue-dark);letter-spacing:-.02em;
+}
+.numerao .cifra small{font-size:.36em;color:var(--secondary);letter-spacing:0;display:block;margin-top:8px;font-family:var(--sans);font-weight:700}
+.numerao .fora{
+  border-left:4px solid var(--red);padding:4px 0 4px 16px;
+  font-size:.95rem;line-height:1.45;max-width:44ch;
+}
+.numerao .fora b{font-weight:700}
+/* --- Degraus do art. 51 --- */
+.degraus{display:grid;gap:7px;max-width:74ch;margin-top:4px}
+.degraus .linha{display:grid;grid-template-columns:112px 1fr 82px;align-items:center;gap:14px}
+.degraus .ano{font-family:var(--mono);font-size:.78rem;color:var(--secondary);font-weight:500}
+.degraus .barra{height:16px;background:var(--grey-3);position:relative}
+.degraus .barra i{display:block;height:100%;background:var(--blue)}
+.degraus .val{font-family:var(--mono);font-size:.78rem;font-weight:500;color:var(--black);text-align:right}
+.degraus .linha.teto .ano,.degraus .linha.teto .val{color:var(--black);font-weight:700}
+.degraus .linha.teto .barra i{background:var(--black)}
+/* --- Confronto de grandezas (Resoluções 14 e 15) --- */
+.confronto{display:grid;gap:20px;margin-top:2px}
+.confronto .par{display:grid;grid-template-columns:1fr;gap:8px}
+.confronto .rotulo{
+  display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;
+}
+.confronto .rotulo .nome{font-size:.98rem;font-weight:700;color:var(--black)}
+.confronto .rotulo .base{font-family:var(--mono);font-size:.73rem;color:var(--secondary)}
+.confronto .cifra{
+  font-family:var(--mono);font-size:clamp(1.7rem,3.6vw,2.6rem);font-weight:500;
+  line-height:1;letter-spacing:-.02em;
+}
+.confronto .cifra .ext{display:block;font-size:.34em;color:var(--secondary);margin-top:8px;letter-spacing:0}
+.confronto .trilho{height:26px;background:var(--grey-3)}
+.confronto .trilho i{display:block;height:100%}
+.confronto .a .cifra{color:var(--blue-dark)}
+.confronto .a .trilho i{background:var(--blue-dark)}
+.confronto .b .cifra{color:var(--black)}
+.confronto .b .trilho i{background:var(--black)}
+.confronto .c .cifra{color:var(--green)}
+.confronto .c .trilho i{background:var(--green)}
+.confronto .nota{
+  font-family:var(--mono);font-size:.74rem;color:var(--secondary);line-height:1.6;
+  border-top:2px solid var(--grey-2);padding-top:10px;
+}
+.confronto .nota b{color:var(--black);font-weight:700}
+/* --- Veto --- */
+figure.lei.vetado{border-left-color:var(--red);background:#fdf3f1}
+figure.lei.vetado figcaption b{color:var(--red)}
+.selo-veto{
+  display:inline-block;background:var(--red);color:#fff;font-family:var(--mono);
+  font-size:.68rem;font-weight:500;letter-spacing:.1em;padding:2px 9px;text-transform:uppercase;
+}
+figure.lei.razao{border-left-color:var(--black);background:var(--grey-1)}
+.contraponto{
+  border-left:6px solid var(--yellow);background:#fffbe6;padding:14px 22px;margin-top:4px;
+}
+.contraponto .rot{
+  display:block;font-size:.72rem;font-weight:700;color:var(--black);
+  text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px;
+}
+.contraponto p{font-size:1rem;line-height:1.52;max-width:86ch}
+.contraponto p + p{margin-top:9px}
+/* --- Bloco visual sem fotografia (reservado para imagem futura) --- */
+.placa-visual{
+  background:var(--blue-dark);color:#fff;padding:26px 30px;display:grid;gap:10px;
+  align-content:center;min-height:150px;
+}
+.placa-visual .kicker{
+  font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:#9fc0e0;
+}
+.placa-visual .frase{font-size:clamp(1.05rem,2vw,1.42rem);font-weight:700;line-height:1.3;max-width:40ch}
+.placa-visual .pe{font-family:var(--mono);font-size:.73rem;color:#c9dcee;line-height:1.55}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+@media (max-width:900px){.duas{grid-template-columns:1fr}}
+/* --- Painel de atos --- */
+table.gov td.res{font-family:var(--mono);font-size:.8rem;color:var(--black);font-weight:500;white-space:nowrap}
+table.gov td.arts{font-family:var(--mono);font-size:.8rem;color:var(--blue);font-weight:500}
+table.gov tr.sem td{color:var(--secondary)}
+/* --- Fontes --- */
+ul.fontes{list-style:none;display:grid;gap:11px;max-width:none}
+ul.fontes li{font-size:.93rem;line-height:1.5;padding-left:0}
+ul.fontes li b{font-weight:700}
+ul.fontes li span.url{font-family:var(--mono);font-size:.75rem;color:var(--blue-dark);word-break:break-all;display:block;margin-top:2px}
+
+
+/* --- Fotografias com licença confirmada (CC BY 2.0) e crédito obrigatório --- */
+.fundo-foto{
+  position:absolute;inset:0;z-index:0;overflow:hidden;background:var(--grey-1);
+}
+.fundo-foto img{width:100%;height:100%;object-fit:cover;object-position:center 42%;display:block}
+.fundo-foto::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,rgba(255,255,255,.96) 0%,rgba(255,255,255,.93) 42%,rgba(255,255,255,.58) 100%);
+}
+.slide.capa > div:not(.fundo-foto){position:relative;z-index:1}
+.faixa-foto{
+  width:100%;height:132px;overflow:hidden;background:var(--grey-1);
+  border-left:6px solid var(--blue);
+}
+.faixa-foto img{width:100%;height:100%;object-fit:cover;object-position:center 55%;display:block}
+.credito{
+  font-family:var(--mono);font-size:.66rem;line-height:1.5;color:var(--secondary);
+  letter-spacing:.01em;margin-top:auto;padding-top:12px;
+}
+.credito a{color:var(--secondary);text-decoration:underline}
+.credito.no-canto{
+  position:absolute;right:40px;bottom:20px;z-index:2;margin-top:0;padding-top:0;
+  text-align:right;max-width:52ch;
+}
+@media (max-width:900px){
+  .credito.no-canto{right:20px;left:20px;text-align:left;max-width:none}
+  .fundo-foto::after{background:rgba(255,255,255,.93)}
+}
+
+
+/* ============================================================
+   COMPONENTES ACRESCENTADOS NA RODADA 3 (13/08/2026)
+   ============================================================ */
+.org{display:flex;flex-direction:column;align-items:center;width:100%;max-width:1040px;margin:0 auto}
+.org .caixa{
+  background:#fff;border:2px solid var(--black);padding:11px 20px;text-align:center;
+  max-width:640px;width:100%;
+}
+.org .caixa b{display:block;font-size:1.02rem;font-weight:700;color:var(--black);line-height:1.25}
+.org .caixa em{
+  display:block;font-family:var(--mono);font-style:normal;font-size:.72rem;color:var(--secondary);
+  line-height:1.55;margin-top:5px;
+}
+.org .caixa.exec{border-color:var(--blue);border-width:3px}
+.org .caixa.exec b{color:var(--blue-dark)}
+.org .caixa.fora{border-style:dashed;border-color:var(--grey-3);background:var(--grey-1)}
+.org .caixa.fora b{color:var(--secondary);font-weight:700}
+.org .tronco{width:2px;height:17px;background:var(--grey-3);flex:0 0 auto}
+.org .barramento{width:92%;height:2px;background:var(--grey-3)}
+.org .grade{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:100%;margin-top:15px;
+}
+.org .dir{
+  position:relative;background:var(--grey-1);border-top:4px solid var(--blue);
+  padding:9px 12px;min-height:64px;
+}
+.org .dir::before{
+  content:"";position:absolute;top:-15px;left:50%;width:2px;height:15px;background:var(--grey-3);
+}
+.org .dir b{display:block;font-size:.9rem;font-weight:700;line-height:1.25;color:var(--black)}
+.org .dir span{
+  display:block;font-family:var(--mono);font-size:.71rem;color:var(--blue-dark);margin-top:4px;
+}
+@media (max-width:900px){
+  .org .grade{grid-template-columns:repeat(2,1fr)}
+  .org .caixa{max-width:none}
+}
+.legenda{
+  display:flex;flex-wrap:wrap;gap:18px;font-family:var(--mono);font-size:.72rem;
+  color:var(--secondary);border-top:2px solid var(--grey-2);padding-top:10px;
+}
+.legenda i{display:inline-block;width:22px;height:0;vertical-align:middle;margin-right:7px}
+.legenda i.solido{border-top:3px solid var(--black)}
+.legenda i.azul{border-top:3px solid var(--blue)}
+.legenda i.trace{border-top:3px dashed var(--grey-3)}
+.legenda i.verm{border-top:3px solid var(--red)}
+/* --- Correção de fato superveniente --- */
+.superado{
+  border-left:6px solid var(--red);background:#fdf3f1;padding:11px 20px;margin-top:4px;
+}
+.superado .rot{
+  display:block;font-size:.72rem;font-weight:700;color:var(--red);
+  text-transform:uppercase;letter-spacing:.1em;margin-bottom:5px;
+}
+.superado p{font-size:.96rem;line-height:1.5;max-width:86ch}
+.superado p .art{font-family:var(--mono);font-weight:500}
+/* --- Quadro da posse --- */
+table.gov td.cargo{font-weight:700;color:var(--black)}
+table.gov td.base{font-family:var(--mono);font-size:.78rem;color:var(--blue);white-space:nowrap}
+table.gov td.ente{font-family:var(--mono);font-size:.78rem;color:var(--secondary)}
+table.gov tr.divergente td{background:#fffbe6}
+.faixa-data{
+  display:flex;flex-wrap:wrap;align-items:baseline;gap:14px;
+  background:var(--black);color:#fff;padding:10px 20px;
+}
+.faixa-data b{font-size:1.02rem;font-weight:700}
+.faixa-data span{font-family:var(--mono);font-size:.76rem;color:#c9c9c9}
+.contagem{display:flex;flex-wrap:wrap;gap:26px;margin-top:2px}
+.contagem div{border-left:4px solid var(--blue);padding:2px 0 2px 14px}
+.contagem b{
+  display:block;font-family:var(--mono);font-size:1.7rem;font-weight:500;color:var(--blue-dark);line-height:1;
+}
+.contagem span{display:block;font-size:.84rem;color:var(--secondary);margin-top:5px}
+
+
+/* --- Rodada de feedback: destaque operacional --- */
+.operacional{
+  display:inline-block;background:var(--blue);color:#fff;font-family:var(--mono);
+  font-size:.68rem;font-weight:500;letter-spacing:.08em;padding:2px 9px;text-transform:uppercase;
+}
+.apoio{
+  display:inline-block;background:var(--grey-2);color:var(--secondary);font-family:var(--mono);
+  font-size:.68rem;font-weight:500;letter-spacing:.08em;padding:2px 9px;text-transform:uppercase;
+}
+.ancora{
+  border-left:6px solid var(--blue);background:var(--grey-1);padding:11px 20px;margin-top:4px;
+}
+.ancora .rot{
+  display:block;font-size:.72rem;font-weight:700;color:var(--blue-dark);
+  text-transform:uppercase;letter-spacing:.1em;margin-bottom:5px;
+}
+.ancora p{font-size:.97rem;line-height:1.5;max-width:88ch}
+.ancora p + p{margin-top:8px}
+.ancora .cit{font-family:var(--mono);font-size:.78rem;color:var(--black)}
+.titular{
+  font-family:var(--mono);font-size:.73rem;color:var(--secondary);
+  border-top:2px solid var(--grey-2);padding-top:9px;margin-top:2px;
+}
+.titular b{color:var(--black);font-weight:700}
+figure.lei.compacta pre{font-size:.78rem;line-height:1.6}
+figure.lei.compacta figcaption{font-size:.72rem}
+
+
+/* --- Organograma dinâmico: entrada sequencial + hover --- */
+.org .caixa, .org .dir{
+  opacity:0;transform:translateY(10px);
+  transition:opacity .45s ease, transform .45s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.slide.ativo .org .caixa{opacity:1;transform:translateY(0)}
+.slide.ativo .org > .caixa:nth-of-type(1){transition-delay:.05s}
+.slide.ativo .org > .caixa:nth-of-type(2){transition-delay:.25s}
+.slide.ativo .org > .caixa:nth-of-type(3){transition-delay:.45s}
+.slide.ativo .org > .caixa:nth-of-type(4){transition-delay:.65s}
+.org .tronco{
+  height:0;transition:height .3s ease;transition-delay:inherit;
+}
+.slide.ativo .org .tronco:nth-of-type(1){height:17px;transition-delay:.18s}
+.slide.ativo .org .tronco:nth-of-type(2){height:17px;transition-delay:.38s}
+.slide.ativo .org .tronco:nth-of-type(3){height:17px;transition-delay:.58s}
+.slide.ativo .org .tronco:nth-of-type(4){height:17px;transition-delay:.78s}
+.org .barramento{width:0;transition:width .4s ease;transition-delay:.85s;margin:0 auto}
+.slide.ativo .org .barramento{width:92%}
+.slide.ativo .org .dir{transition-delay:.95s}
+.slide.ativo .org .grade .dir:nth-child(1){transition-delay:.95s}
+.slide.ativo .org .grade .dir:nth-child(2){transition-delay:1.03s}
+.slide.ativo .org .grade .dir:nth-child(3){transition-delay:1.11s}
+.slide.ativo .org .grade .dir:nth-child(4){transition-delay:1.19s}
+.slide.ativo .org .grade .dir:nth-child(5){transition-delay:1.27s}
+.slide.ativo .org .grade .dir:nth-child(6){transition-delay:1.35s}
+.slide.ativo .org .grade .dir:nth-child(7){transition-delay:1.43s}
+.slide.ativo .org .grade .dir:nth-child(8){transition-delay:1.51s}
+.slide.ativo .org .grade .dir:nth-child(9){transition-delay:1.59s}
+.org .caixa:hover, .org .dir:hover{
+  box-shadow:0 6px 14px rgba(10,20,40,.12);border-color:var(--blue-dark);
+  transform:translateY(-3px);z-index:2;cursor:default;
+}
+.org .caixa.exec:hover, .org .caixa.fora:hover{border-color:var(--blue-dark)}
+.org .dir::before{transition:height .25s ease .95s,background .18s ease;height:0}
+.slide.ativo .org .dir::before{height:15px}
+.org .dir:hover::before{background:var(--blue-dark)}
+@media (prefers-reduced-motion: reduce){
+  .org .caixa,.org .dir,.org .tronco,.org .barramento,.org .dir::before{
+    transition:none!important;opacity:1!important;transform:none!important;height:auto!important;width:auto!important;
+  }
+}
+
+/* responsivo */
+@media (max-width:900px){
+  .slide{padding:78px 26px 84px}
+  .slide.capa{padding-left:34px}
+  #masthead,#regua{padding:0 20px}
+  h2{max-width:none}
+}
+
+.slide.qr-capa-slide{justify-content:center;align-items:center;text-align:center;background:linear-gradient(180deg,var(--blue-dark) 0%,var(--blue) 100%);color:#fff}.slide.qr-capa-slide .qr-wrap{max-width:900px;display:grid;gap:18px;justify-items:center}.slide.qr-capa-slide .faixa{background:var(--yellow);color:var(--black)}.slide.qr-capa-slide h1{max-width:15ch;color:#fff}.slide.qr-capa-slide .subtitulo{max-width:38ch;color:#eef4fb}.slide.qr-capa-slide .qr-box{background:#fff;border-radius:30px;padding:22px;box-shadow:0 18px 48px rgba(0,0,0,.22)}.slide.qr-capa-slide .qr-box img{display:block;width:min(56vw,410px);max-width:100%;height:auto;border-radius:18px}.slide.qr-capa-slide .placa{border-top-color:rgba(255,255,255,.35);color:#eef4fb;margin-top:10px}.slide.qr-capa-slide .qr-handle{font-family:var(--mono);font-size:.95rem;color:#eef4fb}
+.slide.slide-capa-externa{display:flex;align-items:center;justify-content:center;background:#e9e5df;padding:20px}.slide.slide-capa-externa img{display:block;max-width:100%;max-height:100%;width:100%;height:auto;object-fit:contain;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.slide.slide-encerramento-externo{display:flex;align-items:center;justify-content:center;background:#e9e5df;padding:20px}.slide.slide-encerramento-externo img{display:block;max-width:100%;max-height:100%;width:100%;height:auto;object-fit:contain;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.12)}</style>
+</head>
+<body>
+<div id="masthead">
+  <span class="marca">CGIBS<span>LC 227/2026 · Arts. 25–53</span></span>
+  <span class="cont" id="cont"></span>
+</div>
+<div id="regua" aria-hidden="true"></div>
+<div id="palco"><section class="slide slide-capa-externa" data-art=""><img src="/assets/cgibs/grupo-estudo-cgibs-abertura.png" alt="Grupo de Estudo da Reforma Tributária. Tema: Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS): arts. 25 a 53 da LC 227/26. Expositor: Diego Secchin."></section><section class="slide capa qr-capa-slide" data-art=""><div class="qr-wrap"><span class="faixa">Instagram do autor</span><h1>Acompanhe aqui a apresentação</h1><p class="subtitulo">Escaneie o QR Code para abrir o perfil e acompanhar os materiais, atualizações e novas apresentações.</p><div class="qr-box"><img src="/assets/qr-diegosecchin-instagram.png" alt="QR Code para o Instagram @diegosecchin"></div><p class="qr-handle">@diegosecchin</p><div class="placa"><span>Slide inicial de acesso rápido</span></div></div></section> 
+<!-- Foto verificada em 12/08/2026 na pagina de arquivo do autor:
+     https://www.flickr.com/photos/agenciasenado/48079594148/
+     Titulo: "Fachada do Congresso Nacional" · Foto: Leonardo Sa/Agencia Senado
+     Licenca: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/deed.en)
+     Arquivo: https://live.staticflickr.com/65535/48079594148_f046ce1463_b.jpg — 1024x768 px
+     Alteracoes aplicadas: recorte de enquadramento e clareamento por sobreposicao. -->
+<section class="slide capa" data-art="">
+  <div class="fundo-foto" aria-hidden="true"><img src="https://live.staticflickr.com/65535/48079594148_f046ce1463_b.jpg" alt=""></div>
+  <div>
+    <span class="faixa">Apresentação interna de trabalho</span>
+    <h1><span class="num">Lei Complementar nº 227, de 13 de janeiro de 2026</span>Arts. 25 a 53 — Comitê Gestor do IBS</h1>
+    <p class="subtitulo">Estrutura orgânica e financeira do CGIBS: Diretoria Executiva, controle externo, transparência, orçamento e regras de partida — dispositivo por dispositivo, na redação literal.</p>
+    <div class="placa">
+      <span>Atualizada em 13/08/2026 — atos e fatos institucionais até 12/08/2026</span>
+    </div>
+  </div>
+  <p class="credito no-canto">Foto: Leonardo Sá/Agência Senado · <a href="https://creativecommons.org/licenses/by/2.0/deed.pt_BR">CC BY 2.0</a> · imagem recortada e clareada</p>
+</section>
+<section class="slide artigo" data-art="Art. 2º">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Art. 2º</span><span class="eixo">Fora do intervalo 25–53 · fundamento de tudo o que vem depois</span></p>
+  <h2>As competências que os entes só exercem por meio do CGIBS</h2>
+  <div class="corpo">
+    <figure class="lei">
+      <figcaption><b>Art. 2º, caput</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 2º Os Estados, o Distrito Federal e os Municípios exercerão, de forma integrada, <mark class="hl">exclusivamente por meio do CGIBS</mark>, as seguintes competências administrativas relativas ao IBS:
+I – editar regulamento único e uniformizar a interpretação e a aplicação da legislação do imposto;
+II – arrecadar o imposto, efetuar as compensações, realizar as retenções previstas na legislação específica e distribuir o produto da arrecadação aos Estados, ao Distrito Federal e aos Municípios; e
+III – decidir o contencioso administrativo.</pre>
+    </figure>
+    <figure class="lei compacta">
+      <figcaption><b>Art. 2º, § 1º</b> · demais competências · redação literal</figcaption>
+      <pre>§ 1º Além do previsto no caput deste artigo, compete ao CGIBS:
+I – atuar juntamente com o Poder Executivo federal, com vistas a harmonizar normas, interpretações, obrigações acessórias e procedimentos relativos às regras comuns aplicáveis ao IBS e à CBS;
+II – compartilhar com a RFB e com a PGFN, de modo cooperativo e recíproco, informações de interesse fiscal e de cobrança relativas ao IBS e à CBS;
+III – exercer a gestão compartilhada, em conjunto com a RFB, do sistema de registro do início e do resultado das fiscalizações do IBS e da CBS;
+IV – disciplinar a aplicação do regime especial de fiscalização;
+V – realizar avaliação quinquenal da eficiência, da eficácia e da efetividade;
+VI – <mark class="hl">coordenar</mark>, com vistas à integração entre os entes federativos, no âmbito de suas competências, as atividades de:
+a) fiscalização, lançamento, cobrança e representação administrativas relativas ao IBS, <mark class="hl">que serão realizadas pelas administrações tributárias dos Estados, do Distrito Federal e dos Municípios</mark>;
+b) cobrança judicial e extrajudicial do IBS e representação administrativa e judicial relativas ao IBS, que serão realizadas pelas Procuradorias dos Estados, do Distrito Federal e dos Municípios; e
+c) inscrição em dívida ativa;
+VII – promover a inscrição em dívida ativa dos créditos tributários de IBS, em caso de delegação dos entes federativos, preservada a titularidade destes;
+VIII – coordenar a adoção dos métodos de solução adequada de conflitos e estabelecer a padronização dos critérios;
+IX – reter o montante de que trata a alínea "b" do inciso IV do caput do art. 158 da Constituição Federal e distribuí-lo ou depositá-lo, conforme o caso;
+X – efetuar as demais retenções previstas na Constituição Federal e em lei complementar;
+XI – em conjunto com a RFB, propor a metodologia de cálculo, calcular, fixar e divulgar as alíquotas do IBS e da CBS para os regimes específicos;
+XII – em conjunto com a RFB, encaminhar a proposta para o cálculo do redutor aplicável às operações contratadas pela administração pública;
+XIII – deduzir do produto da arrecadação do IBS devido aos Estados o valor compensado relativo a saldo credor acumulado de ICMS;
+XIV – executar as atividades orçamentárias, financeiras, contábeis e de tesouraria relativas à sua atuação;
+XV – prestar contas perante órgãos de controle externo;
+XVI – solicitar a cessão dos servidores efetivos das carreiras das administrações tributárias e das Procuradorias e de outras carreiras fazendárias;
+XVII – estruturar o plano de cargos e salários e contratar empregados públicos, mediante concurso público, sob regime celetista;
+XVIII – contratar serviços terceirizados para execução de atividades administrativas e de apoio;
+XIX – estruturar o plano de vantagens remuneratórias ou indenizatórias aos membros do Conselho Superior e aos servidores cedidos;
+XX – instituir e manter a Escola Nacional de Tributação;
+XXI – em conjunto com a RFB, estabelecer a metodologia de apuração do crédito nas operações com combustíveis;
+XXII – editar atos exclusivos ou conjuntos com o Poder Executivo federal, nos casos previstos em lei complementar;
+XXIII – instituir programas e ações de incentivo à cidadania e à educação fiscal; e
+XXIV – exercer outras competências que lhe sejam conferidas em lei complementar.
+§ 2º As competências exclusivas das carreiras da administração tributária e das Procuradorias dos Estados, do Distrito Federal e dos Municípios serão exercidas, no CGIBS e na representação deste, por servidores das respectivas carreiras.
+§ 8º <mark class="hl">Cabe exclusivamente ao CGIBS a criação de obrigações acessórias relativas ao IBS.</mark></pre>
+    </figure>
+    <div class="ancora">
+      <span class="rot">Como o art. 2º se converte em organograma</span>
+      <p>Cada competência do art. 2º desce para uma diretoria do art. 30. A correspondência não é interpretativa — está no texto das duas normas:</p>
+      <p class="cit"><b>caput, I</b> (regulamento único e uniformização) → Diretoria de Tributação, art. 33, I e III<br>
+      <b>caput, II</b> (arrecadar, compensar, reter, distribuir) → Diretoria de Arrecadação e Cobrança, art. 32, I e II, e Diretoria de Tesouraria, art. 39, I e II<br>
+      <b>caput, III</b> (decidir o contencioso) → Diretoria de Revisão do Crédito Tributário, art. 36, I<br>
+      <b>§ 1º, VI, "a"</b> (coordenar fiscalização e lançamento) → Diretoria de Fiscalização, art. 31, I</p>
+    </div>
+    <div class="impacto"><span class="rot">A palavra que organiza a leitura</span><p>O caput diz <b>"exclusivamente por meio do CGIBS"</b>. O § 1º, VI, "a", diz que a fiscalização, o lançamento e a cobrança administrativa <b>"serão realizadas pelas administrações tributárias dos Estados, do Distrito Federal e dos Municípios"</b>. As duas frases convivem: a competência é exercida por meio do Comitê, mas o ato material continua nas mãos do auditor do ente. É essa distinção que separa, nos slides seguintes, as diretorias que <b>executam</b> daquelas que <b>coordenam</b>.</p></div>
+  </div>
+</section>
+<section class="slide" data-art="organograma">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">25–39</span><span class="eixo">Quem responde a quem</span></p>
+  <h2>A linha hierárquica, na literalidade da lei</h2>
+  <div class="corpo">
+    <div class="org">
+      <div class="caixa"><b>Conselho Superior do CGIBS</b><em>Instância deliberativa. Composição, eleição e competências nos arts. 8º a 11 — fora do intervalo desta apresentação</em></div>
+      <span class="tronco"></span>
+      <div class="caixa fora"><b>Presidência · 1ª e 2ª Vice-Presidências</b><em>Incumbências do Presidente: art. 12. Duas Vice-Presidências: art. 13. Substituição: arts. 14 e 15. Eleição entre os membros titulares do Conselho Superior, por 2 anos: art. 16. Alternância entre Estados/DF e Municípios/DF: art. 17. Tudo fora do intervalo 25–53 — salvo o art. 53, que deu a primeira Presidência aos Estados e ao DF</em></div>
+      <span class="tronco"></span>
+      <div class="caixa exec"><b>Diretoria Executiva</b><em>Art. 25 — "subordinada ao Conselho Superior do CGIBS, é o órgão técnico e executivo do CGIBS"</em></div>
+      <span class="tronco"></span>
+      <div class="caixa"><b>Diretor-Executivo</b><em>Art. 26, I — "que a chefiará" · Art. 28 — eleito pelo Conselho Superior, com alternância bienal entre Estados/DF e Municípios/DF · Art. 29, II — planeja, gere, supervisiona e coordena as atividades das diretorias e dirime conflitos de competência entre elas</em></div>
+      <span class="tronco"></span>
+      <span class="barramento"></span>
+      <div class="grade">
+        <div class="dir" style="border-top-color:var(--blue-dark);background:#eaf1f8"><b>Fiscalização</b><span>art. 30, I · art. 31</span></div>
+        <div class="dir" style="border-top-color:var(--blue-dark);background:#eaf1f8"><b>Arrecadação e Cobrança</b><span>art. 30, II · art. 32</span></div>
+        <div class="dir" style="border-top-color:var(--blue-dark);background:#eaf1f8"><b>Tributação</b><span>art. 30, III · art. 33</span></div>
+        <div class="dir"><b>Informações Econômico-Fiscais</b><span>art. 30, IV · art. 34</span></div>
+        <div class="dir"><b>Tecnologia da Informação e Comunicação</b><span>art. 30, V · art. 35</span></div>
+        <div class="dir"><b>Revisão do Crédito Tributário</b><span>art. 30, VI · art. 36</span></div>
+        <div class="dir"><b>Administrativa</b><span>art. 30, VII · art. 37</span></div>
+        <div class="dir"><b>Procuradorias</b><span>art. 30, VIII · art. 38</span></div>
+        <div class="dir" style="border-top-color:var(--blue-dark);background:#eaf1f8"><b>Tesouraria</b><span>art. 30, IX · art. 39</span></div>
+      </div>
+    </div>
+    <p class="legenda">
+      <span><i class="solido"></i>Vínculo escrito na lei</span>
+      <span><i class="azul"></i>Órgão técnico e executivo (art. 25)</span>
+      <span><i class="trace"></i>Órgão do CGIBS com fundamento fora do intervalo 25–53</span>
+      <span><i class="azul"></i>Diretorias com foco desta apresentação: Fiscalização, Arrecadação e Cobrança, Tributação e Tesouraria</span>
+    </p>
+    <div class="impacto"><span class="rot">Duas leituras que o desenho impõe</span><p>Primeira: as nove diretorias não são unidades autônomas — o art. 26 as declara integrantes da Diretoria Executiva, e o art. 29, II, põe o Diretor-Executivo como instância de coordenação e de solução de conflitos de competência entre elas. Segunda: nenhuma linha desce do Conselho Superior direto para uma diretoria. O que a lei admite é a <b>redistribuição de competências entre as diretorias pelo Conselho Superior</b> (art. 30, § 2º), nos termos do regimento interno — competência sobre o desenho, não sobre a operação.</p></div>
+  </div>
+</section>
+<section class="slide" data-art="controle">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">40 · 7º</span><span class="eixo">Quem não responde a quem</span></p>
+  <h2>O que fica fora da linha hierárquica</h2>
+  <div class="corpo">
+    <div class="duas">
+      <div>
+        <p class="eyebrow" style="margin-bottom:6px"><span class="eixo">Ao lado, não abaixo — controle externo</span></p>
+        <div class="org">
+          <div class="caixa" style="border-color:var(--red)"><b>Colegiado dos Tribunais de Contas</b><em>Art. 40 — fiscalização contábil, financeira, orçamentária, operacional e patrimonial do CGIBS, exercida de forma coordenada, compartilhada e colegiada pelos Tribunais de Contas dos Estados, do DF, dos Municípios e Municipais</em></div>
+        </div>
+        <ul class="gov">
+          <li>Não integra a estrutura do CGIBS e não recebe ordem dele</li>
+          <li>Atua o Ministério Público de Contas que oficie perante o tribunal do relator (art. 40, § 2º)</li>
+          <li>32 tribunais subnacionais; o TCU está fora, porque a União não tem competência sobre o IBS</li>
+        </ul>
+      </div>
+      <div>
+        <p class="eyebrow" style="margin-bottom:6px"><span class="eixo">Dentro do CGIBS, fora do intervalo 25–53</span></p>
+        <div class="org">
+          <div class="caixa fora"><b>Secretaria-Geral · Assessoria de Relações Institucionais · Corregedoria · Auditoria Interna</b><em>Órgãos do CGIBS enumerados no art. 7º, IV a VII — fora do intervalo 25–53. Secretaria-Geral: art. 18, dirigida pelo 2º Vice-Presidente. Assessoria: arts. 19 e 20, dirigida pelo 1º Vice-Presidente, com a ouvidoria. Corregedoria: arts. 21 e 22. Auditoria Interna: arts. 23 e 24. Todos subordinados ao Conselho Superior, não à Diretoria Executiva</em></div>
+        </div>
+        <ul class="gov">
+          <li>Enquanto não instituída a Secretaria-Geral, suas funções vinham sendo exercidas pelo Gabinete da Presidência (art. 17 da Res. CGIBS nº 4/2026)</li>
+          <li>A Auditoria Interna responde pelo controle interno do CGIBS (art. 23) e fiscaliza os atos dos administradores (art. 24, I) — inclusive os da Diretoria Executiva</li>
+          <li>O Conselho Superior elege e destitui, a qualquer tempo, os titulares da Diretoria Executiva e suas diretorias, da Corregedoria e da Auditoria Interna (art. 11, I) — todos eleitos e empossados em 12/08/2026</li>
+        </ul>
+      </div>
+    </div>
+      </div>
+</section>
+<section class="slide" data-art="mapa">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">25–53</span><span class="eixo">Mapa do bloco</span></p>
+  <h2>Oito eixos, vinte e nove artigos</h2>
+  <div class="corpo">
+    <table class="gov">
+      <thead><tr><th>Arts.</th><th>Subdivisão da LC 227/2026</th><th>Eixo</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">25–26 · 28–29</td><td>Seção IV — Diretoria Executiva (disposições gerais; Diretor-Executivo)</td><td class="nome">1 · Natureza e comando</td></tr>
+        <tr><td class="mono">27</td><td>Subseção II — Competências da Diretoria Executiva</td><td class="nome">2 · Competências</td></tr>
+        <tr><td class="mono">30–39</td><td>Subseção IV — Das Diretorias</td><td class="nome">3 · As nove diretorias</td></tr>
+        <tr><td class="mono">40</td><td>Capítulo IV — Controle externo do CGIBS</td><td class="nome">4 · Tribunais de Contas</td></tr>
+        <tr><td class="mono">41–44</td><td>Capítulo V — Instrumentos de transparência</td><td class="nome">5 · Prestação de contas</td></tr>
+        <tr><td class="mono">45–48</td><td>Capítulo VI — Orçamento do CGIBS</td><td class="nome">6 · Orçamento e financiamento</td></tr>
+        <tr><td class="mono">49–50</td><td>Capítulo VII — Contratações e publicidade</td><td class="nome">7 · Regime jurídico comum</td></tr>
+        <tr><td class="mono">51–53</td><td>Capítulo VIII — Disposições transitórias</td><td class="nome">8 · Regras de partida</td></tr>
+      </tbody>
+    </table>
+    <div class="impacto"><span class="rot">Chave de leitura</span><p>Todos os 29 artigos são <b>normas originárias</b> que instituem o CGIBS — matéria nova, integralmente no Livro I, Título I. Nenhum altera a LC 214/2025. Salvo um único ponto (art. 52, §§ 4º e 5º), <b>todos produzem efeitos desde a publicação, em 14/01/2026</b>. Nenhum dos 14 dispositivos vetados na sanção incide sobre o intervalo 25–53.</p></div>
+  </div>
+</section>
+<section class="slide" data-art="atos">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Atos</span><span class="eixo">Do texto ao ato</span></p>
+  <h2>O bloco 25–53 já produziu norma derivada</h2>
+  <div class="corpo">
+    <table class="gov">
+      <thead><tr><th>Resolução CGIBS</th><th>Objeto</th><th>Artigos do bloco 25–53 invocados</th></tr></thead>
+      <tbody>
+        <tr><td class="res">nº 11 · 30/06/2026</td><td>Adoção subsidiária do marco federal de licitações e contratações</td><td class="arts">25 · 26 · 49</td></tr>
+        <tr><td class="res">nº 12 · 17/07/2026</td><td>Diretrizes para elaboração da proposta orçamentária de 2027</td><td class="arts">39 · 47 · 51 · 52</td></tr>
+        <tr><td class="res">nº 14 · 29/07/2026</td><td>Percentual de financiamento e estimativa de arrecadação do IBS para 2027</td><td class="arts">47 · 51</td></tr>
+        <tr><td class="res">nº 15 · 29/07/2026</td><td>Proposta orçamentária do CGIBS para 2027</td><td class="arts">47 · 51 · 52</td></tr>
+        <tr class="sem"><td class="res">nº 16 · 29/07/2026</td><td>Competência provisória do Presidente para o ato conjunto sobre documentos fiscais eletrônicos</td><td class="arts">—</td></tr>
+        <tr><td class="res">nº 17 · 30/07/2026</td><td>Competência da Diretoria Executiva e das Diretorias para notas e atos técnicos operacionais</td><td class="arts">25 · 30 a 39</td></tr>
+      </tbody>
+    </table>
+    <div class="impacto"><span class="rot">Como ler os slides adiantes</span><p><b>Impacto prático</b> é leitura do dispositivo. <b>Impacto verificado</b> é o dispositivo já invocado em ato do Conselho Superior, com número, data e transcrição do considerando. A Resolução nº 16 entra no quadro por completude: dispõe sobre a operação do órgão, mas não invoca artigo do intervalo. O regime de contingência da Resolução nº 17 — competência exercida pelos Coordenadores das Comissões de Trabalho — encerrou-se em <b>12/08/2026</b>, com a posse dos titulares das nove diretorias.</p></div>
+  </div>
+</section>
+<section class="slide artigo" data-art="Art. 26">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Art. 26</span><span class="eixo">Eixo 1 · Diretoria Executiva</span></p>
+  <h2>Composição, mandato e origem dos dirigentes</h2>
+  <div class="corpo">
+    <figure class="lei">
+      <figcaption><b>Art. 26</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 26. Integram a Diretoria Executiva:
+I – <mark class="hl">1 (um) Diretor-Executivo, que a chefiará</mark>; e
+II – <mark class="hl">os titulares das diretorias previstas nesta Lei Complementar</mark>.
+§ 1º Os ocupantes dos cargos integrantes da Diretoria Executiva serão nomeados e investidos para o exercício da função pelo período de 2 (dois) anos.
+§ 2º Os ocupantes dos cargos integrantes de diretoria a que se refere o caput deste artigo devem ter reputação ilibada e notório conhecimento nas respectivas áreas de atuação e ser escolhidos dentre os <mark class="hl">servidores, com dedicação exclusiva, das carreiras de administração tributária</mark> e, conforme o caso, de outras carreiras de administração pública ou das carreiras das procuradorias.
+§ 3º O regimento interno definirá o procedimento de seleção e nomeação do Diretor-Executivo e dos demais diretores e ocupantes de cargos da Diretoria Executiva do CGIBS, respeitadas a <mark class="hl">paridade</mark> e, nos termos do regimento interno, a <mark class="hl">alternância</mark> entre os representantes do conjunto dos Estados e do Distrito Federal e os do conjunto dos Municípios e do Distrito Federal, observado que <mark class="hl">pelo menos 30% (trinta por cento) das vagas deverão ser ocupadas por mulheres</mark>.</pre>
+    </figure>
+    <div class="ancora">
+      <span class="rot">O inciso II — a Diretoria Executiva não é uma pessoa</span>
+      <p>O inciso I nomeia um cargo: o Diretor-Executivo. O inciso II acrescenta <b>os titulares de todas as diretorias</b> como integrantes do mesmo órgão. A consequência é direta: quando a lei atribui competência "à Diretoria Executiva" — como faz nos 27 incisos do art. 27 —, está atribuindo a um <b>colegiado de dez</b>, não ao chefe. O art. 30 usa o mesmo verbo do art. 26 para listar as nove diretorias que a integram, e o art. 29, II, dá ao Diretor-Executivo o papel de coordenar e de dirimir conflitos de competência <i>entre elas</i> — o que só faz sentido se elas forem, cada uma, titulares de competência própria.</p>
+    </div>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Direção estatutária e temporária (2 anos), recrutada apenas no funcionalismo de carreira, com trava federativa (paridade e alternância) e piso de gênero.</p></div>
+    <div class="verificado">
+      <span class="rot">Impacto verificado</span>
+      <p>A composição desenhada no art. 26 ainda não está completa, e o próprio CGIBS registrou isso em ato normativo. A Resolução nº 11/2026 fixa disciplina provisória de contratações justamente porque a Diretoria Executiva não se encontra plenamente estruturada — e atrela a própria vigência da resolução à posse dos titulares das diretorias.</p>
+      <blockquote class="consid">considerando a fase inicial de implantação do CGIBS, a ausência de regimento interno aprovado e de regulamentação própria dos procedimentos de contratação, bem como o fato de a Diretoria Executiva ainda não se encontrar plenamente estruturada (art. 26 da Lei Complementar nº 227, de 2026);<cite>Resolução CGIBS nº 11, de 30 de junho de 2026 — considerando</cite></blockquote>
+      <p class="fonte"><b>Res. CGIBS nº 11/2026</b> — art. 5º: efeitos "até o 90º (nonagésimo) dia subsequente à data da posse da totalidade dos titulares das diretorias que integram a Diretoria Executiva do CGIBS, na forma do art. 26".</p>
+      <p class="fonte"><b>Consequência de 12/08/2026:</b> com a posse dos diretores, esse prazo passou a correr. Contado da data da posse, o 90º dia subsequente recai em <b>10 de novembro de 2026</b> — termo final da disciplina provisória de contratações. Conferir se a totalidade das nove diretorias foi efetivamente provida: a matéria oficial do CGIBS não nomeia titular para a Diretoria Administrativa do art. 30, VII.</p>
+    </div>
+  </div>
+</section>
+<section class="slide artigo" data-art="Art. 27">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Art. 27</span><span class="eixo">Eixo 2 · Competências</span></p>
+  <h2>As competências da Diretoria Executiva</h2>
+  <div class="corpo">
+    <figure class="lei">
+      <figcaption><b>Art. 27</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 27. Compete à Diretoria Executiva, conforme disposto no regimento interno:
+I – <mark class="hl">planejar, gerir e supervisionar a execução</mark> das atividades relativas à elaboração e à divulgação da legislação tributária relativa ao IBS, especialmente no que concerne ao regulamento único do IBS e aos atos normativos editados conjuntamente com o Poder Executivo federal e com os seus órgãos;
+II – planejar, gerir e supervisionar a execução das atividades relativas à arrecadação do imposto, às retenções, às compensações e à distribuição do produto da arrecadação entre os Estados, o Distrito Federal e os Municípios;
+III – planejar, gerir e supervisionar a execução das atividades relativas ao cadastro de contribuintes do IBS e aos sistemas de emissão de documentos fiscais, podendo implementar soluções integradas com a RFB;
+IV – planejar, gerir e supervisionar a execução das atividades relativas ao contencioso administrativo do IBS;
+V – propor diretrizes operacionais e regras para o registro e o controle administrativo das informações relativas às atividades sujeitas à tributação;
+VI – planejar, gerir e supervisionar a execução das atividades relativas ao atendimento ao público externo, inclusive sujeitos passivos e entes federativos, bem como realizar estudos e pesquisas com base nas informações tributárias e econômicas;
+VII – propor diretrizes relativas à cobrança a ser exercida pelos entes federativos, abrangendo as diversas modalidades de pagamento, parcelamento, autorregularização, protesto, arrolamento administrativo de bens, inscrição em cadastro de inadimplentes e de proteção ao crédito e tratamento de devedores contumazes;
+VIII – propor diretrizes para as atividades administrativas relacionadas às hipóteses de suspensão, de extinção e de exclusão do crédito tributário;
+IX – planejar, gerir e supervisionar a execução das atividades relativas aos atos necessários ao controle centralizado das inscrições em dívida ativa, mediante sistema único;
+X – planejar, gerir e supervisionar a execução das atividades relativas à concepção, à implementação, à coordenação, ao controle e à avaliação de mecanismos, de instrumentos e de sistemas de informática a serem utilizados pelo CGIBS;
+XI – <mark class="hl">preparar e encaminhar para aprovação do Conselho Superior</mark> do CGIBS as minutas dos atos decisórios que lhe competirem;
+XII – coordenar a execução de planos, de programas, de projetos, de operações e de ações relacionados ao controle fiscal sobre as atividades econômicas sujeitas à tributação, bem como o desenvolvimento de métodos, técnicas e procedimentos para o monitoramento e o controle fiscal de setores ou atividades econômicas, inclusive por meio de auditoria digital;
+XIII – coordenar a execução das atividades relacionadas à padronização dos procedimentos de fiscalização e análise dos pedidos de restituição;
+XIV – planejar, gerir e promover os intercâmbios entre as administrações tributárias e as Procuradorias dos Estados, do Distrito Federal e dos Municípios, bem como com órgãos externos, tais como o Ministério Público, a União e o Poder Judiciário, com vistas ao combate aos crimes contra a ordem tributária;
+XV – planejar, gerir e supervisionar a execução das atividades pertinentes à uniformização da interpretação e da aplicação da legislação do IBS;
+XVI – planejar, gerir e supervisionar a execução das atividades descritas no § 1º do art. 2º desta Lei Complementar ou, ainda, quando necessário, prepará-las e submetê-las à aprovação do Conselho Superior do CGIBS;
+XVII – supervisionar a elaboração e submeter à aprovação do Conselho Superior do CGIBS a estimativa de receita anual do IBS, acompanhada da memória de cálculo, das premissas utilizadas e do modelo matemático de cálculo e suas alterações;
+XVIII – supervisionar a elaboração e submeter à aprovação do Conselho Superior do CGIBS os planos nacionais e regionais de ações integradas relacionadas à orientação, à arrecadação, ao monitoramento, à fiscalização, ao lançamento e à aplicação de métodos de solução adequada de litígios e cobrança do imposto;
+XIX – coordenar as atividades relacionadas à elaboração, para fins de aprovação pelo Conselho Superior do CGIBS: a) dos demonstrativos periódicos de resultados gerenciais do CGIBS; b) da proposta orçamentária do CGIBS, obedecidos os parâmetros estabelecidos nesta Lei Complementar; e c) da proposta de fixação do percentual da arrecadação do IBS destinado à manutenção do CGIBS;
+XX – supervisionar a elaboração e submeter à aprovação do Conselho Superior do CGIBS a prestação de contas relativa à execução contábil, financeira, orçamentária, operacional e patrimonial dos recursos próprios do CGIBS, bem como a prestação de contas relativa à gestão financeira dos recursos de terceiros sob sua guarda, pertencentes aos entes federativos e aos sujeitos passivos do IBS;
+XXI – propor a indicação de servidores a que se refere o inciso XVI do § 1º do art. 2º desta Lei Complementar para atuarem no CGIBS, providenciando a solicitação aos entes de origem após a aprovação do Conselho Superior do CGIBS;
+XXII – propor manifestação sobre o mérito das proposições legislativas em tramitação no Congresso Nacional que versem sobre matérias de interesse do CGIBS;
+XXIII – promover a interlocução com as administrações tributárias e as Procuradorias dos Estados, do Distrito Federal e dos Municípios, com a RFB e com a PGFN;
+XXIV – definir as orientações e as diretrizes para melhoria dos resultados e solução de problemas;
+XXV – propor e encaminhar para aprovação do Conselho Superior do CGIBS, nos termos do regimento interno do CGIBS, planos, diretrizes e orientações elaborados para o exercício das atividades sob sua responsabilidade, especificando os resultados pretendidos;
+XXVI – em relação à devolução do IBS às pessoas físicas integrantes de famílias de baixa renda: a) propor a normatização e coordenar, controlar e supervisionar a execução das atividades correspondentes; b) definir os procedimentos para determinação do montante e a sistemática de pagamento dos valores devolvidos; e c) elaborar relatórios gerenciais e de prestação de contas relativos aos valores devolvidos; e
+XXVII – <mark class="hl">executar outras atividades</mark> definidas pelo Conselho Superior do CGIBS ou pelo Diretor-Executivo.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Catálogo de 27 incisos que combina execução direta (arrecadar, gerir sistemas, coordenar a execução fiscal) com competências propositivas submetidas ao Conselho: a Diretoria instrui, o Conselho decide.</p></div>
+    <div class="chips">
+      <span class="forte">Planejar</span><span class="forte">Gerir</span><span class="forte">Supervisionar</span>
+      <span>Propor</span><span>Coordenar</span><span>Preparar e encaminhar</span><span>Executar outras atividades</span>
+    </div>
+  </div>
+</section>
+<section class="slide artigo" data-art="Arts. 28–29">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Arts. 28–29</span><span class="eixo">Eixo 1 · Diretoria Executiva</span></p>
+  <h2>O Diretor-Executivo: eleição, alternância e incumbências</h2>
+  <div class="corpo">
+    <figure class="lei">
+      <figcaption><b>Art. 28</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 28. O Diretor-Executivo será <mark class="hl">eleito pelo Conselho Superior</mark> do CGIBS.
+§ 1º É assegurada a <mark class="hl">alternância</mark> para o cargo de Diretor-Executivo, <mark class="hl">a cada 2 (dois) anos</mark>, entre o conjunto de representantes dos Estados e do Distrito Federal e o conjunto de representantes dos Municípios e do Distrito Federal.
+§ 2º Nas suas ausências e impedimentos, o Diretor-Executivo designará seu substituto, na forma do regimento interno.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>A chefia executiva é legitimada por eleição na instância política e submetida a rodízio federativo bienal, evitando captura duradoura por uma esfera.</p></div>
+    
+    <figure class="lei">
+      <figcaption><b>Art. 29</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 29. Incumbe ao Diretor-Executivo:
+I – convocar e presidir as reuniões da Diretoria Executiva;
+II – <mark class="hl">planejar, gerir, supervisionar e coordenar</mark> as atividades a serem executadas pelas diretorias técnicas e administrativas, inclusive <mark class="hl">dirimir eventuais conflitos de competência</mark> entre elas;
+III – fazer a interlocução com o Conselho Superior do CGIBS;
+IV – promover a integração com as administrações tributárias e as Procuradorias dos Estados, do Distrito Federal e dos Municípios; e
+V – desempenhar outras atribuições previstas no regimento interno do CGIBS.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Concentra no Diretor-Executivo a coordenação das nove diretorias e o poder de arbitrar conflitos internos de competência.</p></div>
+    
+  </div>
+</section>
+<section class="slide artigo" data-art="Art. 30">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Art. 30</span><span class="eixo">Eixo 3 · Das Diretorias</span></p>
+  <h2>As nove diretorias e a redistribuição de competências</h2>
+  <div class="corpo">
+    <figure class="lei">
+      <figcaption><b>Art. 30</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 30. Integram a Diretoria Executiva:
+I – a Diretoria de Fiscalização;
+II – a Diretoria de Arrecadação e Cobrança;
+III – a Diretoria de Tributação;
+IV – a Diretoria de Informações Econômico-Fiscais;
+V – a Diretoria de Tecnologia da Informação e Comunicação;
+VI – a Diretoria de Revisão do Crédito Tributário;
+VII – a Diretoria Administrativa;
+VIII – a Diretoria de Procuradorias; e
+IX – a Diretoria de Tesouraria.
+§ 1º As diretorias deverão manter constante integração com as administrações tributárias e as Procuradorias dos Estados, do Distrito Federal e dos Municípios, no âmbito de suas competências.
+§ 2º O Conselho Superior do CGIBS poderá <mark class="hl">redistribuir as competências</mark> entre as diretorias previstas nos incisos I a IX do caput deste artigo ou <mark class="hl">atribuir a elas novas competências</mark> não previstas expressamente nesta Lei Complementar nos termos do regimento interno.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Define a arquitetura de nove diretorias, mas mantém a lista flexível: o Conselho pode redistribuir ou criar competências pelo regimento interno.</p></div>
+    <div class="verificado">
+      <span class="rot">Impacto verificado</span>
+      <p>A lista das nove diretorias é referência normativa em ato do Conselho Superior. A Resolução nº 17 foi editada em regime de contingência, quando os titulares ainda não estavam empossados — regime encerrado em 12/08/2026, com a posse dos nove diretores.</p>
+      <blockquote class="consid">Art. 4º A competência prevista nesta resolução será formalmente exercida em conjunto pelo Diretor Executivo do CGIBS e pelos Diretores das Diretorias previstas nos artigos 30 a 39 da Lei Complementar nº 227/2026, mediante assinaturas da respectiva nota ou ato técnico.<cite>Resolução CGIBS nº 17, de 30 de julho de 2026</cite></blockquote>
+      <blockquote class="consid">§ 3º Enquanto não forem empossados os Diretores das Diretorias previstas nos incisos I a IX do art. 30 da Lei Complementar nº 227/2026, a competência prevista nesta resolução será formalmente exercida conjuntamente pelo Diretor Executivo e os Coordenadores das Comissões de Trabalho de que trata a Resolução nº 1, de 23 de fevereiro de 2026, respeitadas as respectivas atribuições.<cite>Resolução CGIBS nº 17, de 30 de julho de 2026 — art. 4º, § 3º</cite></blockquote>
+      <p class="fonte">A Resolução nº 17 produz efeitos <b>até a entrada em vigor do regimento interno estrutural</b> (art. 6º) — o mesmo instrumento que o art. 30, § 2º, habilita a redistribuir competências entre as diretorias.</p>
+    </div>
+    <div class="superado">
+      <span class="rot">Situação superada em 12/08/2026</span>
+      <p>O regime de contingência do § 3º acima deixou de se aplicar: as nove diretorias dos incisos I a IX do art. 30 tiveram seus titulares empossados em <span class="art">12/08/2026</span>, na 3ª Reunião Ordinária do Conselho Superior, em São Paulo. Ver o slide <b>Posse das diretorias</b>, adiante neste eixo.</p>
+    </div>
+  </div>
+</section>
+<section class="slide artigo" data-art="Art. 31">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Art. 31</span><span class="eixo">Eixo 3 · Das Diretorias</span><span class="cad">COORDENA</span></p>
+  <h2>Diretoria de Fiscalização</h2>
+  <div class="corpo">
+    <figure class="lei">
+      <figcaption><b>Art. 31</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 31. Compete à Diretoria de Fiscalização:
+I – <mark class="hl">coordenar as atividades de fiscalização do IBS</mark> entre os Estados, o Distrito Federal e os Municípios, bem como atuar, em conjunto com administrações tributárias dos entes federativos, no aperfeiçoamento das técnicas de fiscalização, de auditorias e de controles fiscais; e
+II – coordenar a implementação e o fomento de medidas de conformidade fiscal, bem como a autorregularização, nos termos do regulamento.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Centraliza a coordenação da fiscalização do IBS entre as três esferas e o fomento à conformidade e autorregularização.</p></div>
+    <div class="ancora">
+      <span class="rot">Execução operacional</span>
+      <p><b>Coordena quem fiscaliza; não fiscaliza no lugar do ente.</b> O art. 2º, § 1º, VI, "a", é expresso: a fiscalização, o lançamento, a cobrança e a representação administrativas "serão realizadas pelas administrações tributárias dos Estados, do Distrito Federal e dos Municípios". A diretoria atua na costura entre as três esferas e, junto com os fiscos, no aperfeiçoamento das técnicas de fiscalização, de auditoria e de controle fiscal.</p>
+      <p><b>No dia a dia do auditor.</b> É a diretoria que dá corpo ao regime de titular e cotitular do art. 4º, § 3º — um procedimento, uma administração titular e uma cotitular, de esferas diversas —, ao registro eletrônico de interesse na fiscalização (art. 3º, § 2º) e à vedação de segregar fiscalização por atividade econômica ou porte do sujeito passivo (art. 4º, caput). O inciso II acrescenta a agenda de conformidade e autorregularização, que em 12/08/2026 ganhou programa nacional aprovado pelo Conselho Superior.</p>
+    </div>
+    <p class="titular">Titular empossado em <b>12/08/2026</b> · origem federativa: <b>Município de Porto Alegre/RS</b> · Res. CGIBS nº 17, de 30/07/2026, art. 4º, § 3º, deixou de se aplicar a esta diretoria a partir da posse.</p>
+  </div>
+</section>
+<section class="slide artigo" data-art="Art. 32">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Art. 32</span><span class="eixo">Eixo 3 · Das Diretorias</span><span class="cad">EXECUTA</span></p>
+  <h2>Diretoria de Arrecadação e Cobrança</h2>
+  <div class="corpo">
+    <figure class="lei">
+      <figcaption><b>Art. 32</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 32. Compete à Diretoria de Arrecadação e Cobrança:
+I – <mark class="hl">arrecadar o IBS</mark>;
+II – controlar e apurar as retenções, as compensações e as restituições do IBS;
+III – disponibilizar as informações necessárias à Diretoria de Tesouraria para a distribuição do produto da arrecadação aos Estados, ao Distrito Federal e aos Municípios;
+IV – estabelecer, em conjunto com a RFB, mecanismo para acompanhamento, pelo fornecedor, do recolhimento pelo adquirente;
+V – coordenar as atividades de cobrança, abrangendo as diversas modalidades de pagamento, parcelamento, protesto, arrolamento administrativo de bens, inscrição em cadastro de inadimplentes e de proteção ao crédito e tratamento de devedores contumazes;
+VI – coordenar as atividades administrativas relacionadas às hipóteses de suspensão, de extinção e de exclusão do crédito tributário;
+VII – gerir as atividades operacionais relacionadas à devolução do IBS às pessoas físicas; e
+VIII – realizar as estimativas de projeções de receita e impacto na arrecadação.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Opera o núcleo financeiro do imposto: arrecada, controla retenções e compensações, coordena a cobrança e gere a devolução (cashback) a pessoas físicas.</p></div>
+    <div class="ancora">
+      <span class="rot">Execução operacional</span>
+      <p><b>É a única diretoria a quem a lei atribui o verbo arrecadar sem intermediário</b> (inciso I). O art. 2º, caput, II, é a competência-mãe: arrecadar, compensar, reter e distribuir. Aqui ela vira rotina de execução — controle e apuração de retenções, compensações e restituições (II) e coordenação da cobrança em todas as modalidades: pagamento, parcelamento, protesto, arrolamento administrativo de bens, cadastro de inadimplentes e tratamento de devedores contumazes (V).</p>
+      <p><b>Dois pontos de contato que interessam ao auditor.</b> O inciso III põe esta diretoria como fornecedora obrigatória de informação à Tesouraria para a distribuição do produto da arrecadação — é o elo interno que sustenta o fluxo do art. 48. E o inciso VIII lhe atribui as projeções de receita, insumo direto da estimativa de arrecadação que abre o ciclo orçamentário do art. 47. O inciso VII traz a devolução do IBS a pessoas físicas, o cashback, como atividade operacional própria.</p>
+    </div>
+    <p class="titular">Titular empossado em <b>12/08/2026</b> · origem federativa: <b>Município de Marabá/PA</b> · Res. CGIBS nº 17, de 30/07/2026, art. 4º, § 3º, deixou de se aplicar a esta diretoria a partir da posse.</p>
+  </div>
+</section>
+<section class="slide artigo" data-art="Art. 33">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Art. 33</span><span class="eixo">Eixo 3 · Das Diretorias</span><span class="cad">NORMATIZA</span></p>
+  <h2>Diretoria de Tributação</h2>
+  <div class="corpo">
+    <figure class="lei">
+      <figcaption><b>Art. 33</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 33. Compete à Diretoria de Tributação:
+I – <mark class="hl">elaborar a proposta de regulamento único do IBS</mark>;
+II – elaborar as propostas dos atos normativos conjuntos com o Poder Executivo federal, em matéria de interesse comum do IBS e da CBS;
+III – gerir e coordenar as atividades inerentes à uniformização da interpretação e da aplicação da legislação tributária do IBS;
+IV – divulgar e disponibilizar a legislação tributária, preferencialmente por meio eletrônico;
+V – manifestar-se, por meio de notas técnicas, sobre o mérito das proposições legislativas em tramitação no Congresso Nacional que versem sobre administração tributária, tributação, fiscalização, arrecadação, crédito tributário e cobrança, em matérias de interesse do CGIBS;
+VI – emitir pareceres em soluções de consultas sobre tributação, fiscalização, arrecadação, crédito tributário e cobrança administrativa;
+VII – apresentar a estimativa de impacto nas alíquotas de referência do IBS dos projetos de lei complementar que reduzam ou aumentem a arrecadação do IBS solicitada pela Câmara dos Deputados, pelo Senado Federal ou por quaisquer de suas comissões, nos termos do § 2º do art. 20 da Lei Complementar nº 214, de 16 de janeiro de 2025; e
+VIII – interagir com a União, com vistas à harmonização da interpretação da legislação do IBS e da CBS.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Responsável pela norma: propõe o regulamento único, uniformiza a interpretação e emite soluções de consulta e notas técnicas.</p></div>
+    <div class="ancora">
+      <span class="rot">Execução operacional</span>
+      <p><b>É a diretoria que escreve a norma.</b> Elabora a proposta de regulamento único do IBS (I) e as propostas de atos normativos conjuntos com o Executivo federal (II) — exatamente os dois instrumentos do art. 2º, caput, I, e do art. 2º, § 11, segundo o qual as normas comuns ao IBS e à CBS constantes do regulamento único são aprovadas por ato conjunto.</p>
+      <p><b>O que sai daqui chega à mesa do auditor.</b> Uniformização da interpretação e da aplicação da legislação (III); divulgação da legislação, preferencialmente em meio eletrônico (IV); pareceres em soluções de consulta sobre tributação, fiscalização, arrecadação, crédito tributário e cobrança administrativa (VI); notas técnicas sobre proposições legislativas em tramitação no Congresso (V); e a estimativa de impacto nas alíquotas de referência dos projetos que reduzam ou aumentem a arrecadação do IBS (VII). Para quem lança e para quem defende, esta é a diretoria cujo produto define a régua.</p>
+    </div>
+    <p class="titular">Titular empossado em <b>12/08/2026</b> · origem federativa: <b>SEFAZ/MG</b> · Res. CGIBS nº 17, de 30/07/2026, art. 4º, § 3º, deixou de se aplicar a esta diretoria a partir da posse.</p>
+  </div>
+</section>
+<section class="slide artigo" data-art="Art. 39">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Art. 39</span><span class="eixo">Eixo 3 · Das Diretorias</span><span class="cad">EXECUTA</span></p>
+  <h2>Diretoria de Tesouraria</h2>
+  <div class="corpo">
+    <figure class="lei">
+      <figcaption><b>Art. 39</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 39. Compete à Diretoria de Tesouraria:
+I – realizar a gestão financeira e o registro contábil dos recursos do IBS e de demais recursos sob custódia do CGIBS;
+II – exercer a <mark class="hl">guarda, a distribuição e a aplicação financeira dos recursos custodiados</mark>;
+III – efetuar o controle da vinculação dos recursos e da devolução dos créditos tributários, conforme as informações de receita enviadas pela área de arrecadação;
+IV – implementar e fomentar medidas de conformidade financeira e contábil, bem como requisitos de transparência;
+V – estabelecer a uniformização e a padronização de sistemas e de procedimentos utilizados na execução financeira do CGIBS; e
+VI – manifestar-se, por meio de notas técnicas, sobre o mérito de proposições legislativas em tramitação no Congresso Nacional que versem sobre finanças públicas em matérias de interesse do CGIBS.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Guarda o caixa: custodia, distribui e aplica os recursos do IBS pertencentes aos entes e aos contribuintes.</p></div>
+    <div class="ancora">
+      <span class="rot">Execução operacional</span>
+      <p><b>Executa o dinheiro.</b> Faz a gestão financeira e o registro contábil dos recursos do IBS e dos demais recursos sob custódia (I) e exerce a guarda, a distribuição e a aplicação financeira dos recursos custodiados (II) — os mesmos recursos que o art. 45, § 1º, exclui da receita orçamentária própria do órgão. É o ponto do organograma em que a separação entre patrimônio próprio e patrimônio de terceiros deixa de ser conceito e vira rotina de caixa.</p>
+      <p><b>Encaixe com a Arrecadação e Cobrança.</b> O inciso III condiciona o controle da vinculação dos recursos e da devolução dos créditos tributários às informações de receita enviadas pela área de arrecadação — o outro lado do art. 32, III. É por esta diretoria que passa a retenção do art. 48, I, no mesmo ato da distribuição aos entes. O inciso VI ainda lhe dá voz própria no Congresso, por nota técnica, em matéria de finanças públicas.</p>
+    </div>
+    <p class="titular">Titular empossado em <b>12/08/2026</b> · origem federativa: <b>SEFAZ/BA</b> · Res. CGIBS nº 17, de 30/07/2026, art. 4º, § 3º, deixou de se aplicar a esta diretoria a partir da posse.</p>
+  </div>
+</section>
+<section class="slide artigo" data-art="Arts. 34–38">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Arts. 34–38</span><span class="eixo">Eixo 3 · Das Diretorias</span><span class="cad">APOIO</span></p>
+  <h2>Informações Econômico-Fiscais, TIC, Revisão do Crédito, Administrativa, Procuradorias</h2>
+  <div class="corpo">
+    <p class="chips"><span>Suporte institucional</span><span>Não executam arrecadação nem distribuição</span><span class="forte">Titulares empossados em 12/08/2026</span></p>
+    <figure class="lei">
+      <figcaption><b>Art. 34</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 34. Compete à Diretoria de Informações Econômico-Fiscais:
+I – planejar e gerir as atividades relacionadas ao <mark class="hl">registro e ao armazenamento de informações econômico-fiscais</mark>;
+II – planejar e gerir as atividades relacionadas ao controle do <mark class="hl">cadastro de contribuintes</mark>; e
+III – planejar e gerir, em conjunto com as administrações tributárias dos Estados, do Distrito Federal e dos Municípios, as atividades relacionadas ao controle da emissão dos documentos fiscais.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Guarda a base informacional do imposto: dados econômico-fiscais, cadastro de contribuintes e controle dos documentos fiscais.</p></div>
+    <figure class="lei">
+      <figcaption><b>Art. 35</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 35. Compete à Diretoria de Tecnologia da Informação e Comunicação:
+I – exercer a <mark class="hl">governança da tecnologia da informação</mark> do CGIBS, inclusive quanto à proteção dos dados e às medidas de segurança;
+II – exercer a gestão da tecnologia dos sistemas integrados de administração tributária, de administração financeira e dos demais sistemas;
+III – monitorar e aprimorar os sistemas de informação do CGIBS; e
+IV – definir o plano de arquitetura tecnológica e garantir a integridade da arquitetura dos serviços de tecnologia da informação, alinhando os aspectos de sistemas, dados, infraestrutura, segurança da informação e continuidade do serviço, nos desenhos de soluções, em consonância com as diretrizes do CGIBS.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Detém a governança de TI, proteção de dados e arquitetura dos sistemas que sustentam a operação nacional do IBS.</p></div>
+    <figure class="lei">
+      <figcaption><b>Art. 36</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 36. Compete à Diretoria de Revisão do Crédito Tributário:
+I – planejar, gerir, coordenar e executar as atividades inerentes à <mark class="hl">revisão do lançamento de ofício</mark> do IBS, por meio dos órgãos de julgamento administrativo; e
+II – prover o apoio técnico-administrativo aos órgãos de julgamento.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Faz a interface entre a estrutura executiva e o contencioso: revisão do lançamento de ofício e apoio aos órgãos de julgamento.</p></div>
+    <figure class="lei">
+      <figcaption><b>Art. 37</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 37. Compete à Diretoria Administrativa:
+I – elaborar: a) os demonstrativos periódicos de resultados gerenciais do CGIBS; b) a <mark class="hl">proposta orçamentária do CGIBS</mark>, obedecidos os parâmetros estabelecidos nesta Lei Complementar; e c) a proposta de fixação do percentual da arrecadação do IBS destinado à manutenção do CGIBS;
+II – realizar a gestão orçamentária e financeira do CGIBS;
+III – executar os processos de compras, alienações e outras contratações do CGIBS;
+IV – realizar a gestão de recursos humanos do CGIBS;
+V – coordenar a logística e a distribuição de suprimentos do CGIBS.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Concentra a máquina administrativa: orçamento próprio, finanças, compras, RH e logística do órgão.</p></div>
+    <figure class="lei">
+      <figcaption><b>Art. 38</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 38. Compete à Diretoria de Procuradorias:
+I – exercer a <mark class="hl">consultoria e o assessoramento jurídico</mark> do CGIBS, ressalvadas as competências previstas no inciso VI do caput do art. 33 desta Lei Complementar;
+II – coordenar as atividades de <mark class="hl">cobrança judicial</mark>, a serem desempenhadas pelas Procuradorias dos Estados, do Distrito Federal e dos Municípios;
+III – coordenar as atividades de cobrança extrajudicial de débitos inscritos em dívida ativa, após o prazo de que trata o § 4º do art. 2º desta Lei Complementar;
+IV – exercer a representação judicial e a defesa de agentes públicos do CGIBS quanto a atos praticados no exercício regular de suas atribuições constitucionais, legais ou regulamentares, no interesse público, desde que haja solicitação expressa do interessado e se trate de ato praticado no exercício de cargo, emprego ou função no CGIBS e em razão dele, mesmo que o agente não mais o ocupe no momento de sua representação judicial, e desde que o ato não contrarie entendimento do CGIBS à época em que foi praticado;
+V – realizar a inscrição em dívida ativa, no caso de delegação ao CGIBS, nos termos do inciso VII do § 1º do art. 2º desta Lei Complementar.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Braço jurídico do órgão: consultoria, coordenação da cobrança judicial e extrajudicial e representação dos agentes do CGIBS.</p></div>
+    <div class="impacto"><span class="rot">Por que entram em bloco</span><p>As cinco sustentam a operação, mas nenhuma delas movimenta o imposto. A exceção parcial é a <b>Revisão do Crédito Tributário</b> (art. 36), que realiza a competência do art. 2º, <span class="art">caput</span>, III — decidir o contencioso administrativo — por meio dos órgãos de julgamento, matéria do Título II da lei, fora do recorte desta apresentação.</p></div>
+  </div>
+</section>
+<section class="slide" data-art="posse">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">30–39</span><span class="eixo">Fecho do eixo 3 · fato de 12/08/2026</span></p>
+  <h2>Posse das diretorias: a estrutura da lei entra em operação</h2>
+  <div class="corpo">
+    <div class="faixa-data">
+      <b>12 de agosto de 2026</b>
+      <span>São Paulo · 3ª Reunião Ordinária do Conselho Superior · eleição e posse em bloco</span>
+    </div>
+    <table class="gov">
+      <thead><tr><th>Cargo provido</th><th>Base legal</th><th>Origem federativa do titular</th></tr></thead>
+      <tbody>
+        <tr><td class="cargo">Diretoria de Fiscalização</td><td class="base">art. 30, I · art. 31</td><td class="ente">Município de Porto Alegre/RS</td></tr>
+        <tr><td class="cargo">Diretoria de Arrecadação e Cobrança</td><td class="base">art. 30, II · art. 32</td><td class="ente">Município de Marabá/PA</td></tr>
+        <tr><td class="cargo">Diretoria de Tributação</td><td class="base">art. 30, III · art. 33</td><td class="ente">SEFAZ/MG</td></tr>
+        <tr><td class="cargo">Diretoria de Informações Econômico-Fiscais</td><td class="base">art. 30, IV · art. 34</td><td class="ente">SEFAZ/AM</td></tr>
+        <tr><td class="cargo">Diretoria de Tecnologia da Informação e Comunicação</td><td class="base">art. 30, V · art. 35</td><td class="ente">SEFAZ/RS</td></tr>
+        <tr><td class="cargo">Diretoria de Revisão do Crédito Tributário</td><td class="base">art. 30, VI · art. 36</td><td class="ente">Município de Japeri/RJ</td></tr>
+        <tr class="divergente"><td class="cargo">Diretoria Administrativa</td><td class="base">art. 30, VII · art. 37</td><td class="ente">SEFAZ/PE — ver nota</td></tr>
+        <tr><td class="cargo">Diretoria de Procuradorias</td><td class="base">art. 30, VIII · art. 38</td><td class="ente">Município do Rio de Janeiro/RJ</td></tr>
+        <tr><td class="cargo">Diretoria de Tesouraria</td><td class="base">art. 30, IX · art. 39</td><td class="ente">SEFAZ/BA</td></tr>
+        <tr><td class="cargo">Auditoria Interna-Geral</td><td class="base">fora do intervalo 25–53</td><td class="ente">Município de São José do Rio Preto/SP</td></tr>
+        <tr><td class="cargo">Corregedoria-Geral</td><td class="base">fora do intervalo 25–53</td><td class="ente">SEFAZ/AP</td></tr>
+      </tbody>
+    </table>
+    <div class="contagem">
+      <div><b>11</b><span>cargos providos em bloco</span></div>
+      <div><b>6</b><span>de origem estadual</span></div>
+      <div><b>5</b><span>de origem municipal</span></div>
+      <div><b>2</b><span>fora do intervalo 25–53</span></div>
+    </div>
+        <p class="credito">Fonte: CGIBS, "Comitê Gestor escolhe segunda vice, dá posse a diretores em São Paulo e reforça perfil técnico na implementação do IBS", 12/08/2026. Nomes dos titulares omitidos por opção editorial; a origem federativa é dado institucional.</p>
+  </div>
+</section>
+<section class="slide artigo" data-art="Art. 40">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Art. 40</span><span class="eixo">Eixo 4 · Controle externo</span></p>
+  <h2>Controle externo pelos Tribunais de Contas em colegiado</h2>
+  <div class="corpo">
+    <figure class="lei">
+      <figcaption><b>Art. 40</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 40. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do CGIBS a que se refere o inciso IV do § 2º do art. 156-B da Constituição Federal será realizada de forma <mark class="hl">coordenada, compartilhada e colegiada pelos Tribunais de Contas dos Estados, do Distrito Federal, dos Municípios e Municipais</mark>, que se reunirão, preferencialmente, de modo virtual.
+§ 1º Observadas as competências constitucionais, resolução estabelecida por ato conjunto dos Tribunais de Contas referidos no caput deste artigo disciplinará, no que se refere aos processos relacionados à fiscalização do CGIBS e às contas anuais prestadas pelo órgão:
+I – a indicação de 1 (um) conselheiro e do respectivo substituto responsáveis pela apreciação e pelo julgamento dos processos;
+II – o procedimento de escolha do relator, de apreciação e de julgamento dos processos;
+III – a atuação dos auditores de controle externo; e
+IV – a <mark class="hl">uniformização vinculante de entendimento</mark> entre os representantes de que trata o inciso I deste parágrafo, garantindo a aplicação consistente das normas e diretrizes estabelecidas, promovendo a coesão e a eficácia das fiscalizações no âmbito do CGIBS.
+§ 2º Atuará nos processos relacionados à fiscalização do CGIBS o Ministério Público de Contas que oficie perante o tribunal de contas do relator.
+§ 3º O julgamento das contas a que se refere este artigo ocorrerá até o término do exercício seguinte àquele em que tiverem sido apresentadas.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Não há competência do TCU: o controle externo é dos Tribunais de Contas subnacionais, operando como um colegiado único com entendimento vinculante.</p></div>
+    <div class="numerao">
+      <span class="cifra">32<small>tribunais de contas no colegiado</small></span>
+      <span class="fora"><b>TCU fora.</b> A União não detém competência sobre o IBS; o controle externo do CGIBS não passa pelo Tribunal de Contas da União.</span>
+    </div>
+    <div class="registro">
+      <span class="rot">Registro — fonte institucional</span>
+      <p>O colegiado do art. 40 já tem nome e composição em formação: <b>Colegiado Nacional de Controle Externo do Comitê Gestor do IBS (CNCE-CGIBS)</b>, integrado por um conselheiro e um conselheiro substituto de cada tribunal, além de auditores de controle externo e do Ministério Público de Contas. A Atricon oficiou os tribunais pedindo as indicações e exigiu que os auditores indicados tenham ingressado por concurso específico de auditoria e fiscalização.</p>
+      <p class="fonte">Atricon, 12/06/2026. Primeira reunião técnica presencial do colegiado: 25/02/2026, em Brasília. Não é ato do CGIBS.</p>
+    </div>
+  </div>
+</section>
+<section class="slide artigo" data-art="Arts. 41–44">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Arts. 41–44</span><span class="eixo">Eixo 5 · Transparência</span><span class="cad">Bimestral · Quadrimestral · Mensal · Anual</span></p>
+  <h2>Instrumentos de transparência: os quatro relatórios</h2>
+  <div class="corpo">
+    <figure class="lei">
+      <figcaption><b>Art. 41</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 41. O CGIBS elaborará, até 30 (trinta) dias após o encerramento de cada bimestre, o <mark class="hl">relatório resumido da execução orçamentária</mark>, de que tratam os arts. 52 e 53 da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), adaptado às suas especificidades, o qual será composto de:
+I – balanço orçamentário, que especificará, por categoria econômica, as: a) receitas por fonte, informando as realizadas e as a realizar, bem como a previsão atualizada; e b) despesas por grupo de natureza, discriminando a dotação para o exercício, a despesa liquidada e o saldo;
+II – demonstrativos da execução das: a) receitas, por categoria econômica e fonte, especificando a previsão inicial, a previsão atualizada para o exercício, a receita realizada no bimestre, a receita realizada no exercício e a previsão da receita a realizar; b) despesas, por categoria econômica e grupo de natureza da despesa, discriminando a dotação inicial, a dotação para o exercício e as despesas empenhadas e liquidadas, no bimestre e no exercício; e c) despesas, por função e subfunção; e
+III – demonstrativos dos restos a pagar.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Transplanta a LRF ao CGIBS: relatório bimestral de execução orçamentária, adaptado a uma entidade que não é ente federativo.</p></div>
+    
+    <figure class="lei">
+      <figcaption><b>Art. 42</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 42. O CGIBS elaborará, ao final de cada quadrimestre, o <mark class="hl">relatório de gestão fiscal</mark> de que tratam os arts. 54 e 55 da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), adaptado às especificidades do CGIBS, com os seguintes demonstrativos:
+I – despesa total com pessoal;
+II – dívida consolidada;
+III – operações de crédito, inclusive por antecipação de receita; e
+IV – disponibilidade de caixa.
+§ 1º O limite de despesa total com pessoal do CGIBS será definido na forma do seu regimento interno.
+§ 2º Os limites globais e as condições para as operações de crédito externa e interna do CGIBS, bem como o limite global para o montante de sua dívida consolidada, serão definidos por <mark class="hl">resolução do Senado Federal</mark>.
+§ 3º O disposto no § 2º deste artigo não se aplica aos recursos de que trata o art. 484 da Lei Complementar nº 214, de 16 de janeiro de 2025, referentes ao financiamento da União para instalação do CGIBS.
+§ 4º O relatório de que trata este artigo será assinado pelo Presidente do CGIBS e pelos responsáveis indicados no regimento interno e será publicado até 30 (trinta) dias após o encerramento do período a que corresponder, com amplo acesso ao público, inclusive por meio eletrônico.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Relatório quadrimestral de gestão fiscal assinado pelo Presidente; endividamento e crédito ficam sob teto do Senado, salvo o aporte de instalação da União.</p></div>
+    
+    <figure class="lei">
+      <figcaption><b>Art. 43</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 43. O CGIBS elaborará e disponibilizará aos Estados, ao Distrito Federal, aos Municípios e à sociedade, em meio eletrônico de amplo acesso público, nos termos do regimento interno, <mark class="hl">relatórios mensais</mark> com, no mínimo, as informações relativas:
+I – aos recursos efetivamente arrecadados pelo CGIBS;
+II – aos valores totais e individualizados, por ente federativo, da arrecadação, consideradas as alíquotas de referência vigentes no período;
+III – aos valores totais retidos nos termos previstos no inciso I do § 4º do art. 156-A da Constituição Federal e nos arts. 131 e 132 do ADCT, de forma individualizada por tipo de retenção;
+IV – aos valores totais retidos e transferidos nos termos previstos no § 2º do art. 158 da Constituição Federal, individualizados por ente federativo;
+V – aos valores compensados ou ressarcidos, individualizados por ente federativo;
+VI – ao saldo dos créditos homologados de que trata o § 3º do art. 134 do ADCT, com a respectiva compensação, individualizados por ente federativo;
+VII – aos valores devolvidos a pessoas físicas, à quantidade de beneficiários e ao valor da receita anulada, individualizados por ente federativo;
+VIII – ao valor correspondente à arrecadação destinada a cada ente federativo, segregados os valores da parte não retida e da parte relativa à distribuição; e
+IX – ao valor previsto no § 1º do art. 132 do ADCT, destinado a cada ente federativo.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Abertura mensal e granular da arrecadação, retenções, compensações e devoluções, individualizadas por ente — base de auditoria contínua da partilha.</p></div>
+    
+    <figure class="lei">
+      <figcaption><b>Art. 44</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 44. O CGIBS elaborará anualmente os seguintes demonstrativos, adaptados às suas especificidades:
+I – balanço patrimonial;
+II – demonstração das variações patrimoniais;
+III – demonstração dos fluxos de caixa;
+IV – balanço orçamentário; e
+V – balanço financeiro.
+Parágrafo único. A <mark class="hl">prestação de contas anual</mark> referente ao exercício financeiro anterior deverá ser apresentada <mark class="hl">até o dia 30 de abril</mark> e disponibilizada no sítio eletrônico do CGIBS.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Fecha o ciclo anual com balanços contábeis completos e prestação de contas pública até 30 de abril.</p></div>
+    
+  </div>
+</section>
+<section class="slide artigo" data-art="Arts. 45–46">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Arts. 45–46</span><span class="eixo">Eixo 6 · Orçamento</span></p>
+  <h2>Receita própria, receita custodiada e origem dos recursos</h2>
+  <div class="corpo">
+    <figure class="lei">
+      <figcaption><b>Art. 45</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 45. As receitas e as despesas orçamentárias do CGIBS constarão de demonstrativos próprios sujeitos à aprovação do Conselho Superior do CGIBS e ao controle interno e externo nos termos desta Lei Complementar.
+§ 1º A receita orçamentária de que trata o caput deste artigo <mark class="hl">não se refere à parcela das receitas custodiadas</mark> pelo CGIBS que pertencem aos sujeitos passivos ou aos Estados, ao Distrito Federal e aos Municípios.
+§ 2º As despesas orçamentárias do CGIBS não constarão dos demonstrativos e dos relatórios dos Estados, do Distrito Federal e dos Municípios previstos na Lei nº 4.320, de 17 de março de 1964, e na Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal).</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Separa juridicamente o orçamento do órgão (recurso próprio) do imposto que ele apenas custodia para entes e contribuintes — dois patrimônios distintos.</p></div>
+    <div class="registro">
+      <span class="rot">Registro — norma externa, 10/08/2026</span>
+      <p>A receita custodiada do § 1º ganhou disciplina operacional fora da LC 227/2026: o Comitê Gestor do Simples Nacional incluiu o CGIBS entre os destinatários da partilha diária e dos dados analíticos da arrecadação do regime simplificado, ao lado dos entes federativos.</p>
+      <blockquote class="consid">Art. 21. A partilha do produto da arrecadação diária deverá ser creditada pela IFC e estar disponível aos entes federativos e ao CGIBS no 1º dia útil seguinte ao da recepção da informação prevista na alínea "b" do § 1º do art. 20.<cite>Resolução CGSN nº 192, de 4 de agosto de 2026, art. 1º — nova redação do art. 21 da Resolução CGSN nº 11/2007</cite></blockquote>
+      <p class="fonte">Publicada no <b>DOU de 10/08/2026</b>, edição extra. Não é ato do CGIBS nem altera a LC 227/2026: é norma de outro comitê gestor que insere o CGIBS no fluxo financeiro do Simples Nacional. Confirmação institucional: Receita Federal, 11/08/2026.</p>
+    </div>
+    
+    <figure class="lei">
+      <figcaption><b>Art. 46</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 46. Constituem receitas do CGIBS:
+I – o <mark class="hl">percentual do produto da arrecadação do IBS</mark> destinado a cada ente federativo previsto no art. 48 desta Lei Complementar;
+II – os rendimentos de aplicações financeiras de suas próprias receitas; e
+III – outros recursos a ele destinados e quaisquer outras rendas obtidas.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>O custeio do órgão vem primordialmente de um percentual da própria arrecadação do IBS, complementado por rendimentos e outras rendas.</p></div>
+    
+  </div>
+</section>
+<section class="slide artigo" data-art="Art. 47">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Art. 47</span><span class="eixo">Eixo 6 · Orçamento</span></p>
+  <h2>Ciclo orçamentário anual, teto de 0,2% e aprovação tácita</h2>
+  <div class="corpo">
+    <figure class="lei">
+      <figcaption><b>Art. 47</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 47. O Conselho Superior do CGIBS proporá, anualmente, até 31 de julho:
+I – o percentual do produto da arrecadação do IBS de cada ente federativo que será destinado ao financiamento do CGIBS no exercício financeiro subsequente, o qual <mark class="hl">não poderá ser superior a 0,2% (dois décimos por cento)</mark>; e
+II – o orçamento do CGIBS para o exercício financeiro subsequente, com base na estimativa de arrecadação das receitas de que trata o art. 46 desta Lei Complementar.
+§ 1º A estimativa de arrecadação do IBS, referida no inciso II do caput deste artigo, deverá ser incluída na proposta orçamentária, acompanhada da respectiva metodologia de cálculo.
+§ 2º No prazo de 30 (trinta) dias, contado da publicação no Diário Oficial da União da proposta de orçamento a que se refere o inciso II do caput deste artigo, os Poderes Legislativos dos entes federativos de origem dos membros titulares do Conselho Superior do CGIBS deverão manifestar-se, comunicando ao CGIBS, sobre a aprovação ou a rejeição das propostas: I – de percentual do produto da arrecadação do IBS a ser destinado ao financiamento do CGIBS, a que se refere o inciso I do caput deste artigo; e II – de orçamento do CGIBS, a que se refere o inciso II do caput deste artigo.
+§ 3º Serão consideradas <mark class="hl">rejeitadas</mark> as propostas de que tratam os incisos I e II do § 2º deste artigo se houver manifestação nesse sentido da <mark class="hl">maioria absoluta</mark> dos Poderes Legislativos dos entes federativos de origem dos membros titulares do Conselho Superior do CGIBS.
+§ 4º A ausência de manifestação do Poder Legislativo nos prazos estabelecidos neste artigo é considerada como <mark class="hl">aprovação tácita</mark> das propostas de que tratam os incisos I e II do caput deste artigo.
+§ 5º Na hipótese de rejeição das propostas de que tratam os incisos I e II do § 2º deste artigo, enquanto não for aprovado o seu orçamento, o CGIBS deverá, no respectivo exercício financeiro: I – destinar ao financiamento do CGIBS o valor de IBS utilizado na última proposta que não tenha sido rejeitada, corrigido pela variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA), publicado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou de outro índice que vier a substituí-lo, para o período do primeiro dia do exercício subsequente ao do último orçamento cuja proposta tenha sido aprovada até 30 de novembro do exercício em que ocorrer a rejeição da proposta mais recente; e II – realizar a programação nelas constante utilizando-se os valores constantes da última proposta que não tenha sido rejeitada corrigidos pela variação do IPCA, ou de outro índice que vier a substituí-lo, para o período do primeiro dia do exercício subsequente ao do último orçamento cuja proposta tenha sido aprovada até 30 de novembro do exercício em que ocorrer a rejeição da proposta mais recente, à razão de 1/12 (um doze avos) em cada mês.
+§ 6º Observado o limite do orçamento referido no inciso II do caput deste artigo, o detalhamento da despesa orçamentária será aprovado pelo Conselho Superior do CGIBS.
+§ 7º Observados os limites previstos no caput deste artigo: I – poderá a proposta orçamentária do CGIBS prever a abertura de créditos suplementares; e II – poderão ser abertos créditos especiais, mediante aprovação pelos Poderes Legislativos dos entes federativos de origem dos membros titulares do Conselho Superior do CGIBS, nos termos dos §§ 2º a 4º deste artigo.
+§ 8º Na ocorrência da hipótese prevista no § 5º deste artigo, o Conselho Superior do CGIBS publicará no Diário Oficial da União nova proposta a que se refere o inciso II do caput deste artigo em até 30 (trinta) dias após a rejeição do orçamento.
+§ 9º Em caso de nova proposta, o prazo previsto no § 2º deste artigo será de 15 (quinze) dias.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Controle legislativo difuso e negativo: o orçamento se aprova pelo silêncio dos Legislativos e só cai por maioria absoluta ativa, com regra de contingência pelo IPCA e teto permanente de 0,2%.</p></div>
+    <div class="verificado">
+      <span class="rot">Impacto verificado</span>
+      <p>O ciclo do art. 47 rodou pela primeira vez em julho de 2026, em três atos encadeados: diretrizes de elaboração, proposta de percentual com estimativa de arrecadação e proposta orçamentária — as duas últimas publicadas no DOU dentro do prazo do <span class="art">caput</span>, disparando os 30 dias do § 2º.</p>
+      <blockquote class="consid">CONSIDERANDO o disposto no art. 47 da Lei Complementar nº 227, de 2026, que disciplina o Orçamento do Comitê Gestor do Imposto sobre Bens e Serviços;<cite>Resolução CGIBS nº 12, de 17 de julho de 2026 — considerando</cite></blockquote>
+      <blockquote class="consid">CONSIDERANDO que, nos termos do art. 47, §§ 3º e 4º, da Lei Complementar nº 227, de 2026, será considerada rejeitada a proposta de que trata esta Resolução se houver manifestação nesse sentido da maioria absoluta dos Poderes Legislativos dos entes federativos de origem dos membros titulares do Conselho Superior do CGIBS, sendo considerada aprovação tácita a ausência de manifestação desses Poderes;<cite>Resolução CGIBS nº 14, de 29 de julho de 2026 — considerando (idêntico na Resolução nº 15)</cite></blockquote>
+      <p class="fonte"><b>Res. nº 12, de 17/07/2026</b> — art. 9º: o orçamento será aprovado nos termos dos §§ 2º a 9º do art. 47; art. 4º: créditos suplementares até 30%. · <b>Res. nº 14, de 29/07/2026</b> — editada "no uso de sua atribuição prevista nos incisos I e II do caput do art. 47"; DOU de 31/07/2026, ed. 143, seção 3, p. 188-189. · <b>Res. nº 15, de 29/07/2026</b> — proposta orçamentária; DOU de 31/07/2026, ed. 143, seção 3, p. 189-191.</p>
+    </div>
+  </div>
+</section>
+<section class="slide artigo" data-art="Art. 48">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Art. 48</span><span class="eixo">Eixo 6 · Orçamento</span></p>
+  <h2>Financiamento por retenção na fonte, sem autorização legislativa</h2>
+  <div class="corpo">
+    <figure class="lei">
+      <figcaption><b>Art. 48</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 48. O CGIBS será financiado:
+I – pela <mark class="hl">retenção de valor equivalente ao percentual</mark> fixado nos termos do inciso I do caput do art. 47 desta Lei Complementar sobre o produto da arrecadação corrente do IBS destinado mensalmente a cada ente federativo; e
+II – por outras receitas, nos termos dos incisos II e III do caput do art. 46 desta Lei Complementar.
+§ 1º Observados os critérios previstos no art. 47 desta Lei Complementar, a retenção de que trata o inciso I do caput deste artigo <mark class="hl">independe de autorização legislativa</mark> no orçamento dos Estados, do Distrito Federal e dos Municípios.
+§ 2º O orçamento do CGIBS poderá prever a destinação de montante equivalente a até 0,05% (cinco centésimos por cento) da arrecadação corrente do IBS a programas de incentivo à cidadania fiscal por meio de estímulo à exigência, pelos consumidores, da emissão de documentos fiscais, conforme dispuser o regulamento único do imposto.
+§ 3º Caso a retenção de que trata o inciso I do caput deste artigo resulte em montante superior ao previsto no orçamento do CGIBS, o Conselho Superior do CGIBS deliberará sobre a destinação do excedente, podendo ser reservada parcela para o financiamento do orçamento de exercícios financeiros subsequentes.
+§ 4º Sem prejuízo da destinação de recursos de que trata o § 2º deste artigo, os Estados, o Distrito Federal e os Municípios poderão prever, por meio de lei específica, percentual da arrecadação corrente do IBS para o financiamento do CGIBS, adicionalmente ao percentual previsto no inciso I do caput do art. 47 desta Lei Complementar, destinado para programas de incentivo à cidadania fiscal por meio de estímulo à exigência, pelos consumidores, da emissão de documentos fiscais.
+§ 5º Observados os critérios estabelecidos pelo CGIBS, os programas de que trata o § 4º deste artigo terão como objetivo a destinação às pessoas físicas de parcela do IBS incidente sobre as suas aquisições que não geram direito a crédito, podendo haver a possibilidade de destinação a entidades de direito privado sem fins lucrativos que prestem serviços de interesse público e atendam às seguintes condições: I – sejam previamente cadastradas no ente federativo ao qual seria alocada a receita do IBS incidente na operação; e II – sejam indicadas pela pessoa física adquirente do bem ou serviço.
+§ 6º O CGIBS publicará em portal eletrônico as solicitações de operação de crédito e as operações de crédito contratadas.
+§ 7º A contratação de operações de crédito pelo CGIBS dependerá de aprovação pela maioria dos Poderes Legislativos dos entes federativos de origem dos membros titulares do Conselho Superior do CGIBS, nos termos dos §§ 2º a 4º do art. 47 desta Lei Complementar.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Financiamento automático na fonte, blindado contra contingenciamento pelos entes, com margem para cidadania fiscal (até 0,05%) e controle legislativo das operações de crédito.</p></div>
+    <div class="verificado">
+      <span class="rot">Impacto verificado — por descrição operacional</span>
+      <p>A retenção na fonte do inciso I já está descrita como rotina operacional: ela ocorre no mesmo ato da distribuição da receita aos entes, dentro do prazo de três dias contado do encerramento do período de determinação.</p>
+      <blockquote class="consid">Encerrado o respectivo período de determinação, a distribuição da receita aos entes federativos deverá ocorrer no prazo máximo de 3 (três) dias, oportunidade em que será retida a parcela da arrecadação destinada ao financiamento do CGIBS.<cite>Anexo da Resolução CGIBS nº 14, de 29 de julho de 2026 — fluxo operacional, com base no art. 104 da LC 227/2026</cite></blockquote>
+      <p class="fonte">O anexo não cita o art. 48: invoca o art. 104 para o prazo de distribuição. A retenção descrita é, materialmente, a do art. 48, I. Consequência de calendário registrada no mesmo anexo: como os fatos geradores de janeiro/2027 só são apurados em fevereiro e distribuídos em março, <b>a retenção do art. 48 só produz caixa a partir de março de 2027</b> — dez meses de ingresso no primeiro exercício.</p>
+    </div>
+  </div>
+</section>
+<section class="slide" data-art="14+15">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Res. 14 + 15</span><span class="eixo">Fecho do eixo 6 · primeira aplicação do art. 47</span></p>
+  <h2>O imposto que o órgão custodia e o orçamento que o órgão gasta</h2>
+  <div class="corpo">
+    <div class="confronto">
+      <div class="par a">
+        <span class="rotulo"><span class="nome">Estimativa de arrecadação do IBS — exercício de 2027</span><span class="base">Res. CGIBS nº 14/2026, art. 2º</span></span>
+        <span class="cifra">R$ 5,15 bi<span class="ext">R$ 5.153.080.134,00 · receita custodiada, pertencente aos entes (art. 45, § 1º)</span></span>
+        <span class="trilho"><i style="width:100%"></i></span>
+      </div>
+      <div class="par b">
+        <span class="rotulo"><span class="nome">Orçamento do CGIBS — exercício de 2027</span><span class="base">Res. CGIBS nº 15/2026, art. 3º</span></span>
+        <span class="cifra">R$ 3,88 bi<span class="ext">R$ 3.884.478.966,00 · receita própria e despesa fixada (art. 45, caput)</span></span>
+        <span class="trilho"><i style="width:75.4%"></i></span>
+      </div>
+      <div class="par c">
+        <span class="rotulo"><span class="nome">Parcela retida do IBS para financiar o Comitê</span><span class="base">Res. CGIBS nº 14/2026, art. 1º · art. 51, I, "b"</span></span>
+        <span class="cifra">R$ 2,58 bi<span class="ext">R$ 2.576.540.067,00 · 50% da estimativa, metade Estados e metade Municípios</span></span>
+        <span class="trilho"><i style="width:50%"></i></span>
+      </div>
+      <p class="nota">A diferença entre o orçamento e a retenção — <b>R$ 1,31 bi</b> — vem de fora do IBS: <b>R$ 1,2 bi</b> de operação de crédito com custeio da União (art. 484 da LC 214/2025 e art. 14 da EC 132/2023, admitidos em despesa corrente pelo art. 52, § 6º) e <b>R$ 107,9 mi</b> de receita patrimonial. Reserva de contingência: R$ 1,2 bi (art. 8º da Res. nº 15).</p>
+    </div>
+      </div>
+</section>
+<section class="slide artigo" data-art="Arts. 49–50">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Arts. 49–50</span><span class="eixo">Eixo 7 · Contratações e publicidade</span></p>
+  <h2>Contratações e publicidade dos atos normativos</h2>
+  <div class="corpo">
+    <figure class="lei">
+      <figcaption><b>Art. 49</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 49. As licitações e as contratações realizadas pelo CGIBS serão regidas pelas <mark class="hl">normas gerais de licitação e contratação aplicáveis às administrações públicas diretas, autárquicas e fundacionais</mark> da União, dos Estados, do Distrito Federal e dos Municípios.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>A independência do órgão não gera regime próprio de compras: aplica-se o regime geral das administrações diretas, autárquicas e fundacionais.</p></div>
+    <div class="verificado">
+      <span class="rot">Impacto verificado</span>
+      <p>O art. 49 foi o fundamento direto da primeira disciplina de contratações do órgão: aplicação das normas gerais da Lei nº 14.133/2021 e adoção subsidiária, por remissão expressa (art. 187 da mesma lei), do marco regulamentar federal, enquanto o CGIBS não editar regulamentação própria.</p>
+      <blockquote class="consid">considerando que o art. 49 da Lei Complementar nº 227, de 2026, submete as licitações e as contratações realizadas pelo CGIBS às normas gerais de licitação e contratação previstas na Lei nº 14.133, de 1º de abril de 2021;<cite>Resolução CGIBS nº 11, de 30 de junho de 2026 — considerando</cite></blockquote>
+      <p class="fonte"><b>Res. CGIBS nº 11/2026</b> — art. 2º, § 1º: adoção subsidiária do Decreto nº 11.246/2022 e das instruções normativas da SEGES/MGI; art. 3º, § 2º: parecer jurídico prévio obrigatório, sob pena de nulidade; art. 4º: autorização e decisão final de contratação a cargo do Conselho Superior.</p>
+    </div>
+    <figure class="lei">
+      <figcaption><b>Art. 50</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 50. O CGIBS observará o <mark class="hl">princípio da publicidade</mark>, mediante veiculação de seus atos normativos, inclusive por meio eletrônico, disponibilizando-os na internet.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Impõe publicidade ativa dos atos normativos do órgão, com veiculação eletrônica na internet.</p></div>
+    
+  </div>
+</section>
+<section class="slide artigo" data-art="Art. 51">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Art. 51</span><span class="eixo">Eixo 8 · Disposições transitórias</span></p>
+  <h2>Financiamento transitório em degraus (2026–2032)</h2>
+  <div class="corpo">
+    <figure class="lei">
+      <figcaption><b>Art. 51</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 51. Nos exercícios financeiros de 2026 a 2032, o percentual do produto da arrecadação do IBS destinado ao financiamento do CGIBS de que trata o inciso I do caput do art. 47 desta Lei Complementar:
+I – será de: a) <mark class="hl">até 100% (cem por cento)</mark>, limitado ao montante aprovado no orçamento do CGIBS, no exercício financeiro de 2026, observado o disposto no § 3º do art. 125 do ADCT; e b) até 50% (cinquenta por cento) nos exercícios financeiros de 2027 e 2028; e
+II – <mark class="hl">não poderá ser superior a</mark>: a) 2% (dois por cento) no exercício financeiro de 2029; b) 1% (um por cento) no exercício financeiro de 2030; c) 0,67% (sessenta e sete centésimos por cento) no exercício financeiro de 2031; e d) 0,5% (cinco décimos por cento) no exercício financeiro de 2032.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Trajetória fiscal previsível: percentuais altos sobre base pequena na instalação (2026–2028) convergindo em degraus decrescentes até o teto permanente de 0,2% do art. 47.</p></div>
+    <div class="degraus" aria-label="Percentual máximo do produto da arrecadação do IBS destinado ao CGIBS, por exercício">
+      <div class="linha"><span class="ano">2026</span><span class="barra"><i style="width:100%"></i></span><span class="val">até 100%</span></div>
+      <div class="linha"><span class="ano">2027 · 2028</span><span class="barra"><i style="width:50%"></i></span><span class="val">até 50%</span></div>
+      <div class="linha"><span class="ano">2029</span><span class="barra"><i style="width:2%"></i></span><span class="val">2%</span></div>
+      <div class="linha"><span class="ano">2030</span><span class="barra"><i style="width:1%"></i></span><span class="val">1%</span></div>
+      <div class="linha"><span class="ano">2031</span><span class="barra"><i style="width:0.67%"></i></span><span class="val">0,67%</span></div>
+      <div class="linha"><span class="ano">2032</span><span class="barra"><i style="width:0.5%"></i></span><span class="val">0,5%</span></div>
+      <div class="linha teto"><span class="ano">2033 em diante</span><span class="barra"><i style="width:0.2%"></i></span><span class="val">0,2%</span></div>
+    </div>
+    <div class="verificado">
+      <span class="rot">Impacto verificado</span>
+      <p>O degrau de 2027 foi efetivamente exercido no seu limite máximo: a proposta do Conselho Superior destina ao CGIBS exatamente 50% da estimativa de arrecadação do IBS.</p>
+      <blockquote class="consid">CONSIDERANDO o disposto na alínea "b" do inciso I do art. 51 da Lei Complementar nº 227, de 2026, que autoriza para o exercício financeiro de 2027, a destinação de até 50% (cinquenta por cento) do produto da arrecadação do IBS ao financiamento do CGIBS;<cite>Resolução CGIBS nº 15, de 29 de julho de 2026 — considerando (equivalente nas Resoluções nº 12 e nº 14)</cite></blockquote>
+      <p class="fonte">O percentual do slide seguinte não é uma projeção: é o número proposto no <b>art. 1º da Res. CGIBS nº 14, de 29/07/2026</b>.</p>
+    </div>
+  </div>
+</section>
+<section class="slide artigo" data-art="Art. 52">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Art. 52</span><span class="eixo">Eixo 8 · Disposições transitórias</span></p>
+  <h2>Orçamentos de 2025 a 2028 e aportes da União</h2>
+  <div class="corpo">
+    <figure class="lei deferido">
+      <figcaption><b>Art. 52</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 52. O orçamento do CGIBS para os exercícios financeiros de 2025 a 2028 será composto dos montantes previstos no art. 484 da Lei Complementar nº 214, de 16 de janeiro de 2025, acrescidos das demais receitas previstas para o CGIBS no período.
+§ 1º O orçamento do CGIBS para os exercícios financeiros de 2026 a 2028 será proposto pelo Conselho Superior do CGIBS e aprovado nos termos dos §§ 2º a 4º do art. 47 desta Lei Complementar, não se aplicando o limite de valor previsto no referido artigo.
+§ 2º Nos exercícios financeiros de 2029 a 2032, o valor da receita do IBS destinada à manutenção do CGIBS, prevista na proposta de orçamento do CGIBS de que trata o inciso II do caput do art. 47, não poderá ser superior à aplicação do percentual previsto nas alíneas "a" a "d" do inciso II do caput do art. 51 desta Lei Complementar sobre a estimativa de arrecadação do IBS para o respectivo exercício.
+§ 3º Compete ao Conselho Superior do CGIBS a aprovação da proposta orçamentária do CGIBS para o exercício financeiro de 2025 e de seus créditos suplementares e especiais.
+§ 4º O CGIBS publicará no Diário Oficial da União, por meio de resolução, o orçamento do CGIBS para o exercício financeiro de 2025 no prazo de até 120 (cento e vinte) dias, <mark class="hl">contado da data da eleição do Presidente do CGIBS</mark>.
+§ 5º O orçamento do CGIBS para o ano de 2026 será proposto pelo Conselho Superior em até 120 (cento e vinte) dias <mark class="hl">contados da data de eleição do Presidente do CGIBS</mark>, não se aplicando o prazo previsto no caput do art. 47 desta Lei Complementar.
+§ 6º Para fins de custeio das despesas necessárias à instalação do CGIBS, conforme disposto no art. 14 da Emenda Constitucional nº 132, de 20 de dezembro de 2023, os recursos oriundos do financiamento da União ao CGIBS aportados nos exercícios financeiros de 2025 a 2028 poderão ser utilizados para pagamento de despesas correntes, inclusive despesas com pessoal, e para despesas de capital, ficando caracterizado o atendimento do disposto no inciso III e não se aplicando a vedação prevista no inciso X, ambos do caput do art. 167 da Constituição Federal, quanto a esses recursos.
+§ 7º A abertura de créditos adicionais no período de 2026 a 2032 observará o disposto no § 7º do art. 47, com a readequação dos limites de acordo com o art. 51, ambos desta Lei Complementar.
+§ 8º Excepcionalmente em relação ao exercício de 2025, o CGIBS publicará os relatórios previstos nos arts. 41 e 42 desta Lei Complementar até o final do mês de janeiro de 2026.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>Estrutura a partida orçamentária (2025–2028) sobre o aporte da União, que pode custear até pessoal, afastadas as vedações do art. 167, III e X, da CF.</p></div>
+    <div class="aviso"><span class="rot">Vigência — atenção</span><p>Os <span class="art">§§ 4º e 5º</span> deste artigo são a <b>única exceção de vigência do bloco</b>: seus efeitos não começam na publicação, mas na eleição do Presidente do CGIBS (art. 182, II). Ver o slide de vigência.</p></div>
+    <div class="verificado">
+      <span class="rot">Impacto verificado</span>
+      <p>O § 6º — que afasta as vedações do art. 167, III e X, da Constituição para os aportes da União — foi transcrito por inteiro nos considerandos da proposta orçamentária de 2027, como fundamento do uso do financiamento federal em despesa corrente e de pessoal.</p>
+      <blockquote class="consid">CONSIDERANDO o disposto no caput e nos §§ 1º, 6º e 7º do art. 52 da Lei Complementar nº 227, de 2026, que estabelecem normas específicas aplicáveis ao Orçamento do Comitê Gestor do Imposto sobre Bens e Serviços para o exercício financeiro de 2027;<cite>Resolução CGIBS nº 12, de 17 de julho de 2026 — considerando</cite></blockquote>
+      <p class="fonte">Na <b>Res. nº 15/2026</b>, o § 6º aparece transcrito na íntegra entre os considerandos, e a operação de crédito da União entra no orçamento de 2027 como receita de capital de R$ 1.200.000.000,00, com fundamento no art. 484 da LC 214/2025 e no art. 14 da EC 132/2023.</p>
+    </div>
+  </div>
+</section>
+<section class="slide artigo" data-art="Art. 53">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Art. 53</span><span class="eixo">Eixo 8 · Disposições transitórias</span></p>
+  <h2>Primeira presidência e servidores provisórios</h2>
+  <div class="corpo">
+    <figure class="lei">
+      <figcaption><b>Art. 53</b> · LC 227/2026 · redação literal</figcaption>
+      <pre>Art. 53. Na instituição do órgão, o cargo de Presidente do Conselho Superior do CGIBS caberá a <mark class="hl">representante do conjunto dos Estados e do Distrito Federal</mark>.
+Parágrafo único. Independentemente de cessão, o CGIBS poderá solicitar a <mark class="hl">disponibilização imediata de servidores</mark> das carreiras de que trata o inciso XVI do § 1º do art. 2º desta Lei Complementar para atuarem provisoriamente na entidade <mark class="hl">até 30 de junho de 2026</mark>, permanecendo o servidor, para todos os efeitos funcionais, vinculado ao ente de origem, inclusive no que tange ao ônus remuneratório e demais encargos legais.</pre>
+    </figure>
+    <div class="impacto"><span class="rot">Impacto prático</span><p>A entidade nasce operável: a primeira presidência cabe aos Estados/DF e o órgão pode requisitar pessoal sem o rito de cessão, com ônus mantido no ente de origem.</p></div>
+    <div class="aviso">
+      <span class="rot">Regra de partida esgotada</span>
+      <p>O regime de disponibilização imediata de servidores, sem cessão, do parágrafo único vigorou <span class="art">até 30/06/2026</span>. A partir dessa data, a alimentação de pessoal do CGIBS depende do rito ordinário de cessão pelos entes de origem. Em 17/07/2026, o próprio Conselho Superior registrou em ato que o Comitê se encontra "em fase de implantação institucional, sem quadro próprio de pessoal" (Res. CGIBS nº 12/2026, considerando).</p>
+    </div>
+  </div>
+</section>
+<section class="slide" data-art="veto">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Veto</span><span class="eixo">Contraponto conceitual · Mensagem nº 36/2026</span></p>
+  <h2>O dispositivo que congelaria as competências das administrações tributárias</h2>
+  <div class="corpo">
+    <!-- Foto verificada em 12/08/2026 na pagina de arquivo do autor:
+         https://www.flickr.com/photos/agenciasenado/24858405017
+         Titulo: "Congresso Nacional" · Foto: Edilson Rodrigues/Agencia Senado
+         Licenca: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/deed.en)
+         Arquivo: https://live.staticflickr.com/4759/24858405017_5f3f5fc651_b.jpg — 1024x682 px
+         Alteracao aplicada: recorte de enquadramento em faixa. -->
+    <div class="faixa-foto"><img src="https://live.staticflickr.com/4759/24858405017_5f3f5fc651_b.jpg" alt="Fachada do Congresso Nacional, sede das duas Casas do Poder Legislativo"></div>
+    <figure class="lei vetado">
+      <figcaption><span class="selo-veto">Vetado</span> <b>§ 5º do art. 5º</b> · PLP 108/2024 · redação aprovada pelo Congresso</figcaption>
+      <pre>§ 5º Relativamente ao disposto nos arts. 3º e 4º desta Lei Complementar e ao disposto neste artigo no tocante à atividade de cobrança administrativa, ficam mantidas as atribuições e as competências das autoridades integrantes das administrações tributárias dos Estados, do Distrito Federal e dos Municípios constantes das respectivas leis específicas, <mark class="hl">vigentes em 20 de dezembro de 2023</mark>.</pre>
+    </figure>
+    <figure class="lei razao">
+      <figcaption><b>Razões do veto</b> · Mensagem nº 36, de 13/01/2026 · manifestação do Ministério da Fazenda</figcaption>
+      <pre>Ao manter as atribuições e as competências fixadas em Lei anterior, o dispositivo perpetua os efeitos de eventual provimento derivado, em desrespeito ao disposto nos incisos II, XVIII e XXII do art. 37 da Constituição. Além disso, promove o congelamento de competências previstas em leis a partir de uma data passada, violando o pacto federativo e afetando a autonomia dos entes para alterar sua legislação.</pre>
+    </figure>
+    <div class="contraponto">
+      <span class="rot">Por que isto pertence a uma apresentação sobre os arts. 25 a 53</span>
+      <p>A data escolhida pelo dispositivo vetado é a da promulgação da <b>EC 132/2023</b>. O que ele fazia era transformar a fotografia das competências subnacionais naquele dia em regra permanente — retirando do CGIBS, na prática, a possibilidade de reorganizar a divisão de trabalho entre o Comitê e as administrações de origem.</p>
+      <p>Com o veto, prevaleceu o desenho que a apresentação percorre: competências fixadas por lei complementar nacional (arts. 27 e 31 a 39), atribuídas a diretorias de um órgão federativo, com <b>redistribuição admitida pelo próprio Conselho Superior</b> (art. 30, § 2º). Os verbos que a lei emprega para a relação com os fiscos de origem — <b>coordenar</b>, <b>promover a integração</b>, <b>uniformizar</b> — só fazem sentido nessa moldura móvel.</p>
+    </div>
+    <div class="impacto"><span class="rot">Situação em 12/08/2026</span><p>Veto parcial de 14 dispositivos, comunicado pela <b>Mensagem nº 36, de 13/01/2026</b> (DOU de 14/01/2026, p. 29), autuado como <b>VET 8/2026</b>. Recebido no Congresso em 14/01/2026 e sobrestando a pauta das sessões conjuntas desde 04/03/2026. <b>Todos os itens permanecem registrados como "Não Apreciado"</b>. Dos 14, este é o único que incide sobre o corpo da própria LC 227/2026 — e <b>nenhum atinge o intervalo 25–53</b>, que chegou íntegro à sanção.</p></div>
+  </div>
+  <p class="credito">Foto: Edilson Rodrigues/Agência Senado · <a href="https://creativecommons.org/licenses/by/2.0/deed.pt_BR">CC BY 2.0</a> · imagem recortada em faixa</p>
+</section>
+<section class="slide" data-art="vigencia">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Art. 182</span><span class="eixo">Vigência do bloco</span></p>
+  <h2>A regra geral e a única exceção</h2>
+  <div class="corpo">
+    <figure class="lei deferido">
+      <figcaption><b>Art. 182</b> · LC 227/2026 · incisos II e III (redação literal)</figcaption>
+      <pre>Art. 182. Esta Lei Complementar entra em vigor na data de sua publicação, produzindo efeitos: [...]
+II – <mark class="hl">a partir da data da eleição do Presidente do CGIBS</mark>, prevista no inciso III do § 1º do art. 483 da Lei Complementar nº 214, de 16 de janeiro de 2025, em relação aos <mark class="hl">§§ 4º e 5º do art. 52</mark> desta Lei Complementar;
+III – a partir da sua publicação, em relação aos demais dispositivos.</pre>
+    </figure>
+    <ul class="gov">
+      <li><b>Regra geral do bloco 25–53:</b> efeitos desde a publicação — <b>14/01/2026</b> (art. 182, III). Por isso a vigência deixou de ser repetida artigo a artigo.</li>
+      <li><b>Única exceção:</b> os <span class="art">§§ 4º e 5º do art. 52</span> só produzem efeitos a partir da <b>eleição do Presidente do CGIBS</b>, marco previsto no <span class="art">art. 483, § 1º, III, da LC 214/2025</span>. Esse mesmo marco governa, na prática, a regra de partida do art. 53 (servidores até 30/06/2026).</li>
+      <li>As demais exceções do art. 182 (art. 76, II, "c", e art. 169 — efeitos a partir de 01/01/2027) estão <b>fora do intervalo 25–53</b>.</li>
+    </ul>
+  </div>
+</section>
+<section class="slide fim" data-art="">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Síntese</span><span class="eixo">Encerramento</span></p>
+  <h2>O que o bloco 25–53 estabelece</h2>
+  <div class="corpo">
+    <ul class="gov">
+      <li><b>Matéria nova.</b> Vinte e nove artigos que constroem o CGIBS do zero — nenhum altera a LC 214/2025.</li>
+      <li><b>Execução com trava federativa.</b> Diretoria Executiva de servidores de carreira, mandatos de 2 anos, paridade, piso de 30% de mulheres e alternância bienal no comando (arts. 25–29).</li>
+      <li><b>Nove diretorias técnicas</b> cobrindo o ciclo completo de uma administração tributária, da norma ao caixa (arts. 30–39).</li>
+      <li><b>Controle e transparência sob medida.</b> Tribunais de Contas subnacionais em colegiado único (art. 40) e quatro cadências de prestação de contas com a LRF adaptada (arts. 41–44).</li>
+      <li><b>Financiamento automático e limitado.</b> Retenção na fonte sem autorização legislativa dos entes, teto permanente de 0,2%, silêncio que aprova e degraus transitórios até 2032 (arts. 45–48 e 51).</li>
+      <li><b>Partida ancorada num marco.</b> A única exceção de vigência (art. 52, §§ 4º–5º) e a regra de servidores (art. 53) dependem da eleição do Presidente do CGIBS.</li>
+      <li><b>Norma já aplicada.</b> Entre 30/06 e 30/07/2026, seis resoluções do Conselho Superior invocaram expressamente os arts. 25, 26, 30 a 39, 47, 48, 51 e 52 — o bloco saiu do plano da tese.</li>
+      <li><b>Estrutura instalada.</b> Em 12/08/2026, o Conselho Superior deu posse aos titulares das nove diretorias do art. 30, encerrando o regime de comissões transitórias que vinha desde fevereiro.</li>
+    </ul>
+    <div class="impacto"><span class="rot">Fonte</span><p>LC 227/2026 — texto integral, Planalto. Transcrição conferida contra o texto oficial. Atos do CGIBS conferidos no portal oficial até 30/07/2026.</p></div>
+  </div>
+</section>
+<section class="slide" data-art="fontes">
+  <div class="marcador-secao"></div>
+  <p class="eyebrow"><span class="badge">Procedência</span><span class="eixo">Fontes primárias</span></p>
+  <h2>Tudo o que foi afirmado é conferível</h2>
+  <div class="corpo">
+    <ul class="gov fontes">
+      <li><b>LC 227/2026 — texto integral.</b> Planalto. Transcrição de cada dispositivo conferida contra o texto oficial.</li>
+      <li><b>Resoluções do CGIBS (listagem completa, nº 1 a nº 17).</b><span class="url">https://www.cgibs.gov.br/resolucoes</span></li>
+      <li><b>Res. nº 14 e nº 15, de 29/07/2026.</b> Publicadas no DOU de 31/07/2026, edição 143, seção 3, p. 188-189 e p. 189-191.</li>
+      <li><b>Mensagem de veto nº 36, de 13/01/2026.</b><span class="url">https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2026/Msg/Vep/VEP-36-26.htm</span></li>
+      <li><b>VET 8/2026 — situação dispositivo a dispositivo.</b> Congresso Nacional.<span class="url">https://www.congressonacional.leg.br/materias/vetos/-/veto/detalhe/18010</span></li>
+      <li><b>LC 227/2026, arts. 2º, 7º, 11 a 24.</b> Texto oficial no Planalto — base das competências do CGIBS e dos órgãos fora do intervalo 25–53.<span class="url">https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm</span></li>
+      <li><b>Resolução CGSN nº 192, de 04/08/2026.</b> DOU de 10/08/2026, edição extra — inclui o CGIBS na partilha da arrecadação do Simples Nacional.<span class="url">https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-192-de-4-de-agosto-de-2026-724399510</span></li>
+      <li><b>Posse dos diretores, 12/08/2026.</b> CGIBS — "Comitê Gestor escolhe segunda vice, dá posse a diretores em São Paulo e reforça perfil técnico na implementação do IBS".<span class="url">https://www.cgibs.gov.br/cgibs-da-posse-a-diretores-reforca-perfil-tecnico-para-implementacao-do-ibs</span></li>
+      <li><b>Regimento Interno Procedimental.</b> Resolução CGIBS nº 4, de 08/04/2026 — arts. 3º, 5º, 15 e 17: órgãos do CGIBS, base legal da Presidência e das Vice-Presidências e regime da Secretaria-Geral.<span class="url">https://www.cgibs.gov.br/resolucoes</span></li>
+      <li><b>Colegiado Nacional de Controle Externo do CGIBS.</b> Atricon, 12/06/2026.<span class="url">https://atricon.org.br/tribunais-precisam-indicar-representantes-ao-colegiado-nacional-de-controle-externo-do-ibs/</span></li>
+      <li><b>Imagens.</b> Capa — "Fachada do Congresso Nacional", foto de Leonardo Sá/Agência Senado, CC BY 2.0, recortada e clareada.<span class="url">https://www.flickr.com/photos/agenciasenado/48079594148/</span></li>
+      <li><b>Imagens.</b> Slide do veto — "Congresso Nacional", foto de Edilson Rodrigues/Agência Senado, CC BY 2.0, recortada em faixa.<span class="url">https://www.flickr.com/photos/agenciasenado/24858405017</span></li>
+    </ul>
+    <div class="impacto"><span class="rot">Corte temporal</span><p>Resoluções do CGIBS conferidas na listagem oficial em <b>13/08/2026</b> — a série vai até a nº 17, de 30/07/2026, sem ato novo desde então. Fatos institucionais e normas externas até <b>12/08/2026</b>; situação do veto conferida em <b>12/08/2026</b>. Três pontos exigem reconferência antes da apresentação: o desfecho do prazo de 30 dias do art. 47, § 2º, iniciado em 31/07/2026; a apreciação do VET 8/2026; e a atribuição da Diretoria Administrativa do art. 30, VII, divergente entre a relação de cargos e a matéria oficial do CGIBS.</p></div>
+  </div>
+</section>
+</div>
+<div id="progresso" aria-hidden="true"></div>
+<div id="dica-nav">Use ← → para navegar · Home / End<section class="slide slide-encerramento-externo" data-art=""><img src="/assets/cgibs/grupo-estudo-cgibs-encerramento.png" alt="Obrigado pela atenção. Grupo de Estudo da Reforma Tributária."></section></div>
+<button class="navbtn" id="btn-prev" aria-label="Slide anterior">‹</button>
+<button class="navbtn" id="btn-next" aria-label="Próximo slide">›</button>
+<script>
+(function(){
+  var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+  var regua = document.getElementById('regua');
+  var cont = document.getElementById('cont');
+  var prog = document.getElementById('progresso');
+  var atual = 0;
+  var ticks = [];
+  slides.forEach(function(_, i){
+    var t = document.createElement('div'); t.className='tick'; regua.appendChild(t); ticks.push(t);
+  });
+  function pinta(){
+    ticks.forEach(function(t,i){
+      t.className = 'tick' + (i===atual?' on':(i<atual?' done':''));
+    });
+  }
+  function mostra(i){
+    if(i<0)i=0; if(i>slides.length-1)i=slides.length-1;
+    slides[atual].classList.remove('ativo');
+    atual=i;
+    slides[atual].classList.add('ativo');
+    slides[atual].scrollTop=0;
+    cont.textContent=(atual+1)+' / '+slides.length;
+    prog.style.width=(((atual+1)/slides.length)*100)+'%';
+    pinta();
+    if(history.replaceState)history.replaceState(null,'','#'+(atual+1));
+  }
+  document.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();mostra(atual+1);}
+    else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();mostra(atual-1);}
+    else if(e.key==='Home'){e.preventDefault();mostra(0);}
+    else if(e.key==='End'){e.preventDefault();mostra(slides.length-1);}
+  });
+  document.getElementById('btn-prev').addEventListener('click',function(){mostra(atual-1);});
+  document.getElementById('btn-next').addEventListener('click',function(){mostra(atual+1);});
+  var h=parseInt((location.hash||'').replace('#',''),10);
+  mostra(!isNaN(h)&&h>=1&&h<=slides.length?h-1:0);
+})();
+</script>
+</body>
+</html>

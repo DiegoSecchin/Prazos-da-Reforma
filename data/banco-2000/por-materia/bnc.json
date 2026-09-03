@@ -1,0 +1,2209 @@
+[
+ {
+  "id": "bnc-001",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Produtos e serviços bancários",
+  "assunto": "Depósito à vista",
+  "enunciado": "O depósito à vista, produto bancário típico da conta corrente, caracteriza-se por:",
+  "alternativas": {
+   "A": "constituir aplicação de renda variável",
+   "B": "exigir prazo mínimo de permanência antes de qualquer resgate",
+   "C": "ser exclusivo de pessoas jurídicas",
+   "D": "permitir movimentação imediata dos recursos pelo titular, sem prazo de carência para saque",
+   "E": "render juros obrigatoriamente calculados sobre o saldo diário"
+  },
+  "gabarito": "D",
+  "justificativa": "A disponibilidade imediata é o traço definidor. Os depósitos à vista são a base da criação de moeda escritural pelo sistema bancário e, em regra, não são remunerados.",
+  "nivel": 1,
+  "verbetes": [
+   "depositos-bancarios"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-002",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Produtos e serviços bancários",
+  "assunto": "Caderneta de poupança",
+  "enunciado": "Para pessoas físicas, a remuneração da caderneta de poupança é creditada:",
+  "alternativas": {
+   "A": "trimestralmente, conforme calendário do Banco Central",
+   "B": "somente no encerramento da conta",
+   "C": "mensalmente, na data de aniversário do depósito",
+   "D": "semestralmente, ao final de cada período",
+   "E": "diariamente, sobre o saldo disponível"
+  },
+  "gabarito": "C",
+  "justificativa": "Saques realizados antes da data de aniversário implicam perda da remuneração do período em relação ao valor retirado. Para pessoas jurídicas, o crédito é trimestral.",
+  "nivel": 1,
+  "verbetes": [
+   "poupanca",
+   "depositos-bancarios"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-003",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Produtos e serviços bancários",
+  "assunto": "Certificado de Depósito Bancário",
+  "enunciado": "O Certificado de Depósito Bancário é:",
+  "alternativas": {
+   "A": "instrumento de pagamento eletrônico instantâneo",
+   "B": "título de renda variável negociado em bolsa de valores",
+   "C": "modalidade de seguro contratada junto ao banco",
+   "D": "documento representativo de participação societária no banco emissor",
+   "E": "título de renda fixa emitido por instituição financeira para captação de recursos, com prazo e remuneração pactuados"
+  },
+  "gabarito": "E",
+  "justificativa": "A remuneração pode ser prefixada, pós-fixada ou híbrida. Por ser depósito a prazo, conta com cobertura do Fundo Garantidor de Créditos, dentro dos limites estabelecidos.",
+  "nivel": 1,
+  "verbetes": [
+   "titulos-de-renda-fixa",
+   "depositos-bancarios"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-004",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Produtos e serviços bancários",
+  "assunto": "Natureza do cheque",
+  "enunciado": "O cheque constitui:",
+  "alternativas": {
+   "A": "ordem de pagamento à vista, sacada contra instituição financeira em que o emitente mantenha fundos disponíveis",
+   "B": "garantia real prestada em operação de empréstimo",
+   "C": "título de crédito representativo de compra e venda mercantil",
+   "D": "contrato de adesão a serviço de cobrança",
+   "E": "promessa de pagamento a prazo emitida pelo banco"
+  },
+  "gabarito": "A",
+  "justificativa": "A natureza de ordem de pagamento à vista significa que a menção a data futura não retira do cheque a exigibilidade imediata, embora a prática do cheque pré-datado gere efeitos contratuais entre as partes.",
+  "nivel": 1,
+  "verbetes": [
+   "produtos-bancarios"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-005",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Produtos e serviços bancários",
+  "assunto": "Cartão de crédito e cartão de débito",
+  "enunciado": "A diferença essencial entre o cartão de crédito e o cartão de débito está em que o cartão de crédito:",
+  "alternativas": {
+   "A": "debita imediatamente o valor da conta corrente do portador",
+   "B": "não admite parcelamento das compras realizadas",
+   "C": "somente pode ser utilizado em compras presenciais",
+   "D": "dispensa a existência de instituição emissora",
+   "E": "permite a realização da compra com pagamento postergado para a data de vencimento da fatura"
+  },
+  "gabarito": "E",
+  "justificativa": "O cartão de crédito envolve concessão de limite pelo emissor, o que caracteriza operação de crédito. O cartão de débito apenas movimenta recursos já existentes na conta do portador.",
+  "nivel": 1,
+  "verbetes": [
+   "cartoes",
+   "produtos-bancarios"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-006",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Produtos e serviços bancários",
+  "assunto": "Cobrança bancária",
+  "enunciado": "No serviço de cobrança bancária, o banco atua:",
+  "alternativas": {
+   "A": "como garantidor do pagamento pelo sacado",
+   "B": "assumindo o risco de inadimplência do devedor",
+   "C": "adquirindo definitivamente os créditos cobrados",
+   "D": "como mandatário do cedente, recebendo valores de terceiros e creditando-os na conta do cliente",
+   "E": "como devedor principal da obrigação cobrada"
+  },
+  "gabarito": "D",
+  "justificativa": "Na cobrança simples o banco presta serviço e não assume o risco do crédito. A aquisição definitiva dos créditos com assunção de risco caracteriza operação distinta, como o desconto de títulos ou o factoring.",
+  "nivel": 1,
+  "verbetes": [
+   "produtos-bancarios"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-007",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Produtos e serviços bancários",
+  "assunto": "Fundo Garantidor de Créditos",
+  "enunciado": "O Fundo Garantidor de Créditos tem por finalidade:",
+  "alternativas": {
+   "A": "proteger depositantes e investidores em caso de intervenção, liquidação extrajudicial ou falência de instituição associada, até os limites estabelecidos",
+   "B": "assegurar o pagamento de dívidas contraídas por clientes inadimplentes",
+   "C": "garantir a rentabilidade mínima das aplicações financeiras",
+   "D": "financiar operações de crédito de instituições em dificuldade",
+   "E": "cobrir perdas decorrentes de oscilação de mercado em renda variável"
+  },
+  "gabarito": "A",
+  "justificativa": "A garantia alcança produtos específicos, como depósitos à vista, poupança, depósitos a prazo, letras de crédito imobiliário e do agronegócio, mas não protege contra risco de mercado nem cobre fundos de investimento.",
+  "nivel": 1,
+  "verbetes": [
+   "fgc"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-008",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Produtos e serviços bancários",
+  "assunto": "CDB e RDB",
+  "enunciado": "A distinção entre o Certificado de Depósito Bancário e o Recibo de Depósito Bancário reside em que o Recibo de Depósito Bancário é:",
+  "alternativas": {
+   "A": "remunerado obrigatoriamente por taxa prefixada",
+   "B": "livremente negociável no mercado secundário",
+   "C": "emitido exclusivamente por instituições não financeiras",
+   "D": "inegociável e intransferível, não podendo ser cedido a terceiros antes do vencimento",
+   "E": "isento de imposto de renda para pessoas físicas"
+  },
+  "gabarito": "D",
+  "justificativa": "O certificado admite transferência por endosso, ao passo que o recibo permanece vinculado ao depositante original. A tributação pela tabela regressiva do imposto de renda incide sobre ambos.",
+  "nivel": 2,
+  "verbetes": [
+   "titulos-de-renda-fixa",
+   "depositos-bancarios"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-009",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Produtos e serviços bancários",
+  "assunto": "Regra de remuneração da poupança",
+  "enunciado": "Quando a taxa Selic meta encontra-se acima de 8,5% ao ano, a remuneração dos depósitos de poupança realizados por pessoa física corresponde a:",
+  "alternativas": {
+   "A": "70% da taxa Selic acrescidos da Taxa Referencial",
+   "B": "1% ao mês, independentemente de outros indicadores",
+   "C": "100% da variação do índice oficial de inflação",
+   "D": "0,5% ao mês acrescido da variação da Taxa Referencial",
+   "E": "variação cambial acrescida de juros de 0,5% ao mês"
+  },
+  "gabarito": "D",
+  "justificativa": "A regra dos 70% da Selic acrescidos da Taxa Referencial aplica-se quando a Selic meta é igual ou inferior a 8,5% ao ano, o que evita que a poupança supere aplicações de renda fixa em cenários de juros baixos.",
+  "nivel": 2,
+  "verbetes": [
+   "poupanca"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-010",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Produtos e serviços bancários",
+  "assunto": "Letras de crédito imobiliário e do agronegócio",
+  "enunciado": "As Letras de Crédito Imobiliário e as Letras de Crédito do Agronegócio caracterizam-se por:",
+  "alternativas": {
+   "A": "ter tributação idêntica à dos certificados de depósito bancário",
+   "B": "ser títulos de renda variável negociados em bolsa",
+   "C": "ser títulos de renda fixa lastreados em operações dos respectivos setores, com rendimentos isentos de imposto de renda para pessoas físicas",
+   "D": "não contar com cobertura do Fundo Garantidor de Créditos",
+   "E": "ser emitidas exclusivamente por empresas do setor produtivo"
+  },
+  "gabarito": "C",
+  "justificativa": "A isenção para pessoa física é o principal atrativo desses títulos e explica por que sua remuneração nominal costuma ser inferior à de um certificado de depósito bancário de prazo equivalente.",
+  "nivel": 2,
+  "verbetes": [
+   "titulos-de-renda-fixa",
+   "fgc"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-011",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Produtos e serviços bancários",
+  "assunto": "Arrendamento mercantil",
+  "enunciado": "No contrato de arrendamento mercantil financeiro, ao final do prazo pactuado o arrendatário pode:",
+  "alternativas": {
+   "A": "transferir automaticamente a propriedade sem qualquer pagamento adicional",
+   "B": "exercer a opção de compra do bem pelo valor residual garantido, renovar o contrato ou devolver o bem",
+   "C": "somente renovar o contrato, sendo vedada a aquisição",
+   "D": "exigir a substituição do bem por outro de valor superior",
+   "E": "apenas devolver o bem, sem qualquer alternativa"
+  },
+  "gabarito": "B",
+  "justificativa": "A tríplice opção ao final do contrato é o traço característico do arrendamento mercantil. A propriedade do bem permanece com a arrendadora durante toda a vigência do contrato.",
+  "nivel": 2,
+  "verbetes": [
+   "leasing",
+   "credito-bancario"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-012",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Produtos e serviços bancários",
+  "assunto": "Consórcio",
+  "enunciado": "No sistema de consórcios, a contemplação do consorciado ocorre por:",
+  "alternativas": {
+   "A": "sorteio ou lance, conforme as regras do grupo e a disponibilidade de recursos",
+   "B": "antiguidade do consorciado no mercado financeiro",
+   "C": "decisão discricionária da administradora",
+   "D": "ordem de adesão ao grupo, exclusivamente",
+   "E": "análise de crédito realizada pelo Banco Central"
+  },
+  "gabarito": "A",
+  "justificativa": "O consórcio é modalidade de autofinanciamento em grupo, sem incidência de juros remuneratórios, cobrando-se taxa de administração. As administradoras são fiscalizadas pelo Banco Central.",
+  "nivel": 2,
+  "verbetes": [
+   "consorcio",
+   "produtos-bancarios"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-013",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Produtos e serviços bancários",
+  "assunto": "Fundos de investimento",
+  "enunciado": "Um fundo de investimento constitui:",
+  "alternativas": {
+   "A": "sociedade anônima de capital aberto com ações negociadas em bolsa",
+   "B": "modalidade de depósito bancário garantida pelo Fundo Garantidor de Créditos",
+   "C": "comunhão de recursos sob a forma de condomínio, destinada à aplicação em ativos financeiros, cujos cotistas participam dos resultados na proporção de suas cotas",
+   "D": "contrato de seguro com rentabilidade mínima assegurada",
+   "E": "empréstimo coletivo concedido por instituição financeira"
+  },
+  "gabarito": "C",
+  "justificativa": "A natureza condominial implica que o patrimônio do fundo não se confunde com o da instituição administradora. Fundos de investimento não contam com cobertura do Fundo Garantidor de Créditos.",
+  "nivel": 2,
+  "verbetes": [
+   "fundos-de-investimento"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-014",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Produtos e serviços bancários",
+  "assunto": "Crédito consignado",
+  "enunciado": "O crédito consignado caracteriza-se por:",
+  "alternativas": {
+   "A": "não admitir limite máximo de comprometimento da renda",
+   "B": "ter as prestações descontadas diretamente da folha de pagamento ou do benefício do tomador, o que reduz o risco da operação e permite taxas menores",
+   "C": "ser concedido exclusivamente a servidores públicos federais",
+   "D": "dispensar qualquer análise de capacidade de pagamento",
+   "E": "ter taxas de juros superiores às do crédito rotativo"
+  },
+  "gabarito": "B",
+  "justificativa": "A redução do risco de inadimplência explica as taxas mais baixas. A legislação estabelece margem máxima de comprometimento da remuneração ou do benefício, justamente para evitar superendividamento.",
+  "nivel": 2,
+  "verbetes": [
+   "credito-bancario"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-015",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Produtos e serviços bancários",
+  "assunto": "Cheque especial",
+  "enunciado": "O cheque especial constitui:",
+  "alternativas": {
+   "A": "cheque cuja compensação ocorre em prazo reduzido",
+   "B": "limite de crédito rotativo pré-aprovado vinculado à conta corrente, utilizado automaticamente quando o saldo é insuficiente",
+   "C": "cheque com cruzamento que impede o saque em espécie",
+   "D": "modalidade de cheque emitido pelo próprio banco a pedido do cliente",
+   "E": "aplicação financeira de resgate automático"
+  },
+  "gabarito": "B",
+  "justificativa": "Trata-se de operação de crédito, historicamente entre as mais onerosas do mercado. A alternativa que menciona cheque emitido pelo banco descreve o cheque administrativo.",
+  "nivel": 2,
+  "verbetes": [
+   "credito-bancario",
+   "produtos-bancarios"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-016",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Produtos e serviços bancários",
+  "assunto": "Título de capitalização",
+  "enunciado": "O título de capitalização distingue-se de uma aplicação financeira porque:",
+  "alternativas": {
+   "A": "conta com garantia integral do Fundo Garantidor de Créditos",
+   "B": "é isento de qualquer forma de tributação",
+   "C": "garante rentabilidade superior à da caderneta de poupança",
+   "D": "permite resgate integral e imediato a qualquer momento",
+   "E": "parte dos valores pagos destina-se a sorteios e a custos de administração, de modo que o resgate pode ser inferior ao total aportado"
+  },
+  "gabarito": "E",
+  "justificativa": "A composição do título divide os aportes em cota de capitalização, cota de sorteio e cota de carregamento. Por isso o produto não deve ser apresentado ao cliente como investimento.",
+  "nivel": 2,
+  "verbetes": [
+   "produtos-bancarios"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-017",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Produtos e serviços bancários",
+  "assunto": "Crédito rotativo do cartão",
+  "enunciado": "Quanto ao crédito rotativo do cartão de crédito, a regulamentação vigente determina que:",
+  "alternativas": {
+   "A": "o rotativo é vedado em qualquer hipótese",
+   "B": "o saldo remanescente após o período regulamentar deve ser migrado para linha de parcelamento em condições mais vantajosas ao cliente",
+   "C": "o pagamento mínimo da fatura foi extinto",
+   "D": "a instituição não pode oferecer alternativa de parcelamento",
+   "E": "o cliente pode permanecer indefinidamente no rotativo sem alteração das condições"
+  },
+  "gabarito": "B",
+  "justificativa": "A limitação temporal do rotativo foi adotada em razão de suas taxas historicamente elevadas e da constatação de que a permanência prolongada nessa linha agravava o endividamento das famílias.",
+  "nivel": 3,
+  "verbetes": [
+   "cartoes",
+   "credito-bancario"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-018",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Produtos e serviços bancários",
+  "assunto": "Responsabilidades na gestão de fundos",
+  "enunciado": "Na estrutura de um fundo de investimento, cabe ao gestor:",
+  "alternativas": {
+   "A": "auditar as demonstrações financeiras do fundo",
+   "B": "efetuar a guarda e a liquidação física e financeira dos ativos",
+   "C": "fixar a taxa de administração cobrada dos cotistas",
+   "D": "tomar as decisões de compra e venda dos ativos que compõem a carteira, observada a política de investimento do fundo",
+   "E": "responder pelo registro do fundo e pela prestação de informações aos cotistas"
+  },
+  "gabarito": "D",
+  "justificativa": "A administração responde pelo funcionamento e pela prestação de informações; a custódia, pela guarda dos ativos. A separação de funções é mecanismo de controle de risco previsto na regulamentação.",
+  "nivel": 3,
+  "verbetes": [
+   "fundos-de-investimento"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-019",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Produtos e serviços bancários",
+  "assunto": "Planos de previdência complementar aberta",
+  "enunciado": "A diferença essencial, quanto à tributação, entre os planos PGBL e VGBL está em que, no PGBL:",
+  "alternativas": {
+   "A": "as contribuições podem ser deduzidas da base de cálculo do imposto de renda, dentro do limite legal, e o imposto incide sobre o valor total resgatado",
+   "B": "as contribuições não são dedutíveis e o resgate é integralmente isento",
+   "C": "não há incidência de imposto de renda em nenhuma hipótese",
+   "D": "a tributação é definida livremente pelo participante",
+   "E": "o imposto incide apenas sobre os rendimentos auferidos"
+  },
+  "gabarito": "A",
+  "justificativa": "No VGBL não há dedução das contribuições e a tributação alcança somente os rendimentos. Por isso o PGBL é indicado a quem declara no modelo completo e o VGBL, a quem utiliza o modelo simplificado.",
+  "nivel": 3,
+  "verbetes": [
+   "produtos-bancarios"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-020",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Produtos e serviços bancários",
+  "assunto": "Venda casada",
+  "enunciado": "Condicionar a concessão de um empréstimo à contratação de seguro ou título de capitalização pelo cliente configura:",
+  "alternativas": {
+   "A": "exigência autorizada pelo Conselho Monetário Nacional",
+   "B": "prática regular de gestão de risco da instituição",
+   "C": "venda casada, prática vedada pela legislação de defesa do consumidor",
+   "D": "modalidade legítima de venda cruzada de produtos",
+   "E": "conduta permitida desde que informada verbalmente"
+  },
+  "gabarito": "C",
+  "justificativa": "A venda cruzada é lícita quando o cliente pode adquirir os produtos separadamente. O que a lei veda é o condicionamento: o fornecimento de um produto não pode depender da aquisição de outro.",
+  "nivel": 3,
+  "verbetes": [
+   "produtos-bancarios",
+   "credito-bancario"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-021",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Sistema Financeiro Nacional",
+  "assunto": "Estrutura do SFN",
+  "enunciado": "O Sistema Financeiro Nacional organiza-se em:",
+  "alternativas": {
+   "A": "mercado monetário, mercado de crédito e mercado de câmbio, apenas",
+   "B": "órgãos normativos, entidades supervisoras e operadores",
+   "C": "bancos públicos, bancos privados e cooperativas",
+   "D": "segmento bancário e segmento securitário, exclusivamente",
+   "E": "instituições federais, estaduais e municipais"
+  },
+  "gabarito": "B",
+  "justificativa": "Os órgãos normativos editam as regras, as entidades supervisoras fiscalizam o cumprimento e os operadores atuam junto ao público. A classificação organiza os três subsistemas: moeda e crédito, seguros e previdência complementar fechada.",
+  "nivel": 1,
+  "verbetes": [
+   "sfn"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-022",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Sistema Financeiro Nacional",
+  "assunto": "Conselho Monetário Nacional",
+  "enunciado": "No Sistema Financeiro Nacional, o Conselho Monetário Nacional é:",
+  "alternativas": {
+   "A": "a entidade supervisora responsável pela fiscalização das instituições financeiras",
+   "B": "a autarquia responsável pela supervisão do mercado de seguros",
+   "C": "o executor da política monetária no mercado aberto",
+   "D": "o órgão encarregado de autorizar a emissão de valores mobiliários",
+   "E": "o órgão máximo, de natureza normativa, responsável por formular a política da moeda e do crédito"
+  },
+  "gabarito": "E",
+  "justificativa": "O conselho não executa nem fiscaliza: define diretrizes. A execução e a supervisão no subsistema de moeda e crédito cabem ao Banco Central.",
+  "nivel": 1,
+  "verbetes": [
+   "cmn",
+   "sfn"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-023",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Sistema Financeiro Nacional",
+  "assunto": "Banco Central do Brasil",
+  "enunciado": "Compete ao Banco Central do Brasil, entre outras atribuições:",
+  "alternativas": {
+   "A": "definir as diretrizes da política de moeda e crédito",
+   "B": "autorizar o funcionamento de sociedades seguradoras",
+   "C": "supervisionar as entidades fechadas de previdência complementar",
+   "D": "registrar as ofertas públicas de ações realizadas no mercado",
+   "E": "emitir papel-moeda, executar a política monetária e fiscalizar as instituições financeiras"
+  },
+  "gabarito": "E",
+  "justificativa": "O Banco Central acumula as funções de emissor de moeda, banco dos bancos, banqueiro do governo, executor das políticas monetária e cambial e supervisor do sistema financeiro.",
+  "nivel": 1,
+  "verbetes": [
+   "banco-central",
+   "sfn"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-024",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Sistema Financeiro Nacional",
+  "assunto": "Comissão de Valores Mobiliários",
+  "enunciado": "A Comissão de Valores Mobiliários tem por atribuição:",
+  "alternativas": {
+   "A": "autorizar o funcionamento de cooperativas de crédito",
+   "B": "estabelecer a meta da taxa básica de juros",
+   "C": "fiscalizar as sociedades de capitalização e as seguradoras",
+   "D": "executar a política cambial do país",
+   "E": "disciplinar e fiscalizar o mercado de valores mobiliários, incluindo bolsas, companhias abertas e fundos de investimento"
+  },
+  "gabarito": "E",
+  "justificativa": "Trata-se de autarquia vinculada ao Ministério da Fazenda, com atuação voltada à proteção dos investidores e à eficiência e transparência do mercado de capitais.",
+  "nivel": 1,
+  "verbetes": [
+   "cvm",
+   "sfn"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-025",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Sistema Financeiro Nacional",
+  "assunto": "Superintendência de Seguros Privados",
+  "enunciado": "A supervisão das sociedades seguradoras, das sociedades de capitalização e das entidades abertas de previdência complementar compete:",
+  "alternativas": {
+   "A": "ao Conselho Monetário Nacional",
+   "B": "à Superintendência Nacional de Previdência Complementar",
+   "C": "à Superintendência de Seguros Privados",
+   "D": "à Comissão de Valores Mobiliários",
+   "E": "ao Banco Central do Brasil"
+  },
+  "gabarito": "C",
+  "justificativa": "A Superintendência Nacional de Previdência Complementar supervisiona as entidades fechadas, isto é, os fundos de pensão patrocinados por empresas ou instituídos por associações.",
+  "nivel": 1,
+  "verbetes": [
+   "sfn"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-026",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Sistema Financeiro Nacional",
+  "assunto": "Bancos comerciais",
+  "enunciado": "A característica que distingue os bancos comerciais das demais instituições financeiras é a faculdade de:",
+  "alternativas": {
+   "A": "emitir debêntures para captação de recursos",
+   "B": "administrar carteiras de valores mobiliários",
+   "C": "captar depósitos à vista, livremente movimentáveis",
+   "D": "intermediar operações no mercado de câmbio",
+   "E": "realizar operações de arrendamento mercantil"
+  },
+  "gabarito": "C",
+  "justificativa": "A captação de depósitos à vista permite a esses bancos criar moeda escritural por meio do multiplicador bancário, razão pela qual estão sujeitos ao recolhimento compulsório.",
+  "nivel": 1,
+  "verbetes": [
+   "instituicoes-financeiras",
+   "sfn"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-027",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Sistema Financeiro Nacional",
+  "assunto": "Composição do CMN",
+  "enunciado": "O Conselho Monetário Nacional é integrado por:",
+  "alternativas": {
+   "A": "nove membros representando os setores público e privado",
+   "B": "três membros, entre eles o Presidente do Banco Central do Brasil",
+   "C": "sete membros indicados pelo Congresso Nacional",
+   "D": "cinco membros nomeados pelo Presidente da República para mandato fixo",
+   "E": "número variável de membros, definido anualmente"
+  },
+  "gabarito": "B",
+  "justificativa": "O colegiado reúne o Ministro responsável pela área econômica, que o preside, o Ministro do Planejamento e o Presidente do Banco Central. A composição enxuta agiliza a formulação de diretrizes.",
+  "nivel": 2,
+  "verbetes": [
+   "cmn",
+   "sfn"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-028",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Sistema Financeiro Nacional",
+  "assunto": "Comitê de Política Monetária",
+  "enunciado": "Ao Comitê de Política Monetária compete:",
+  "alternativas": {
+   "A": "autorizar o funcionamento de instituições financeiras",
+   "B": "fixar as alíquotas do recolhimento compulsório",
+   "C": "aprovar o orçamento do Banco Central",
+   "D": "estabelecer a meta de inflação a ser perseguida",
+   "E": "definir a meta da taxa Selic, que é o instrumento por meio do qual se busca alcançar a meta de inflação"
+  },
+  "gabarito": "E",
+  "justificativa": "A divisão de papéis é frequentemente cobrada: a meta de inflação é definida pelo Conselho Monetário Nacional, e ao comitê cabe operar a taxa básica de juros para persegui-la.",
+  "nivel": 2,
+  "verbetes": [
+   "copom",
+   "politica-monetaria"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-029",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Sistema Financeiro Nacional",
+  "assunto": "Banco múltiplo",
+  "enunciado": "Para configurar-se como banco múltiplo, a instituição deve operar com:",
+  "alternativas": {
+   "A": "todas as carteiras previstas na regulamentação",
+   "B": "no mínimo duas carteiras, vedada a carteira comercial",
+   "C": "no mínimo duas carteiras, sendo obrigatoriamente uma delas comercial ou de investimento",
+   "D": "uma única carteira, desde que autorizada pelo Banco Central",
+   "E": "no mínimo três carteiras, entre elas necessariamente a de crédito imobiliário"
+  },
+  "gabarito": "C",
+  "justificativa": "O banco múltiplo opera sob um único registro e balanço, ainda que reúna carteiras distintas. A exigência de carteira comercial ou de investimento define o núcleo de sua atividade.",
+  "nivel": 2,
+  "verbetes": [
+   "instituicoes-financeiras",
+   "sfn"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-030",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Sistema Financeiro Nacional",
+  "assunto": "Bancos de investimento",
+  "enunciado": "Os bancos de investimento caracterizam-se por:",
+  "alternativas": {
+   "A": "ter sua supervisão atribuída à Superintendência de Seguros Privados",
+   "B": "captar depósitos à vista como principal fonte de recursos",
+   "C": "não captar depósitos à vista, atuando no financiamento de médio e longo prazos e na estruturação de operações no mercado de capitais",
+   "D": "atuar exclusivamente na concessão de crédito ao consumidor",
+   "E": "operar somente com recursos próprios"
+  },
+  "gabarito": "C",
+  "justificativa": "A captação ocorre por depósitos a prazo, repasses e emissão de títulos. A vedação ao depósito à vista os afasta da criação de moeda escritural.",
+  "nivel": 2,
+  "verbetes": [
+   "instituicoes-financeiras",
+   "sfn"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-031",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Sistema Financeiro Nacional",
+  "assunto": "Cooperativas de crédito",
+  "enunciado": "As cooperativas de crédito distinguem-se dos bancos comerciais porque:",
+  "alternativas": {
+   "A": "estão impedidas de captar depósitos de seus associados",
+   "B": "atuam exclusivamente no mercado de câmbio",
+   "C": "são sociedades de pessoas, constituídas para prestar serviços financeiros aos próprios associados, que participam da gestão e dos resultados",
+   "D": "distribuem lucros a acionistas em proporção ao capital investido",
+   "E": "não se submetem à supervisão do Banco Central"
+  },
+  "gabarito": "C",
+  "justificativa": "Nas cooperativas vigora o princípio de um associado, um voto, independentemente do capital integralizado. Os resultados positivos são denominados sobras e distribuídos conforme as operações de cada associado.",
+  "nivel": 2,
+  "verbetes": [
+   "instituicoes-financeiras",
+   "sfn"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-032",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Sistema Financeiro Nacional",
+  "assunto": "Instrumentos de política monetária",
+  "enunciado": "São instrumentos clássicos de política monetária:",
+  "alternativas": {
+   "A": "o recolhimento compulsório, as operações de mercado aberto e a taxa de redesconto",
+   "B": "a tributação sobre operações financeiras e o salário mínimo",
+   "C": "as metas de resultado primário e o teto de gastos",
+   "D": "as transferências constitucionais e o orçamento impositivo",
+   "E": "a política tarifária, o câmbio fixo e o controle de preços"
+  },
+  "gabarito": "A",
+  "justificativa": "Os três instrumentos atuam sobre a liquidez do sistema. Elevar o compulsório, vender títulos no mercado aberto ou aumentar a taxa de redesconto são medidas de natureza contracionista.",
+  "nivel": 2,
+  "verbetes": [
+   "politica-monetaria",
+   "banco-central"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-033",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Sistema Financeiro Nacional",
+  "assunto": "Limites da garantia do FGC",
+  "enunciado": "A garantia ordinária prestada pelo Fundo Garantidor de Créditos observa o limite de:",
+  "alternativas": {
+   "A": "R$ 250.000,00 por titular, sem qualquer teto global",
+   "B": "R$ 100.000,00 por titular, renovável anualmente",
+   "C": "R$ 1.000.000,00 por titular contra cada instituição",
+   "D": "R$ 250.000,00 por titular contra a mesma instituição ou conglomerado, respeitado o teto global de R$ 1.000.000,00 a cada quatro anos",
+   "E": "valor ilimitado, desde que o produto seja elegível"
+  },
+  "gabarito": "D",
+  "justificativa": "O teto global quadrienal foi introduzido para coibir a estratégia de distribuir recursos entre muitas instituições de maior risco contando com a garantia integral em caso de quebras sucessivas.",
+  "nivel": 2,
+  "verbetes": [
+   "fgc"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-034",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Sistema Financeiro Nacional",
+  "assunto": "Previdência complementar fechada",
+  "enunciado": "As entidades fechadas de previdência complementar caracterizam-se por:",
+  "alternativas": {
+   "A": "operar exclusivamente com planos de contribuição definida",
+   "B": "distribuir lucros aos participantes ao final de cada exercício",
+   "C": "ser supervisionadas pela Superintendência de Seguros Privados",
+   "D": "oferecer planos ao público em geral, mediante contratação individual",
+   "E": "ser acessíveis apenas a empregados de patrocinadoras ou a associados de instituidores, sem fins lucrativos"
+  },
+  "gabarito": "E",
+  "justificativa": "A supervisão cabe à Superintendência Nacional de Previdência Complementar. As entidades abertas, essas sim comercializadas ao público em geral, são supervisionadas pela Superintendência de Seguros Privados.",
+  "nivel": 2,
+  "verbetes": [
+   "sfn"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-035",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Sistema Financeiro Nacional",
+  "assunto": "Autonomia do Banco Central",
+  "enunciado": "A autonomia conferida ao Banco Central do Brasil por lei complementar traduz-se, entre outros aspectos, em:",
+  "alternativas": {
+   "A": "mandatos fixos e não coincidentes para o presidente e os diretores, com hipóteses taxativas de exoneração",
+   "B": "competência para definir a meta de inflação",
+   "C": "desvinculação integral de qualquer forma de controle externo",
+   "D": "dispensa de prestação de contas ao Congresso Nacional",
+   "E": "transformação da autarquia em empresa pública"
+  },
+  "gabarito": "A",
+  "justificativa": "A autonomia é operacional, não absoluta: a instituição permanece sujeita a controle e presta contas periodicamente ao Senado Federal. A meta de inflação continua sendo fixada pelo Conselho Monetário Nacional.",
+  "nivel": 3,
+  "verbetes": [
+   "banco-central",
+   "sfn"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-036",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Sistema Financeiro Nacional",
+  "assunto": "Criação de moeda escritural",
+  "enunciado": "O chamado multiplicador bancário explica que:",
+  "alternativas": {
+   "A": "os bancos, ao emprestar parte dos depósitos recebidos, geram novos depósitos no sistema, ampliando os meios de pagamento além da moeda emitida",
+   "B": "a taxa de juros determina o volume de papel-moeda em circulação",
+   "C": "o Banco Central emite moeda física em quantidade proporcional aos depósitos",
+   "D": "cada real depositado corresponde a um real mantido em caixa pelo banco",
+   "E": "os depósitos a prazo se convertem automaticamente em depósitos à vista"
+  },
+  "gabarito": "A",
+  "justificativa": "O recolhimento compulsório é justamente o instrumento que limita esse efeito multiplicador, ao reter parcela dos depósitos e reduzir o volume disponível para novos empréstimos.",
+  "nivel": 3,
+  "verbetes": [
+   "politica-monetaria",
+   "depositos-bancarios"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-037",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Sistema Financeiro Nacional",
+  "assunto": "Selic meta e Selic efetiva",
+  "enunciado": "A distinção entre a taxa Selic meta e a taxa Selic efetiva reside em que a taxa efetiva:",
+  "alternativas": {
+   "A": "permanece constante entre as reuniões do comitê",
+   "B": "resulta da média das operações de financiamento lastreadas em títulos públicos federais efetivamente realizadas, oscilando em torno da meta definida",
+   "C": "corresponde ao teto máximo autorizado para as operações de crédito",
+   "D": "é fixada pelo Conselho Monetário Nacional em reuniões trimestrais",
+   "E": "aplica-se exclusivamente às operações com pessoas físicas"
+  },
+  "gabarito": "B",
+  "justificativa": "O Banco Central atua no mercado aberto para manter a taxa efetiva próxima à meta. Pequenas divergências entre as duas são normais e refletem as condições diárias de liquidez.",
+  "nivel": 3,
+  "verbetes": [
+   "politica-monetaria",
+   "copom"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-038",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Sistema Financeiro Nacional",
+  "assunto": "Bancos de desenvolvimento",
+  "enunciado": "Os bancos de desenvolvimento caracterizam-se por:",
+  "alternativas": {
+   "A": "operar apenas no mercado de câmbio",
+   "B": "atuar no financiamento de longo prazo a projetos de investimento produtivo e de infraestrutura, com funding que não depende de depósitos à vista",
+   "C": "concentrar sua atuação no crédito ao consumo de curto prazo",
+   "D": "captar recursos exclusivamente por depósitos à vista",
+   "E": "distribuir dividendos a acionistas privados como finalidade principal"
+  },
+  "gabarito": "B",
+  "justificativa": "O horizonte longo e o interesse público desses financiamentos explicam a existência de fontes específicas de recursos, distintas da captação bancária tradicional de curto prazo.",
+  "nivel": 3,
+  "verbetes": [
+   "instituicoes-financeiras",
+   "sfn"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-039",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Meios de pagamento e Pix",
+  "assunto": "Natureza do Pix",
+  "enunciado": "O Pix, arranjo de pagamentos instantâneos brasileiro, caracteriza-se por:",
+  "alternativas": {
+   "A": "permitir transferências e pagamentos em poucos segundos, disponíveis em todos os dias e horários",
+   "B": "restringir-se a transações entre contas da mesma instituição",
+   "C": "operar apenas em dias úteis, no horário bancário",
+   "D": "exigir prazo mínimo de um dia útil para liquidação",
+   "E": "ser gerido por consórcio privado de instituições financeiras"
+  },
+  "gabarito": "A",
+  "justificativa": "A disponibilidade ininterrupta e a liquidação em segundos são os traços distintivos do arranjo, instituído e gerido pelo Banco Central do Brasil.",
+  "nivel": 1,
+  "verbetes": [
+   "pix",
+   "meios-de-pagamento"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "Correios"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-040",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Meios de pagamento e Pix",
+  "assunto": "Chaves Pix",
+  "enunciado": "Podem ser cadastradas como chave Pix, entre outras opções:",
+  "alternativas": {
+   "A": "exclusivamente o número de CPF do titular",
+   "B": "o número de CPF ou CNPJ, o número de telefone celular, o endereço de correio eletrônico e a chave aleatória",
+   "C": "apenas dados biométricos do usuário",
+   "D": "somente o endereço residencial cadastrado",
+   "E": "apenas o número da conta corrente do usuário"
+  },
+  "gabarito": "B",
+  "justificativa": "A chave funciona como apelido que dispensa a informação de agência e conta. Também é possível transacionar sem chave, informando os dados bancários completos do recebedor.",
+  "nivel": 1,
+  "verbetes": [
+   "pix"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "Correios"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-041",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Meios de pagamento e Pix",
+  "assunto": "Transferência Eletrônica Disponível",
+  "enunciado": "A Transferência Eletrônica Disponível caracteriza-se por:",
+  "alternativas": {
+   "A": "ser liquidada no mesmo dia, dentro do horário definido para o serviço",
+   "B": "ser exclusiva de transferências entre contas do mesmo titular",
+   "C": "ser liquidada apenas no dia útil seguinte ao da solicitação",
+   "D": "operar de forma ininterrupta em todos os dias e horários",
+   "E": "estar limitada a valores de pequena monta"
+  },
+  "gabarito": "A",
+  "justificativa": "A liquidação no mesmo dia distingue essa modalidade do documento de crédito, cuja compensação ocorria no dia útil seguinte e que foi descontinuado após a consolidação dos pagamentos instantâneos.",
+  "nivel": 1,
+  "verbetes": [
+   "meios-de-pagamento"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "Correios"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-042",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Meios de pagamento e Pix",
+  "assunto": "Participantes de arranjo de pagamento com cartões",
+  "enunciado": "Em um arranjo de pagamento com cartões, cabe ao credenciador:",
+  "alternativas": {
+   "A": "emitir o cartão e conceder limite ao portador",
+   "B": "custodiar os recursos depositados pelos portadores",
+   "C": "fiscalizar as instituições financeiras participantes",
+   "D": "habilitar estabelecimentos comerciais para a aceitação do instrumento de pagamento e participar da liquidação das transações",
+   "E": "definir as regras gerais e a marca do arranjo"
+  },
+  "gabarito": "D",
+  "justificativa": "O emissor concede o limite ao portador; o instituidor do arranjo define as regras e a marca. A separação de papéis é objeto de regulamentação específica do Banco Central.",
+  "nivel": 2,
+  "verbetes": [
+   "arranjos-de-pagamento",
+   "cartoes"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-043",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Meios de pagamento e Pix",
+  "assunto": "Instituições de pagamento",
+  "enunciado": "As instituições de pagamento, criadas por lei específica, caracterizam-se por:",
+  "alternativas": {
+   "A": "atuar exclusivamente no mercado de câmbio",
+   "B": "estar dispensadas de supervisão do Banco Central",
+   "C": "não serem instituições financeiras, sendo-lhes vedado conceder empréstimos com os recursos mantidos em contas de pagamento de seus clientes",
+   "D": "ser obrigatoriamente controladas por conglomerados bancários",
+   "E": "poder captar depósitos à vista como os bancos comerciais"
+  },
+  "gabarito": "C",
+  "justificativa": "Os recursos mantidos em conta de pagamento devem ser segregados do patrimônio da instituição e destinados a finalidades específicas, o que protege o usuário em caso de insolvência.",
+  "nivel": 2,
+  "verbetes": [
+   "arranjos-de-pagamento",
+   "instituicoes-financeiras"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-044",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Meios de pagamento e Pix",
+  "assunto": "Mecanismo Especial de Devolução",
+  "enunciado": "O Mecanismo Especial de Devolução, no âmbito do Pix, destina-se a:",
+  "alternativas": {
+   "A": "converter a transação em transferência agendada",
+   "B": "estornar automaticamente qualquer transação contestada",
+   "C": "suspender o funcionamento da chave do recebedor por prazo indeterminado",
+   "D": "permitir a devolução de recursos ao pagador em situações de fundada suspeita de fraude ou de falha operacional",
+   "E": "cancelar transações por simples arrependimento do pagador"
+  },
+  "gabarito": "D",
+  "justificativa": "O mecanismo não se confunde com direito de arrependimento: exige indício de fraude ou falha e depende da existência de saldo na conta do recebedor para que a devolução se concretize.",
+  "nivel": 2,
+  "verbetes": [
+   "pix",
+   "meios-de-pagamento"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-045",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Meios de pagamento e Pix",
+  "assunto": "Limites e segurança no Pix",
+  "enunciado": "A possibilidade de o usuário estabelecer limites de valor por transação e por período, no âmbito do Pix:",
+  "alternativas": {
+   "A": "é vedada pela regulamentação do arranjo",
+   "B": "depende de autorização prévia do Banco Central em cada caso",
+   "C": "aplica-se apenas a pessoas jurídicas",
+   "D": "impede definitivamente qualquer transação acima do limite",
+   "E": "constitui medida de segurança, cabendo à instituição atender a pedidos de redução de imediato e submeter a ampliação a análise de risco"
+  },
+  "gabarito": "E",
+  "justificativa": "A assimetria de tratamento é deliberada: reduzir limite diminui a exposição ao risco e deve ser imediato, ao passo que ampliá-lo aumenta a exposição e por isso admite prazo para análise.",
+  "nivel": 2,
+  "verbetes": [
+   "pix"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-046",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Meios de pagamento e Pix",
+  "assunto": "Pix Saque e Pix Troco",
+  "enunciado": "As funcionalidades Pix Saque e Pix Troco permitem que o usuário:",
+  "alternativas": {
+   "A": "obtenha dinheiro em espécie em estabelecimentos comerciais e demais agentes participantes, mediante transação Pix",
+   "B": "converta recursos em moeda estrangeira",
+   "C": "antecipe recebíveis de vendas com cartão",
+   "D": "parcele o valor de uma transferência instantânea",
+   "E": "realize saques exclusivamente em caixas eletrônicos da própria instituição"
+  },
+  "gabarito": "A",
+  "justificativa": "A diferença entre as duas funcionalidades está na existência de compra associada: no Pix Troco há aquisição de produto ou serviço; no Pix Saque, apenas a retirada de numerário.",
+  "nivel": 3,
+  "verbetes": [
+   "pix",
+   "meios-de-pagamento"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-047",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Meios de pagamento e Pix",
+  "assunto": "Moeda eletrônica",
+  "enunciado": "A moeda eletrônica, na definição legal aplicável aos arranjos de pagamento, corresponde a:",
+  "alternativas": {
+   "A": "valor mobiliário registrado na Comissão de Valores Mobiliários",
+   "B": "recursos armazenados em dispositivo ou sistema eletrônico que permitem ao usuário final efetuar transação de pagamento, denominados em moeda nacional",
+   "C": "modalidade de depósito à vista remunerado",
+   "D": "título de crédito eletrônico negociável em mercado secundário",
+   "E": "criptoativo emitido de forma descentralizada, sem lastro em moeda nacional"
+  },
+  "gabarito": "B",
+  "justificativa": "A denominação em moeda nacional é elemento da definição e distingue a moeda eletrônica dos criptoativos. Os recursos correspondentes devem ser mantidos segregados pela instituição de pagamento.",
+  "nivel": 3,
+  "verbetes": [
+   "arranjos-de-pagamento",
+   "meios-de-pagamento"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-048",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Meios de pagamento e Pix",
+  "assunto": "Pix Automático e recorrência",
+  "enunciado": "A funcionalidade de pagamentos recorrentes por Pix destina-se a:",
+  "alternativas": {
+   "A": "assegurar crédito rotativo automático ao pagador",
+   "B": "transferir a responsabilidade pela cobrança ao Banco Central",
+   "C": "substituir integralmente a emissão de boletos bancários no país",
+   "D": "permitir a cobrança periódica de valores mediante autorização prévia do pagador, com liquidação instantânea a cada vencimento",
+   "E": "autorizar débitos sem qualquer manifestação do titular da conta"
+  },
+  "gabarito": "D",
+  "justificativa": "A autorização prévia e revogável pelo pagador é requisito da funcionalidade, que compete com o débito automático tradicional ao alcançar também usuários sem relacionamento bancário prévio com o recebedor.",
+  "nivel": 3,
+  "verbetes": [
+   "pix",
+   "meios-de-pagamento"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-049",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Mercado de capitais e investimentos",
+  "assunto": "Mercado primário e secundário",
+  "enunciado": "No mercado de capitais, a distinção entre mercado primário e secundário reside em que, no mercado primário:",
+  "alternativas": {
+   "A": "as operações são liquidadas fora dos sistemas de compensação",
+   "B": "os recursos da negociação ingressam no caixa da companhia emissora, por se tratar da colocação inicial dos títulos",
+   "C": "os títulos são negociados entre investidores, sem repercussão no caixa da emissora",
+   "D": "somente investidores institucionais podem participar",
+   "E": "negociam-se exclusivamente títulos públicos federais"
+  },
+  "gabarito": "B",
+  "justificativa": "No mercado secundário a negociação ocorre entre investidores e confere liquidez aos papéis, sem que a companhia receba novos recursos. É a existência desse mercado que viabiliza as emissões primárias.",
+  "nivel": 1,
+  "verbetes": [
+   "mercado-de-capitais"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-050",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Mercado de capitais e investimentos",
+  "assunto": "Ações ordinárias e preferenciais",
+  "enunciado": "As ações preferenciais caracterizam-se, em regra, por:",
+  "alternativas": {
+   "A": "garantir rendimento fixo independentemente dos resultados da companhia",
+   "B": "ser conversíveis obrigatoriamente em debêntures",
+   "C": "representar dívida da companhia perante o acionista",
+   "D": "conferir preferência na distribuição de dividendos ou no reembolso do capital, sem direito a voto nas assembleias",
+   "E": "assegurar direito a voto ampliado nas deliberações sociais"
+  },
+  "gabarito": "D",
+  "justificativa": "A ação representa participação no capital, e não dívida. A legislação limita a proporção de ações preferenciais sem voto no total das ações emitidas por companhia aberta.",
+  "nivel": 1,
+  "verbetes": [
+   "mercado-de-capitais",
+   "acoes"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-051",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Mercado de capitais e investimentos",
+  "assunto": "Debêntures",
+  "enunciado": "As debêntures constituem:",
+  "alternativas": {
+   "A": "certificados de depósito emitidos por bancos comerciais",
+   "B": "títulos representativos de participação no capital social da emissora",
+   "C": "cotas de fundos de investimento imobiliário",
+   "D": "contratos derivativos negociados em mercado futuro",
+   "E": "títulos representativos de dívida emitidos por sociedades anônimas para captação de recursos de médio e longo prazos"
+  },
+  "gabarito": "E",
+  "justificativa": "O debenturista é credor, e não sócio, da companhia. As debêntures podem prever garantias reais, flutuantes, quirografárias ou subordinadas, o que altera a posição do credor em caso de liquidação.",
+  "nivel": 1,
+  "verbetes": [
+   "mercado-de-capitais",
+   "titulos-de-renda-fixa"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-052",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Mercado de capitais e investimentos",
+  "assunto": "Juros sobre capital próprio",
+  "enunciado": "Os juros sobre capital próprio distinguem-se dos dividendos porque:",
+  "alternativas": {
+   "A": "são isentos de tributação tanto para a companhia quanto para o acionista",
+   "B": "são dedutíveis como despesa na apuração do lucro tributável da companhia e sofrem retenção de imposto de renda na fonte do acionista",
+   "C": "somente podem ser pagos a acionistas preferenciais",
+   "D": "constituem obrigação legal mínima de distribuição de resultados",
+   "E": "correspondem à devolução do capital investido pelo acionista"
+  },
+  "gabarito": "B",
+  "justificativa": "A dedutibilidade explica o interesse das companhias por essa forma de remuneração. Do ponto de vista do acionista pessoa física, a retenção na fonte contrasta com o tratamento historicamente dado aos dividendos.",
+  "nivel": 2,
+  "verbetes": [
+   "acoes",
+   "mercado-de-capitais"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-053",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Mercado de capitais e investimentos",
+  "assunto": "Renda fixa e renda variável",
+  "enunciado": "A classificação de um investimento como renda fixa significa que:",
+  "alternativas": {
+   "A": "o investidor participa dos resultados da empresa emissora",
+   "B": "a rentabilidade é obrigatoriamente prefixada",
+   "C": "as regras de remuneração são conhecidas no momento da aplicação, ainda que o valor final possa variar em títulos pós-fixados",
+   "D": "o valor de resgate é sempre idêntico ao valor aplicado",
+   "E": "não há qualquer risco associado à operação"
+  },
+  "gabarito": "C",
+  "justificativa": "Renda fixa não equivale a ausência de risco: subsistem os riscos de crédito do emissor e de mercado, este último capaz de gerar perdas em resgates antecipados de títulos prefixados.",
+  "nivel": 2,
+  "verbetes": [
+   "titulos-de-renda-fixa",
+   "mercado-de-capitais"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-054",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Mercado de capitais e investimentos",
+  "assunto": "Títulos públicos federais",
+  "enunciado": "Entre os títulos públicos federais disponíveis ao investidor pessoa física, aquele cuja remuneração acompanha a taxa básica de juros é:",
+  "alternativas": {
+   "A": "a Letra do Tesouro Nacional",
+   "B": "a debênture incentivada",
+   "C": "o Certificado de Depósito Bancário",
+   "D": "a Nota do Tesouro Nacional série B",
+   "E": "a Letra Financeira do Tesouro"
+  },
+  "gabarito": "E",
+  "justificativa": "A Letra do Tesouro Nacional é prefixada e a Nota do Tesouro Nacional série B é indexada à inflação acrescida de juros reais. Apenas o título pós-fixado à taxa básica praticamente não sofre oscilação negativa em resgates antecipados.",
+  "nivel": 2,
+  "verbetes": [
+   "titulos-de-renda-fixa",
+   "mercado-de-capitais"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-055",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Mercado de capitais e investimentos",
+  "assunto": "Oferta pública inicial",
+  "enunciado": "A operação por meio da qual uma companhia passa a ter suas ações negociadas publicamente pela primeira vez denomina-se:",
+  "alternativas": {
+   "A": "operação de fusão por incorporação",
+   "B": "grupamento de ações",
+   "C": "fechamento de capital",
+   "D": "oferta pública inicial de distribuição de ações",
+   "E": "recompra de ações em tesouraria"
+  },
+  "gabarito": "D",
+  "justificativa": "A oferta submete-se a registro na Comissão de Valores Mobiliários e exige a intermediação de instituição integrante do sistema de distribuição de valores mobiliários.",
+  "nivel": 2,
+  "verbetes": [
+   "mercado-de-capitais",
+   "acoes"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-056",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Mercado de capitais e investimentos",
+  "assunto": "Perfil do investidor",
+  "enunciado": "A análise de perfil do investidor, conhecida como suitability, tem por finalidade:",
+  "alternativas": {
+   "A": "transferir ao cliente a responsabilidade por eventuais perdas",
+   "B": "assegurar a rentabilidade mínima da carteira recomendada",
+   "C": "dispensar a prestação de informações sobre riscos",
+   "D": "classificar os clientes por volume de recursos disponíveis, apenas",
+   "E": "verificar a adequação dos produtos recomendados ao objetivo, à situação financeira e ao conhecimento do cliente"
+  },
+  "gabarito": "E",
+  "justificativa": "Trata-se de dever da instituição, e não de mera formalidade. Recomendar produto incompatível com o perfil identificado configura violação regulatória, ainda que o cliente concorde com a aplicação.",
+  "nivel": 2,
+  "verbetes": [
+   "mercado-de-capitais",
+   "fundos-de-investimento"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-057",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Mercado de capitais e investimentos",
+  "assunto": "Diversificação de carteira",
+  "enunciado": "A diversificação de uma carteira de investimentos tem por efeito principal:",
+  "alternativas": {
+   "A": "assegurar rentabilidade superior à média do mercado",
+   "B": "dispensar a análise de perfil do investidor",
+   "C": "aumentar o risco total em razão do maior número de ativos",
+   "D": "reduzir o risco específico dos ativos, sem eliminar o risco de mercado que afeta o conjunto do sistema",
+   "E": "eliminar integralmente todos os riscos da carteira"
+  },
+  "gabarito": "D",
+  "justificativa": "O risco não diversificável, também chamado sistemático, decorre de fatores que afetam toda a economia, como variações de juros e câmbio, e por isso permanece mesmo em carteiras amplamente distribuídas.",
+  "nivel": 2,
+  "verbetes": [
+   "mercado-de-capitais",
+   "fundos-de-investimento"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-058",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Mercado de capitais e investimentos",
+  "assunto": "Modalidades de underwriting",
+  "enunciado": "Na modalidade de garantia firme de subscrição, a instituição intermediária:",
+  "alternativas": {
+   "A": "isenta-se de qualquer responsabilidade sobre o resultado da oferta",
+   "B": "obriga-se apenas a empregar seus melhores esforços na colocação",
+   "C": "compromete-se a subscrever os valores mobiliários não colocados junto ao público, assumindo o risco da operação",
+   "D": "adquire previamente a totalidade da emissão sem possibilidade de revenda",
+   "E": "atua exclusivamente como custodiante dos títulos emitidos"
+  },
+  "gabarito": "C",
+  "justificativa": "Na colocação por melhores esforços o risco permanece com a emissora. A garantia firme assegura à companhia o volume integral de recursos, razão pela qual implica remuneração superior ao intermediário.",
+  "nivel": 3,
+  "verbetes": [
+   "mercado-de-capitais"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-059",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Mercado de capitais e investimentos",
+  "assunto": "Governança corporativa",
+  "enunciado": "A adesão de companhia a segmento especial de listagem com exigências superiores às da legislação, como a atribuição de direito de voto a todas as ações, tem por objetivo:",
+  "alternativas": {
+   "A": "dispensar a companhia do registro na Comissão de Valores Mobiliários",
+   "B": "eliminar a obrigatoriedade de divulgação de demonstrações financeiras",
+   "C": "elevar a tributação incidente sobre os dividendos distribuídos",
+   "D": "restringir a negociação de suas ações a investidores qualificados",
+   "E": "reduzir a assimetria de informação e o risco percebido pelo investidor, o que tende a diminuir o custo de captação da companhia"
+  },
+  "gabarito": "E",
+  "justificativa": "Compromissos adicionais de governança, como conselho independente e regras de tag along, sinalizam menor risco de expropriação do acionista minoritário e refletem-se no preço de emissão dos papéis.",
+  "nivel": 3,
+  "verbetes": [
+   "mercado-de-capitais",
+   "acoes"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-060",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Mercado de capitais e investimentos",
+  "assunto": "Marcação a mercado",
+  "enunciado": "A marcação a mercado dos ativos que compõem a carteira de um fundo de investimento consiste em:",
+  "alternativas": {
+   "A": "projetar o valor futuro dos ativos até o vencimento",
+   "B": "considerar apenas o valor dos ativos de renda fixa",
+   "C": "registrar os ativos permanentemente pelo preço de aquisição",
+   "D": "aplicar rentabilidade média histórica aos ativos da carteira",
+   "E": "atualizar diariamente o valor dos ativos conforme os preços praticados no mercado, de modo que a cota reflita o valor de realização da carteira"
+  },
+  "gabarito": "E",
+  "justificativa": "A prática impede a transferência de riqueza entre cotistas: sem ela, quem resgatasse em momento de desvalorização levaria valor superior ao real, prejudicando os que permanecessem no fundo.",
+  "nivel": 3,
+  "verbetes": [
+   "fundos-de-investimento",
+   "mercado-de-capitais"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-061",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Crédito, garantias e inadimplência",
+  "assunto": "Elementos da análise de crédito",
+  "enunciado": "Na análise tradicional de crédito, o elemento denominado caráter refere-se:",
+  "alternativas": {
+   "A": "ao patrimônio líquido registrado em balanço",
+   "B": "ao histórico de cumprimento de obrigações e à idoneidade do tomador",
+   "C": "aos bens oferecidos em garantia da operação",
+   "D": "à situação econômica do setor em que o tomador atua",
+   "E": "à capacidade de geração de receitas do tomador"
+  },
+  "gabarito": "B",
+  "justificativa": "Os demais elementos clássicos são capacidade, capital, colateral e condições. O caráter é considerado o mais relevante, por refletir a disposição de pagar, e não apenas a possibilidade de fazê-lo.",
+  "nivel": 1,
+  "verbetes": [
+   "credito-bancario",
+   "analise-de-credito"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-062",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Crédito, garantias e inadimplência",
+  "assunto": "Garantias pessoais e reais",
+  "enunciado": "Constituem exemplos de garantia real em operações de crédito:",
+  "alternativas": {
+   "A": "o aval e a fiança",
+   "B": "o seguro de vida e o título de capitalização",
+   "C": "a nota promissória e a duplicata",
+   "D": "a carta de recomendação e a declaração de idoneidade",
+   "E": "o penhor, a hipoteca e a alienação fiduciária"
+  },
+  "gabarito": "E",
+  "justificativa": "As garantias reais vinculam bens determinados ao cumprimento da obrigação. Aval e fiança são garantias pessoais, também chamadas fidejussórias, que se apoiam no patrimônio geral do garantidor.",
+  "nivel": 1,
+  "verbetes": [
+   "garantias",
+   "credito-bancario"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-063",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Crédito, garantias e inadimplência",
+  "assunto": "Spread bancário",
+  "enunciado": "O spread bancário corresponde:",
+  "alternativas": {
+   "A": "ao percentual de recolhimento compulsório sobre os depósitos",
+   "B": "à diferença entre a taxa cobrada nas operações de crédito e o custo de captação dos recursos pela instituição",
+   "C": "à margem mínima de capital exigida pela regulação prudencial",
+   "D": "ao total de juros pagos pelo tomador ao longo do contrato",
+   "E": "à taxa básica de juros definida pelo comitê de política monetária"
+  },
+  "gabarito": "B",
+  "justificativa": "O spread remunera a instituição e cobre inadimplência esperada, tributos, despesas administrativas e margem de lucro. A inadimplência costuma ser apontada como um de seus componentes mais relevantes.",
+  "nivel": 1,
+  "verbetes": [
+   "credito-bancario"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-064",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Crédito, garantias e inadimplência",
+  "assunto": "Aval e fiança",
+  "enunciado": "A distinção entre aval e fiança reside em que o aval:",
+  "alternativas": {
+   "A": "somente pode ser prestado por instituição financeira",
+   "B": "depende sempre de outorga do cônjuge, independentemente do regime de bens",
+   "C": "é prestado em contrato e possui natureza acessória em relação à obrigação principal",
+   "D": "exige a vinculação de bem determinado do garantidor",
+   "E": "é prestado em título de crédito, tem natureza autônoma e não admite benefício de ordem"
+  },
+  "gabarito": "E",
+  "justificativa": "A autonomia significa que o avalista responde ainda que a obrigação avalizada seja nula por vício que não o de forma. A fiança, por ser acessória, extingue-se com a obrigação principal.",
+  "nivel": 2,
+  "verbetes": [
+   "garantias"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-065",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Crédito, garantias e inadimplência",
+  "assunto": "Alienação fiduciária em garantia",
+  "enunciado": "Na alienação fiduciária em garantia:",
+  "alternativas": {
+   "A": "o devedor transfere ao credor a propriedade resolúvel do bem, conservando a posse direta até a quitação da dívida",
+   "B": "a propriedade permanece integralmente com o devedor",
+   "C": "não há vinculação de bem específico à dívida",
+   "D": "o credor assume a posse direta do bem durante toda a vigência do contrato",
+   "E": "o bem é entregue a terceiro depositário até o vencimento"
+  },
+  "gabarito": "A",
+  "justificativa": "A propriedade é resolúvel porque se extingue automaticamente com o pagamento, retornando ao devedor. A estrutura confere ao credor posição mais forte que a do titular de penhor ou hipoteca.",
+  "nivel": 2,
+  "verbetes": [
+   "garantias",
+   "credito-bancario"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-066",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Crédito, garantias e inadimplência",
+  "assunto": "Classificação de risco das operações",
+  "enunciado": "A regulamentação que disciplina a classificação das operações de crédito por níveis de risco determina que a instituição:",
+  "alternativas": {
+   "A": "dispense a provisão quando houver garantia real",
+   "B": "reavalie o risco somente no encerramento do exercício",
+   "C": "classifique todas as operações em nível único de risco",
+   "D": "classifique cada operação em níveis de risco e constitua provisão proporcional, revisando a classificação em função do atraso verificado",
+   "E": "constitua provisão apenas após o ajuizamento da cobrança judicial"
+  },
+  "gabarito": "D",
+  "justificativa": "A provisão antecipa contabilmente a perda esperada, preservando a solidez da instituição. O agravamento da classificação acompanha as faixas de atraso, independentemente da existência de garantias.",
+  "nivel": 2,
+  "verbetes": [
+   "credito-bancario",
+   "analise-de-credito"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-067",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Crédito, garantias e inadimplência",
+  "assunto": "Cadastro positivo",
+  "enunciado": "O cadastro positivo, no sistema brasileiro de informações de crédito, caracteriza-se por:",
+  "alternativas": {
+   "A": "registrar exclusivamente as dívidas vencidas e não pagas",
+   "B": "reunir o histórico de pagamentos adimplidos do consumidor, permitindo avaliação de risco mais precisa e potencial redução de taxas para bons pagadores",
+   "C": "ser acessível a qualquer pessoa mediante simples requerimento",
+   "D": "impedir a concessão de crédito a quem nele não esteja inscrito",
+   "E": "substituir integralmente a análise de capacidade de pagamento"
+  },
+  "gabarito": "B",
+  "justificativa": "O registro de inadimplências constitui o cadastro negativo. A lógica do cadastro positivo é permitir que o bom histórico funcione como ativo do consumidor na negociação de condições de crédito.",
+  "nivel": 2,
+  "verbetes": [
+   "analise-de-credito",
+   "credito-bancario"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-068",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Crédito, garantias e inadimplência",
+  "assunto": "Superendividamento",
+  "enunciado": "A legislação brasileira sobre prevenção e tratamento do superendividamento estabelece que:",
+  "alternativas": {
+   "A": "a repactuação depende exclusivamente da vontade do credor",
+   "B": "o conceito alcança também dívidas contraídas mediante fraude do consumidor",
+   "C": "é assegurado ao consumidor o direito à repactuação de dívidas com preservação do mínimo existencial, vedadas práticas de assédio de consumo na oferta de crédito",
+   "D": "todas as dívidas do consumidor superendividado são automaticamente perdoadas",
+   "E": "o superendividamento impede definitivamente novas concessões de crédito"
+  },
+  "gabarito": "C",
+  "justificativa": "A lei alcança dívidas contraídas de boa-fé e exclui as decorrentes de fraude ou de aquisição de bens de luxo. A preservação do mínimo existencial impede que a repactuação comprometa a subsistência do devedor.",
+  "nivel": 3,
+  "verbetes": [
+   "credito-bancario"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-069",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Crédito, garantias e inadimplência",
+  "assunto": "Custo Efetivo Total",
+  "enunciado": "A exigência de informação do Custo Efetivo Total ao cliente, nas operações de crédito, destina-se a:",
+  "alternativas": {
+   "A": "revelar o custo integral da operação, incluindo juros, tarifas, tributos e seguros, permitindo comparação entre ofertas",
+   "B": "informar apenas a taxa nominal de juros contratada",
+   "C": "indicar o limite máximo de crédito disponível ao cliente",
+   "D": "estimar a rentabilidade da aplicação para o banco",
+   "E": "substituir a divulgação do valor das prestações"
+  },
+  "gabarito": "A",
+  "justificativa": "A taxa de juros isolada não permite comparação, pois operações com juros semelhantes podem ter encargos acessórios muito distintos. A informação deve ser prestada antes da contratação.",
+  "nivel": 3,
+  "verbetes": [
+   "credito-bancario"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-070",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Crédito, garantias e inadimplência",
+  "assunto": "Risco de crédito e concentração",
+  "enunciado": "A concentração da carteira de crédito de uma instituição em poucos tomadores ou em um único setor econômico:",
+  "alternativas": {
+   "A": "amplia a exposição ao risco, razão pela qual a regulação prudencial estabelece limites de exposição por cliente e exige monitoramento da concentração",
+   "B": "é irrelevante do ponto de vista regulatório",
+   "C": "é vedada em qualquer hipótese pela legislação",
+   "D": "elimina a necessidade de constituição de provisões",
+   "E": "reduz o risco total, por facilitar o acompanhamento dos tomadores"
+  },
+  "gabarito": "A",
+  "justificativa": "A lógica é a mesma da diversificação de investimentos: eventos que afetam um setor atingem simultaneamente todos os tomadores nele concentrados, elevando a perda potencial da instituição.",
+  "nivel": 3,
+  "verbetes": [
+   "credito-bancario",
+   "analise-de-credito"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-071",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Prevenção à lavagem de dinheiro",
+  "assunto": "Conceito de lavagem de dinheiro",
+  "enunciado": "A lavagem de dinheiro consiste em:",
+  "alternativas": {
+   "A": "realizar operações de câmbio sem registro no sistema oficial",
+   "B": "movimentar recursos entre contas de um mesmo titular",
+   "C": "ocultar ou dissimular a natureza, origem, localização, disposição, movimentação ou propriedade de bens, direitos ou valores provenientes de infração penal",
+   "D": "deixar de recolher tributos devidos sobre operações financeiras",
+   "E": "conceder crédito sem observância das normas prudenciais"
+  },
+  "gabarito": "C",
+  "justificativa": "O núcleo do tipo é a ocultação ou dissimulação da origem ilícita. Após alteração legislativa, qualquer infração penal pode figurar como antecedente, tendo sido eliminado o rol taxativo anterior.",
+  "nivel": 1,
+  "verbetes": [
+   "pld-ft"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-072",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Prevenção à lavagem de dinheiro",
+  "assunto": "Fases da lavagem",
+  "enunciado": "As fases classicamente identificadas no processo de lavagem de dinheiro são:",
+  "alternativas": {
+   "A": "prevenção, detecção e punição",
+   "B": "captação, aplicação e resgate",
+   "C": "emissão, circulação e liquidação",
+   "D": "colocação, ocultação e integração",
+   "E": "identificação, registro e comunicação"
+  },
+  "gabarito": "D",
+  "justificativa": "Na colocação os recursos ingressam no sistema financeiro; na ocultação, sucessivas operações dificultam o rastreamento; na integração, os valores retornam à economia com aparência lícita.",
+  "nivel": 1,
+  "verbetes": [
+   "pld-ft"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-073",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Prevenção à lavagem de dinheiro",
+  "assunto": "Unidade de inteligência financeira",
+  "enunciado": "O órgão brasileiro responsável por receber, examinar e identificar ocorrências suspeitas de atividades ilícitas relacionadas à lavagem de dinheiro é:",
+  "alternativas": {
+   "A": "a Superintendência de Seguros Privados",
+   "B": "o Conselho Monetário Nacional",
+   "C": "o Tribunal de Contas da União",
+   "D": "a Comissão de Valores Mobiliários",
+   "E": "o Conselho de Controle de Atividades Financeiras"
+  },
+  "gabarito": "E",
+  "justificativa": "O órgão exerce a função de unidade de inteligência financeira do país, produzindo relatórios que subsidiam autoridades de investigação, sem exercer atribuição policial ou judicial.",
+  "nivel": 1,
+  "verbetes": [
+   "pld-ft",
+   "coaf"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-074",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Prevenção à lavagem de dinheiro",
+  "assunto": "Conheça seu cliente",
+  "enunciado": "O procedimento conhecido como conheça seu cliente exige que a instituição:",
+  "alternativas": {
+   "A": "identifique o cliente, qualifique-o e mantenha atualizadas as informações sobre sua atividade e compatibilidade patrimonial com as operações realizadas",
+   "B": "delegue integralmente a identificação a correspondentes bancários",
+   "C": "limite-se a coletar cópia de documento de identidade na abertura da conta",
+   "D": "verifique a identidade apenas em operações acima de determinado valor",
+   "E": "dispense a atualização cadastral após o primeiro ano de relacionamento"
+  },
+  "gabarito": "A",
+  "justificativa": "A compatibilidade entre o perfil declarado e a movimentação efetiva é o parâmetro que permite identificar atipicidades. Cadastro desatualizado inviabiliza essa comparação e é apontado como falha recorrente em fiscalizações.",
+  "nivel": 2,
+  "verbetes": [
+   "pld-ft"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-075",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Prevenção à lavagem de dinheiro",
+  "assunto": "Comunicação de operações",
+  "enunciado": "Ao identificar operação que apresente indícios de lavagem de dinheiro, a instituição financeira deve:",
+  "alternativas": {
+   "A": "aguardar determinação judicial antes de qualquer comunicação",
+   "B": "comunicar a ocorrência ao órgão competente, abstendo-se de dar ciência do fato ao cliente",
+   "C": "encerrar imediatamente a conta e devolver os recursos ao titular",
+   "D": "registrar a suspeita apenas em controle interno, sem comunicação externa",
+   "E": "informar previamente o cliente e solicitar sua justificativa por escrito"
+  },
+  "gabarito": "B",
+  "justificativa": "A vedação de dar ciência ao cliente preserva a eficácia da investigação. A comunicação de boa-fé não acarreta responsabilidade civil ou administrativa para a instituição ou seus prepostos.",
+  "nivel": 2,
+  "verbetes": [
+   "pld-ft",
+   "coaf"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-076",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Prevenção à lavagem de dinheiro",
+  "assunto": "Pessoas expostas politicamente",
+  "enunciado": "O tratamento diferenciado dispensado às pessoas expostas politicamente na prevenção à lavagem de dinheiro justifica-se porque:",
+  "alternativas": {
+   "A": "essas pessoas estão impedidas de manter relacionamento com instituições financeiras",
+   "B": "o sigilo bancário não se aplica a essa categoria",
+   "C": "a posição ocupada amplia o risco de envolvimento em atos de corrupção, exigindo diligência reforçada e aprovação em nível hierárquico superior para o relacionamento",
+   "D": "suas operações são presumidamente ilícitas",
+   "E": "a legislação lhes veda a realização de operações de crédito"
+  },
+  "gabarito": "C",
+  "justificativa": "A diligência reforçada não implica presunção de ilicitude nem impedimento de relacionamento. A condição estende-se a familiares e estreitos colaboradores e persiste por prazo determinado após o exercício do cargo.",
+  "nivel": 2,
+  "verbetes": [
+   "pld-ft"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-077",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Prevenção à lavagem de dinheiro",
+  "assunto": "Abordagem baseada em risco",
+  "enunciado": "A adoção de abordagem baseada em risco na política de prevenção à lavagem de dinheiro significa que a instituição deve:",
+  "alternativas": {
+   "A": "concentrar os controles exclusivamente em operações de grande valor",
+   "B": "transferir a avaliação de risco ao órgão supervisor",
+   "C": "aplicar controles idênticos a todos os clientes e operações",
+   "D": "avaliar e classificar clientes, produtos, canais e regiões conforme o risco associado, calibrando a intensidade dos controles a cada nível identificado",
+   "E": "eliminar controles em relacionamentos de longa duração"
+  },
+  "gabarito": "D",
+  "justificativa": "A calibragem dos controles permite alocar esforço onde o risco é maior. Controles uniformes tendem a ser simultaneamente insuficientes nos casos críticos e excessivos nos de baixo risco.",
+  "nivel": 2,
+  "verbetes": [
+   "pld-ft"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-078",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Prevenção à lavagem de dinheiro",
+  "assunto": "Infração penal antecedente",
+  "enunciado": "Após a alteração promovida na legislação brasileira sobre lavagem de dinheiro, o crime antecedente:",
+  "alternativas": {
+   "A": "limita-se aos crimes contra a administração pública",
+   "B": "precisa ter sido praticado no território nacional",
+   "C": "restringe-se ao tráfico de drogas e ao terrorismo",
+   "D": "pode ser qualquer infração penal, tendo sido suprimido o rol taxativo previsto na redação original da lei",
+   "E": "deve necessariamente ter sido objeto de condenação transitada em julgado"
+  },
+  "gabarito": "D",
+  "justificativa": "A ampliação alcançou inclusive contravenções penais. A punição por lavagem independe de julgamento da infração antecedente, bastando a existência de indícios suficientes de sua ocorrência.",
+  "nivel": 3,
+  "verbetes": [
+   "pld-ft"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "bnc-079",
+  "materia": "Conhecimentos Bancários e Mercado Financeiro",
+  "tema": "Prevenção à lavagem de dinheiro",
+  "assunto": "Responsabilidade da instituição",
+  "enunciado": "O descumprimento pelas instituições financeiras das obrigações de identificação de clientes, manutenção de registros e comunicação de operações sujeita-as a:",
+  "alternativas": {
+   "A": "responsabilização exclusivamente criminal de seus dirigentes",
+   "B": "sanções administrativas aplicáveis pelo órgão supervisor, que podem alcançar advertência, multa, inabilitação temporária e cassação da autorização de funcionamento",
+   "C": "nenhuma sanção, por se tratar de obrigação meramente indicativa",
+   "D": "sanções aplicáveis apenas quando comprovada a ocorrência efetiva de lavagem",
+   "E": "apenas advertência formal, sem outras consequências"
+  },
+  "gabarito": "B",
+  "justificativa": "As sanções incidem sobre o descumprimento do dever de controle em si, independentemente da comprovação de que houve lavagem, o que reforça o caráter preventivo do sistema.",
+  "nivel": 3,
+  "verbetes": [
+   "pld-ft"
+  ],
+  "banca_estilo": "cesgranrio",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "Banco do Brasil",
+   "Caixa"
+  ],
+  "criado_em": "2026-08-20"
+ }
+]

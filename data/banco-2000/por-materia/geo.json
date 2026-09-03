@@ -1,0 +1,1317 @@
+[
+ {
+  "id": "geo-001",
+  "materia": "Geografia do Brasil",
+  "tema": "Território, regionalização e o papel do IBGE",
+  "assunto": "Extensão e posição do território",
+  "enunciado": "Quanto à posição do território brasileiro no globo, é correto afirmar que o país:",
+  "alternativas": {
+   "A": "situa-se integralmente no hemisfério norte",
+   "B": "é cortado pela linha do Equador ao norte e pelo Trópico de Capricórnio ao sul, situando-se predominantemente no hemisfério sul e na zona intertropical",
+   "C": "não é cortado por nenhuma linha imaginária de referência",
+   "D": "localiza-se integralmente na zona temperada do sul",
+   "E": "é cortado apenas pelo Trópico de Câncer"
+  },
+  "gabarito": "B",
+  "justificativa": "A posição intertropical predominante explica o predomínio de climas quentes e a existência de apenas uma pequena porção em zona temperada, ao sul do Trópico de Capricórnio.",
+  "nivel": 1,
+  "verbetes": [
+   "territorio-brasileiro"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-002",
+  "materia": "Geografia do Brasil",
+  "tema": "Território, regionalização e o papel do IBGE",
+  "assunto": "Divisão regional oficial",
+  "enunciado": "A divisão regional oficial do Brasil adotada pelo IBGE compreende:",
+  "alternativas": {
+   "A": "cinco grandes regiões: Norte, Nordeste, Centro-Oeste, Sudeste e Sul",
+   "B": "vinte e sete unidades regionais correspondentes às unidades federativas",
+   "C": "seis regiões delimitadas por bacias hidrográficas",
+   "D": "quatro macrorregiões definidas por critérios climáticos",
+   "E": "três regiões geoeconômicas: Amazônia, Nordeste e Centro-Sul"
+  },
+  "gabarito": "A",
+  "justificativa": "A divisão em três regiões geoeconômicas, proposta por Pedro Geiger, é classificação alternativa fundada em critérios de ocupação e economia, e não a divisão oficial adotada para fins estatísticos.",
+  "nivel": 1,
+  "verbetes": [
+   "regionalizacao",
+   "ibge-instituicao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-003",
+  "materia": "Geografia do Brasil",
+  "tema": "Território, regionalização e o papel do IBGE",
+  "assunto": "Atribuições do IBGE",
+  "enunciado": "Entre as atribuições institucionais do IBGE inclui-se:",
+  "alternativas": {
+   "A": "a produção de estatísticas e a elaboração da base cartográfica e da malha territorial do país, incluindo a realização dos censos",
+   "B": "a fiscalização tributária das atividades econômicas",
+   "C": "o registro civil de nascimentos e óbitos",
+   "D": "a formulação da política econômica nacional",
+   "E": "a concessão de licenças ambientais para empreendimentos"
+  },
+  "gabarito": "A",
+  "justificativa": "O instituto também é responsável pela divisão territorial oficial, pelo cálculo de índices como o de preços ao consumidor amplo e por pesquisas domiciliares contínuas.",
+  "nivel": 1,
+  "verbetes": [
+   "ibge-instituicao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-004",
+  "materia": "Geografia do Brasil",
+  "tema": "Território, regionalização e o papel do IBGE",
+  "assunto": "Fusos horários",
+  "enunciado": "O território brasileiro, considerando as ilhas oceânicas, distribui-se por:",
+  "alternativas": {
+   "A": "dois fusos horários",
+   "B": "um único fuso horário",
+   "C": "quatro fusos horários",
+   "D": "oito fusos horários",
+   "E": "seis fusos horários"
+  },
+  "gabarito": "C",
+  "justificativa": "A grande extensão longitudinal explica a multiplicidade de fusos. O horário de Brasília corresponde ao fuso que abrange a maior parte da população e serve de referência oficial para o país.",
+  "nivel": 1,
+  "verbetes": [
+   "territorio-brasileiro"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-005",
+  "materia": "Geografia do Brasil",
+  "tema": "Território, regionalização e o papel do IBGE",
+  "assunto": "Regiões com maior número de unidades federativas",
+  "enunciado": "A região brasileira que reúne o maior número de unidades da federação é:",
+  "alternativas": {
+   "A": "o Sul, com três estados",
+   "B": "o Nordeste, com nove estados",
+   "C": "o Norte, com sete estados",
+   "D": "o Sudeste, com quatro estados",
+   "E": "o Centro-Oeste, com três estados e o Distrito Federal"
+  },
+  "gabarito": "B",
+  "justificativa": "O Norte reúne sete estados e é a região de maior extensão territorial; o Nordeste concentra o maior número de unidades federativas, embora com área inferior.",
+  "nivel": 1,
+  "verbetes": [
+   "regionalizacao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-006",
+  "materia": "Geografia do Brasil",
+  "tema": "Território, regionalização e o papel do IBGE",
+  "assunto": "Regiões geográficas imediatas e intermediárias",
+  "enunciado": "As Regiões Geográficas Imediatas e Intermediárias, adotadas pelo IBGE, substituíram:",
+  "alternativas": {
+   "A": "os limites municipais existentes",
+   "B": "as regiões metropolitanas legalmente instituídas",
+   "C": "as cinco grandes regiões brasileiras",
+   "D": "as microrregiões e mesorregiões geográficas, incorporando critérios de articulação em rede e polarização urbana",
+   "E": "as unidades da federação para fins censitários"
+  },
+  "gabarito": "D",
+  "justificativa": "A revisão buscou refletir os fluxos reais de deslocamento da população em busca de bens e serviços, superando o recorte anterior, mais apoiado em critérios de homogeneidade natural e produtiva.",
+  "nivel": 2,
+  "verbetes": [
+   "regionalizacao",
+   "ibge-instituicao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-007",
+  "materia": "Geografia do Brasil",
+  "tema": "Território, regionalização e o papel do IBGE",
+  "assunto": "Amazônia Legal",
+  "enunciado": "A Amazônia Legal, recorte territorial utilizado para fins de planejamento:",
+  "alternativas": {
+   "A": "coincide exatamente com os limites do bioma Amazônia",
+   "B": "abrange integralmente os estados da região Norte, além do Mato Grosso e de parte do Maranhão, não coincidindo com os limites do bioma Amazônia",
+   "C": "constitui uma das cinco grandes regiões oficiais do IBGE",
+   "D": "abrange toda a região Centro-Oeste",
+   "E": "corresponde apenas aos estados do Amazonas e do Pará"
+  },
+  "gabarito": "B",
+  "justificativa": "A não coincidência entre o recorte legal e o bioma é fonte frequente de confusão: parte da Amazônia Legal é ocupada por Cerrado, especialmente no Mato Grosso e no Maranhão.",
+  "nivel": 2,
+  "verbetes": [
+   "territorio-brasileiro",
+   "regionalizacao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-008",
+  "materia": "Geografia do Brasil",
+  "tema": "Território, regionalização e o papel do IBGE",
+  "assunto": "Censo demográfico",
+  "enunciado": "O censo demográfico distingue-se das pesquisas por amostragem porque:",
+  "alternativas": {
+   "A": "utiliza amostra probabilística de domicílios selecionados",
+   "B": "restringe-se às capitais e regiões metropolitanas",
+   "C": "coleta dados exclusivamente por meio de registros administrativos",
+   "D": "investiga a totalidade dos domicílios do país, permitindo desagregação de resultados até os menores recortes territoriais",
+   "E": "é realizado anualmente em todos os municípios"
+  },
+  "gabarito": "D",
+  "justificativa": "A cobertura universal é o que permite produzir informação para bairros e setores censitários, base indispensável para o desenho de políticas públicas em escala local.",
+  "nivel": 2,
+  "verbetes": [
+   "ibge-instituicao",
+   "censo"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-009",
+  "materia": "Geografia do Brasil",
+  "tema": "Território, regionalização e o papel do IBGE",
+  "assunto": "Setor censitário",
+  "enunciado": "O setor censitário, unidade territorial utilizada na coleta de dados do censo, é definido como:",
+  "alternativas": {
+   "A": "o conjunto de municípios que compõem uma região imediata",
+   "B": "o território correspondente a um bairro oficialmente delimitado",
+   "C": "a menor unidade territorial de coleta, com dimensão adequada ao trabalho de um recenseador e limites fisicamente identificáveis",
+   "D": "a unidade de análise dos resultados agregados por estado",
+   "E": "a área de abrangência de um distrito administrativo"
+  },
+  "gabarito": "C",
+  "justificativa": "A definição é operacional: o setor deve ser percorrível por um recenseador no período de coleta, o que explica sua variação de tamanho entre áreas urbanas densas e áreas rurais dispersas.",
+  "nivel": 2,
+  "verbetes": [
+   "censo",
+   "ibge-instituicao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-010",
+  "materia": "Geografia do Brasil",
+  "tema": "Território, regionalização e o papel do IBGE",
+  "assunto": "Fronteiras brasileiras",
+  "enunciado": "Quanto às fronteiras terrestres do Brasil, é correto afirmar que o país:",
+  "alternativas": {
+   "A": "faz fronteira exclusivamente com países integrantes do Mercosul",
+   "B": "não possui fronteira terrestre com países de língua não espanhola",
+   "C": "faz fronteira com todos os países da América do Sul, sem exceção",
+   "D": "faz fronteira com todos os países sul-americanos, exceto Chile e Equador",
+   "E": "limita-se apenas com Argentina, Uruguai e Paraguai"
+  },
+  "gabarito": "D",
+  "justificativa": "O Brasil faz limite com dez países e territórios, incluindo a Guiana Francesa, departamento ultramarino da França, o que confere ao país fronteira com a União Europeia.",
+  "nivel": 2,
+  "verbetes": [
+   "territorio-brasileiro"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-011",
+  "materia": "Geografia do Brasil",
+  "tema": "Território, regionalização e o papel do IBGE",
+  "assunto": "Pesquisas domiciliares contínuas",
+  "enunciado": "As pesquisas domiciliares contínuas realizadas pelo IBGE têm por finalidade principal:",
+  "alternativas": {
+   "A": "acompanhar a evolução de indicadores sociais e do mercado de trabalho em periodicidade menor que a censitária, mediante amostra de domicílios",
+   "B": "registrar os nascimentos e óbitos ocorridos no período",
+   "C": "atualizar a malha municipal do território nacional",
+   "D": "coletar dados exclusivamente sobre produção agropecuária",
+   "E": "substituir integralmente o censo demográfico decenal"
+  },
+  "gabarito": "A",
+  "justificativa": "Censo e pesquisas por amostra são complementares: o censo fornece a base para o desenho amostral e a desagregação territorial fina, e as pesquisas contínuas atualizam os indicadores entre um censo e outro.",
+  "nivel": 2,
+  "verbetes": [
+   "ibge-instituicao",
+   "censo"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-012",
+  "materia": "Geografia do Brasil",
+  "tema": "Território, regionalização e o papel do IBGE",
+  "assunto": "Sigilo estatístico",
+  "enunciado": "As informações prestadas pelos informantes às pesquisas do IBGE:",
+  "alternativas": {
+   "A": "podem ser compartilhadas com órgãos de fiscalização tributária",
+   "B": "ficam disponíveis para consulta pública individualizada",
+   "C": "podem ser usadas para verificar o cumprimento de obrigações legais pelo cidadão",
+   "D": "destinam-se exclusivamente a fins estatísticos e são protegidas por sigilo, não podendo ser objeto de identificação individual nem servir de prova em procedimentos administrativos ou judiciais",
+   "E": "são divulgadas com identificação do informante"
+  },
+  "gabarito": "D",
+  "justificativa": "O sigilo estatístico é condição de confiança e, portanto, de qualidade da informação coletada. Sem essa garantia, a tendência à omissão ou distorção nas respostas comprometeria os resultados.",
+  "nivel": 3,
+  "verbetes": [
+   "ibge-instituicao",
+   "censo"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-013",
+  "materia": "Geografia do Brasil",
+  "tema": "Território, regionalização e o papel do IBGE",
+  "assunto": "Regiões de influência das cidades",
+  "enunciado": "O estudo das regiões de influência das cidades, produzido pelo IBGE, tem por objetivo:",
+  "alternativas": {
+   "A": "identificar a hierarquia urbana e as áreas de polarização exercidas por cada centro, a partir dos fluxos de bens, serviços e informação",
+   "B": "delimitar as bacias hidrográficas do território nacional",
+   "C": "estabelecer as regiões metropolitanas legalmente instituídas",
+   "D": "classificar as cidades por número absoluto de habitantes",
+   "E": "definir os limites administrativos dos municípios brasileiros"
+  },
+  "gabarito": "A",
+  "justificativa": "A hierarquia identificada não coincide necessariamente com o tamanho populacional: cidades de porte médio podem exercer polarização regional expressiva por concentrarem serviços especializados.",
+  "nivel": 3,
+  "verbetes": [
+   "ibge-instituicao",
+   "rede-urbana"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-014",
+  "materia": "Geografia do Brasil",
+  "tema": "Território, regionalização e o papel do IBGE",
+  "assunto": "Critérios de regionalização",
+  "enunciado": "A existência de múltiplas propostas de regionalização do território brasileiro decorre do fato de que:",
+  "alternativas": {
+   "A": "as divisões regionais não têm utilidade analítica",
+   "B": "os limites regionais são determinados exclusivamente por características físicas",
+   "C": "cada órgão público é obrigado a criar sua própria divisão regional",
+   "D": "a divisão oficial é a única cientificamente válida",
+   "E": "toda regionalização depende dos critérios adotados e da finalidade pretendida, não havendo divisão naturalmente dada do espaço"
+  },
+  "gabarito": "E",
+  "justificativa": "Critérios administrativos, econômicos, naturais ou de rede urbana produzem recortes distintos, todos legítimos conforme o uso pretendido. A divisão oficial atende sobretudo à comparabilidade estatística.",
+  "nivel": 3,
+  "verbetes": [
+   "regionalizacao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-015",
+  "materia": "Geografia do Brasil",
+  "tema": "Território, regionalização e o papel do IBGE",
+  "assunto": "Coordenadas e representação cartográfica",
+  "enunciado": "Em um mapa, a escala 1:100.000 indica que:",
+  "alternativas": {
+   "A": "o mapa não permite medições de distância",
+   "B": "a escala é maior que a de um mapa 1:50.000",
+   "C": "cada centímetro no mapa equivale a cem metros no terreno",
+   "D": "o mapa representa uma área de cem mil quilômetros quadrados",
+   "E": "cada unidade de medida no mapa corresponde a cem mil unidades na superfície real"
+  },
+  "gabarito": "E",
+  "justificativa": "Um centímetro nesse mapa corresponde a mil metros no terreno. Quanto maior o denominador, menor a escala e menor o detalhamento representado.",
+  "nivel": 1,
+  "verbetes": [
+   "cartografia"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-016",
+  "materia": "Geografia do Brasil",
+  "tema": "População e demografia",
+  "assunto": "Resultado do Censo 2022",
+  "enunciado": "O Censo Demográfico de 2022 apurou população brasileira de aproximadamente:",
+  "alternativas": {
+   "A": "190 milhões de habitantes",
+   "B": "203 milhões de habitantes",
+   "C": "170 milhões de habitantes",
+   "D": "215 milhões de habitantes",
+   "E": "230 milhões de habitantes"
+  },
+  "gabarito": "B",
+  "justificativa": "O resultado ficou abaixo das projeções prévias, o que levou à revisão das estimativas populacionais e evidenciou desaceleração demográfica mais intensa que a antecipada.",
+  "nivel": 1,
+  "verbetes": [
+   "censo",
+   "demografia"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-017",
+  "materia": "Geografia do Brasil",
+  "tema": "População e demografia",
+  "assunto": "Distribuição espacial da população",
+  "enunciado": "A distribuição da população brasileira pelo território caracteriza-se por:",
+  "alternativas": {
+   "A": "maior densidade demográfica na região Norte",
+   "B": "predomínio da população em áreas rurais",
+   "C": "distribuição homogênea entre todas as regiões",
+   "D": "concentração predominante no interior do Centro-Oeste",
+   "E": "forte concentração na faixa litorânea e no Sudeste, com densidades muito reduzidas em grande parte da região Norte"
+  },
+  "gabarito": "E",
+  "justificativa": "O padrão reflete a história da ocupação, iniciada no litoral, e a posterior concentração industrial no Sudeste. A densidade média nacional oculta contrastes internos muito acentuados.",
+  "nivel": 1,
+  "verbetes": [
+   "demografia",
+   "territorio-brasileiro"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-018",
+  "materia": "Geografia do Brasil",
+  "tema": "População e demografia",
+  "assunto": "Taxa de crescimento populacional",
+  "enunciado": "A taxa de crescimento anual da população brasileira apurada no censo de 2022:",
+  "alternativas": {
+   "A": "situou-se em torno de 0,5% ao ano, a menor registrada desde o início das séries censitárias",
+   "B": "resultou principalmente do aumento da fecundidade",
+   "C": "manteve-se estável em relação às décadas anteriores",
+   "D": "decorreu de imigração internacional em larga escala",
+   "E": "superou 2% ao ano, indicando aceleração demográfica"
+  },
+  "gabarito": "A",
+  "justificativa": "A desaceleração decorre sobretudo da queda sustentada da fecundidade, hoje abaixo do nível de reposição, e não de emigração ou de aumento da mortalidade.",
+  "nivel": 1,
+  "verbetes": [
+   "demografia",
+   "censo"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-019",
+  "materia": "Geografia do Brasil",
+  "tema": "População e demografia",
+  "assunto": "Pirâmide etária",
+  "enunciado": "A transformação observada na pirâmide etária brasileira nas últimas décadas caracteriza-se por:",
+  "alternativas": {
+   "A": "alargamento da base, com aumento proporcional das crianças",
+   "B": "predomínio absoluto da população com menos de quinze anos",
+   "C": "redução da expectativa de vida da população adulta",
+   "D": "estreitamento da base e alargamento do topo, refletindo queda da fecundidade e aumento da longevidade",
+   "E": "estabilidade da estrutura etária ao longo do período"
+  },
+  "gabarito": "D",
+  "justificativa": "A mudança de formato tem repercussão direta sobre a previdência, a demanda por serviços de saúde e o dimensionamento da rede escolar, exigindo readequação das políticas públicas.",
+  "nivel": 1,
+  "verbetes": [
+   "demografia",
+   "transicao-demografica-geo"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-020",
+  "materia": "Geografia do Brasil",
+  "tema": "População e demografia",
+  "assunto": "Densidade demográfica",
+  "enunciado": "A densidade demográfica de um território é obtida:",
+  "alternativas": {
+   "A": "dividindo-se o número de habitantes pela área em quilômetros quadrados",
+   "B": "somando-se a população urbana e a rural",
+   "C": "multiplicando-se a população pela extensão territorial",
+   "D": "subtraindo-se a população rural da população total",
+   "E": "dividindo-se a área pelo número de domicílios"
+  },
+  "gabarito": "A",
+  "justificativa": "Trata-se de medida de distribuição, não de concentração absoluta: um município pequeno e populoso pode apresentar densidade superior à de uma capital extensa.",
+  "nivel": 1,
+  "verbetes": [
+   "demografia"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-021",
+  "materia": "Geografia do Brasil",
+  "tema": "População e demografia",
+  "assunto": "Transição demográfica",
+  "enunciado": "A transição demográfica descreve o processo pelo qual uma população passa:",
+  "alternativas": {
+   "A": "de baixas para altas taxas de natalidade e mortalidade",
+   "B": "de população predominantemente urbana para rural",
+   "C": "de altas taxas de natalidade e mortalidade para taxas baixas de ambas, com fase intermediária de crescimento acelerado",
+   "D": "de estrutura envelhecida para estrutura jovem",
+   "E": "diretamente de crescimento acelerado para decréscimo absoluto"
+  },
+  "gabarito": "C",
+  "justificativa": "O crescimento acelerado da fase intermediária decorre do descompasso temporal: a mortalidade cai primeiro, em razão de avanços sanitários, e a natalidade só recua depois.",
+  "nivel": 2,
+  "verbetes": [
+   "transicao-demografica-geo",
+   "demografia"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-022",
+  "materia": "Geografia do Brasil",
+  "tema": "População e demografia",
+  "assunto": "Taxa de fecundidade",
+  "enunciado": "A taxa de fecundidade total expressa:",
+  "alternativas": {
+   "A": "o número de nascimentos por mil habitantes em determinado ano",
+   "B": "o número médio de filhos que uma mulher teria ao final de seu período reprodutivo, mantidas as condições de fecundidade observadas",
+   "C": "a quantidade de filhos nascidos vivos no ano de referência",
+   "D": "a proporção de mulheres em idade reprodutiva na população",
+   "E": "a diferença entre nascimentos e óbitos no período"
+  },
+  "gabarito": "B",
+  "justificativa": "A taxa de natalidade relaciona nascimentos à população total; a de fecundidade refere-se especificamente às mulheres em idade reprodutiva. O nível de reposição situa-se em torno de dois filhos por mulher.",
+  "nivel": 2,
+  "verbetes": [
+   "demografia"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-023",
+  "materia": "Geografia do Brasil",
+  "tema": "População e demografia",
+  "assunto": "Envelhecimento populacional",
+  "enunciado": "Dados recentes indicam que a proporção de pessoas com sessenta anos ou mais na população brasileira:",
+  "alternativas": {
+   "A": "reduziu-se em razão do aumento da natalidade",
+   "B": "concentra-se exclusivamente nas capitais",
+   "C": "ultrapassou a metade da população total",
+   "D": "permaneceu estável em torno de 5% da população",
+   "E": "cresceu de forma expressiva nas últimas duas décadas, superando 16% da população"
+  },
+  "gabarito": "E",
+  "justificativa": "O ritmo do envelhecimento brasileiro é mais acelerado que o observado historicamente em países desenvolvidos, o que reduz o tempo disponível para adaptar sistemas de saúde e previdência.",
+  "nivel": 2,
+  "verbetes": [
+   "demografia",
+   "transicao-demografica-geo"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-024",
+  "materia": "Geografia do Brasil",
+  "tema": "População e demografia",
+  "assunto": "Migrações internas",
+  "enunciado": "O principal fluxo migratório interno brasileiro ao longo do século XX caracterizou-se pelo deslocamento:",
+  "alternativas": {
+   "A": "de população do Sudeste para a região Nordeste",
+   "B": "de estrangeiros para as áreas rurais do Centro-Oeste",
+   "C": "de população nordestina e de áreas rurais em direção aos centros urbanos, sobretudo do Sudeste",
+   "D": "de habitantes das cidades para o meio rural",
+   "E": "de população do Sul para o Norte, exclusivamente"
+  },
+  "gabarito": "C",
+  "justificativa": "O fluxo respondeu à industrialização concentrada no Sudeste e à mecanização e concentração fundiária no campo. Décadas depois, observou-se migração de retorno e novos destinos, como o Centro-Oeste.",
+  "nivel": 2,
+  "verbetes": [
+   "migracoes-internas",
+   "demografia"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-025",
+  "materia": "Geografia do Brasil",
+  "tema": "População e demografia",
+  "assunto": "População por cor ou raça",
+  "enunciado": "Nas pesquisas do IBGE, a informação sobre cor ou raça é obtida:",
+  "alternativas": {
+   "A": "a partir de registros civis dos entrevistados",
+   "B": "por autodeclaração do informante, entre as categorias branca, preta, parda, amarela e indígena",
+   "C": "por classificação atribuída pelo recenseador",
+   "D": "com base na declaração dos pais do informante",
+   "E": "mediante exame de características físicas"
+  },
+  "gabarito": "B",
+  "justificativa": "A autodeclaração é o método adotado desde o Censo de 1991. Nas análises de desigualdade, as categorias preta e parda costumam ser agregadas sob a designação de população negra.",
+  "nivel": 2,
+  "verbetes": [
+   "demografia",
+   "censo"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-026",
+  "materia": "Geografia do Brasil",
+  "tema": "População e demografia",
+  "assunto": "Razão de dependência",
+  "enunciado": "A razão de dependência, indicador demográfico, relaciona:",
+  "alternativas": {
+   "A": "os nascimentos com os óbitos ocorridos no período",
+   "B": "a população em faixas etárias consideradas dependentes com a população em idade ativa",
+   "C": "a população urbana com a população rural",
+   "D": "a população economicamente ativa com a população desocupada",
+   "E": "o número de domicílios com o número de habitantes"
+  },
+  "gabarito": "B",
+  "justificativa": "A queda da razão de dependência caracteriza o chamado bônus demográfico. No Brasil, a redução do componente jovem já convive com a elevação do componente idoso.",
+  "nivel": 2,
+  "verbetes": [
+   "demografia",
+   "transicao-demografica-geo"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-027",
+  "materia": "Geografia do Brasil",
+  "tema": "População e demografia",
+  "assunto": "Crescimento vegetativo e crescimento total",
+  "enunciado": "A diferença entre crescimento vegetativo e crescimento total de uma população reside em que o crescimento total:",
+  "alternativas": {
+   "A": "aplica-se somente a populações urbanas",
+   "B": "desconsidera a mortalidade infantil",
+   "C": "equivale sempre ao crescimento vegetativo",
+   "D": "considera apenas os nascimentos ocorridos",
+   "E": "incorpora, além do saldo entre nascimentos e óbitos, o saldo migratório do período"
+  },
+  "gabarito": "E",
+  "justificativa": "A distinção é decisiva em recortes territoriais menores: municípios podem apresentar crescimento vegetativo positivo e perda populacional, quando a emigração supera o saldo natural.",
+  "nivel": 2,
+  "verbetes": [
+   "demografia",
+   "migracoes-internas"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-028",
+  "materia": "Geografia do Brasil",
+  "tema": "População e demografia",
+  "assunto": "Consequências do envelhecimento",
+  "enunciado": "O envelhecimento acelerado da população brasileira impõe como principal desafio de política pública:",
+  "alternativas": {
+   "A": "ampliar a rede de creches em detrimento dos serviços de saúde",
+   "B": "reduzir a cobertura dos serviços de atenção básica",
+   "C": "concentrar investimentos exclusivamente no ensino superior",
+   "D": "adequar simultaneamente os sistemas de previdência, saúde e cuidado de longa duração, em prazo mais curto que o experimentado por países que envelheceram antes",
+   "E": "estimular a migração da população idosa para áreas rurais"
+  },
+  "gabarito": "D",
+  "justificativa": "A compressão temporal é o elemento crítico: países que levaram um século para dobrar a proporção de idosos puderam construir instituições gradualmente, alternativa indisponível ao caso brasileiro.",
+  "nivel": 3,
+  "verbetes": [
+   "transicao-demografica-geo",
+   "demografia"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-029",
+  "materia": "Geografia do Brasil",
+  "tema": "População e demografia",
+  "assunto": "Subenumeração censitária",
+  "enunciado": "A subenumeração no censo demográfico refere-se:",
+  "alternativas": {
+   "A": "à contagem duplicada de domicílios visitados",
+   "B": "à omissão de pessoas ou domicílios na coleta, fenômeno que tende a atingir de forma desigual determinados grupos e territórios",
+   "C": "à recusa do informante em declarar sua renda",
+   "D": "à demora na divulgação dos resultados apurados",
+   "E": "ao registro de informações incompletas no questionário"
+  },
+  "gabarito": "B",
+  "justificativa": "Populações em situação de rua, áreas de difícil acesso e domicílios em condomínios fechados apresentam maior risco de omissão, o que exige estratégias específicas de cobertura.",
+  "nivel": 3,
+  "verbetes": [
+   "censo",
+   "ibge-instituicao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-030",
+  "materia": "Geografia do Brasil",
+  "tema": "População e demografia",
+  "assunto": "Projeções populacionais",
+  "enunciado": "As projeções populacionais elaboradas a partir dos dados censitários:",
+  "alternativas": {
+   "A": "dispensam qualquer hipótese sobre o comportamento demográfico",
+   "B": "constituem previsões exatas do contingente populacional futuro",
+   "C": "estimam a evolução futura da população com base em hipóteses sobre fecundidade, mortalidade e migração, sendo revistas à medida que novos dados se tornam disponíveis",
+   "D": "permanecem inalteradas até o censo seguinte",
+   "E": "aplicam-se apenas ao território nacional agregado"
+  },
+  "gabarito": "C",
+  "justificativa": "A revisão das projeções após o Censo de 2022 ilustra o ponto: a fecundidade caiu mais rápido que o suposto, o que obrigou a redução das estimativas anteriormente divulgadas.",
+  "nivel": 3,
+  "verbetes": [
+   "demografia",
+   "censo"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-031",
+  "materia": "Geografia do Brasil",
+  "tema": "Urbanização e rede urbana",
+  "assunto": "Taxa de urbanização",
+  "enunciado": "A taxa de urbanização brasileira, atualmente:",
+  "alternativas": {
+   "A": "vem decrescendo em razão do êxodo urbano",
+   "B": "situa-se abaixo de 50% da população",
+   "C": "é uniforme entre todas as regiões do país",
+   "D": "supera 80% da população total, resultado de processo acelerado ocorrido na segunda metade do século XX",
+   "E": "permanece estável desde o início do século XX"
+  },
+  "gabarito": "D",
+  "justificativa": "O Brasil passou de majoritariamente rural a majoritariamente urbano em poucas décadas, ritmo que ajuda a explicar o déficit de infraestrutura nas periferias das grandes cidades.",
+  "nivel": 1,
+  "verbetes": [
+   "urbanizacao-geo"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-032",
+  "materia": "Geografia do Brasil",
+  "tema": "Urbanização e rede urbana",
+  "assunto": "Conurbação",
+  "enunciado": "Denomina-se conurbação o fenômeno em que:",
+  "alternativas": {
+   "A": "o crescimento urbano ocorre exclusivamente na vertical",
+   "B": "a população urbana se desloca para o meio rural",
+   "C": "áreas urbanas de municípios vizinhos crescem até se encontrarem, formando mancha urbana contínua",
+   "D": "uma cidade concentra todos os serviços de uma região",
+   "E": "municípios se fundem administrativamente em uma única unidade"
+  },
+  "gabarito": "C",
+  "justificativa": "A continuidade física não implica unificação administrativa: os municípios permanecem autônomos, o que torna a gestão de serviços compartilhados um desafio de coordenação intermunicipal.",
+  "nivel": 1,
+  "verbetes": [
+   "urbanizacao-geo",
+   "rede-urbana"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PM SP"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-033",
+  "materia": "Geografia do Brasil",
+  "tema": "Urbanização e rede urbana",
+  "assunto": "Hierarquia urbana",
+  "enunciado": "Na hierarquia da rede urbana brasileira, as metrópoles distinguem-se dos demais centros por:",
+  "alternativas": {
+   "A": "localizar-se obrigatoriamente no litoral",
+   "B": "apresentar taxa de urbanização superior à média nacional",
+   "C": "possuir necessariamente mais de dez milhões de habitantes",
+   "D": "abrigar a capital administrativa de sua unidade federativa",
+   "E": "concentrar serviços especializados e exercer influência sobre extensas áreas, que ultrapassam os limites de sua região imediata"
+  },
+  "gabarito": "E",
+  "justificativa": "O critério é funcional, e não meramente populacional: a posição na hierarquia decorre da capacidade de polarizar fluxos de bens, serviços especializados e decisões econômicas.",
+  "nivel": 1,
+  "verbetes": [
+   "rede-urbana",
+   "urbanizacao-geo"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-034",
+  "materia": "Geografia do Brasil",
+  "tema": "Urbanização e rede urbana",
+  "assunto": "Regiões metropolitanas",
+  "enunciado": "As regiões metropolitanas brasileiras são instituídas:",
+  "alternativas": {
+   "A": "por decreto do Presidente da República",
+   "B": "automaticamente, quando a conurbação é constatada pelo IBGE",
+   "C": "por resolução do Conselho das Cidades",
+   "D": "por lei complementar estadual, para integrar a organização, o planejamento e a execução de funções públicas de interesse comum",
+   "E": "por deliberação dos prefeitos dos municípios envolvidos"
+  },
+  "gabarito": "D",
+  "justificativa": "A competência estadual explica a proliferação de regiões metropolitanas instituídas sem que exista, de fato, integração funcional entre os municípios agrupados.",
+  "nivel": 2,
+  "verbetes": [
+   "urbanizacao-geo",
+   "rede-urbana"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-035",
+  "materia": "Geografia do Brasil",
+  "tema": "Urbanização e rede urbana",
+  "assunto": "Favelas e comunidades urbanas",
+  "enunciado": "A substituição, pelo IBGE, da denominação Aglomerados Subnormais por Favelas e Comunidades Urbanas:",
+  "alternativas": {
+   "A": "eliminou a coleta de dados sobre esses territórios",
+   "B": "passou a classificar como favela qualquer área periférica",
+   "C": "acompanhou a revisão dos critérios de identificação desses territórios e buscou incorporar as denominações usadas localmente, como grotas, palafitas e vilas",
+   "D": "extinguiu a categoria estatística correspondente",
+   "E": "restringiu o levantamento às capitais do país"
+  },
+  "gabarito": "C",
+  "justificativa": "A mudança respondeu a críticas quanto ao caráter estigmatizante da designação anterior e à insuficiência dos parâmetros técnicos para captar a diversidade dessas ocupações no território nacional.",
+  "nivel": 2,
+  "verbetes": [
+   "urbanizacao-geo",
+   "censo"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-036",
+  "materia": "Geografia do Brasil",
+  "tema": "Urbanização e rede urbana",
+  "assunto": "Metropolização e desconcentração",
+  "enunciado": "A dinâmica recente da rede urbana brasileira caracteriza-se por:",
+  "alternativas": {
+   "A": "retorno majoritário da população ao meio rural",
+   "B": "concentração crescente e exclusiva nas duas maiores metrópoles",
+   "C": "crescimento expressivo de cidades médias, que passaram a concentrar serviços e a reter população antes direcionada às metrópoles",
+   "D": "estagnação do crescimento urbano em todas as escalas",
+   "E": "esvaziamento generalizado das cidades de porte médio"
+  },
+  "gabarito": "C",
+  "justificativa": "A desconcentração relativa não significa perda de importância das metrópoles, que seguem concentrando serviços de maior complexidade e funções de comando da economia.",
+  "nivel": 2,
+  "verbetes": [
+   "rede-urbana",
+   "urbanizacao-geo"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-037",
+  "materia": "Geografia do Brasil",
+  "tema": "Urbanização e rede urbana",
+  "assunto": "Segregação socioespacial",
+  "enunciado": "A segregação socioespacial nas cidades brasileiras manifesta-se, sobretudo, na:",
+  "alternativas": {
+   "A": "concentração da população de alta renda exclusivamente em áreas rurais",
+   "B": "distribuição equitativa do transporte público",
+   "C": "ausência de diferenciação no preço da terra urbana",
+   "D": "uniformidade das condições urbanas entre bairros",
+   "E": "distribuição desigual de infraestrutura, serviços e acessibilidade entre áreas centrais valorizadas e periferias distantes"
+  },
+  "gabarito": "E",
+  "justificativa": "O preço da terra opera como mecanismo central desse processo: quanto melhor a infraestrutura disponível, maior o valor do solo, o que empurra a população de menor renda para áreas periféricas.",
+  "nivel": 2,
+  "verbetes": [
+   "urbanizacao-geo"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-038",
+  "materia": "Geografia do Brasil",
+  "tema": "Urbanização e rede urbana",
+  "assunto": "Critério de classificação urbano e rural",
+  "enunciado": "A classificação de um domicílio como urbano ou rural, nas estatísticas brasileiras, apoia-se tradicionalmente:",
+  "alternativas": {
+   "A": "exclusivamente na densidade demográfica da área",
+   "B": "na atividade econômica exercida pelos moradores",
+   "C": "no número de habitantes do município",
+   "D": "na existência de rede de esgotamento sanitário",
+   "E": "no critério político-administrativo, conforme a localização em perímetro urbano definido por lei municipal, o que suscita críticas quanto à comparabilidade"
+  },
+  "gabarito": "E",
+  "justificativa": "Como cada município define seu perímetro urbano, áreas com características rurais podem ser classificadas como urbanas, o que motivou a elaboração de classificações complementares baseadas em critérios técnicos.",
+  "nivel": 3,
+  "verbetes": [
+   "urbanizacao-geo",
+   "censo"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-039",
+  "materia": "Geografia do Brasil",
+  "tema": "Urbanização e rede urbana",
+  "assunto": "Mobilidade pendular",
+  "enunciado": "O deslocamento pendular, captado nas pesquisas domiciliares, refere-se:",
+  "alternativas": {
+   "A": "à mudança definitiva de domicílio entre unidades federativas",
+   "B": "ao movimento diário ou frequente de pessoas entre o município de residência e o de trabalho ou estudo, indicador relevante de integração metropolitana",
+   "C": "à migração internacional de curta duração",
+   "D": "ao deslocamento sazonal de trabalhadores rurais",
+   "E": "ao retorno de migrantes à região de origem"
+  },
+  "gabarito": "B",
+  "justificativa": "A intensidade dos fluxos pendulares é um dos critérios técnicos utilizados para identificar a integração funcional real entre municípios, independentemente da existência de região metropolitana instituída.",
+  "nivel": 3,
+  "verbetes": [
+   "urbanizacao-geo",
+   "migracoes-internas"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-040",
+  "materia": "Geografia do Brasil",
+  "tema": "Urbanização e rede urbana",
+  "assunto": "Urbanização e infraestrutura",
+  "enunciado": "A defasagem entre o ritmo da urbanização brasileira e a provisão de infraestrutura resultou em:",
+  "alternativas": {
+   "A": "universalização precoce dos serviços de saneamento",
+   "B": "redução da demanda por transporte coletivo",
+   "C": "ocupação de áreas inadequadas, como encostas e margens de curso d'água, com exposição da população a riscos de deslizamento e inundação",
+   "D": "distribuição equilibrada da população pelo espaço urbano",
+   "E": "diminuição do preço da terra nas áreas centrais"
+  },
+  "gabarito": "C",
+  "justificativa": "A concentração de desastres associados a eventos climáticos extremos nessas áreas evidencia que a vulnerabilidade é socialmente produzida, e não apenas consequência do fenômeno natural.",
+  "nivel": 3,
+  "verbetes": [
+   "urbanizacao-geo",
+   "questoes-ambientais"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-041",
+  "materia": "Geografia do Brasil",
+  "tema": "Espaço agrário e agropecuária",
+  "assunto": "Estrutura fundiária",
+  "enunciado": "A estrutura fundiária brasileira caracteriza-se por:",
+  "alternativas": {
+   "A": "distribuição equilibrada da terra entre os estabelecimentos",
+   "B": "ausência de propriedades com mais de mil hectares",
+   "C": "elevada concentração, com pequeno número de estabelecimentos ocupando grande parcela da área total",
+   "D": "predomínio absoluto de pequenas propriedades em área ocupada",
+   "E": "uniformidade fundiária entre as regiões do país"
+  },
+  "gabarito": "C",
+  "justificativa": "Os estabelecimentos de pequeno porte são maioria em número, mas ocupam parcela reduzida da área. A concentração é medida por índices como o de Gini aplicado à distribuição da terra.",
+  "nivel": 1,
+  "verbetes": [
+   "espaco-agrario"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-042",
+  "materia": "Geografia do Brasil",
+  "tema": "Espaço agrário e agropecuária",
+  "assunto": "Censo agropecuário",
+  "enunciado": "O censo agropecuário realizado pelo IBGE tem por objeto:",
+  "alternativas": {
+   "A": "registrar a titularidade dos imóveis rurais para fins de tributação",
+   "B": "avaliar a qualidade dos solos brasileiros",
+   "C": "medir a produção industrial de alimentos",
+   "D": "recensear exclusivamente a população residente em área rural",
+   "E": "levantar informações sobre os estabelecimentos agropecuários do país, incluindo área, produção, pessoal ocupado e práticas adotadas"
+  },
+  "gabarito": "E",
+  "justificativa": "A unidade de investigação é o estabelecimento agropecuário, e não o domicílio nem a propriedade jurídica, o que permite captar arranjos como arrendamento, parceria e ocupação.",
+  "nivel": 1,
+  "verbetes": [
+   "espaco-agrario",
+   "ibge-instituicao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-043",
+  "materia": "Geografia do Brasil",
+  "tema": "Espaço agrário e agropecuária",
+  "assunto": "Agricultura familiar",
+  "enunciado": "A agricultura familiar, conforme definição legal brasileira, caracteriza-se por:",
+  "alternativas": {
+   "A": "destinar toda a produção à exportação",
+   "B": "ocupar área superior a quinze módulos fiscais",
+   "C": "dispensar qualquer forma de gestão do estabelecimento",
+   "D": "utilizar predominantemente mão de obra da própria família, observar limite de área e obter parcela relevante da renda das atividades do estabelecimento",
+   "E": "empregar exclusivamente trabalhadores assalariados permanentes"
+  },
+  "gabarito": "D",
+  "justificativa": "A agricultura familiar responde por parcela expressiva dos alimentos consumidos no mercado interno e concentra a maior parte do pessoal ocupado no campo, apesar da menor participação em área.",
+  "nivel": 2,
+  "verbetes": [
+   "espaco-agrario"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-044",
+  "materia": "Geografia do Brasil",
+  "tema": "Espaço agrário e agropecuária",
+  "assunto": "Fronteira agrícola",
+  "enunciado": "A expansão recente da fronteira agrícola brasileira dirigiu-se principalmente:",
+  "alternativas": {
+   "A": "ao litoral do Sudeste e do Sul",
+   "B": "às áreas de Cerrado do Centro-Oeste e à região que abrange porções do Maranhão, Tocantins, Piauí e Bahia",
+   "C": "à faixa de fronteira com o Uruguai",
+   "D": "às áreas de Mata Atlântica remanescente",
+   "E": "às regiões metropolitanas consolidadas"
+  },
+  "gabarito": "B",
+  "justificativa": "A incorporação do Cerrado à produção de grãos dependeu de pesquisa agronômica voltada à correção da acidez do solo, o que viabilizou o cultivo em áreas antes consideradas impróprias.",
+  "nivel": 2,
+  "verbetes": [
+   "espaco-agrario",
+   "questoes-ambientais"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-045",
+  "materia": "Geografia do Brasil",
+  "tema": "Espaço agrário e agropecuária",
+  "assunto": "Modernização agrícola",
+  "enunciado": "A modernização da agricultura brasileira a partir da segunda metade do século XX caracterizou-se por:",
+  "alternativas": {
+   "A": "desconcentração da estrutura fundiária existente",
+   "B": "redução da produção destinada à exportação",
+   "C": "ampliação generalizada do emprego rural permanente",
+   "D": "abandono do uso de fertilizantes e defensivos",
+   "E": "mecanização, uso intensivo de insumos e integração à indústria, processo que elevou a produtividade e reduziu a demanda por mão de obra no campo"
+  },
+  "gabarito": "E",
+  "justificativa": "O processo é descrito como modernização conservadora: elevou a produtividade sem alterar a concentração fundiária, e a liberação de mão de obra alimentou os fluxos migratórios rumo às cidades.",
+  "nivel": 2,
+  "verbetes": [
+   "espaco-agrario",
+   "migracoes-internas"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-046",
+  "materia": "Geografia do Brasil",
+  "tema": "Espaço agrário e agropecuária",
+  "assunto": "Pauta agrícola de exportação",
+  "enunciado": "A pauta de exportações agropecuárias brasileira concentra-se, atualmente, em produtos como:",
+  "alternativas": {
+   "A": "trigo, cevada e azeite de oliva",
+   "B": "alimentos industrializados de alto valor agregado, majoritariamente",
+   "C": "pescados e frutos do mar processados",
+   "D": "soja, carnes, açúcar, café e celulose",
+   "E": "produtos hortifrutigranjeiros in natura para consumo direto"
+  },
+  "gabarito": "D",
+  "justificativa": "A concentração em poucos produtos de baixo valor agregado torna a receita de exportação sensível a oscilações de preços internacionais e à demanda de um número reduzido de parceiros comerciais.",
+  "nivel": 2,
+  "verbetes": [
+   "espaco-agrario"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-047",
+  "materia": "Geografia do Brasil",
+  "tema": "Espaço agrário e agropecuária",
+  "assunto": "Módulo fiscal",
+  "enunciado": "O módulo fiscal, unidade de medida utilizada na legislação agrária brasileira:",
+  "alternativas": {
+   "A": "equivale sempre à área mínima para subsistência de uma família",
+   "B": "varia conforme o município, refletindo o tipo de exploração predominante e a renda obtida, e serve de parâmetro para classificar o tamanho dos imóveis rurais",
+   "C": "corresponde a cem hectares em todo o território nacional",
+   "D": "aplica-se exclusivamente a imóveis urbanos",
+   "E": "é definido anualmente pelo IBGE para fins censitários"
+  },
+  "gabarito": "B",
+  "justificativa": "A variação municipal explica por que uma mesma área em hectares pode configurar pequena propriedade em uma região e média propriedade em outra, com consequências jurídicas distintas.",
+  "nivel": 3,
+  "verbetes": [
+   "espaco-agrario"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "geo-048",
+  "materia": "Geografia do Brasil",
+  "tema": "Espaço agrário e agropecuária",
+  "assunto": "Conflitos por terra",
+  "enunciado": "A persistência de conflitos fundiários no Brasil relaciona-se diretamente:",
+  "alternativas": {
+   "A": "à concentração da propriedade, à insegurança na titulação e à sobreposição de pretensões sobre territórios ocupados por comunidades tradicionais",
+   "B": "à inexistência de órgãos fundiários no país",
+   "C": "ao excesso de terras devolutas já demarcadas",
+   "D": "à uniformidade dos registros imobiliários rurais",
+   "E": "à ausência de legislação sobre propriedade rural"
+  },
+  "gabarito": "A",
+  "justificativa": "A precariedade dos registros e a prática histórica de apropriação irregular de terras públicas ajudam a explicar por que a titulação segue sendo fonte de litígio em diversas regiões.",
+  "nivel": 3,
+  "verbetes": [
+   "espaco-agrario"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ }
+]

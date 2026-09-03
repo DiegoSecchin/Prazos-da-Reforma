@@ -1,0 +1,1211 @@
+[
+ {
+  "id": "est-001",
+  "materia": "Estatística Básica",
+  "tema": "Estatística descritiva: medidas de posição",
+  "assunto": "Média aritmética simples",
+  "enunciado": "A média aritmética simples do conjunto de valores 2, 4, 6, 8 e 10 é:",
+  "alternativas": {
+   "A": "6",
+   "B": "4",
+   "C": "7",
+   "D": "5",
+   "E": "8"
+  },
+  "gabarito": "A",
+  "justificativa": "A soma dos valores é 30 e o número de elementos é 5, logo a média é 30 ÷ 5 = 6. Nesse conjunto simétrico, média e mediana coincidem.",
+  "nivel": 1,
+  "verbetes": [
+   "medidas-de-posicao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-002",
+  "materia": "Estatística Básica",
+  "tema": "Estatística descritiva: medidas de posição",
+  "assunto": "Conceito de mediana",
+  "enunciado": "A mediana de um conjunto de dados corresponde:",
+  "alternativas": {
+   "A": "ao valor que ocorre com maior frequência no conjunto",
+   "B": "ao valor mais distante da média do conjunto",
+   "C": "à diferença entre o maior e o menor valor observado",
+   "D": "ao valor que ocupa a posição central quando os dados são ordenados, dividindo o conjunto em duas partes iguais",
+   "E": "à soma dos valores dividida pelo número de observações"
+  },
+  "gabarito": "D",
+  "justificativa": "A ordenação prévia dos dados é condição indispensável. A mediana é medida robusta, pouco sensível a valores extremos, ao contrário da média.",
+  "nivel": 1,
+  "verbetes": [
+   "medidas-de-posicao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-003",
+  "materia": "Estatística Básica",
+  "tema": "Estatística descritiva: medidas de posição",
+  "assunto": "Conceito de moda",
+  "enunciado": "A moda de um conjunto de dados é:",
+  "alternativas": {
+   "A": "o valor central do conjunto ordenado",
+   "B": "a raiz quadrada da variância",
+   "C": "o valor que apresenta a maior frequência de ocorrência",
+   "D": "o valor que anula a soma dos desvios",
+   "E": "a média entre o maior e o menor valor"
+  },
+  "gabarito": "C",
+  "justificativa": "É a única medida de posição aplicável a variáveis qualitativas, uma vez que independe de operações aritméticas sobre os valores observados.",
+  "nivel": 1,
+  "verbetes": [
+   "medidas-de-posicao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-004",
+  "materia": "Estatística Básica",
+  "tema": "Estatística descritiva: medidas de posição",
+  "assunto": "Cálculo da mediana em conjunto ímpar",
+  "enunciado": "A mediana do conjunto 3, 5, 7, 9 e 11 é:",
+  "alternativas": {
+   "A": "8",
+   "B": "6",
+   "C": "9",
+   "D": "7",
+   "E": "5"
+  },
+  "gabarito": "D",
+  "justificativa": "Com cinco elementos já ordenados, a mediana é o terceiro valor, isto é, 7. Nesse caso a média também vale 7, pois o conjunto é simétrico.",
+  "nivel": 1,
+  "verbetes": [
+   "medidas-de-posicao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-005",
+  "materia": "Estatística Básica",
+  "tema": "Estatística descritiva: medidas de posição",
+  "assunto": "Média ponderada",
+  "enunciado": "Um estudante obteve nota 6 em uma prova de peso 2 e nota 8 em outra de peso 3. Sua média ponderada é:",
+  "alternativas": {
+   "A": "7,2",
+   "B": "7,5",
+   "C": "6,5",
+   "D": "7,0",
+   "E": "6,8"
+  },
+  "gabarito": "A",
+  "justificativa": "A soma dos produtos é 6 × 2 + 8 × 3 = 12 + 24 = 36, e a soma dos pesos é 5. Assim, 36 ÷ 5 = 7,2. A média simples resultaria em 7,0.",
+  "nivel": 2,
+  "verbetes": [
+   "medidas-de-posicao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-006",
+  "materia": "Estatística Básica",
+  "tema": "Estatística descritiva: medidas de posição",
+  "assunto": "Mediana em conjunto par",
+  "enunciado": "A mediana do conjunto 2, 4, 6 e 8 é:",
+  "alternativas": {
+   "A": "5,5",
+   "B": "6",
+   "C": "5",
+   "D": "4,5",
+   "E": "4"
+  },
+  "gabarito": "C",
+  "justificativa": "Com número par de elementos, a mediana é a média dos dois valores centrais: (4 + 6) ÷ 2 = 5. Note que a mediana pode não pertencer ao conjunto de dados.",
+  "nivel": 2,
+  "verbetes": [
+   "medidas-de-posicao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-007",
+  "materia": "Estatística Básica",
+  "tema": "Estatística descritiva: medidas de posição",
+  "assunto": "Conjuntos amodais e multimodais",
+  "enunciado": "Um conjunto de dados em que todos os valores ocorrem com a mesma frequência é classificado como:",
+  "alternativas": {
+   "A": "unimodal",
+   "B": "trimodal",
+   "C": "amodal",
+   "D": "assimétrico",
+   "E": "bimodal"
+  },
+  "gabarito": "C",
+  "justificativa": "Quando dois valores empatam na maior frequência, o conjunto é bimodal; com três, trimodal. A ausência de valor predominante caracteriza o conjunto amodal.",
+  "nivel": 2,
+  "verbetes": [
+   "medidas-de-posicao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-008",
+  "materia": "Estatística Básica",
+  "tema": "Estatística descritiva: medidas de posição",
+  "assunto": "Sensibilidade a valores extremos",
+  "enunciado": "Em uma distribuição de rendimentos com poucos valores muito elevados, a medida de posição que melhor representa o valor típico da população é:",
+  "alternativas": {
+   "A": "a soma dos rendimentos declarados",
+   "B": "o maior valor observado",
+   "C": "a mediana, por não ser afetada pela magnitude dos valores extremos",
+   "D": "a média aritmética, por considerar todos os valores",
+   "E": "a amplitude total do conjunto"
+  },
+  "gabarito": "C",
+  "justificativa": "É por essa razão que estatísticas oficiais de rendimento costumam divulgar a mediana ao lado da média: em distribuições assimétricas à direita, a média supera o rendimento da maioria.",
+  "nivel": 2,
+  "verbetes": [
+   "medidas-de-posicao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-009",
+  "materia": "Estatística Básica",
+  "tema": "Estatística descritiva: medidas de posição",
+  "assunto": "Média em dados agrupados",
+  "enunciado": "No cálculo da média de dados organizados em classes de frequência, utiliza-se:",
+  "alternativas": {
+   "A": "o limite superior de cada classe",
+   "B": "a frequência acumulada de cada classe",
+   "C": "a amplitude de cada classe",
+   "D": "o limite inferior de cada classe",
+   "E": "o ponto médio de cada classe, ponderado pela respectiva frequência"
+  },
+  "gabarito": "E",
+  "justificativa": "O procedimento supõe que os valores se distribuam uniformemente dentro de cada classe, o que introduz aproximação: a média assim obtida pode diferir da calculada com os dados originais.",
+  "nivel": 2,
+  "verbetes": [
+   "medidas-de-posicao",
+   "distribuicao-de-frequencias"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-010",
+  "materia": "Estatística Básica",
+  "tema": "Estatística descritiva: medidas de posição",
+  "assunto": "Quartis",
+  "enunciado": "Os quartis dividem um conjunto ordenado de dados em:",
+  "alternativas": {
+   "A": "duas partes iguais, como a mediana",
+   "B": "cem partes iguais",
+   "C": "quatro partes de amplitudes iguais entre si",
+   "D": "dez partes iguais",
+   "E": "quatro partes iguais, correspondendo o segundo quartil à mediana"
+  },
+  "gabarito": "E",
+  "justificativa": "As partes contêm igual número de observações, e não necessariamente amplitudes iguais. Decis dividem em dez partes e percentis em cem, todos pertencentes à família das separatrizes.",
+  "nivel": 3,
+  "verbetes": [
+   "medidas-de-posicao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-011",
+  "materia": "Estatística Básica",
+  "tema": "Estatística descritiva: medidas de posição",
+  "assunto": "Interpretação de percentis",
+  "enunciado": "Afirmar que determinado rendimento corresponde ao percentil 90 de uma distribuição significa que:",
+  "alternativas": {
+   "A": "90% das observações superam esse rendimento",
+   "B": "90% das observações apresentam valor igual ou inferior a esse rendimento",
+   "C": "a distribuição possui 90 observações abaixo desse valor",
+   "D": "esse rendimento é 90% superior à média da distribuição",
+   "E": "o rendimento representa 90% do total distribuído"
+  },
+  "gabarito": "B",
+  "justificativa": "A leitura invertida é o erro mais comum nesse tipo de questão. O percentil informa posição relativa, não proporção do total nem distância em relação à média.",
+  "nivel": 3,
+  "verbetes": [
+   "medidas-de-posicao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-012",
+  "materia": "Estatística Básica",
+  "tema": "Estatística descritiva: medidas de posição",
+  "assunto": "Relação entre média, mediana e moda",
+  "enunciado": "Em uma distribuição com assimetria à direita, isto é, com cauda alongada nos valores altos, espera-se que:",
+  "alternativas": {
+   "A": "a mediana seja superior à média e à moda",
+   "B": "as três medidas coincidam exatamente",
+   "C": "a média seja maior que a mediana, e esta maior que a moda",
+   "D": "a média seja menor que a mediana, e esta menor que a moda",
+   "E": "a moda seja necessariamente o maior dos três valores"
+  },
+  "gabarito": "C",
+  "justificativa": "A média é puxada na direção da cauda longa. A relação inverte-se em distribuições com assimetria à esquerda, e as três medidas coincidem em distribuições perfeitamente simétricas e unimodais.",
+  "nivel": 3,
+  "verbetes": [
+   "medidas-de-posicao",
+   "distribuicao-de-frequencias"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-013",
+  "materia": "Estatística Básica",
+  "tema": "Distribuição de frequências e gráficos",
+  "assunto": "Frequência absoluta",
+  "enunciado": "A frequência absoluta de uma classe em uma distribuição corresponde:",
+  "alternativas": {
+   "A": "ao número de observações que pertencem àquela classe",
+   "B": "à proporção de observações da classe em relação ao total",
+   "C": "à soma das observações de todas as classes anteriores",
+   "D": "ao valor central da classe considerada",
+   "E": "à diferença entre os limites da classe"
+  },
+  "gabarito": "A",
+  "justificativa": "A soma de todas as frequências absolutas resulta no total de observações. Quando dividida por esse total, obtém-se a frequência relativa.",
+  "nivel": 1,
+  "verbetes": [
+   "distribuicao-de-frequencias"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-014",
+  "materia": "Estatística Básica",
+  "tema": "Distribuição de frequências e gráficos",
+  "assunto": "Frequência relativa",
+  "enunciado": "Em um conjunto de 200 observações, uma classe com 50 elementos apresenta frequência relativa de:",
+  "alternativas": {
+   "A": "12,5%",
+   "B": "25%",
+   "C": "20%",
+   "D": "50%",
+   "E": "40%"
+  },
+  "gabarito": "B",
+  "justificativa": "Dividindo 50 por 200 obtém-se 0,25, ou seja, 25%. A frequência relativa facilita a comparação entre conjuntos de tamanhos diferentes.",
+  "nivel": 1,
+  "verbetes": [
+   "distribuicao-de-frequencias"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-015",
+  "materia": "Estatística Básica",
+  "tema": "Distribuição de frequências e gráficos",
+  "assunto": "Histograma",
+  "enunciado": "O histograma é o gráfico adequado para representar:",
+  "alternativas": {
+   "A": "a relação entre duas variáveis quantitativas",
+   "B": "a localização geográfica de ocorrências",
+   "C": "a hierarquia entre categorias qualitativas nominais",
+   "D": "a participação percentual de categorias em um total",
+   "E": "a distribuição de frequências de uma variável quantitativa contínua agrupada em classes"
+  },
+  "gabarito": "E",
+  "justificativa": "As barras do histograma são justapostas, sem espaçamento, justamente para representar a continuidade da variável, o que o distingue do gráfico de colunas usado para variáveis discretas ou qualitativas.",
+  "nivel": 1,
+  "verbetes": [
+   "graficos-estatisticos",
+   "distribuicao-de-frequencias"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-016",
+  "materia": "Estatística Básica",
+  "tema": "Distribuição de frequências e gráficos",
+  "assunto": "Gráfico de setores",
+  "enunciado": "O gráfico de setores é indicado para representar:",
+  "alternativas": {
+   "A": "a dispersão dos valores em torno da média",
+   "B": "a composição de um total em partes, evidenciando a participação relativa de cada categoria",
+   "C": "a correlação entre duas variáveis quantitativas",
+   "D": "a distribuição de frequências em classes contínuas",
+   "E": "a evolução de uma variável ao longo do tempo"
+  },
+  "gabarito": "B",
+  "justificativa": "Sua utilidade diminui quando há muitas categorias ou quando as participações são próximas, situações em que a comparação visual entre setores se torna imprecisa.",
+  "nivel": 1,
+  "verbetes": [
+   "graficos-estatisticos"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-017",
+  "materia": "Estatística Básica",
+  "tema": "Distribuição de frequências e gráficos",
+  "assunto": "Frequência acumulada",
+  "enunciado": "A frequência acumulada de uma classe corresponde:",
+  "alternativas": {
+   "A": "à frequência da classe dividida pelo número de classes",
+   "B": "à média das frequências de todas as classes",
+   "C": "à diferença entre a maior e a menor frequência",
+   "D": "à soma da frequência da classe com as frequências de todas as classes anteriores",
+   "E": "ao produto da frequência da classe pelo total de observações"
+  },
+  "gabarito": "D",
+  "justificativa": "A frequência acumulada da última classe iguala o total de observações. Sua representação gráfica é a ogiva, útil para localizar medianas e demais separatrizes.",
+  "nivel": 2,
+  "verbetes": [
+   "distribuicao-de-frequencias"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-018",
+  "materia": "Estatística Básica",
+  "tema": "Distribuição de frequências e gráficos",
+  "assunto": "Amplitude total",
+  "enunciado": "Em um conjunto cujo maior valor é 45 e o menor é 12, a amplitude total é:",
+  "alternativas": {
+   "A": "45",
+   "B": "12",
+   "C": "57",
+   "D": "28,5",
+   "E": "33"
+  },
+  "gabarito": "E",
+  "justificativa": "A amplitude total é a diferença entre os valores extremos: 45 − 12 = 33. Trata-se de medida de dispersão simples, mas dependente apenas dos dois valores extremos.",
+  "nivel": 2,
+  "verbetes": [
+   "distribuicao-de-frequencias",
+   "medidas-de-dispersao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-019",
+  "materia": "Estatística Básica",
+  "tema": "Distribuição de frequências e gráficos",
+  "assunto": "Ponto médio de classe",
+  "enunciado": "O ponto médio da classe que vai de 10 a 20 é:",
+  "alternativas": {
+   "A": "20",
+   "B": "30",
+   "C": "15",
+   "D": "10",
+   "E": "5"
+  },
+  "gabarito": "C",
+  "justificativa": "O ponto médio é a semissoma dos limites: (10 + 20) ÷ 2 = 15. Ele representa a classe nos cálculos de média e variância a partir de dados agrupados.",
+  "nivel": 2,
+  "verbetes": [
+   "distribuicao-de-frequencias"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-020",
+  "materia": "Estatística Básica",
+  "tema": "Distribuição de frequências e gráficos",
+  "assunto": "Número e amplitude de classes",
+  "enunciado": "Na construção de uma distribuição de frequências, a escolha do número de classes:",
+  "alternativas": {
+   "A": "é irrelevante para a interpretação dos dados",
+   "B": "envolve compromisso entre detalhamento e síntese, pois poucas classes ocultam a forma da distribuição e muitas classes dispersam a informação",
+   "C": "deve ser sempre igual a dez, independentemente do conjunto",
+   "D": "é determinada exclusivamente pelo maior valor observado",
+   "E": "deve corresponder ao número total de observações"
+  },
+  "gabarito": "B",
+  "justificativa": "Existem regras práticas para orientar a escolha, mas nenhuma é obrigatória: o critério final é a legibilidade da distribuição resultante.",
+  "nivel": 2,
+  "verbetes": [
+   "distribuicao-de-frequencias"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-021",
+  "materia": "Estatística Básica",
+  "tema": "Distribuição de frequências e gráficos",
+  "assunto": "Séries temporais",
+  "enunciado": "Para representar a evolução do número de matrículas escolares ao longo de dez anos, o gráfico mais adequado é:",
+  "alternativas": {
+   "A": "a ogiva de frequências acumuladas",
+   "B": "o gráfico de linhas, que evidencia a tendência e as variações no tempo",
+   "C": "o diagrama de dispersão",
+   "D": "o gráfico de setores",
+   "E": "o histograma"
+  },
+  "gabarito": "B",
+  "justificativa": "A linha contínua sugere continuidade entre os pontos, adequada a variáveis observadas em sequência temporal. O gráfico de setores representa composição em um único momento, não evolução.",
+  "nivel": 2,
+  "verbetes": [
+   "graficos-estatisticos"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-022",
+  "materia": "Estatística Básica",
+  "tema": "Distribuição de frequências e gráficos",
+  "assunto": "Assimetria em histogramas",
+  "enunciado": "Um histograma que apresenta concentração de observações à esquerda e cauda alongada à direita indica distribuição:",
+  "alternativas": {
+   "A": "assimétrica positiva, situação em que a média tende a superar a mediana",
+   "B": "assimétrica negativa, com média inferior à mediana",
+   "C": "perfeitamente simétrica",
+   "D": "bimodal com picos equidistantes",
+   "E": "uniforme em todas as classes"
+  },
+  "gabarito": "A",
+  "justificativa": "Distribuições de renda e de valores de imóveis apresentam tipicamente esse formato, o que explica a preferência pela mediana na descrição do valor típico nesses casos.",
+  "nivel": 3,
+  "verbetes": [
+   "distribuicao-de-frequencias",
+   "graficos-estatisticos"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-023",
+  "materia": "Estatística Básica",
+  "tema": "Distribuição de frequências e gráficos",
+  "assunto": "Adequação do gráfico ao tipo de variável",
+  "enunciado": "Para representar a distribuição da população por região do país, variável qualitativa nominal, é inadequado utilizar:",
+  "alternativas": {
+   "A": "a tabela de frequências absolutas e relativas",
+   "B": "o histograma, por pressupor variável quantitativa contínua ordenada em classes",
+   "C": "o gráfico de setores",
+   "D": "o gráfico de colunas com barras separadas",
+   "E": "o gráfico de barras horizontais"
+  },
+  "gabarito": "B",
+  "justificativa": "A justaposição das barras do histograma comunica continuidade entre valores vizinhos, o que não faz sentido para categorias sem ordem natural entre si.",
+  "nivel": 3,
+  "verbetes": [
+   "graficos-estatisticos"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-024",
+  "materia": "Estatística Básica",
+  "tema": "Distribuição de frequências e gráficos",
+  "assunto": "Distorção na representação gráfica",
+  "enunciado": "Um gráfico de colunas cujo eixo vertical se inicia em valor diferente de zero pode:",
+  "alternativas": {
+   "A": "converter a variável qualitativa em quantitativa",
+   "B": "alterar as frequências absolutas das categorias representadas",
+   "C": "reduzir a precisão dos valores registrados na tabela de origem",
+   "D": "ampliar visualmente diferenças pequenas entre categorias, induzindo interpretação equivocada da magnitude das variações",
+   "E": "impedir a leitura dos rótulos das categorias"
+  },
+  "gabarito": "D",
+  "justificativa": "Os dados permanecem corretos; a distorção é de percepção. Por isso a boa prática recomenda iniciar o eixo em zero ou sinalizar claramente o truncamento da escala.",
+  "nivel": 3,
+  "verbetes": [
+   "graficos-estatisticos"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-025",
+  "materia": "Estatística Básica",
+  "tema": "Medidas de dispersão",
+  "assunto": "Finalidade das medidas de dispersão",
+  "enunciado": "As medidas de dispersão têm por finalidade:",
+  "alternativas": {
+   "A": "estabelecer a relação entre duas variáveis distintas",
+   "B": "determinar a categoria mais frequente da distribuição",
+   "C": "converter dados qualitativos em quantitativos",
+   "D": "identificar o valor central do conjunto de dados",
+   "E": "avaliar o grau de variabilidade dos dados em torno de uma medida de posição"
+  },
+  "gabarito": "E",
+  "justificativa": "Dois conjuntos podem ter a mesma média e comportamentos muito distintos. Sem medida de dispersão, a média isolada oferece descrição incompleta dos dados.",
+  "nivel": 1,
+  "verbetes": [
+   "medidas-de-dispersao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-026",
+  "materia": "Estatística Básica",
+  "tema": "Medidas de dispersão",
+  "assunto": "Desvio padrão",
+  "enunciado": "O desvio padrão de um conjunto de dados corresponde:",
+  "alternativas": {
+   "A": "à raiz quadrada da variância, expressa na mesma unidade de medida dos dados originais",
+   "B": "à diferença entre o maior e o menor valor",
+   "C": "à média dos valores observados",
+   "D": "ao quadrado da variância do conjunto",
+   "E": "à razão entre a média e a mediana"
+  },
+  "gabarito": "A",
+  "justificativa": "A vantagem sobre a variância está justamente na unidade: como a variância é expressa em unidades ao quadrado, sua interpretação direta é pouco intuitiva.",
+  "nivel": 1,
+  "verbetes": [
+   "medidas-de-dispersao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-027",
+  "materia": "Estatística Básica",
+  "tema": "Medidas de dispersão",
+  "assunto": "Variância",
+  "enunciado": "A variância de um conjunto de dados é calculada como:",
+  "alternativas": {
+   "A": "a soma dos valores dividida pelo número de observações",
+   "B": "a média dos desvios de cada valor em relação à média, sem elevação ao quadrado",
+   "C": "a diferença entre o maior e o menor desvio observado",
+   "D": "a média dos quadrados dos desvios de cada valor em relação à média do conjunto",
+   "E": "o produto da média pelo número de observações"
+  },
+  "gabarito": "D",
+  "justificativa": "Os desvios são elevados ao quadrado porque sua soma simples é sempre nula: os desvios positivos e negativos se cancelam exatamente.",
+  "nivel": 1,
+  "verbetes": [
+   "medidas-de-dispersao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-028",
+  "materia": "Estatística Básica",
+  "tema": "Medidas de dispersão",
+  "assunto": "Cálculo do desvio padrão",
+  "enunciado": "Considerando o conjunto populacional 2, 4, 4, 4, 5, 5, 7 e 9, cuja média é 5, o desvio padrão é:",
+  "alternativas": {
+   "A": "4",
+   "B": "2,5",
+   "C": "2",
+   "D": "1,5",
+   "E": "3"
+  },
+  "gabarito": "C",
+  "justificativa": "Os desvios são −3, −1, −1, −1, 0, 0, 2 e 4, cujos quadrados somam 32. A variância é 32 ÷ 8 = 4, e o desvio padrão é a raiz quadrada de 4, isto é, 2.",
+  "nivel": 2,
+  "verbetes": [
+   "medidas-de-dispersao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-029",
+  "materia": "Estatística Básica",
+  "tema": "Medidas de dispersão",
+  "assunto": "Relação entre variância e desvio padrão",
+  "enunciado": "Se a variância de um conjunto de dados é 49, seu desvio padrão é:",
+  "alternativas": {
+   "A": "2.401",
+   "B": "49",
+   "C": "14",
+   "D": "24,5",
+   "E": "7"
+  },
+  "gabarito": "E",
+  "justificativa": "O desvio padrão é a raiz quadrada da variância, e a raiz de 49 é 7. O valor 2.401 corresponderia ao quadrado da variância.",
+  "nivel": 2,
+  "verbetes": [
+   "medidas-de-dispersao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-030",
+  "materia": "Estatística Básica",
+  "tema": "Medidas de dispersão",
+  "assunto": "Coeficiente de variação",
+  "enunciado": "Um conjunto de dados com média 5 e desvio padrão 2 apresenta coeficiente de variação de:",
+  "alternativas": {
+   "A": "20%",
+   "B": "40%",
+   "C": "10%",
+   "D": "25%",
+   "E": "250%"
+  },
+  "gabarito": "B",
+  "justificativa": "O coeficiente é a razão entre desvio padrão e média, expressa em percentual: 2 ÷ 5 = 0,40, ou 40%. Por ser adimensional, permite comparar a dispersão de conjuntos com unidades distintas.",
+  "nivel": 2,
+  "verbetes": [
+   "medidas-de-dispersao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-031",
+  "materia": "Estatística Básica",
+  "tema": "Medidas de dispersão",
+  "assunto": "Comparação de dispersões",
+  "enunciado": "Para comparar a variabilidade relativa entre a altura de uma população, medida em centímetros, e seu peso, medido em quilogramas, a medida adequada é:",
+  "alternativas": {
+   "A": "o desvio padrão de cada conjunto, isoladamente",
+   "B": "a média aritmética de cada conjunto",
+   "C": "a variância de cada conjunto",
+   "D": "a amplitude total de cada conjunto",
+   "E": "o coeficiente de variação, por ser independente da unidade de medida"
+  },
+  "gabarito": "E",
+  "justificativa": "Desvios padrão em unidades diferentes não são comparáveis diretamente. A razão entre desvio padrão e média elimina a unidade e torna a comparação possível.",
+  "nivel": 2,
+  "verbetes": [
+   "medidas-de-dispersao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-032",
+  "materia": "Estatística Básica",
+  "tema": "Medidas de dispersão",
+  "assunto": "Propriedades do desvio padrão",
+  "enunciado": "Somando-se uma constante a todos os valores de um conjunto de dados, o desvio padrão:",
+  "alternativas": {
+   "A": "reduz-se à metade do valor original",
+   "B": "aumenta proporcionalmente à constante somada",
+   "C": "passa a corresponder à própria constante",
+   "D": "permanece inalterado, pois a dispersão relativa entre os valores não se modifica",
+   "E": "torna-se igual a zero"
+  },
+  "gabarito": "D",
+  "justificativa": "Somar constante desloca toda a distribuição e altera a média, sem modificar as distâncias entre os valores. Já a multiplicação por constante multiplica o desvio padrão pelo módulo dessa constante.",
+  "nivel": 3,
+  "verbetes": [
+   "medidas-de-dispersao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-033",
+  "materia": "Estatística Básica",
+  "tema": "Medidas de dispersão",
+  "assunto": "Variância amostral e populacional",
+  "enunciado": "No cálculo da variância a partir de uma amostra, divide-se a soma dos quadrados dos desvios por n − 1, e não por n, porque:",
+  "alternativas": {
+   "A": "a divisão por n produziria resultado negativo",
+   "B": "a amostra possui sempre um elemento a menos que a população",
+   "C": "o procedimento simplifica o cálculo aritmético",
+   "D": "esse ajuste corrige a tendência de a variância amostral subestimar a variância da população",
+   "E": "a média amostral é sempre menor que a populacional"
+  },
+  "gabarito": "D",
+  "justificativa": "Como os desvios são calculados em relação à média da própria amostra, tendem a ser menores que os desvios em relação à média populacional, o que exige a correção no denominador.",
+  "nivel": 3,
+  "verbetes": [
+   "medidas-de-dispersao",
+   "amostragem"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-034",
+  "materia": "Estatística Básica",
+  "tema": "Medidas de dispersão",
+  "assunto": "Interpretação do desvio padrão nulo",
+  "enunciado": "Um conjunto de dados cujo desvio padrão é igual a zero indica que:",
+  "alternativas": {
+   "A": "o conjunto possui apenas valores negativos",
+   "B": "os valores estão uniformemente distribuídos ao longo da amplitude",
+   "C": "houve erro no cálculo, pois o desvio padrão nunca é nulo",
+   "D": "a média do conjunto é igual a zero",
+   "E": "todos os valores observados são iguais entre si e coincidem com a média"
+  },
+  "gabarito": "E",
+  "justificativa": "O desvio padrão é sempre maior ou igual a zero, e a igualdade ocorre exatamente na ausência de variabilidade. Média nula e dispersão nula são situações independentes entre si.",
+  "nivel": 3,
+  "verbetes": [
+   "medidas-de-dispersao"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-035",
+  "materia": "Estatística Básica",
+  "tema": "Noções de amostragem",
+  "assunto": "População e amostra",
+  "enunciado": "Em estatística, denomina-se amostra:",
+  "alternativas": {
+   "A": "o instrumento utilizado para coletar os dados",
+   "B": "o resultado final apurado pela pesquisa",
+   "C": "o conjunto de variáveis observadas em cada elemento",
+   "D": "o subconjunto de elementos extraído da população, a partir do qual se pretende inferir características do conjunto total",
+   "E": "a totalidade dos elementos que se pretende estudar"
+  },
+  "gabarito": "D",
+  "justificativa": "A qualidade da inferência depende de como a amostra é selecionada, e não apenas de seu tamanho: amostras grandes mal selecionadas produzem estimativas sistematicamente enviesadas.",
+  "nivel": 1,
+  "verbetes": [
+   "amostragem"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-036",
+  "materia": "Estatística Básica",
+  "tema": "Noções de amostragem",
+  "assunto": "Censo e amostragem",
+  "enunciado": "A opção pela amostragem, em lugar do levantamento censitário, justifica-se principalmente por:",
+  "alternativas": {
+   "A": "permitir a desagregação dos resultados para os menores recortes territoriais",
+   "B": "produzir resultados mais precisos que os do censo em qualquer situação",
+   "C": "reduzir custo e tempo de apuração, permitindo maior periodicidade e, muitas vezes, melhor controle de qualidade da coleta",
+   "D": "eliminar completamente a possibilidade de erro nas estimativas",
+   "E": "dispensar a definição prévia da população de interesse"
+  },
+  "gabarito": "C",
+  "justificativa": "A desagregação territorial fina é justamente a vantagem do censo. Amostras, por dependerem de tamanho mínimo em cada recorte, não sustentam estimativas confiáveis para áreas muito pequenas.",
+  "nivel": 1,
+  "verbetes": [
+   "amostragem"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-037",
+  "materia": "Estatística Básica",
+  "tema": "Noções de amostragem",
+  "assunto": "Amostragem aleatória simples",
+  "enunciado": "Na amostragem aleatória simples:",
+  "alternativas": {
+   "A": "todos os elementos da população têm a mesma probabilidade de integrar a amostra",
+   "B": "apenas os elementos mais acessíveis são incluídos",
+   "C": "os elementos são escolhidos conforme a conveniência do pesquisador",
+   "D": "seleciona-se um elemento a cada intervalo fixo da lista",
+   "E": "a população é dividida em grupos antes da seleção"
+  },
+  "gabarito": "A",
+  "justificativa": "É a modalidade probabilística de referência, exigindo a existência de cadastro completo da população. As demais alternativas descrevem outras técnicas, probabilísticas ou não.",
+  "nivel": 1,
+  "verbetes": [
+   "amostragem"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-038",
+  "materia": "Estatística Básica",
+  "tema": "Noções de amostragem",
+  "assunto": "Amostragem estratificada",
+  "enunciado": "A amostragem estratificada consiste em:",
+  "alternativas": {
+   "A": "selecionar elementos a intervalos regulares de uma lista ordenada",
+   "B": "escolher os elementos mais facilmente acessíveis ao pesquisador",
+   "C": "sortear grupos inteiros e pesquisar todos os seus elementos",
+   "D": "dividir a população em subgrupos homogêneos internamente e sortear elementos dentro de cada um deles",
+   "E": "aplicar cotas definidas subjetivamente pelo entrevistador"
+  },
+  "gabarito": "D",
+  "justificativa": "A estratificação por características relevantes, como região ou faixa de renda, garante representação de todos os subgrupos e tende a reduzir o erro amostral em relação à seleção simples.",
+  "nivel": 2,
+  "verbetes": [
+   "amostragem"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-039",
+  "materia": "Estatística Básica",
+  "tema": "Noções de amostragem",
+  "assunto": "Amostragem sistemática",
+  "enunciado": "Selecionar, em uma lista ordenada de 1.000 elementos, cada décimo registro a partir de um ponto inicial sorteado caracteriza amostragem:",
+  "alternativas": {
+   "A": "por conglomerados",
+   "B": "sistemática",
+   "C": "estratificada",
+   "D": "por cotas",
+   "E": "por conveniência"
+  },
+  "gabarito": "B",
+  "justificativa": "O procedimento é simples de executar, mas exige atenção à ordenação da lista: se houver periodicidade coincidente com o intervalo de seleção, a amostra resultará enviesada.",
+  "nivel": 2,
+  "verbetes": [
+   "amostragem"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "PC BA"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-040",
+  "materia": "Estatística Básica",
+  "tema": "Noções de amostragem",
+  "assunto": "Amostragem por conglomerados",
+  "enunciado": "A amostragem por conglomerados caracteriza-se por:",
+  "alternativas": {
+   "A": "sortear grupos naturalmente formados, como setores censitários ou quarteirões, pesquisando todos ou parte dos elementos dos grupos selecionados",
+   "B": "selecionar elementos a intervalos fixos de uma lista",
+   "C": "dividir a população em estratos homogêneos antes do sorteio",
+   "D": "definir cotas por características demográficas",
+   "E": "entrevistar apenas voluntários que se apresentem espontaneamente"
+  },
+  "gabarito": "A",
+  "justificativa": "A técnica reduz custos de deslocamento em pesquisas domiciliares de grande escala, ao concentrar a coleta geograficamente, ainda que geralmente implique erro amostral maior que o da seleção simples.",
+  "nivel": 2,
+  "verbetes": [
+   "amostragem"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-041",
+  "materia": "Estatística Básica",
+  "tema": "Noções de amostragem",
+  "assunto": "Amostras probabilísticas e não probabilísticas",
+  "enunciado": "A distinção fundamental entre amostras probabilísticas e não probabilísticas está em que apenas as probabilísticas:",
+  "alternativas": {
+   "A": "permitem calcular a probabilidade de seleção de cada elemento e, portanto, estimar a margem de erro das inferências",
+   "B": "podem ser aplicadas a populações de grande porte",
+   "C": "são realizadas por meio de questionários estruturados",
+   "D": "produzem resultados descritivos sobre os elementos pesquisados",
+   "E": "dispensam a definição do tamanho da amostra"
+  },
+  "gabarito": "A",
+  "justificativa": "Sem probabilidade conhecida de seleção não há base para calcular margem de erro, razão pela qual pesquisas por conveniência não sustentam generalização estatística para a população.",
+  "nivel": 2,
+  "verbetes": [
+   "amostragem"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-042",
+  "materia": "Estatística Básica",
+  "tema": "Noções de amostragem",
+  "assunto": "Margem de erro",
+  "enunciado": "Em uma pesquisa que estima determinado percentual em 40%, com margem de erro de 2 pontos percentuais, o intervalo de confiança correspondente é:",
+  "alternativas": {
+   "A": "de 36% a 44%",
+   "B": "de 20% a 60%",
+   "C": "de 39,2% a 40,8%",
+   "D": "de 40% a 42%",
+   "E": "de 38% a 42%"
+  },
+  "gabarito": "E",
+  "justificativa": "A margem aplica-se em pontos percentuais para mais e para menos: 40 − 2 = 38 e 40 + 2 = 42. O intervalo vem sempre associado a determinado nível de confiança.",
+  "nivel": 2,
+  "verbetes": [
+   "amostragem"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-043",
+  "materia": "Estatística Básica",
+  "tema": "Noções de amostragem",
+  "assunto": "Viés de seleção",
+  "enunciado": "Uma pesquisa sobre acesso a serviços públicos realizada exclusivamente por meio de formulário eletrônico divulgado em redes sociais tende a produzir:",
+  "alternativas": {
+   "A": "estimativas isentas de qualquer forma de distorção",
+   "B": "erro amostral menor em razão do maior número de respostas",
+   "C": "amostra probabilística da população brasileira",
+   "D": "viés de seleção, por sub-representar sistematicamente pessoas sem acesso à internet ou não presentes nessas plataformas",
+   "E": "resultados mais precisos que os de pesquisas domiciliares"
+  },
+  "gabarito": "D",
+  "justificativa": "Ampliar o número de respondentes não corrige o problema: se o mecanismo de seleção exclui sistematicamente um grupo, o aumento da amostra apenas torna a estimativa enviesada mais precisa.",
+  "nivel": 3,
+  "verbetes": [
+   "amostragem"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE",
+   "CNU"
+  ],
+  "criado_em": "2026-08-20"
+ },
+ {
+  "id": "est-044",
+  "materia": "Estatística Básica",
+  "tema": "Noções de amostragem",
+  "assunto": "Tamanho da amostra e precisão",
+  "enunciado": "Quanto à relação entre tamanho da amostra e precisão das estimativas, é correto afirmar que:",
+  "alternativas": {
+   "A": "a precisão depende exclusivamente do tamanho da população estudada",
+   "B": "a margem de erro diminui proporcionalmente ao número de elementos acrescentados",
+   "C": "o aumento do tamanho reduz a margem de erro, mas em proporção decrescente, de modo que ganhos adicionais de precisão exigem acréscimos cada vez maiores de amostra",
+   "D": "amostras maiores garantem ausência de viés de seleção",
+   "E": "o tamanho da amostra é irrelevante para a precisão obtida"
+  },
+  "gabarito": "C",
+  "justificativa": "A relação envolve a raiz quadrada do tamanho amostral: reduzir a margem de erro pela metade exige aproximadamente quadruplicar a amostra, o que impõe limite prático de custo.",
+  "nivel": 3,
+  "verbetes": [
+   "amostragem"
+  ],
+  "banca_estilo": "ibfc",
+  "formato": "multipla_escolha",
+  "concursos_alvo": [
+   "IBGE"
+  ],
+  "criado_em": "2026-08-20"
+ }
+]
