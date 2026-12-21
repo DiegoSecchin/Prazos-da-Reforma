@@ -1,6 +1,6 @@
 {
   "gerado_a_partir_de": "index.html (corpo compartilhado) + TCE/MA + plataforma de questões + Reforma News + Professor Diego Secchin (23/08/2026) + área educacional (livretos, cadernos interativos e páginas de Material para Concursos)",
-  "total": 1052,
+  "total": 1229,
   "itens": [
     {
       "id": "radar-075",
@@ -13254,6 +13254,2491 @@
         "acordo",
         "1º de março de 2027"
       ]
+    },
+    {
+      "id": "ct-localizador",
+      "titulo": "Classificação tributária do IBS e da CBS (cClassTrib)",
+      "conteudo": "Busca dos códigos de classificação tributária do IBS e da CBS pelo NCM do produto, pela NBS do serviço ou pelo item da lista da LC 116, com dispositivo, redução, alíquotas e crédito.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "classificação tributária",
+        "ncm",
+        "nbs",
+        "lc 116",
+        "cst"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-produto",
+      "titulo": "Qual cClassTrib usar para um produto?",
+      "conteudo": "Busque pelo NCM do produto na Classificação tributária para ver os cClassTrib vinculados a ele na tabela.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "produto",
+        "ncm",
+        "mercadoria"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-servico",
+      "titulo": "Qual cClassTrib usar para um serviço da lista da LC 116?",
+      "conteudo": "Busque pelo subitem da LC 116 ou pela NBS na Classificação tributária para ver os cClassTrib vinculados.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "serviço",
+        "lc 116",
+        "nbs",
+        "iss"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-todos",
+      "titulo": "Lista de todos os códigos cClassTrib do IBS e da CBS",
+      "conteudo": "Todos os códigos de classificação tributária do IBS e da CBS, agrupados por CST.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/#todos",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "lista",
+        "tabela",
+        "cst"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-000001",
+      "titulo": "cClassTrib 000001: Situações tributadas integralmente pelo IBS e CBS.",
+      "conteudo": "CST 000 (Tributação integral). LC 214/2025.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/000001/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "000001",
+        "cst 000"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-000002",
+      "titulo": "cClassTrib 000002: Exploração de via",
+      "conteudo": "CST 000 (Tributação integral). LC 214/2025, art. 11, VIII.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/000002/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "000002",
+        "cst 000"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-000003",
+      "titulo": "cClassTrib 000003: Regime automotivo - projetos incentivados (art. 311)",
+      "conteudo": "CST 000 (Tributação integral). LC 214/2025, art. 311.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/000003/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "000003",
+        "cst 000"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-000004",
+      "titulo": "cClassTrib 000004: Regime automotivo - projetos incentivados (art. 312)",
+      "conteudo": "CST 000 (Tributação integral). LC 214/2025, art. 312.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/000004/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "000004",
+        "cst 000"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-000005",
+      "titulo": "cClassTrib 000005: Operação com EAC destinado à mistura com gasolina A, mas com saída do biocombustível com destinação diversa",
+      "conteudo": "CST 000 (Tributação integral). LC 214/2025, art. 179, I.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/000005/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "000005",
+        "cst 000"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-000006",
+      "titulo": "cClassTrib 000006: Situações tributadas integralmente pelo IBS e CBS realizadas por autônomo",
+      "conteudo": "CST 000 (Tributação integral). LC 214/2025.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/000006/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "000006",
+        "cst 000"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-010001",
+      "titulo": "cClassTrib 010001: Operações do FGTS não realizadas pela Caixa Econômica Federal",
+      "conteudo": "CST 010 (Tributação com alíquotas uniformes). LC 214/2025, art. 212.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/010001/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "010001",
+        "cst 010"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-010002",
+      "titulo": "cClassTrib 010002: Operações do serviço financeiro",
+      "conteudo": "CST 010 (Tributação com alíquotas uniformes). LC 214/2025, art. 233.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/010002/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "010002",
+        "cst 010"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-011001",
+      "titulo": "cClassTrib 011001: Planos de assistência funerária.",
+      "conteudo": "CST 011 (Tributação com alíquotas uniformes reduzidas). LC 214/2025, art. 236.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/011001/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "011001",
+        "cst 011"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-011002",
+      "titulo": "cClassTrib 011002: Planos de assistência à saúde",
+      "conteudo": "CST 011 (Tributação com alíquotas uniformes reduzidas). LC 214/2025, art. 237.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/011002/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "011002",
+        "cst 011"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-011003",
+      "titulo": "cClassTrib 011003: Intermediação de planos de assistência à saúde",
+      "conteudo": "CST 011 (Tributação com alíquotas uniformes reduzidas). LC 214/2025, art. 240.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/011003/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "011003",
+        "cst 011"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-011004",
+      "titulo": "cClassTrib 011004: Concursos e prognósticos",
+      "conteudo": "CST 011 (Tributação com alíquotas uniformes reduzidas). LC 214/2025, art. 246.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/011004/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "011004",
+        "cst 011"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-011005",
+      "titulo": "cClassTrib 011005: Planos de assistência à saúde de animais domésticos",
+      "conteudo": "CST 011 (Tributação com alíquotas uniformes reduzidas). LC 214/2025, art. 243.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/011005/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "011005",
+        "cst 011"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200001",
+      "titulo": "cClassTrib 200001: Serviços de transporte de bens até as zonas de processamento de exportação e bens exportados a partir das zonas de processamento de exportação",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 103.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200001/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200001",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200002",
+      "titulo": "cClassTrib 200002: Fornecimento ou importação para produtor rural não contribuinte ou TAC",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 110.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200002/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200002",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200003",
+      "titulo": "cClassTrib 200003: Vendas de produtos destinados à alimentação humana (Anexo I)",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 125.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200003/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200003",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200004",
+      "titulo": "cClassTrib 200004: Fornecimento de dispositivos médicos (Anexo XII)",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 144, I.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200004/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200004",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200005",
+      "titulo": "cClassTrib 200005: Fornecimento de dispositivos médicos para órgãos da administração pública e entidades de saúde imunes (Anexo IV)",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 144, II.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200005/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200005",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200006",
+      "titulo": "cClassTrib 200006: Situação de emergência de saúde pública reconhecida pelo Poder público",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 144, § 3º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200006/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200006",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200007",
+      "titulo": "cClassTrib 200007: Fornecimento dos dispositivos de acessibilidade próprios para pessoas com deficiência (Anexo XIII)",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 145, I.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200007/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200007",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200008",
+      "titulo": "cClassTrib 200008: Fornecimento dos dispositivos de acessibilidade próprios para pessoas com deficiência adquiridos por órgãos da administração pública (Anexo V)",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 145, II.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200008/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200008",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200009",
+      "titulo": "cClassTrib 200009: Fornecimento dos medicamentos registrados na Anvisa",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 146.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200009/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200009",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200010",
+      "titulo": "cClassTrib 200010: Fornecimento dos medicamentos registrados na Anvisa, adquiridos por órgãos da administração pública",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 146, § 1º, I e II.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200010/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200010",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200011",
+      "titulo": "cClassTrib 200011: Fornecimento das composições para nutrição enteral e parenteral quando adquiridas por órgãos da administração pública (Anexo VI)",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 146, § 2º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200011/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200011",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200012",
+      "titulo": "cClassTrib 200012: Situação de emergência de saúde pública reconhecida pelo Poder público",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 146, § 4º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200012/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200012",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200013",
+      "titulo": "cClassTrib 200013: Fornecimento de tampões higiênicos, absorventes higiênicos internos ou externos",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 147.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200013/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200013",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200014",
+      "titulo": "cClassTrib 200014: Fornecimento dos produtos hortícolas, frutas e ovos (Anexo XV)",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 148.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200014/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200014",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200015",
+      "titulo": "cClassTrib 200015: Venda de automóveis de passageiros de fabricação nacional adquiridos por motoristas profissionais ou pessoas com deficiência",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 149.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200015/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200015",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200016",
+      "titulo": "cClassTrib 200016: Prestação de serviços de pesquisa e desenvolvimento por Instituição Científica, Tecnológica e de Inovação (ICT)",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 156.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200016/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200016",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200017",
+      "titulo": "cClassTrib 200017: Operações relacionadas ao FGTS",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 212, § 3º, I.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200017/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200017",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200018",
+      "titulo": "cClassTrib 200018: Operações de resseguro e retrocessão",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 223, § 4º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200018/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200018",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200019",
+      "titulo": "cClassTrib 200019: Importador dos serviços financeiros contribuinte",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 231, § 1º, II.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200019/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200019",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200020",
+      "titulo": "cClassTrib 200020: Operação praticada por sociedades cooperativas optantes por regime específico do IBS e CBS",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 271.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200020/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200020",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200021",
+      "titulo": "cClassTrib 200021: Serviços de transporte público coletivo de passageiros ferroviário e hidroviário",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 285, I.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200021/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200021",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200022",
+      "titulo": "cClassTrib 200022: Operação originada fora da ZFM que destine bem material industrializado a contribuinte estabelecido na ZFM",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 445.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200022/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200022",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200023",
+      "titulo": "cClassTrib 200023: Operação realizada por indústria incentivada que destine bem material intermediário para outra indústria incentivada na ZFM",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 448.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200023/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200023",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200024",
+      "titulo": "cClassTrib 200024: Operação originada fora das Áreas de Livre Comércio destinadas a contribuinte estabelecido nas Áreas de Livre Comércio",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 463.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200024/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200024",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200025",
+      "titulo": "cClassTrib 200025: Fornecimento dos serviços de educação relacionados ao Programa Universidade para Todos (Prouni)",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 308.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200025/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200025",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200026",
+      "titulo": "cClassTrib 200026: Locação de imóveis localizados nas zonas reabilitadas",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 158, parágrafo único.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200026/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200026",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200027",
+      "titulo": "cClassTrib 200027: Operações de locação, cessão onerosa e arrendamento de bens imóveis",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 261, parágrafo único.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200027/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200027",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200028",
+      "titulo": "cClassTrib 200028: Fornecimento dos serviços de educação (Anexo II)",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 129.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200028/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200028",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200029",
+      "titulo": "cClassTrib 200029: Fornecimento dos serviços de saúde humana (Anexo III)",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 130.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200029/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200029",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200030",
+      "titulo": "cClassTrib 200030: Venda dos dispositivos médicos (Anexo IV)",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 131.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200030/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200030",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200031",
+      "titulo": "cClassTrib 200031: Fornecimento dos dispositivos de acessibilidade próprios para pessoas com deficiência (Anexo V)",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 132.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200031/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200031",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200032",
+      "titulo": "cClassTrib 200032: Fornecimento dos medicamentos registrados na Anvisa ou produzidos por farmácias de manipulação, ressalvados os medicamentos sujeitos à alíquota zero",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 133.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200032/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200032",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200033",
+      "titulo": "cClassTrib 200033: Fornecimento das composições para nutrição enteral e parenteral (Anexo VI)",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 133, § 1º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200033/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200033",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200034",
+      "titulo": "cClassTrib 200034: Fornecimento dos alimentos destinados ao consumo humano (Anexo VII)",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 135.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200034/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200034",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200035",
+      "titulo": "cClassTrib 200035: Fornecimento dos produtos de higiene pessoal e limpeza (Anexo VIII)",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 136.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200035/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200035",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200036",
+      "titulo": "cClassTrib 200036: Fornecimento de produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 137.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200036/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200036",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200037",
+      "titulo": "cClassTrib 200037: Fornecimento de serviços ambientais de conservação ou recuperação da vegetação nativa",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 137, § 3º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200037/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200037",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200038",
+      "titulo": "cClassTrib 200038: Fornecimento dos insumos agropecuários e aquícolas (Anexo IX)",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 138.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200038/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200038",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200039",
+      "titulo": "cClassTrib 200039: Fornecimento dos bens e serviços relacionados com produções nacionais artísticas, culturais, de eventos, jornalísticas e audiovisuais (Anexo X)",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 139.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200039/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200039",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200040",
+      "titulo": "cClassTrib 200040: Fornecimento de serviços de comunicação institucional à administração pública",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 140.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200040/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200040",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200041",
+      "titulo": "cClassTrib 200041: Fornecimento de serviço de educação desportiva (art. 141. I)",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 141, I.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200041/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200041",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200042",
+      "titulo": "cClassTrib 200042: Fornecimento de serviço de gestão e exploração do desporto (art. 141. II)",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 141, II.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200042/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200042",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200043",
+      "titulo": "cClassTrib 200043: Fornecimento à administração pública dos serviços e dos bens relativos à soberania (Anexo XI)",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 142, I.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200043/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200043",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200044",
+      "titulo": "cClassTrib 200044: Operações e prestações de serviços de segurança da informação e segurança cibernética desenvolvidos por sociedade que tenha sócio brasileiro (Anexo XI)",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 142, II.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200044/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200044",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200045",
+      "titulo": "cClassTrib 200045: Operações relacionadas a projetos de reabilitação urbana de zonas históricas e de áreas críticas de recuperação e reconversão urbanística",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 158.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200045/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200045",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200046",
+      "titulo": "cClassTrib 200046: Operações com bens imóveis",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 261.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200046/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200046",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200047",
+      "titulo": "cClassTrib 200047: Bares e Restaurantes",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 275.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200047/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200047",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200048",
+      "titulo": "cClassTrib 200048: Hotelaria, Parques de Diversão e Parques Temáticos",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 281.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200048/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200048",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200049",
+      "titulo": "cClassTrib 200049: Transporte coletivo de passageiros rodoviário, ferroviário e hidroviário",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 286.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200049/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200049",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200050",
+      "titulo": "cClassTrib 200050: Serviços de transporte aéreo regional coletivo de passageiros ou de carga",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 287.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200050/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200050",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200051",
+      "titulo": "cClassTrib 200051: Agências de Turismo",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 289, II.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200051/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200051",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200052",
+      "titulo": "cClassTrib 200052: Prestação de serviços de profissões intelectuais",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 127, I a XVIII.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200052/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200052",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200053",
+      "titulo": "cClassTrib 200053: Fornecimento de medicamentos registrados na Anvisa, quando  classificados como soros ou vacinas",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 146, § 1º, III.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200053/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200053",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200054",
+      "titulo": "cClassTrib 200054: Fornecimento de bem material pela cooperativa de produção agropecuária a associado não sujeito ao regime regular do IBS e da CBS",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 271, § 1º, II.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200054/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200054",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200055",
+      "titulo": "cClassTrib 200055: Fornecimento dos serviços com redução de alíquota de 60% realizado por autônomo",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 128, I, II, VIII, IX, X, XI, XII e XIII.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200055/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200055",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-200056",
+      "titulo": "cClassTrib 200056: Fornecimento dos serviços com redução de alíquota de 30% realizado por autônomo",
+      "conteudo": "CST 200 (Alíquota reduzida). LC 214/2025, art. 127.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/200056/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "200056",
+        "cst 200"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-220001",
+      "titulo": "cClassTrib 220001: Incorporação imobiliária submetida ao regime especial de tributação",
+      "conteudo": "CST 220 (Alíquota fixa). LC 214/2025, art. 485, I.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/220001/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "220001",
+        "cst 220"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-220002",
+      "titulo": "cClassTrib 220002: Incorporação imobiliária submetida ao regime especial de tributação",
+      "conteudo": "CST 220 (Alíquota fixa). LC 214/2025, art. 485, II.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/220002/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "220002",
+        "cst 220"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-220003",
+      "titulo": "cClassTrib 220003: Alienação de imóvel decorrente de parcelamento do solo",
+      "conteudo": "CST 220 (Alíquota fixa). LC 214/2025, art. 486.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/220003/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "220003",
+        "cst 220"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-221001",
+      "titulo": "cClassTrib 221001: Locação, cessão onerosa ou arrendamento de bem imóvel com alíquota sobre a receita bruta",
+      "conteudo": "CST 221 (Alíquota fixa proporcional). LC 214/2025, art. 487, § 2º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/221001/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "221001",
+        "cst 221"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-221002",
+      "titulo": "cClassTrib 221002: Incorporação imobiliária submetida ao regime especial de tributação",
+      "conteudo": "CST 221 (Alíquota fixa proporcional). LC 214/2025, art. 485, I.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/221002/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "221002",
+        "cst 221"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-221003",
+      "titulo": "cClassTrib 221003: Incorporação imobiliária submetida ao regime especial de tributação",
+      "conteudo": "CST 221 (Alíquota fixa proporcional). LC 214/2025, art. 485, II.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/221003/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "221003",
+        "cst 221"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-221004",
+      "titulo": "cClassTrib 221004: Alienação de imóvel decorrente de parcelamento do solo",
+      "conteudo": "CST 221 (Alíquota fixa proporcional). LC 214/2025, art. 486.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/221004/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "221004",
+        "cst 221"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-222001",
+      "titulo": "cClassTrib 222001: Transporte internacional de passageiros, caso os trechos de ida e volta sejam vendidos em conjunto",
+      "conteudo": "CST 222 (Redução de Base de Cálculo). LC 214/2025, art. 12 § 8º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/222001/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "222001",
+        "cst 222"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-400001",
+      "titulo": "cClassTrib 400001: Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário",
+      "conteudo": "CST 400 (Isenção). LC 214/2025, art. 157.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/400001/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "400001",
+        "cst 400"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-400002",
+      "titulo": "cClassTrib 400002: Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário com medição por quilômetro rodado",
+      "conteudo": "CST 400 (Isenção). LC 214/2025, art. 157.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/400002/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "400002",
+        "cst 400"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-400003",
+      "titulo": "cClassTrib 400003: Bagagens",
+      "conteudo": "CST 400 (Isenção). LC 214/2025, art. 94 I.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/400003/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "400003",
+        "cst 400"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-400004",
+      "titulo": "cClassTrib 400004: Remessas internacionais",
+      "conteudo": "CST 400 (Isenção). LC 214/2025, art. 94 II.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/400004/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "400004",
+        "cst 400"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410001",
+      "titulo": "cClassTrib 410001: Fornecimento de bonificações quando constem no documento fiscal e que não dependam de evento posterior",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 5º, § 1º, I.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410001/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410001",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410002",
+      "titulo": "cClassTrib 410002: Transferências entre estabelecimentos pertencentes ao mesmo contribuinte",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 6º, II.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410002/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410002",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410003",
+      "titulo": "cClassTrib 410003: Doações e amostras grátis sem contraprestação em benefício do doador",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 6º, VIII.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410003/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410003",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410004",
+      "titulo": "cClassTrib 410004: Exportações de bens e serviços",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 8º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410004/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410004",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410005",
+      "titulo": "cClassTrib 410005: Fornecimentos realizados pela União, pelos Estados, pelo Distrito Federal e pelos Municípios",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 9º, I e § 1º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410005/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410005",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410006",
+      "titulo": "cClassTrib 410006: Fornecimentos realizados por entidades religiosas e templos de qualquer culto",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 9º, II.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410006/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410006",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410007",
+      "titulo": "cClassTrib 410007: Fornecimentos realizados por partidos políticos, entidades sindicais e instituições de educação e de assistência social",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 9º, III.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410007/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410007",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410008",
+      "titulo": "cClassTrib 410008: Fornecimentos de livros, jornais, periódicos e do papel destinado a sua impressão",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 9º, IV.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410008/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410008",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410009",
+      "titulo": "cClassTrib 410009: Fornecimentos de fonogramas e videofonogramas musicais produzidos no Brasil",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 9º, V.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410009/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410009",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410010",
+      "titulo": "cClassTrib 410010: Fornecimentos de serviço de comunicação nas modalidades de radiodifusão sonora e de sons e imagens de recepção livre e gratuita",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 9º, VI.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410010/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410010",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410011",
+      "titulo": "cClassTrib 410011: Fornecimentos de ouro, quando definido em lei como ativo financeiro ou instrumento cambial",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 9º, VII.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410011/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410011",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410012",
+      "titulo": "cClassTrib 410012: Fornecimento de condomínio edilício não optante pelo regime regular",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 26, § 2º, II.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410012/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410012",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410013",
+      "titulo": "cClassTrib 410013: Exportações de combustíveis",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 98.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410013/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410013",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410014",
+      "titulo": "cClassTrib 410014: Fornecimento de produtor rural não contribuinte",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 164.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410014/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410014",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410015",
+      "titulo": "cClassTrib 410015: Fornecimento por transportador autônomo não contribuinte",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 169.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410015/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410015",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410016",
+      "titulo": "cClassTrib 410016: Fornecimento ou aquisição de resíduos sólidos",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 170.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410016/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410016",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410017",
+      "titulo": "cClassTrib 410017: Aquisição de bem móvel com crédito presumido sob condição de revenda realizada",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 171.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410017/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410017",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410018",
+      "titulo": "cClassTrib 410018: Operações relacionadas aos fundos garantidores e executores de políticas públicas",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 213.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410018/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410018",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410019",
+      "titulo": "cClassTrib 410019: Exclusão da gorjeta na base de cálculo no fornecimento de alimentação",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 274, I.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410019/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410019",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410020",
+      "titulo": "cClassTrib 410020: Exclusão do valor de intermediação na base de cálculo no fornecimento de alimentação",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 274, II.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410020/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410020",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410021",
+      "titulo": "cClassTrib 410021: Contribuição de que trata o art. 149-A da Constituição Federal",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 12 § 2º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410021/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410021",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410022",
+      "titulo": "cClassTrib 410022: Consolidação da propriedade do bem pelo credor",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 200, I.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410022/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410022",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410023",
+      "titulo": "cClassTrib 410023: Alienação de bens móveis ou imóveis que tenham sido objeto de garantia em que o prestador da garantia não seja contribuinte",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 200, II, a.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410023/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410023",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410024",
+      "titulo": "cClassTrib 410024: Consolidação da propriedade do bem pelo grupo de consórcio",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 204, § 3º, I.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410024/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410024",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410025",
+      "titulo": "cClassTrib 410025: Alienação de bem que tenha sido objeto de garantia em que o prestador da garantia não seja contribuinte",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 204, § 3º, II, a.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410025/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410025",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410026",
+      "titulo": "cClassTrib 410026: Doação e amostras grátis com anulação de crédito",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 6º, § 2º, II.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410026/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410026",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410027",
+      "titulo": "cClassTrib 410027: Exportação de serviço ou de bem imaterial",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 80 II.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410027/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410027",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410028",
+      "titulo": "cClassTrib 410028: Operações com bens imóveis realizadas por pessoas físicas não consideradas contribuintes",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 251, § 1º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410028/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410028",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410029",
+      "titulo": "cClassTrib 410029: Operações acobertadas somente pelo ICMS",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 4º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410029/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410029",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410030",
+      "titulo": "cClassTrib 410030: Estorno de crédito por perecimento, deteriorização, roubo, furto ou extravio.",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 47, § 6º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410030/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410030",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410031",
+      "titulo": "cClassTrib 410031: Fornecimento em período anterior ao início de vigência de incidências de CBS e IBS",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 544, VI.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410031/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410031",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410032",
+      "titulo": "cClassTrib 410032: Tributos incidentes na operação que não integram a base de cálculo do IBS e da CBS",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 12, §2º V.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410032/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410032",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410033",
+      "titulo": "cClassTrib 410033: Operações de Fundos de Investimento Imobiliário (FII) e Fundos de Investimento nas Cadeias Produtivas do Agronegócio (Fiagro)",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 26, § 5º-A, I e II.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410033/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410033",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410034",
+      "titulo": "cClassTrib 410034: Operações de fundos de investimento",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 26, § 5º-A, III.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410034/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410034",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410035",
+      "titulo": "cClassTrib 410035: Fornecimento realizado por nanoempreendedor",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 26, IV.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410035/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410035",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410036",
+      "titulo": "cClassTrib 410036: Descontos financeiros em nota fatura",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 12, §2º III.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410036/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410036",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410037",
+      "titulo": "cClassTrib 410037: Importação os bens materiais sem incidência de IBS e CBS",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 66, I,III e VII.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410037/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410037",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-410999",
+      "titulo": "cClassTrib 410999: Operações não onerosas sem previsão de tributação, não especificadas anteriormente",
+      "conteudo": "CST 410 (Imunidade e não incidência). LC 214/2025, art. 4º, § 1º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/410999/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "410999",
+        "cst 410"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-510001",
+      "titulo": "cClassTrib 510001: Operações, sujeitas a diferimento, com energia elétrica, relativas à importação, geração, comercialização, distribuição e transmissão",
+      "conteudo": "CST 510 (Diferimento). LC 214/2025, art. 28, § 1º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/510001/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "510001",
+        "cst 510"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-515001",
+      "titulo": "cClassTrib 515001: Operações, sujeitas a diferimento, com insumos agropecuários e aquícolas (Anexo IX)",
+      "conteudo": "CST 515 (Diferimento com redução de alíquota). LC 214/2025, art. 138, § 2º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/515001/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "515001",
+        "cst 515"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550001",
+      "titulo": "cClassTrib 550001: Exportações de bens materiais",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 82.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550001/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550001",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550002",
+      "titulo": "cClassTrib 550002: Regime de Trânsito",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 84.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550002/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550002",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550003",
+      "titulo": "cClassTrib 550003: Regimes de Depósito (art. 85)",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 85.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550003/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550003",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550004",
+      "titulo": "cClassTrib 550004: Regimes de Depósito (art. 87)",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 87.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550004/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550004",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550005",
+      "titulo": "cClassTrib 550005: Regimes de Depósito (art. 87, Parágrafo único)",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 87, parágrafo único.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550005/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550005",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550006",
+      "titulo": "cClassTrib 550006: Regimes de Permanência Temporária com suspensão total",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 88.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550006/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550006",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550007",
+      "titulo": "cClassTrib 550007: Regimes de Aperfeiçoamento (Recof)",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 90.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550007/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550007",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550008",
+      "titulo": "cClassTrib 550008: Importação de bens para o Regime de Repetro-Temporário",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 93, I.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550008/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550008",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550009",
+      "titulo": "cClassTrib 550009: GNL-Temporário",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 93, II.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550009/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550009",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550010",
+      "titulo": "cClassTrib 550010: Repetro-Permanente",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 93, III.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550010/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550010",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550011",
+      "titulo": "cClassTrib 550011: Repetro-Industrialização",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 93, IV e Art. 93, § 4º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550011/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550011",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550012",
+      "titulo": "cClassTrib 550012: Repetro-Nacional",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 93, V.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550012/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550012",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550013",
+      "titulo": "cClassTrib 550013: Repetro-Entreposto",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 93, VI.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550013/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550013",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550014",
+      "titulo": "cClassTrib 550014: Zona de Processamento de Exportação",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, arts. 99 e 100.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550014/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550014",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550015",
+      "titulo": "cClassTrib 550015: Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutura Portuária",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 105.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550015/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550015",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550016",
+      "titulo": "cClassTrib 550016: Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 106.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550016/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550016",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550017",
+      "titulo": "cClassTrib 550017: Regime Tributário para Incentivo à Atividade Naval - Renaval (Art. 107, I)",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 107, I.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550017/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550017",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550018",
+      "titulo": "cClassTrib 550018: Desoneração da aquisição de bens de capital",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 109.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550018/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550018",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550019",
+      "titulo": "cClassTrib 550019: Importação de bem material por indústria incentivada para utilização na ZFM",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 443.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550019/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550019",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550020",
+      "titulo": "cClassTrib 550020: Áreas de livre comércio",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 461.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550020/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550020",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550021",
+      "titulo": "cClassTrib 550021: Industrialização destinada a exportações",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 82, § 11.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550021/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550021",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550022",
+      "titulo": "cClassTrib 550022: Regime Especial de Incentivos para a Produção de Hidrogênio de Baixa Emissão de Carbono (Rehidro)",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 106, § 7º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550022/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550022",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550023",
+      "titulo": "cClassTrib 550023: Operações com hidrocarbonetos líquidos derivados de petróleo não combustíveis ou de gás natural, inclusive nafta",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 172, § 2º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550023/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550023",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550024",
+      "titulo": "cClassTrib 550024: Regime Tributário para Incentivo à Atividade Naval - Renaval (Art. 107, II)",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 107, II.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550024/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550024",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550025",
+      "titulo": "cClassTrib 550025: Regime Tributário para Incentivo à Atividade Naval - Renaval (Art. 107, III)",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 107, III.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550025/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550025",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550026",
+      "titulo": "cClassTrib 550026: Regimes de admissão temporária com suspensão total do pagamento dos tributos (ZFM)",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 89, § 3º, II.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550026/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550026",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550027",
+      "titulo": "cClassTrib 550027: Regimes de Aperfeiçoamento (Drawback)",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 90.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550027/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550027",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550028",
+      "titulo": "cClassTrib 550028: Regimes de Aperfeiçoamento (Admissão temporária)",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 90.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550028/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550028",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-550029",
+      "titulo": "cClassTrib 550029: Zona de Processamento de Exportação",
+      "conteudo": "CST 550 (Suspensão). LC 214/2025, art. 102.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/550029/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "550029",
+        "cst 550"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-620001",
+      "titulo": "cClassTrib 620001: Tributação monofásica sobre combustíveis",
+      "conteudo": "CST 620 (Tributação monofásica). LC 214/2025, art. 172.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/620001/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "620001",
+        "cst 620"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-620002",
+      "titulo": "cClassTrib 620002: Tributação monofásica com responsabilidade pela retenção sobre combustíveis",
+      "conteudo": "CST 620 (Tributação monofásica). LC 214/2025, art. 178.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/620002/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "620002",
+        "cst 620"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-620003",
+      "titulo": "cClassTrib 620003: Tributação monofásica com responsabilidade de retenção de tributos por terceiros",
+      "conteudo": "CST 620 (Tributação monofásica). LC 214/2025, art. 178.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/620003/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "620003",
+        "cst 620"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-620004",
+      "titulo": "cClassTrib 620004: Tributação monofásica sobre mistura de EAC com gasolina A em percentual superior ao obrigatório",
+      "conteudo": "CST 620 (Tributação monofásica). LC 214/2025, art. 179, II, a.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/620004/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "620004",
+        "cst 620"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-620005",
+      "titulo": "cClassTrib 620005: Tributação monofásica sobre mistura de EAC com gasolina A em percentual inferior ao obrigatório",
+      "conteudo": "CST 620 (Tributação monofásica). LC 214/2025, art. 179, II, b.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/620005/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "620005",
+        "cst 620"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-620006",
+      "titulo": "cClassTrib 620006: Tributação monofásica sobre combustíveis cobrada anteriormente",
+      "conteudo": "CST 620 (Tributação monofásica). LC 214/2025, art. 180.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/620006/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "620006",
+        "cst 620"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-620007",
+      "titulo": "cClassTrib 620007: Perecimento, deteriorização, roubo, furto ou extravio no regime monofásico",
+      "conteudo": "CST 620 (Tributação monofásica). LC 214/2025, art. 47, § 6º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/620007/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "620007",
+        "cst 620"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-800001",
+      "titulo": "cClassTrib 800001: Fusão, cisão ou incorporação",
+      "conteudo": "CST 800 (Transferência de crédito). LC 214/2025, art. 55.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/800001/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "800001",
+        "cst 800"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-800002",
+      "titulo": "cClassTrib 800002: Transferência de crédito do associado, inclusive as cooperativas singulares",
+      "conteudo": "CST 800 (Transferência de crédito). LC 214/2025, art. 272.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/800002/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "800002",
+        "cst 800"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-810001",
+      "titulo": "cClassTrib 810001: Crédito presumido de IBS sobre o valor apurado nos fornecimentos a partir da ZFM",
+      "conteudo": "CST 810 (Ajustes de IBS na ZFM). LC 214/2025, art. 450, § 1º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/810001/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "810001",
+        "cst 810"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-811001",
+      "titulo": "cClassTrib 811001: Anulação de Crédito por Saídas Imunes/Isentas",
+      "conteudo": "CST 811 (Ajustes). LC 214/2025, art. 51.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/811001/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "811001",
+        "cst 811"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-811002",
+      "titulo": "cClassTrib 811002: Débitos de notas fiscais não processadas na apuração",
+      "conteudo": "CST 811 (Ajustes). LC 214/2025, art. 45.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/811002/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "811002",
+        "cst 811"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-811003",
+      "titulo": "cClassTrib 811003: Desenquadramento do Simples Nacional",
+      "conteudo": "CST 811 (Ajustes). LC 214/2025, art. 41.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/811003/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "811003",
+        "cst 811"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-820001",
+      "titulo": "cClassTrib 820001: Documento com informações de fornecimento de serviços de planos de assistência à saúde elencados no art. 234 da Lei Complementar nº214, de 2025",
+      "conteudo": "CST 820 (Tributação em documento específico). LC 214/2025, art. 234.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/820001/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "820001",
+        "cst 820"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-820002",
+      "titulo": "cClassTrib 820002: Documento com informações de fornecimento de serviços de planos de assistência funerária",
+      "conteudo": "CST 820 (Tributação em documento específico). LC 214/2025, art. 236.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/820002/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "820002",
+        "cst 820"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-820003",
+      "titulo": "cClassTrib 820003: Documento com informações de fornecimento de serviços de planos de assistência à saúde de animais domésticos",
+      "conteudo": "CST 820 (Tributação em documento específico). LC 214/2025, art. 243.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/820003/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "820003",
+        "cst 820"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-820004",
+      "titulo": "cClassTrib 820004: Documento com informações de prestação de serviços de consursos de prognósticos",
+      "conteudo": "CST 820 (Tributação em documento específico). LC 214/2025, art. 248.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/820004/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "820004",
+        "cst 820"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-820005",
+      "titulo": "cClassTrib 820005: Documento com informações de alienação de bens imóveis",
+      "conteudo": "CST 820 (Tributação em documento específico). LC 214/2025, art. 254, § 1º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/820005/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "820005",
+        "cst 820"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-820006",
+      "titulo": "cClassTrib 820006: Documento com informações de fornecimento de serviços de exploração de via",
+      "conteudo": "CST 820 (Tributação em documento específico). LC 214/2025, art. 11, VIII.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/820006/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "820006",
+        "cst 820"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-820007",
+      "titulo": "cClassTrib 820007: Documento com informações de fornecimento de serviços financeiros",
+      "conteudo": "CST 820 (Tributação em documento específico). LC 214/2025, art. 181.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/820007/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "820007",
+        "cst 820"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-820008",
+      "titulo": "cClassTrib 820008: Documento com informações de fornecimento de serviço continuado, mas com tributação realizada em fatura anterior",
+      "conteudo": "CST 820 (Tributação em documento específico). LC 214/2025, art. 10, § 3º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/820008/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "820008",
+        "cst 820"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-820009",
+      "titulo": "cClassTrib 820009: Fornecimentos declarados e tributados em outro documento",
+      "conteudo": "CST 820 (Tributação em documento específico). LC 214/2025, art. 60.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/820009/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "820009",
+        "cst 820"
+      ],
+      "externo": true
+    },
+    {
+      "id": "ct-830001",
+      "titulo": "cClassTrib 830001: Documento com exclusão da BC da CBS e do IBS de energia elétrica fornecida pela distribuidora à UC",
+      "conteudo": "CST 830 (Exclusão de base de cálculo). LC 214/2025, art. 28, §§ 3º e 4º.",
+      "secao": "Classificação tributária",
+      "rota": "/classificacao-tributaria/830001/",
+      "ancora": "",
+      "termos": [
+        "cclasstrib",
+        "830001",
+        "cst 830"
+      ],
+      "externo": true
     }
   ]
 }
