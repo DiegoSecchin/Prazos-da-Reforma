@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de IBS e CBS | Prazos da Reforma Tributária</title>
+<meta name="description" content="Calcule a CBS, o IBS estadual e o IBS municipal de uma operação a partir do valor, da data e do código do produto ou do serviço, com as regras da Calculadora de Tributos da Receita Federal.">
+<link rel="canonical" href="https://prazosdareforma.com.br/calculadora-ibs-cbs/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#142843">
+<link rel="icon" type="image/webp" href="/assets/ptj-logo.webp">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Prazos da Reforma Tributária">
+<meta property="og:title" content="Calculadora de IBS e CBS">
+<meta property="og:description" content="CBS, IBS estadual e IBS municipal de uma operação, com as regras da Calculadora de Tributos da Receita Federal.">
+<meta property="og:url" content="https://prazosdareforma.com.br/calculadora-ibs-cbs/">
+<meta property="og:image" content="https://prazosdareforma.com.br/assets/og-prazos-reforma.png">
+<link rel="stylesheet" href="/assets/cores.css">
+<link rel="stylesheet" href="/assets/fontes/fontes-topo.css">
+<link rel="stylesheet" href="/classificacao-tributaria/estilo.css">
+<link rel="stylesheet" href="/calculadora-ibs-cbs/calculadora.css">
+<!-- dados: base V0074, commit 0d4b073, gerado em 2026-12-21 -->
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+<div class="faixa">
+<a class="marca" href="/">Prazos da Reforma Tributária</a>
+<a class="voltar" href="/">Voltar</a>
+</div>
+</header>
+<div class="abertura">
+<div class="in">
+<span class="chapeu">Calculadora</span>
+<h1>Calculadora de IBS e CBS</h1>
+</div>
+</div>
+<main id="conteudo">
+<form class="cartao" id="cc-form" autocomplete="off" novalidate>
+<div class="passo">
+<h2 class="pt"><span class="np">1</span> Operação</h2>
+<div class="duas">
+<label class="cmp"><span>Valor da operação (R$)</span><input id="cc-valor" inputmode="decimal" placeholder="1.000,00"></label>
+<label class="cmp"><span>Data</span><input id="cc-data" type="date" min="2026-01-01" max="2033-12-31"></label>
+</div>
+</div>
+<div class="passo">
+<h2 class="pt"><span class="np">2</span> Produto ou serviço</h2>
+<fieldset style="border:0;margin:0;padding:0">
+<legend class="sr">Tipo de código</legend>
+<div class="tipos t4">
+<label><input type="radio" name="cc-tipo" value="ncm" checked><span>Produto<small>NCM</small></span></label>
+<label><input type="radio" name="cc-tipo" value="nbs"><span>Serviço<small>NBS</small></span></label>
+<label><input type="radio" name="cc-tipo" value="lc"><span>Serviço municipal<small>LC 116</small></span></label>
+<label><input type="radio" name="cc-tipo" value="cct"><span>Já sei<small>cClassTrib</small></span></label>
+</div>
+</fieldset>
+<div class="campo">
+<label class="sr" for="cc-q">Código ou descrição</label>
+<input id="cc-q" type="search" placeholder="Código ou descrição" enterkeyhint="search">
+<button type="button" id="cc-buscar">Buscar</button>
+</div>
+<p class="erro" id="cc-erro" role="alert"></p>
+<div id="cc-achados"></div>
+<div id="cc-opcoes"></div>
+</div>
+<details class="avancado">
+<summary>Usar outras alíquotas</summary>
+<p class="nota">Preencha só se quiser simular alíquotas diferentes das de referência, por exemplo a CBS de 2028, que ainda não foi fixada. Em pontos percentuais.</p>
+<div class="tres">
+<label class="cmp"><span>CBS (%)</span><input id="cc-nCBS" inputmode="decimal"></label>
+<label class="cmp"><span>IBS estadual (%)</span><input id="cc-nIBSUF" inputmode="decimal"></label>
+<label class="cmp"><span>IBS municipal (%)</span><input id="cc-nIBSMun" inputmode="decimal"></label>
+</div>
+</details>
+<button type="submit" class="calcular" id="cc-calcular">Calcular</button>
+</form>
+<div id="cc-res" aria-live="polite"></div>
+</main>
+<footer class="rodape">
+<div class="in">
+<span><a href="/classificacao-tributaria/">Classificação tributária</a> · <a href="/">Prazos da Reforma Tributária</a></span>
+<span class="lic">Regras e dados da Calculadora de Tributos da Receita Federal do Brasil, distribuídos sob <a href="/classificacao-tributaria/LICENSE.txt">licença MIT</a>.</span>
+</div>
+</footer>
+<script src="/calculadora-ibs-cbs/motor.js" defer></script>
+<script src="/calculadora-ibs-cbs/calculadora.js" defer></script>
+<script src="/cronos/contador-visitas.js" defer></script>
+</body>
+</html>

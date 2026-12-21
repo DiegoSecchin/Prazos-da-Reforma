@@ -1,3 +1,9 @@
+# Calculadora antiga substituída pela Calculadora de IBS e CBS (21/12/2026)
+/calculadoraoficial       /calculadora-ibs-cbs/ 301!
+/calculadoraoficial/      /calculadora-ibs-cbs/ 301!
+/calculadora              /calculadora-ibs-cbs/ 301!
+/calculadora/             /calculadora-ibs-cbs/ 301!
+
 # Separação da área educacional (20/11/2026): endereços antigos levam a https://prazoparaaprovacao.com.br
 /educacional                      https://prazoparaaprovacao.com.br/educacional/ 301
 /educacional/                     https://prazoparaaprovacao.com.br/educacional/ 301
