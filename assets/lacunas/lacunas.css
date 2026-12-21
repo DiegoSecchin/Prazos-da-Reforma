@@ -1,0 +1,112 @@
+/* Lacunas Normativas (v43). Mesma paleta dos cartões dos Guias Práticos
+   (assets/guias-praticos/cartoes.css) e variáveis de /assets/cores.css.
+   Dados em /assets/lacunas/lacunas-dados.json; comportamento em lacunas.js. */
+.lc{
+  --lc-texto:var(--pr-texto,#12233b);
+  --lc-titulo:var(--pr-titulo,#142843);
+  --lc-suave:#4a5568;
+  --lc-creme:#efece6;
+  --lc-papel:#fbfaf7;
+  --lc-linha:#d9d4c8;
+  --lc-campo:var(--pr-borda-forte,#6b7785);
+  --lc-destaque:var(--pr-destaque,#c0431a);
+  --lc-destaque-fundo:var(--pr-alerta-fundo,#fbefe9);
+  --lc-cumprida:var(--pr-sucesso-texto,#1f6b45);
+  --lc-parcial:var(--pr-aviso-texto,#854f0b);
+  --lc-pendente:var(--pr-alerta-texto,#a33814);
+  --lc-serifa:Georgia,'Times New Roman',Times,serif;
+  --lc-ui:var(--pr-fonte-texto,Arial,Helvetica,sans-serif);
+  box-sizing:border-box;
+  max-width:var(--pr-largura,1072px);
+  margin:0 auto;
+  padding:1rem .75rem 1.25rem;
+  background:var(--lc-creme);
+  border-radius:18px;
+  color:var(--lc-texto);
+  font:16px/1.5 var(--lc-ui);
+  text-align:left;
+}
+.lc *,.lc *::before,.lc *::after{box-sizing:border-box}
+.lc :focus-visible{outline:3px solid var(--pr-foco,#c0431a);outline-offset:2px}
+.lc [hidden]{display:none!important}
+
+/* Placar: três botões que também filtram */
+.lc-placar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;margin:0 0 .75rem}
+.lc .lc-placar-btn{display:flex;flex-direction:column;align-items:flex-start;gap:.15rem;min-height:76px;margin:0;padding:.6rem .65rem;
+  background:var(--pr-fundo,#fff);border:1px solid var(--lc-linha);border-radius:12px;box-shadow:none;color:var(--lc-texto);font:inherit;text-align:left;cursor:pointer}
+.lc-placar-topo{display:flex;align-items:center;gap:.4rem}
+.lc-placar-num{font:700 1.55rem/1 var(--lc-serifa);color:var(--lc-titulo);font-variant-numeric:tabular-nums}
+.lc-placar-rot{font-size:.86rem;font-weight:600;line-height:1.2;color:var(--lc-suave)}
+.lc-longo{display:none}
+.lc .lc-placar-btn[aria-pressed="true"]{border:2px solid var(--lc-destaque);padding:calc(.6rem - 1px) calc(.65rem - 1px);background:var(--lc-destaque-fundo)}
+.lc-placar-btn[aria-pressed="true"] .lc-placar-rot{color:var(--lc-titulo);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+
+/* Ícones de situação: forma diferente para cada estado */
+.lc-ico{width:18px;height:18px;flex:none}
+.lc-ico--cumprida{color:var(--lc-cumprida)}
+.lc-ico--parcial{color:var(--lc-parcial)}
+.lc-ico--pendente{color:var(--lc-pendente)}
+
+/* Filtros */
+.lc-filtros{display:grid;grid-template-columns:1fr;gap:.5rem;margin:0 0 .5rem}
+.lc-campo{display:flex;flex-direction:column;gap:.2rem;min-width:0}
+.lc-rotulo{font-size:.8rem;font-weight:700;letter-spacing:.02em;color:var(--lc-suave)}
+.lc .lc-input{width:100%;min-height:44px;margin:0;padding:.45rem .7rem;border:1px solid var(--lc-campo);border-radius:10px;background:var(--pr-fundo,#fff);color:var(--lc-texto);font:inherit;font-size:1rem}
+.lc select.lc-input{cursor:pointer}
+
+.lc-status{display:flex;align-items:center;justify-content:space-between;gap:.5rem;min-height:44px;margin:0 0 .4rem}
+.lc .lc-contagem{margin:0;font-size:.9rem;color:var(--lc-suave)}
+.lc .lc-limpar{min-height:44px;margin:0;padding:0 .75rem;border:1px solid var(--lc-linha);border-radius:10px;background:var(--pr-fundo,#fff);color:var(--lc-destaque);font:600 .9rem/1 var(--lc-ui);cursor:pointer}
+
+/* Lista e cartões */
+.lc-lista{display:grid;grid-template-columns:1fr;gap:.6rem;align-items:start}
+.lc .lc-carregando,.lc .lc-vazio{margin:.5rem 0;color:var(--lc-suave)}
+.lc-cartao{background:var(--lc-papel);border:1px solid var(--lc-linha);border-radius:14px;box-shadow:0 10px 26px -24px rgba(20,40,67,.6);overflow-wrap:anywhere;scroll-margin-top:96px}
+.lc .lc-cartao-h{margin:0;padding:0;font:inherit;border:0;background:none}
+.lc .lc-abrir{display:grid;grid-template-columns:1fr auto;gap:.35rem .6rem;width:100%;margin:0;padding:.85rem .9rem;background:transparent;border:0;border-radius:14px;box-shadow:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.lc-abrir-corpo{display:flex;flex-direction:column;gap:.3rem;min-width:0}
+.lc-selo{display:inline-flex;align-items:center;gap:.35rem;align-self:flex-start;padding:.12rem .55rem .12rem .4rem;border:1px solid currentColor;border-radius:999px;background:var(--pr-fundo,#fff);font-size:.8rem;font-weight:700;line-height:1.4}
+.lc-selo--cumprida{color:var(--lc-cumprida)}
+.lc-selo--parcial{color:var(--lc-parcial)}
+.lc-selo--pendente{color:var(--lc-pendente);border-style:dashed}
+.lc-selo .lc-ico{width:15px;height:15px}
+.lc-cartao-titulo{font:600 1.05rem/1.3 var(--lc-serifa);color:var(--lc-titulo)}
+.lc-disp{font-size:.84rem;line-height:1.35;color:var(--lc-suave);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lc-resumo{font-size:.95rem;line-height:1.45;color:var(--lc-texto);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lc-abrir[aria-expanded="true"] .lc-resumo,.lc-abrir[aria-expanded="true"] .lc-disp{display:block;-webkit-line-clamp:unset;overflow:visible}
+.lc-mais{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;margin-top:.05rem;border:1px solid var(--lc-linha);border-radius:50%;background:var(--pr-fundo,#fff);color:var(--lc-destaque)}
+.lc-mais svg{width:16px;height:16px;transition:transform .15s ease}
+.lc-abrir[aria-expanded="true"] .lc-mais svg{transform:rotate(45deg)}
+@media (prefers-reduced-motion:reduce){.lc-mais svg{transition:none}}
+.lc-abrir:hover .lc-cartao-titulo{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+
+.lc-detalhe{margin:0 .9rem;padding:0 0 .9rem;border-top:1px solid var(--lc-linha)}
+.lc .lc-detalhe h4{margin:.75rem 0 .3rem;font:700 .8rem/1.3 var(--lc-ui);letter-spacing:.02em;color:var(--lc-suave)}
+.lc .lc-detalhe ul{margin:0;padding-left:1.1rem}
+.lc .lc-detalhe li{margin:0 0 .25rem;font-size:.9rem;line-height:1.4;color:var(--lc-texto)}
+.lc .lc-detalhe p{margin:.6rem 0 0;font-size:.92rem;line-height:1.45;color:var(--lc-texto)}
+.lc .lc-aviso{display:flex;gap:.45rem;align-items:flex-start;margin:.75rem 0 0;padding:.5rem .6rem;border:1px dashed var(--lc-pendente);border-radius:10px;background:var(--pr-fundo,#fff);color:var(--lc-pendente);font-weight:600}
+.lc-aviso .lc-ico{margin-top:.1rem}
+
+/* Partes recolhidas no fim da seção: critérios e atos de exercício */
+.lc-recolhido{margin:1rem 0 0;padding:.2rem .9rem;border:1px solid var(--lc-linha);border-radius:12px;background:var(--lc-papel)}
+.lc-recolhido+.lc-recolhido{margin-top:.6rem}
+.lc-recolhido>summary{min-height:44px;display:flex;align-items:center;font-weight:600;color:var(--lc-titulo);cursor:pointer}
+.lc-recolhido dl{margin:0 0 .7rem}
+.lc-recolhido dt{display:flex;align-items:center;gap:.4rem;margin:.6rem 0 .15rem;font-weight:700;color:var(--lc-titulo)}
+.lc-recolhido dd{margin:0;font-size:.92rem;line-height:1.45}
+.lc-atos-corpo{padding:0 0 .8rem}
+.lc-atos-corpo .consolidated-note{margin-left:0;margin-right:0}
+.lc-atos-corpo .dn-method-note{max-width:none!important}
+
+@media (min-width:600px){
+  .lc{padding:1.25rem 1.25rem 1.5rem}
+  .lc-filtros{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+  .lc .lc-placar-btn{flex-direction:row;align-items:center;gap:.6rem;min-height:60px}
+  .lc-placar-rot{font-size:.92rem}
+  .lc-curto{display:none}
+  .lc-longo{display:inline}
+}
+@media (min-width:960px){
+  .lc-lista{grid-template-columns:repeat(2,minmax(0,1fr))}
+}

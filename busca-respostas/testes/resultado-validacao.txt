@@ -1,0 +1,19 @@
+{
+ "consultas": 60,
+ "cobertas": 40,
+ "identicas_a_uma_variacao": 10,
+ "ineditas": 30,
+ "acerto_pos1_ineditas": 0.967,
+ "sem_resposta_ineditas": 0.033,
+ "erradas_ineditas": 0,
+ "acerto_pos1": 0.975,
+ "acerto_top3": 1,
+ "errada_nas_cobertas": 0,
+ "sem_resposta_nas_cobertas": 0.025,
+ "falso_positivo_sem_cobertura": "0/10",
+ "falso_positivo_fora_do_tema": "0/10",
+ "respostas_erradas_total": 0,
+ "taxa_resposta_errada_sobre_todas": 0,
+ "taxa_errada_sobre_respondidas": 0
+}
+sem resposta | devolução de imposto para baixa renda cadúnico | ibs-004 | pergunta-diferente {"id":"ibs-004","score":0.663,"cobertura":1,"coberturaPergunta":0,"bloqueio":""}

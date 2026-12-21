@@ -1,0 +1,12 @@
+{
+ "cobertas": [
+  ["quando entra em vigor a cbs","vig-002"],["desde quando se paga o ibs","vig-001"],["até que ano vai o icms","vig-003"],["fim do iss em que ano","vig-004"],
+  ["quando acaba a transição do ibs","vig-005"],["o que acontece em 2026 com ibs e cbs","vig-006"],["em que ano extingue a cofins","vig-007"],
+  ["o que é imposto sobre bens e serviços","ibs-001"],["quem é obrigado a recolher ibs","ibs-002"],["qual o percentual do ibs","ibs-003"],
+  ["como funciona a devolução personalizada","ibs-004"],["quem fica com a receita do ibs","ibs-005"],["o que significa alíquota de referência","ibs-006"],
+  ["qual é o percentual da cbs em 2027","cbs-002"],["de onde vem o percentual de 11,3% da cbs","cbs-003"],["prazo do senado para a alíquota de referência","cbs-004"],
+  ["quando o is entra em vigor","is-002"],["quais alíquotas do is estão na mp 1.399","is-003"],["como o split payment funciona","sp-001"],["quando o split vira obrigatório","sp-002"]
+ ],
+ "sem_cobertura": ["o que é a EFD","qual a alíquota do ITCMD","quando termina o prazo do MEI","o que é cesta básica nacional","como funciona a ZFM"],
+ "fora_do_tema": ["onde assistir futebol","como fazer pão","qual o preço do ouro","quem foi napoleão","como chegar ao aeroporto"]
+}

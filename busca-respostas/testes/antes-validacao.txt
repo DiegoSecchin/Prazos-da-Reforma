@@ -1,0 +1,21 @@
+{
+ "consultas": 60,
+ "cobertas": 40,
+ "acerto_pos1": 0.825,
+ "acerto_top3": 1,
+ "errada_nas_cobertas": 0,
+ "sem_resposta_nas_cobertas": 0.175,
+ "falso_positivo_sem_cobertura": "1/10",
+ "falso_positivo_fora_do_tema": "0/10",
+ "respostas_erradas_total": 1,
+ "taxa_resposta_errada_sobre_todas": 0.016666666666666666,
+ "taxa_errada_sobre_respondidas": 0.029411764705882353
+}
+sem resposta | a partir de quando a cbs é cobrada de verdade | vig-002 | cobertura-baixa {"id":"vig-002","score":0.83,"cobertura":0.794,"coberturaPergunta":0.794,"bloqueio":""}
+sem resposta | data de fim do iss | vig-004 | cobertura-baixa {"id":"vig-004","score":0.488,"cobertura":0.696,"coberturaPergunta":0.331,"bloqueio":""}
+sem resposta | qual o ano em que a reforma tributária termina | vig-005 | cobertura-baixa {"id":"vig-005","score":0.662,"cobertura":0.739,"coberturaPergunta":0.739,"bloqueio":""}
+sem resposta | quando o pis deixa de existir | vig-007 | entidade:pis {"id":"vig-003","score":0.734,"cobertura":0.728,"coberturaPergunta":0.728,"bloqueio":"entidade:pis"}
+sem resposta | que imposto é o ibs | ibs-001 | cobertura-baixa {"id":"ibs-002","score":0.398,"cobertura":0.135,"coberturaPergunta":0.135,"bloqueio":""}
+sem resposta | devolução de imposto para baixa renda cadúnico | ibs-004 | pergunta-diferente {"id":"ibs-004","score":0.585,"cobertura":0.8,"coberturaPergunta":0.2,"bloqueio":""}
+sem resposta | como a arrecadação do ibs é repartida | ibs-005 | cobertura-baixa {"id":"ibs-005","score":0.749,"cobertura":0.474,"coberturaPergunta":0.474,"bloqueio":""}
+FALSO POSITIVO sem cobertura | o que é a nfe |  | df-001

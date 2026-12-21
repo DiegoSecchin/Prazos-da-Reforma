@@ -1,0 +1,26 @@
+# MODELO DE ITEM. Copie o bloco abaixo para o arquivo da categoria e preencha.
+# Regras: um campo por linha, no formato "campo: valor". Listas separadas por ; (variações por |).
+# Linhas começadas por # são comentários. Itens separados por uma linha com ---.
+# Zero invenção: toda resposta precisa de base legal e de página do site onde o texto aparece.
+
+id: cbs-099
+pergunta: Qual a alíquota da CBS em 2027?
+variacoes: Qual a alíquota da CBS? | Quanto é a CBS em 2027? | Qual o percentual da CBS em 2027?
+palavras-chave: cbs; alíquota; 2027; referência; tcu
+siglas: CBS; TCU
+categoria: cbs
+tema: CBS
+resposta-curta: Uma a três frases, com o que o site afirma. Dado não definitivo deve aparecer como tal.
+resposta-completa: Opcional. Detalhes que cabem em um parágrafo.
+base-legal: LC 214/2025, art. 349, § 2º
+pagina: /radar-da-reforma
+ancora: radar-056
+estado: proposta
+verificado-em: 2026-11-17
+revisar-em: 2026-12-23
+relacionadas: cbs-001; vig-002
+linha-do-tempo: 2026: alíquota-teste de 0,9% | 2027: recolhimento efetivo
+
+# estado aceita: confirmado | pendente | proposta | sem confirmacao
+# categoria aceita: vigencia-e-cronograma | ibs | cbs | imposto-seletivo | split-payment | documentos-fiscais | comite-gestor | prazos
+# linha-do-tempo é opcional: use "quando: texto" separados por |

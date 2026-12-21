@@ -1,0 +1,874 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#002D64">
+<title>Regimes específicos e diferenciados do IBS e da CBS · Área Educacional · Prazos da Reforma</title>
+<meta name="description" content="Minisite de apoio à apresentação sobre os regimes específicos do IBS e da CBS na Reforma Tributária do Consumo.">
+<style>
+:root{
+  --navy:#002D64; --navy2:#064985; --coral:#FF6666; --paper:#FDFDFD; --ink:#0A0A0A;
+  --mist:#E8EDF4; --muted:#5A6778; --line:#CAD3DF; --ok:#087A55; --warn:#A95A00;
+  --shadow:0 18px 48px rgba(0,45,100,.12);
+  --radius:18px; --max:1220px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(180deg,#f8fbff 0,#fff 28%,#f7f9fc 100%);color:var(--ink);
+  font-family:Calibri,Carlito,"Segoe UI",Arial,sans-serif;line-height:1.45}
+a{color:inherit}
+button,input,select{font:inherit}
+.wrap{width:min(var(--max),calc(100% - 36px));margin:auto}
+.topbar{position:sticky;top:0;z-index:40;background:rgba(253,253,253,.93);backdrop-filter:blur(16px);
+  border-bottom:1px solid rgba(0,45,100,.12)}
+.topbar-in{min-height:64px;display:flex;align-items:center;gap:18px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--navy);white-space:nowrap}
+.brand-mark{width:11px;height:30px;background:var(--coral);border-radius:999px}
+.nav{display:flex;gap:7px;overflow:auto;scrollbar-width:none;margin-left:auto}
+.nav::-webkit-scrollbar{display:none}
+.nav a,.present-btn{border:1px solid #cbd6e3;background:#fff;color:var(--navy);padding:8px 12px;border-radius:999px;
+  text-decoration:none;font-size:13px;font-weight:700;white-space:nowrap;cursor:pointer}
+.present-btn{background:var(--navy);color:#fff;border-color:var(--navy)}
+.hero{padding:72px 0 42px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-180px;top:-220px;
+  background:radial-gradient(circle,rgba(255,102,102,.14),rgba(255,102,102,0) 68%);pointer-events:none}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:var(--coral)}
+h1{font-size:clamp(44px,7vw,88px);letter-spacing:-.045em;line-height:.93;color:var(--navy);margin:14px 0 18px;max-width:950px}
+.lead{font-size:clamp(18px,2vw,25px);color:#34465c;max-width:900px;margin:0}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:28px;align-items:end;margin-top:38px}
+.hero-note{border-left:5px solid var(--coral);padding:6px 0 6px 18px;font-size:18px;color:#29394c}
+
+
+
+.section{padding:52px 0}
+.section.alt{background:#fff;border-top:1px solid #edf1f6;border-bottom:1px solid #edf1f6}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:24px}
+.sec-head h2{font-size:clamp(30px,4vw,50px);line-height:1;letter-spacing:-.035em;color:var(--navy);margin:0}
+.sec-head p{max-width:520px;margin:0;color:var(--muted)}
+.triad{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.triad .card{min-height:210px}
+.card{background:#fff;border:1px solid #dce4ee;border-radius:var(--radius);padding:22px;box-shadow:0 8px 26px rgba(0,45,100,.055)}
+.card.dark{background:var(--navy);color:#fff;border-color:var(--navy)}
+.card .kicker{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--coral)}
+.card.dark .kicker{color:#ffb2b2}
+.card h3{font-size:24px;line-height:1.08;margin:10px 0 12px;color:var(--navy)}
+.card.dark h3{color:#fff}
+.card p{margin:0;color:#526174}
+.card.dark p{color:#dbe6f3}
+.chip{display:inline-flex;align-items:center;border-radius:999px;padding:6px 9px;background:#eef4fb;color:var(--navy);
+  font-size:11px;font-weight:800;margin-top:14px}
+.map-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.regime{position:relative;overflow:hidden;min-height:188px;cursor:pointer;transition:.18s transform,.18s box-shadow}
+.regime:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.regime .num{position:absolute;right:14px;top:8px;font-size:44px;font-weight:900;color:#e8eef6}
+.regime h3{font-size:20px;margin-right:38px}
+.regime .mini{font-size:13px;color:#617084;margin-top:8px}
+.axis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.axis .card{min-height:180px}
+.axis .icon{font-size:30px;font-weight:900;color:var(--coral);line-height:1}
+.matrix-wrap{overflow:auto;border:1px solid #dce4ee;border-radius:16px;background:#fff}
+table{border-collapse:collapse;width:100%;min-width:940px}
+th,td{padding:14px 16px;text-align:left;border-bottom:1px solid #e7edf4;vertical-align:top}
+th{position:sticky;top:64px;background:#f4f7fb;color:var(--navy);font-size:12px;text-transform:uppercase;letter-spacing:.08em;z-index:2}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:800;color:var(--navy)}
+.pill{display:inline-block;border-radius:999px;padding:4px 8px;font-size:11px;font-weight:800;background:#eef4fb;color:var(--navy)}
+.pill.coral{background:#fff0f0;color:#bb3030}
+.pill.green{background:#e9f6f1;color:#087a55}
+.detail-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+details{background:#fff;border:1px solid #dce4ee;border-radius:16px;overflow:hidden}
+summary{list-style:none;cursor:pointer;padding:20px 54px 20px 20px;position:relative;color:var(--navy);font-weight:800;font-size:19px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"＋";position:absolute;right:19px;top:17px;font-size:24px;color:var(--coral)}
+details[open] summary:after{content:"–"}
+.detail-body{border-top:1px solid #e6edf5;padding:18px 20px 22px;color:#425268}
+.detail-body b{color:#16263a}
+.detail-body ul{margin:10px 0 0 18px;padding:0}
+.detail-body li{margin:7px 0}
+.legal{margin-top:14px;padding-top:12px;border-top:1px dashed #d5dee9;font-size:12px;color:#6c7989}
+.calculator{display:grid;grid-template-columns:.74fr 1.26fr;gap:20px;align-items:stretch}
+.calc-panel{background:var(--navy);color:#fff;border-radius:20px;padding:24px}
+.calc-panel label{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.09em;font-weight:800;color:#c9dbef;margin:14px 0 6px}
+.calc-panel input,.calc-panel select{width:100%;padding:12px 13px;border-radius:10px;border:1px solid rgba(255,255,255,.23);
+  background:rgba(255,255,255,.09);color:#fff;outline:none}
+.calc-panel select option{color:#111;background:#fff}
+.result{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.result-box{background:#fff;color:var(--navy);padding:17px;border-radius:14px}
+.result-box small{display:block;text-transform:uppercase;letter-spacing:.08em;color:#6b7788;font-size:10px;font-weight:800}
+.result-box strong{display:block;font-size:32px;margin-top:4px}
+.calc-explain{background:#fff;border:1px solid #dce4ee;border-radius:20px;padding:24px}
+.calc-explain h3{font-size:28px;color:var(--navy);margin:0 0 12px}
+.formula{font-family:"JetBrains Mono","Courier New",monospace;background:#f3f6fa;border-left:4px solid var(--coral);
+  border-radius:8px;padding:13px 15px;font-weight:700;color:#1e334d;margin:16px 0}
+.dere{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
+.dere-flow{display:grid;gap:10px}
+.step{display:grid;grid-template-columns:42px 1fr;gap:12px;align-items:start;background:#fff;border:1px solid #dce4ee;border-radius:14px;padding:14px}
+.step span{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font-weight:900}
+.callout{background:#fff7f7;border:1px solid #ffd5d5;border-radius:18px;padding:22px}
+.callout h3{margin:0 0 10px;color:#a73535;font-size:24px}
+.sources{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.source{display:block;text-decoration:none;background:#fff;border:1px solid #dce4ee;border-radius:14px;padding:16px;transition:.15s}
+.source:hover{border-color:#8eabc9;transform:translateY(-2px)}
+.source b{display:block;color:var(--navy);margin-bottom:4px}
+.source small{color:#66758a}
+.footer{padding:36px 0 50px;border-top:1px solid #dfe6ef;color:#617084;font-size:13px}
+.footer-in{display:flex;justify-content:space-between;gap:20px}
+.presenter-hint{position:fixed;right:18px;bottom:18px;background:#0c1f35;color:#fff;padding:10px 13px;border-radius:12px;
+  font-size:12px;box-shadow:var(--shadow);display:none;z-index:50}
+body.presenter .presenter-hint{display:block}
+body.presenter .topbar{display:none}
+body.presenter .section,body.presenter .hero{min-height:100vh;display:flex;align-items:center;padding:42px 0}
+body.presenter .hero>.wrap,body.presenter .section>.wrap{width:min(1320px,calc(100% - 70px))}
+body.presenter h1{font-size:clamp(62px,8vw,110px)}
+body.presenter .section{scroll-snap-align:start}
+body.presenter{scroll-snap-type:y mandatory}
+.focus-flash{outline:4px solid rgba(255,102,102,.45);outline-offset:4px}
+@media(max-width:980px){
+  .hero-grid,.calculator,.dere{grid-template-columns:1fr}
+  .map-grid{grid-template-columns:repeat(2,1fr)}
+  .triad,.axis{grid-template-columns:repeat(2,1fr)}
+  .detail-grid{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+  .wrap{width:min(100% - 22px,var(--max))}
+  .topbar-in{min-height:56px}.brand span:last-child{display:none}
+  .hero{padding-top:48px}h1{font-size:48px}
+  .triad,.axis,.map-grid,.sources{grid-template-columns:1fr}
+  .sec-head{display:block}.sec-head p{margin-top:12px}
+  .footer-in{display:block}.footer-in div+div{margin-top:8px}
+}
+@media print{
+  .topbar,.presenter-hint,.present-btn{display:none!important}
+  body{background:#fff}.section,.hero{break-inside:avoid}.card,details{box-shadow:none}
+}
+
+/* Camada visual restaurada — exposição fotográfica */
+.photo-hero{display:grid;grid-template-columns:1.55fr .72fr .72fr;gap:12px;margin-top:34px;height:360px}
+.photo-tile{position:relative;overflow:hidden;border-radius:22px;background:#0b2f58;box-shadow:0 16px 44px rgba(0,45,100,.13)}
+.photo-tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .5s}
+.photo-tile:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,22,49,.02) 20%,rgba(0,22,49,.83) 100%)}
+.photo-tile:hover img{transform:scale(1.035)}
+.photo-caption{position:absolute;left:22px;right:20px;bottom:18px;z-index:2;color:#fff}
+.photo-caption small{display:block;text-transform:uppercase;letter-spacing:.13em;font-size:10px;font-weight:800;color:#d8e8f8;margin-bottom:5px}
+.photo-caption b{font-size:22px;line-height:1.05}
+.visual-map{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+.visual-regime{position:relative;min-height:245px;border-radius:20px;overflow:hidden;cursor:pointer;background:#0b2f58;box-shadow:0 10px 30px rgba(0,45,100,.10);transform:translateY(0);transition:.25s}
+.visual-regime:hover{transform:translateY(-4px);box-shadow:0 20px 48px rgba(0,45,100,.18)}
+.visual-regime img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.visual-regime:hover img{transform:scale(1.04)}
+.visual-regime:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,32,72,.02),rgba(0,32,72,.18) 40%,rgba(0,27,62,.92))}
+.visual-regime .vr-copy{position:absolute;z-index:2;left:20px;right:20px;bottom:18px;color:#fff}
+.visual-regime .vr-no{position:absolute;z-index:2;right:16px;top:13px;color:#fff;background:rgba(0,45,100,.72);backdrop-filter:blur(7px);border:1px solid rgba(255,255,255,.35);font-size:11px;font-weight:900;padding:5px 8px;border-radius:999px}
+.visual-regime .vr-kicker{font-size:10px;text-transform:uppercase;letter-spacing:.15em;color:#ffd0d0;font-weight:900;margin-bottom:4px}
+.visual-regime h3{color:#fff;margin:0 0 6px;font-size:26px;line-height:1}
+.visual-regime p{margin:0;color:#e9f2fb;font-size:13px}
+.span-6{grid-column:span 6}.span-4{grid-column:span 4}.span-3{grid-column:span 3}
+.mini-regime{grid-column:span 3;background:#fff;border:1px solid #dce4ee;border-radius:18px;padding:19px;cursor:pointer;min-height:155px;transition:.2s}
+.mini-regime:hover{transform:translateY(-3px);border-color:#94adc7;box-shadow:0 12px 30px rgba(0,45,100,.10)}
+.mini-regime .n{font-size:11px;font-weight:900;color:var(--coral);letter-spacing:.13em}
+.mini-regime h3{font-size:19px;margin:8px 0;color:var(--navy)}
+.mini-regime p{font-size:13px;color:#66758a;margin:0}
+.visual-story{display:grid;gap:22px}
+.story-row{display:grid;grid-template-columns:1fr 1fr;min-height:390px;border-radius:24px;overflow:hidden;background:#fff;border:1px solid #dce4ee;box-shadow:0 12px 36px rgba(0,45,100,.07)}
+.story-row:nth-child(even) .story-image{order:2}.story-row:nth-child(even) .story-copy{order:1}
+.story-image{min-height:390px}.story-image img{width:100%;height:100%;object-fit:cover;display:block}
+.story-copy{padding:42px 40px;display:flex;flex-direction:column;justify-content:center}
+.story-copy .ey{font-size:10px;text-transform:uppercase;letter-spacing:.16em;font-weight:900;color:var(--coral)}
+.story-copy h3{font-size:34px;line-height:1.02;letter-spacing:-.03em;color:var(--navy);margin:9px 0 14px}
+.story-copy p{font-size:17px;color:#4c5d70;margin:0}
+.story-copy .formula-line{margin-top:18px;font-family:"JetBrains Mono","Courier New",monospace;font-weight:800;color:#163a62;background:#f0f5fa;padding:11px 13px;border-radius:9px;border-left:4px solid var(--coral)}
+.photo-credit{font-size:10px;color:#7a8797;margin-top:16px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+.reveal.on{opacity:1;transform:none}
+@media(max-width:980px){
+ .photo-hero{grid-template-columns:1fr 1fr;height:auto}.photo-tile{min-height:260px}.photo-tile:first-child{grid-column:1/-1}
+ .span-6,.span-4,.span-3,.mini-regime{grid-column:span 6}
+ .story-row{grid-template-columns:1fr}.story-row:nth-child(even) .story-image,.story-row:nth-child(even) .story-copy{order:initial}.story-image{min-height:290px}
+}
+@media(max-width:620px){
+ .photo-hero{grid-template-columns:1fr}.photo-tile:first-child{grid-column:auto}.photo-tile{min-height:235px}
+ .visual-map{grid-template-columns:1fr}.span-6,.span-4,.span-3,.mini-regime{grid-column:auto}
+ .story-copy{padding:28px 22px}.story-copy h3{font-size:28px}
+}
+
+
+/* ===== PREMIUM ENRICHMENT · 30/09/2026 ===== */
+.regime-premium-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.regime-premium-card{background:#fff;border:1px solid #d7e1ec;border-radius:24px;overflow:hidden;
+  box-shadow:0 13px 38px rgba(0,45,100,.075);transition:.22s transform,.22s box-shadow,.22s border-color}
+.regime-premium-card:hover{transform:translateY(-4px);box-shadow:0 22px 54px rgba(0,45,100,.14);border-color:#aac0d7}
+.rpc-media{height:230px;position:relative;overflow:hidden;background:linear-gradient(145deg,#002D64,#0b5796)}
+.rpc-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s}
+.regime-premium-card:hover .rpc-media img{transform:scale(1.035)}
+.rpc-media:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,32,72,.02),rgba(0,32,72,.16) 40%,rgba(0,28,63,.90))}
+.rpc-media.no-photo:before{content:attr(data-symbol);position:absolute;right:24px;bottom:-18px;color:rgba(255,255,255,.13);
+  font-size:128px;font-weight:900;letter-spacing:-.08em}
+.rpc-title{position:absolute;z-index:2;left:24px;right:24px;bottom:20px;color:#fff}
+.rpc-title .tag{font-size:10px;text-transform:uppercase;letter-spacing:.16em;font-weight:900;color:#ffc0c0}
+.rpc-title h3{margin:7px 0 0;color:#fff;font-size:32px;line-height:1;letter-spacing:-.035em}
+.rpc-body{padding:24px 25px 25px}
+.rpc-lead{font-size:16px;line-height:1.5;color:#43556a;margin:0 0 18px}
+.rpc-facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:17px}
+.rpc-fact{background:#f4f7fb;border:1px solid #e2e9f1;border-radius:13px;padding:12px}
+.rpc-fact small{display:block;color:#78869a;text-transform:uppercase;letter-spacing:.09em;font-weight:800;font-size:9px;margin-bottom:5px}
+.rpc-fact b{display:block;color:#12385f;font-size:14px;line-height:1.25}
+.rpc-list{margin:0 0 18px;padding-left:18px;color:#506176;font-size:14px}
+.rpc-list li{margin:7px 0}
+.rpc-alert{border-left:4px solid var(--coral);background:#fff6f6;border-radius:0 11px 11px 0;padding:11px 13px;
+  color:#654343;font-size:13px;margin:14px 0}
+.rpc-actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.rpc-btn,.annex-link{appearance:none;border:1px solid #bfd0e1;background:#fff;color:var(--navy);border-radius:999px;
+  padding:8px 12px;font-size:12px;font-weight:800;cursor:pointer;text-decoration:none}
+.rpc-btn.primary{background:var(--navy);color:#fff;border-color:var(--navy)}
+.rpc-btn:hover,.annex-link:hover{border-color:#7899ba}
+.rpc-source{margin-left:auto;color:#8490a0;font-size:10px}
+
+.deep-dive{margin-top:24px;border-radius:24px;background:linear-gradient(135deg,#071b31 0%,#002d64 72%,#124f82 100%);
+  color:#fff;padding:30px;box-shadow:0 20px 54px rgba(0,45,100,.18)}
+.deep-dive-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:start}
+.deep-dive h3{font-size:34px;letter-spacing:-.035em;margin:5px 0 12px;color:#fff}
+.deep-dive p{color:#dce8f4}
+.dd-kpi{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px}
+.dd-kpi div{padding:13px;border:1px solid rgba(255,255,255,.14);border-radius:14px;background:rgba(255,255,255,.06)}
+.dd-kpi small{display:block;text-transform:uppercase;letter-spacing:.1em;color:#9fb8d1;font-size:9px;font-weight:900}
+.dd-kpi b{font-size:18px}
+.dd-flow{display:grid;gap:9px}
+.dd-step{padding:14px 15px;border-radius:14px;background:rgba(255,255,255,.075);border:1px solid rgba(255,255,255,.12)}
+.dd-step b{display:block;color:#fff;margin-bottom:3px}
+.dd-step span{color:#c8d9e9;font-size:13px}
+
+.annex-hub{background:#fff;border:1px solid #dce5ef;border-radius:24px;padding:26px;box-shadow:0 12px 34px rgba(0,45,100,.06)}
+.annex-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.annex-card{border:1px solid #dae4ee;background:#f9fbfd;border-radius:16px;padding:17px;cursor:pointer;text-align:left;transition:.18s}
+.annex-card:hover{transform:translateY(-2px);border-color:#91abc5;background:#fff;box-shadow:0 10px 26px rgba(0,45,100,.09)}
+.annex-card small{display:block;color:var(--coral);font-weight:900;letter-spacing:.12em;text-transform:uppercase;font-size:9px}
+.annex-card b{display:block;color:var(--navy);font-size:16px;line-height:1.15;margin:6px 0}
+.annex-card span{display:block;color:#66758a;font-size:12px}
+
+.annex-modal{position:fixed;inset:0;background:rgba(3,17,33,.78);z-index:9999;display:none;align-items:center;justify-content:center;padding:24px;backdrop-filter:blur(8px)}
+.annex-modal.open{display:flex}
+.annex-shell{width:min(1180px,100%);height:min(88vh,900px);background:#fff;border-radius:22px;overflow:hidden;display:grid;
+  grid-template-rows:auto 1fr;box-shadow:0 30px 100px rgba(0,0,0,.34)}
+.annex-head{display:flex;align-items:center;gap:16px;padding:16px 18px;border-bottom:1px solid #dfe6ee;background:#f8fafc}
+.annex-head-copy{min-width:0}
+.annex-head small{display:block;text-transform:uppercase;letter-spacing:.12em;color:var(--coral);font-weight:900;font-size:9px}
+.annex-head h3{font-size:20px;color:var(--navy);margin:3px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.annex-close{margin-left:auto;border:0;background:#eaf0f6;color:#123b65;width:38px;height:38px;border-radius:50%;font-size:22px;cursor:pointer}
+.annex-content{display:grid;grid-template-columns:330px 1fr;min-height:0}
+.annex-summary{padding:22px;overflow:auto;border-right:1px solid #e1e8ef}
+.annex-summary h4{font-size:18px;color:var(--navy);margin:0 0 8px}
+.annex-summary p{font-size:13px;color:#596a7e}
+.annex-meta{display:grid;gap:8px;margin:16px 0}
+.annex-meta div{background:#f3f6fa;border-radius:11px;padding:10px 11px}
+.annex-meta small{display:block;color:#7d8998;text-transform:uppercase;letter-spacing:.08em;font-size:8px;font-weight:900}
+.annex-meta b{font-size:13px;color:#234463}
+.annex-frame{width:100%;height:100%;border:0;background:#eef2f6}
+.annex-official{display:block;text-align:center;margin-top:14px;background:var(--navy);color:#fff;text-decoration:none;padding:10px;border-radius:10px;font-weight:800;font-size:12px}
+.inline-annex{border:0;background:#eef4fb;color:#003a76;border-radius:999px;padding:3px 8px;cursor:pointer;font-weight:800;font-size:.92em;text-decoration:underline;text-decoration-color:#94adc7;text-underline-offset:2px}
+.inline-annex:hover{background:#dceaf7}
+
+.mini-evidence{display:inline-flex;gap:7px;align-items:center;padding:5px 8px;border-radius:999px;background:#eef4fb;color:#315677;
+ font-size:10px;font-weight:800;margin-right:6px;margin-top:6px}
+@media(max-width:980px){
+ .regime-premium-grid{grid-template-columns:1fr}
+ .annex-grid{grid-template-columns:repeat(2,1fr)}
+ .annex-content{grid-template-columns:1fr}.annex-summary{display:none}
+ .deep-dive-grid{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+ .rpc-facts{grid-template-columns:1fr}
+ .annex-grid{grid-template-columns:1fr}
+ .annex-modal{padding:0}.annex-shell{height:100vh;border-radius:0}
+}
+
+.v16-voltar{display:inline-block;margin:0 0 18px;color:var(--navy);font-weight:700;font-size:15px;text-decoration:none;border-bottom:1px solid currentColor;line-height:1.3}
+.v16-voltar:hover{border-bottom-width:2px}
+.v16-voltar:focus-visible{outline:3px solid var(--navy);outline-offset:4px;border-radius:4px}
+</style>
+<link rel="stylesheet" href="/assets/prazo-para-aprovacao/revista.css"><style id="ae-r1">
+.ae-voltar{display:inline-flex;align-items:center;min-height:44px;padding:0 14px 0 0;font:700 14px/1.2 Arial,Helvetica,sans-serif;color:#132c48;text-decoration:none;white-space:nowrap;flex:none}
+.ae-voltar:hover{text-decoration:underline}
+.ae-voltar:focus-visible{outline:3px solid #b55132;outline-offset:2px}
+.ae-pilula{position:fixed;top:60px;left:8px;z-index:120;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:22px;background:rgba(255,255,255,.9);box-shadow:0 2px 8px rgba(0,0,0,.18);color:#0b0c0c;font:700 14px/1.2 Arial,Helvetica,sans-serif;text-decoration:none;white-space:nowrap}
+.ae-pilula:hover{text-decoration:underline}
+.ae-pilula:focus-visible{outline:3px solid #ffdd00;outline-offset:2px}
+@media (max-width:760px){
+.ppa-bar.ae-com-voltar .ppa-logo{width:min(170px,40vw)!important}
+.ppa-bar.ae-fixa{position:sticky;top:0;z-index:60;height:52px;box-sizing:border-box;padding-top:0;padding-bottom:0}
+.ppa-bar.ae-fixa + .topbar{top:52px}
+}
+</style><style id="ae-r4">
+.ae-arraste{display:none}
+.ae-voltar-regimes{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;font-weight:700;font-size:14px;color:inherit;text-decoration:underline}
+.ae-voltar-regimes:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+@media (max-width:760px){
+main small,main .tag,main .rpc-source,main .pill,main .ey,main .kicker,main .chip{font-size:12px!important}
+.ae-arraste{display:block;margin:0 0 8px;font-size:13px;font-weight:700;color:#4f5f72}
+.matrix-wrap th:first-child,.matrix-wrap td:first-child{position:sticky;left:0;z-index:1;background:#fff;box-shadow:1px 0 0 #dce4ee}
+}
+</style><link rel="stylesheet" href="/assets/area-educacional/moldura.css"><style id="ae-r12">.ae-m-secoes-voltar{display:inline-flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;font-size:20px;font-weight:700;color:inherit;text-decoration:none}.ae-m-secoes-voltar:focus-visible{outline:3px solid currentColor;outline-offset:-3px}</style><style id="ae-r15">@media (max-width:760px){.rpc-btn,.present-btn,.topbar .nav a{min-height:44px!important;box-sizing:border-box}.topbar .nav a{display:inline-flex;align-items:center}}</style></head>
+<body>
+<div data-ae-moldura="barra" data-ae-slug="regimes"></div><header class="topbar">
+  <div class="wrap topbar-in"><a class="ae-m-secoes-voltar" href="/area-educacional/#cartao-5" aria-label="Área Educacional">←</a>
+    <div class="brand"><i class="brand-mark"></i><span>Prazos da Reforma</span><span style="color:#7890aa;font-weight:600">/ Regimes específicos</span></div>
+    <nav class="nav">
+      <a href="#conceito">Conceito</a><a href="#anexos">Anexos</a><a href="#mapa">Mapa</a><a href="#matriz">Matriz</a><a href="#detalhes">Regimes</a><a href="#calculo">Cálculo</a><a href="#dere">DeRE</a>
+      <button class="present-btn" id="presentBtn" type="button">Modo apresentação</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div class="eyebrow">Reforma Tributária do Consumo · IBS + CBS</div>
+    <h1>Regimes específicos e diferenciados do IBS e da CBS</h1>
+    <p class="lead">Não são simples “descontos” na alíquota. Em determinados setores, a Constituição e a LC 214/2025 permitem alterar a própria arquitetura do IVA: base de cálculo, alíquota, créditos, sujeito passivo e forma de apuração.</p>
+    <div class="hero-grid">
+      <div class="hero-note"><b>Chave de leitura para a apresentação:</b> primeiro identifique qual elemento da regra geral foi substituído. Só depois calcule o tributo.</div>
+    </div>
+  
+<div class="photo-hero reveal" aria-label="Panorama visual dos regimes específicos">
+  <figure class="photo-tile"><img src="https://images.unsplash.com/photo-1759499693571-7f1ccac5b51e?auto=format&fit=crop&w=1800&q=82" alt="Posto de combustível moderno à noite"><figcaption class="photo-caption"><small>Arquitetura própria de incidência</small><b>Combustíveis: quando o IVA deixa de olhar apenas para o preço</b></figcaption></figure>
+  <figure class="photo-tile"><img src="https://images.unsplash.com/photo-1719381565370-86f9d7a9fc34?auto=format&fit=crop&w=1800&q=82" alt="Mesa com informações financeiras e gráficos"><figcaption class="photo-caption"><small>Base própria</small><b>Serviços financeiros</b></figcaption></figure>
+  <figure class="photo-tile"><img src="https://images.unsplash.com/photo-1767868277770-d8cb69800992?auto=format&fit=crop&w=1800&q=82" alt="Aeronave em pista de aeroporto"><figcaption class="photo-caption"><small>Rota e modalidade</small><b>Transportes</b></figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="section alt" id="conceito">
+<div class="wrap">
+  <div class="sec-head"><h2>Específico ≠ diferenciado</h2><p>A distinção evita o erro mais comum: tratar toda exceção como mera redução percentual de alíquota.</p></div>
+  <div class="triad">
+    <article class="card"><div class="kicker">Regra geral</div><h3>IVA não cumulativo</h3><p>Base ampla, tributação no destino, alíquota aplicável à operação e sistema de débitos e créditos.</p><span class="chip">ponto de partida</span></article>
+    <article class="card"><div class="kicker">Regime diferenciado</div><h3>A regra continua reconhecível</h3><p>Em geral, a lei reduz alíquota ou zera a tributação para bens, serviços ou atividades constitucionalmente autorizados.</p><span class="chip">Título IV da LC 214</span></article>
+    <article class="card dark"><div class="kicker">Regime específico</div><h3>A mecânica pode mudar</h3><p>Pode haver incidência monofásica, base por receita, alíquota uniforme, restrição de crédito, redutores próprios ou apuração setorial.</p><span class="chip" style="background:#173e6d;color:#fff">Título V da LC 214</span></article>
+  </div>
+</div>
+</section>
+
+
+
+<section class="section" id="anexos">
+<div class="wrap">
+  <div class="sec-head"><h2>Quando a lei manda olhar o Anexo</h2><p>Agora o Anexo não é um beco sem saída. Clique e ele abre dentro da própria página, já no trecho correspondente da LC 214/2025.</p></div>
+  <div class="annex-hub reveal">
+    <div class="annex-grid"><button class="annex-card" data-annex="II" data-title="Educação" data-desc="Serviços educacionais submetidos à redução de 60%." data-class="NBS" data-page="2">
+      <small>Anexo II</small><b>Educação</b><span>Serviços educacionais submetidos à redução de 60%.</span>
+    </button>
+<button class="annex-card" data-annex="III" data-title="Saúde" data-desc="Serviços de saúde humana submetidos à redução de 60%." data-class="NBS" data-page="2">
+      <small>Anexo III</small><b>Saúde</b><span>Serviços de saúde humana submetidos à redução de 60%.</span>
+    </button>
+<button class="annex-card" data-annex="IV" data-title="Dispositivos médicos" data-desc="Dispositivos médicos submetidos à redução de 60%." data-class="NCM/SH" data-page="2">
+      <small>Anexo IV</small><b>Dispositivos médicos</b><span>Dispositivos médicos submetidos à redução de 60%.</span>
+    </button>
+<button class="annex-card" data-annex="V" data-title="Acessibilidade" data-desc="Dispositivos de acessibilidade submetidos à redução de 60%." data-class="NCM/SH" data-page="4">
+      <small>Anexo V</small><b>Acessibilidade</b><span>Dispositivos de acessibilidade submetidos à redução de 60%.</span>
+    </button>
+<button class="annex-card" data-annex="VII" data-title="Alimentos" data-desc="Alimentos destinados ao consumo humano com redução de 60%." data-class="NCM/SH" data-page="5">
+      <small>Anexo VII</small><b>Alimentos</b><span>Alimentos destinados ao consumo humano com redução de 60%.</span>
+    </button>
+<button class="annex-card" data-annex="VIII" data-title="Higiene e limpeza" data-desc="Produtos majoritariamente consumidos por famílias de baixa renda." data-class="NCM/SH" data-page="5">
+      <small>Anexo VIII</small><b>Higiene e limpeza</b><span>Produtos majoritariamente consumidos por famílias de baixa renda.</span>
+    </button>
+<button class="annex-card" data-annex="IX" data-title="Insumos agro e aquícolas" data-desc="Insumos com redução de 60% e interface com diferimento." data-class="NCM/SH / NBS" data-page="5">
+      <small>Anexo IX</small><b>Insumos agro e aquícolas</b><span>Insumos com redução de 60% e interface com diferimento.</span>
+    </button>
+<button class="annex-card" data-annex="XI" data-title="Segurança nacional e cibernética" data-desc="Bens e serviços ligados à soberania, segurança da informação e cibernética." data-class="NCM/SH / NBS" data-page="7">
+      <small>Anexo XI</small><b>Segurança nacional e cibernética</b><span>Bens e serviços ligados à soberania, segurança da informação e cibernética.</span>
+    </button>
+<button class="annex-card" data-annex="XII" data-title="Dispositivos médicos — zero" data-desc="Dispositivos médicos com alíquota reduzida a zero." data-class="NCM/SH" data-page="8">
+      <small>Anexo XII</small><b>Dispositivos médicos — zero</b><span>Dispositivos médicos com alíquota reduzida a zero.</span>
+    </button>
+<button class="annex-card" data-annex="XIII" data-title="Acessibilidade — zero" data-desc="Dispositivos de acessibilidade com alíquota reduzida a zero." data-class="NCM/SH" data-page="8">
+      <small>Anexo XIII</small><b>Acessibilidade — zero</b><span>Dispositivos de acessibilidade com alíquota reduzida a zero.</span>
+    </button>
+<button class="annex-card" data-annex="XIV" data-title="Medicamentos — zero" data-desc="Medicamentos submetidos à redução a zero." data-class="NCM/SH" data-page="8">
+      <small>Anexo XIV</small><b>Medicamentos — zero</b><span>Medicamentos submetidos à redução a zero.</span>
+    </button>
+<button class="annex-card" data-annex="XV" data-title="Hortícolas, frutas e ovos" data-desc="Produtos submetidos à redução de 100% das alíquotas." data-class="NCM/SH" data-page="12">
+      <small>Anexo XV</small><b>Hortícolas, frutas e ovos</b><span>Produtos submetidos à redução de 100% das alíquotas.</span>
+    </button></div>
+    <div style="margin-top:18px;color:#6a7889;font-size:12px">O painel interno usa a versão oficial dos anexos publicada pela Câmara dos Deputados. A lista é exibida no próprio HTML por um visualizador embutido.</div>
+  </div>
+</div>
+</section>
+
+<div class="annex-modal" id="annexModal" role="dialog" aria-modal="true" aria-labelledby="annexModalTitle">
+  <div class="annex-shell">
+    <div class="annex-head">
+      <div class="annex-head-copy"><small id="annexModalLabel">Anexo</small><h3 id="annexModalTitle">Lista legal</h3></div>
+      <button class="annex-close" id="annexClose" aria-label="Fechar">×</button>
+    </div>
+    <div class="annex-content">
+      <aside class="annex-summary">
+        <h4 id="annexSummaryTitle">O que este anexo resolve?</h4>
+        <p id="annexSummaryDesc"></p>
+        <div class="annex-meta">
+          <div><small>Classificação</small><b id="annexClass"></b></div>
+          <div><small>Uso prático</small><b>Confirmar se o bem/serviço está efetivamente listado antes de aplicar o tratamento.</b></div>
+          <div><small>Documento fiscal</small><b>O enquadramento deve conversar com CST/cClassTrib e com a classificação NCM/NBS aplicável.</b></div>
+        </div>
+        <p style="font-size:11px">A tela à direita contém o anexo oficial. Em navegador que bloqueie PDF embutido, use o botão abaixo sem perder a referência do anexo.</p>
+        <a class="annex-official" id="annexOfficialLink" target="_blank" rel="noopener">Abrir versão oficial em nova aba</a>
+      </aside>
+      <iframe class="annex-frame" id="annexFrame" title="Anexo da LC 214/2025"></iframe>
+    </div>
+  </div>
+</div>
+
+<section class="section" id="mapa">
+<div class="wrap">
+  <div class="sec-head"><h2>Regime por regime</h2><p>Os cards agora funcionam como uma ficha de aula: mostram a ruptura em relação ao IVA geral, base, alíquota/crédito, documento e o ponto de atenção para fiscalização.</p></div>
+  <div class="regime-premium-grid reveal">
+
+    <article class="regime-premium-card" id="card-comb">
+      <div class="rpc-media"><img src="https://images.unsplash.com/photo-1759499693571-7f1ccac5b51e?auto=format&fit=crop&w=1800&q=82" alt="Posto de combustíveis"><div class="rpc-title"><div class="tag">monofásico · base física</div><h3>Combustíveis</h3></div></div>
+      <div class="rpc-body">
+        <p class="rpc-lead">O caso mais didático de ruptura com a fórmula clássica do IVA: a incidência é concentrada em uma etapa e a base econômica deixa de depender apenas do preço.</p>
+        <div class="rpc-facts"><div class="rpc-fact"><small>Base</small><b>Quantidade do combustível</b></div><div class="rpc-fact"><small>Alíquota</small><b>Específica por unidade e uniforme nacionalmente</b></div><div class="rpc-fact"><small>Crédito</small><b>Vedado na revenda; preservado nas hipóteses legais fora dela</b></div><div class="rpc-fact"><small>Leitura fiscal</small><b>Produto + etapa + unidade de medida</b></div></div>
+        <ul class="rpc-list"><li>Concentra o recolhimento nos agentes definidos no regime.</li><li>Não se aplica mecanicamente a fórmula “preço × alíquota percentual”.</li><li>Em 2026, o material do curso destaca tratamento de transição próprio.</li></ul>
+        <div class="rpc-actions"><button class="rpc-btn primary" data-open-detail="r-comb">Abrir aprofundamento</button><span class="rpc-source">LC 214/2025 · regime específico</span></div>
+      </div>
+    </article>
+
+    <article class="regime-premium-card" id="card-fin">
+      <div class="rpc-media"><img src="https://images.unsplash.com/photo-1719381565370-86f9d7a9fc34?auto=format&fit=crop&w=1800&q=82" alt="Mercado financeiro"><div class="rpc-title"><div class="tag">margem · receita · deduções</div><h3>Serviços financeiros</h3></div></div>
+      <div class="rpc-body">
+        <p class="rpc-lead">O objetivo é tributar a remuneração econômica da intermediação financeira sem tratar o juro puro como se fosse consumo. Por isso, o regime trabalha com receitas, margens e deduções próprias.</p>
+        <div class="rpc-facts"><div class="rpc-fact"><small>Aferição</small><b>Receitas menos deduções vinculadas</b></div><div class="rpc-fact"><small>Apuração</small><b>Débitos menos créditos</b></div><div class="rpc-fact"><small>Período</small><b>Aferição mensal</b></div><div class="rpc-fact"><small>Obrigação</small><b>Apuração assistida + DeRE</b></div></div>
+        <ul class="rpc-list"><li>O enquadramento é objetivo: importa a atividade efetivamente exercida.</li><li>Serviços não financeiros prestados pela mesma entidade não entram automaticamente no regime específico.</li><li>Base negativa pode ser transportada a períodos posteriores, sem atualização, conforme o material detalhado.</li></ul>
+        <div class="rpc-alert"><b>Aferição ≠ apuração.</b> Primeiro se determina a base/débito do regime; depois se confrontam débitos e créditos do período.</div>
+        <div class="rpc-actions"><button class="rpc-btn primary" data-scroll="finance-deep">Ver mapa financeiro</button><button class="rpc-btn" data-open-detail="r-fin">Abrir regime</button><span class="rpc-source">Material detalhado do curso</span></div>
+      </div>
+    </article>
+
+    <article class="regime-premium-card" id="card-saude">
+      <div class="rpc-media"><img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1800&q=82" alt="Atendimento de saúde"><div class="rpc-title"><div class="tag">regime de caixa · deduções</div><h3>Planos de saúde</h3></div></div>
+      <div class="rpc-body">
+        <p class="rpc-lead">A base acompanha o fluxo econômico efetivo: contraprestações recebidas e receitas específicas são confrontadas com eventos assistenciais e demais deduções admitidas.</p>
+        <div class="rpc-facts"><div class="rpc-fact"><small>Base</small><b>Receitas recebidas – deduções legais</b></div><div class="rpc-fact"><small>Alíquota</small><b>Referência reduzida em 60%</b></div><div class="rpc-fact"><small>Crédito do cliente</small><b>Em regra, vedado</b></div><div class="rpc-fact"><small>Obrigação</small><b>DeRE no ecossistema setorial</b></div></div>
+        <ul class="rpc-list"><li>Eventos assistenciais pagos integram o núcleo das deduções.</li><li>Cancelamentos e restituições seguem a disciplina própria.</li><li>A nota não deve ser lida isoladamente da escrituração do regime.</li></ul>
+        <div class="rpc-actions"><button class="rpc-btn primary" data-open-detail="r-saude">Abrir aprofundamento</button><span class="rpc-source">LC 214/2025 · DeRE</span></div>
+      </div>
+    </article>
+
+    <article class="regime-premium-card" id="card-imob">
+      <div class="rpc-media"><img src="https://images.unsplash.com/photo-1781512436292-f2687f67f605?auto=format&fit=crop&w=1800&q=82" alt="Edifício residencial"><div class="rpc-title"><div class="tag">redutores · estoque · tempo</div><h3>Bens imóveis</h3></div></div>
+      <div class="rpc-body">
+        <p class="rpc-lead">O setor imobiliário combina redução de alíquota com redutores e regras próprias para acomodar estoque antigo, aquisição, alienação, locação e o longo ciclo econômico dos imóveis.</p>
+        <div class="rpc-facts"><div class="rpc-fact"><small>Alienação</small><b>Redução de 50%</b></div><div class="rpc-fact"><small>Locação / cessão / arrendamento</small><b>Redução de 70%</b></div><div class="rpc-fact"><small>Mecânica</small><b>Redutor de ajuste + redutor social</b></div><div class="rpc-fact"><small>Pessoa física</small><b>Pode tornar-se contribuinte nos critérios legais</b></div></div>
+        <ul class="rpc-list"><li>Não é apenas “alíquota menor”: há ajustes próprios de base.</li><li>Incorporação, parcelamento e locação exigem leitura separada.</li><li>Para fiscalização, o histórico do imóvel pode ser tão relevante quanto a operação atual.</li></ul>
+        <div class="rpc-actions"><button class="rpc-btn primary" data-open-detail="r-imob">Abrir aprofundamento</button><span class="rpc-source">LC 214/2025 · bens imóveis</span></div>
+      </div>
+    </article>
+
+    <article class="regime-premium-card" id="card-coop">
+      <div class="rpc-media"><img src="https://images.unsplash.com/photo-1780690208918-e99db398d09b?auto=format&fit=crop&w=1800&q=82" alt="Atividade agropecuária"><div class="rpc-title"><div class="tag">optativo · ato cooperativo</div><h3>Cooperativas</h3></div></div>
+      <div class="rpc-body">
+        <p class="rpc-lead">O desenho procura preservar a integração econômica entre cooperativa e cooperado, evitando que a circulação interna destrua a neutralidade pretendida para a cadeia.</p>
+        <div class="rpc-facts"><div class="rpc-fact"><small>Opção</small><b>1º/09 a 31/10 do ano anterior</b></div><div class="rpc-fact"><small>Tratamento</small><b>Zero em operações delimitadas</b></div><div class="rpc-fact"><small>Crédito</small><b>Transferência de créditos antecedentes</b></div><div class="rpc-fact"><small>Exceção</small><b>Insumos agro/aquícolas com diferimento próprio</b></div></div>
+        <ul class="rpc-list"><li>Operações com não cooperados não são automaticamente alcançadas.</li><li>Crédito transferido deve estar vinculado aos bens/serviços fornecidos.</li><li>O material também destaca crédito presumido ligado a produtor rural não contribuinte.</li></ul>
+        <div class="rpc-actions"><button class="rpc-btn primary" data-open-detail="r-coop">Abrir aprofundamento</button><span class="rpc-source">Base consolidada do curso</span></div>
+      </div>
+    </article>
+
+    <article class="regime-premium-card" id="card-consumo">
+      <div class="rpc-media"><img src="https://images.unsplash.com/photo-1777463210529-8599820d3a4d?auto=format&fit=crop&w=1800&q=82" alt="Restaurante e hotelaria"><div class="rpc-title"><div class="tag">consumo final · segregação fiscal</div><h3>Bares e restaurantes</h3></div></div>
+      <div class="rpc-body">
+        <p class="rpc-lead">A redução de 40% vem acompanhada de delimitação precisa do que é alimentação preparada no estabelecimento e do que permanece no regime geral.</p>
+        <div class="rpc-facts"><div class="rpc-fact"><small>Alíquota</small><b>Redução de 40%</b></div><div class="rpc-fact"><small>Crédito do adquirente</small><b>Vedado</b></div><div class="rpc-fact"><small>Base</small><b>Pode excluir gorjeta até 15%</b></div><div class="rpc-fact"><small>Documento</small><b>Segregar específico × geral</b></div></div>
+        <ul class="rpc-list"><li>Bebidas alcoólicas ficam fora do regime.</li><li>Bebida industrializada, refeição coletiva B2B e revenda sem preparo seguem o regime geral.</li><li>Valores de plataforma não repassados podem ser excluídos quando devidamente segregados.</li></ul>
+        <div class="rpc-actions"><button class="rpc-btn primary" data-open-detail="r-consumo">Abrir aprofundamento</button><span class="rpc-source">Base consolidada do curso</span></div>
+      </div>
+    </article>
+
+    <article class="regime-premium-card" id="card-hotel">
+      <div class="rpc-media"><img src="https://images.unsplash.com/photo-1777463210529-8599820d3a4d?auto=format&fit=crop&w=1800&q=82" alt="Hotelaria"><div class="rpc-title"><div class="tag">hotelaria · parques</div><h3>Hospedagem e entretenimento</h3></div></div>
+      <div class="rpc-body">
+        <p class="rpc-lead">Hotelaria, parques de diversão e parques temáticos compartilham a redução de 40%, mas o conteúdo do serviço e a separação de receitas continuam essenciais.</p>
+        <div class="rpc-facts"><div class="rpc-fact"><small>Base</small><b>Valor da operação</b></div><div class="rpc-fact"><small>Alíquota</small><b>Redução de 40%</b></div><div class="rpc-fact"><small>Crédito fornecedor</small><b>Permitido</b></div><div class="rpc-fact"><small>Crédito cliente</small><b>Vedado</b></div></div>
+        <ul class="rpc-list"><li>Hospedagem abrange serviços embutidos na diária e <i>day use</i>.</li><li>Alimentação e bebidas seguem o regime próprio de bares/restaurantes.</li><li>Em parques, ingresso e atrações podem integrar o regime; fotografia, guia e guarda-volumes não necessariamente.</li></ul>
+        <div class="rpc-actions"><button class="rpc-btn primary" data-open-detail="r-consumo">Ver bloco relacionado</button><span class="rpc-source">Base consolidada do curso</span></div>
+      </div>
+    </article>
+
+    <article class="regime-premium-card" id="card-transp">
+      <div class="rpc-media"><img src="https://images.unsplash.com/photo-1767868277770-d8cb69800992?auto=format&fit=crop&w=1800&q=82" alt="Aeronave em aeroporto"><div class="rpc-title"><div class="tag">modalidade · rota · destino</div><h3>Transportes</h3></div></div>
+      <div class="rpc-body">
+        <p class="rpc-lead">Aqui não basta perguntar “qual é o transporte?”. É preciso cruzar modalidade, caráter urbano/intermunicipal/interestadual e, no aéreo regional, origem e destino.</p>
+        <div class="rpc-facts"><div class="rpc-fact"><small>Ferro/hidro urbano</small><b>Redução de 100% + estorno específico</b></div><div class="rpc-fact"><small>Inter/interestadual</small><b>Redução de 40%</b></div><div class="rpc-fact"><small>Aéreo regional</small><b>Redução de 40%</b></div><div class="rpc-fact"><small>Crédito</small><b>Varia conforme a hipótese</b></div></div>
+        <ul class="rpc-list"><li>No Maranhão, a Amazônia Legal alcança as áreas municipais situadas a oeste do meridiano 44º.</li><li>O material registra 15 metrópoles; voos entre metrópoles permanecem na tributação normal.</li><li>A exceção de estorno no ferroviário/hidroviário urbano deve ser destacada: alíquota zero não significa sempre manutenção do crédito.</li></ul>
+        <div class="rpc-actions"><button class="rpc-btn primary" data-open-detail="r-transp">Abrir aprofundamento</button><span class="rpc-source">Base consolidada do curso</span></div>
+      </div>
+    </article>
+
+    <article class="regime-premium-card" id="card-tur">
+      <div class="rpc-media no-photo" data-symbol="↗"><div class="rpc-title"><div class="tag">intermediação · repasses</div><h3>Agências de turismo</h3></div></div>
+      <div class="rpc-body">
+        <p class="rpc-lead">O ponto decisivo é separar fornecimento direto de intermediação. Na intermediação, a base não é o valor bruto recebido se houver repasses documentados aos fornecedores efetivos.</p>
+        <div class="rpc-facts"><div class="rpc-fact"><small>Direto</small><b>Valor integral da operação</b></div><div class="rpc-fact"><small>Intermediação</small><b>Valor – repasses comprovados</b></div><div class="rpc-fact"><small>Moeda estrangeira</small><b>Câmbio BCB do dia anterior</b></div><div class="rpc-fact"><small>Créditos</small><b>Agência e adquirente podem apropriar</b></div></div>
+        <ul class="rpc-list"><li>Documento do fornecedor intermediado deve referenciar o documento da agência.</li><li>Repasses deduzidos não geram crédito para a agência.</li><li>Passagens aéreas exigem articulação com o tratamento do transporte aplicável.</li></ul>
+        <div class="rpc-actions"><button class="rpc-btn primary" data-open-detail="r-tur">Abrir aprofundamento</button><span class="rpc-source">Base consolidada do curso</span></div>
+      </div>
+    </article>
+
+    <article class="regime-premium-card" id="card-saf">
+      <div class="rpc-media"><img src="https://images.unsplash.com/photo-1575343406274-b62ac3a76863?auto=format&fit=crop&w=1800&q=82" alt="Estádio de futebol"><div class="rpc-title"><div class="tag">caixa · recolhimento unificado</div><h3>SAF</h3></div></div>
+      <div class="rpc-body">
+        <p class="rpc-lead">A Sociedade Anônima do Futebol ingressa em lógica própria de recolhimento unificado, com base de caixa e integração entre tributos sobre renda, folha e consumo.</p>
+        <div class="rpc-facts"><div class="rpc-fact"><small>Base</small><b>Total das receitas recebidas no mês</b></div><div class="rpc-fact"><small>Alíquota indicada no material</small><b>6% total</b></div><div class="rpc-fact"><small>CBS / IBS</small><b>1% + 1%</b></div><div class="rpc-fact"><small>Crédito</small><b>Exceção para direitos de atletas</b></div></div>
+        <ul class="rpc-list"><li>Premiação, bilheteria, sócio-torcedor, transmissão e direitos de imagem entram entre as receitas destacadas.</li><li>O material aponta transição até 2033.</li><li>Obrigações acessórias dependem de ato conjunto RFB/CGIBS.</li></ul>
+        <div class="rpc-actions"><button class="rpc-btn primary" data-open-detail="r-saf">Abrir aprofundamento</button><span class="rpc-source">Base consolidada do curso</span></div>
+      </div>
+    </article>
+
+    <article class="regime-premium-card" id="card-credito">
+      <div class="rpc-media no-photo" data-symbol="%"><div class="rpc-title"><div class="tag">crédito presumido · não contribuinte</div><h3>TAC, produtor rural e resíduos</h3></div></div>
+      <div class="rpc-body">
+        <p class="rpc-lead">São hipóteses em que a cadeia recebe crédito mesmo quando o fornecedor antecedente não gera o crédito ordinário do IVA. O documento e o pagamento tornam-se elementos probatórios centrais.</p>
+        <div class="rpc-facts"><div class="rpc-fact"><small>TAC</small><b>PF não contribuinte ou MEI</b></div><div class="rpc-fact"><small>Produtor rural</small><b>Não contribuinte / integrado</b></div><div class="rpc-fact"><small>Resíduos</small><b>Coletores incentivados</b></div><div class="rpc-fact"><small>Condição geral</small><b>Documento + pagamento efetivo</b></div></div>
+        <ul class="rpc-list"><li>Percentuais de produtor rural e TAC consideram insumos do ano anterior.</li><li>O material registra necessidade de ato conjunto anual para definição dos percentuais.</li><li>Resíduos possuem percentuais próprios na CBS e trajetória específica do IBS.</li></ul>
+        <div class="rpc-alert">Ponto operacional: o material destaca que a comprovação de pagamento fora do SFN depende de disciplina por ato conjunto.</div>
+        <div class="rpc-actions"><span class="rpc-source">Base consolidada do curso</span></div>
+      </div>
+    </article>
+
+    <article class="regime-premium-card" id="card-usados">
+      <div class="rpc-media no-photo" data-symbol="↺"><div class="rpc-title"><div class="tag">revenda · rastreabilidade</div><h3>Bens móveis usados</h3></div></div>
+      <div class="rpc-body">
+        <p class="rpc-lead">O crédito presumido procura evitar tributação acumulada quando um bem já consumido por pessoa física retorna à cadeia econômica para revenda.</p>
+        <div class="rpc-facts"><div class="rpc-fact"><small>Fornecedor</small><b>PF não contribuinte ou MEI</b></div><div class="rpc-fact"><small>Uso do crédito</small><b>Vinculado à revenda do próprio bem</b></div><div class="rpc-fact"><small>Rastreio</small><b>RENAVAM / serial / identificação</b></div><div class="rpc-fact"><small>Sem individualização</small><b>Regra presuntiva destacada no material</b></div></div>
+        <ul class="rpc-list"><li>Veículos: controle individualizado por RENAVAM.</li><li>Outros bens rastreáveis: identificação do fabricante.</li><li>Documento fiscal de aquisição é obrigatório para o crédito presumido.</li></ul>
+        <div class="rpc-actions"><span class="rpc-source">Base consolidada do curso</span></div>
+      </div>
+    </article>
+
+    <article class="regime-premium-card" id="card-trat">
+      <div class="rpc-media no-photo" data-symbol="◎"><div class="rpc-title"><div class="tag">direito internacional · reciprocidade</div><h3>Tratados e missões diplomáticas</h3></div></div>
+      <div class="rpc-body">
+        <p class="rpc-lead">A tributação do consumo é coordenada com compromissos internacionais internalizados e com mecanismos de restituição ou reembolso quando a exoneração direta não resolve a situação.</p>
+        <div class="rpc-facts"><div class="rpc-fact"><small>Tratado</small><b>Referência didática: bilateral</b></div><div class="rpc-fact"><small>Convenção</small><b>Referência didática: multilateral</b></div><div class="rpc-fact"><small>Dados</small><b>Intercâmbio automático com MRE</b></div><div class="rpc-fact"><small>Missões</small><b>Reembolso da CBS em notas elegíveis</b></div></div>
+        <ul class="rpc-list"><li>Documento fiscal identifica o adquirente beneficiário.</li><li>Limites podem considerar reciprocidade, teto anual e tipo de mercadoria.</li><li>No curso, o reembolso foi apresentado como caminho quando não houver tratado específico.</li></ul>
+        <div class="rpc-actions"><button class="rpc-btn primary" data-open-detail="r-trat">Abrir aprofundamento</button><span class="rpc-source">Base consolidada do curso</span></div>
+      </div>
+    </article>
+
+  </div>
+</div>
+</section>
+
+
+
+<section class="section alt" id="finance-deep">
+<div class="wrap">
+  <div class="sec-head"><h2>Serviços financeiros: o mapa por dentro</h2><p>Este bloco foi enriquecido a partir do material detalhado enviado para a aula. A ideia é mostrar por que esse regime existe antes de entrar na fórmula.</p></div>
+  <div class="deep-dive reveal">
+    <div class="deep-dive-grid">
+      <div>
+        <div class="eyebrow" style="color:#ff9d9d">Premissa econômica</div>
+        <h3>Juro não é sinônimo de consumo.</h3>
+        <p>O material parte da distinção entre tarifas/comissões explícitas e a remuneração embutida na margem ou no spread. O desafio é capturar a intermediação financeira implícita sem transformar todo o fluxo financeiro em base de IVA.</p>
+        <div class="dd-kpi">
+          <div><small>Aferição</small><b>Receitas – deduções</b></div>
+          <div><small>Apuração</small><b>Débitos – créditos</b></div>
+          <div><small>Periodicidade</small><b>Mensal</b></div>
+          <div><small>Obrigação-chave</small><b>DeRE</b></div>
+        </div>
+      </div>
+      <div class="dd-flow">
+        <div class="dd-step"><b>1. Identificar o serviço</b><span>Crédito, câmbio, TVM, securitização, factoring, arrendamento, consórcios, fundos, pagamentos, seguros, previdência, capitalização, ativos virtuais e demais hipóteses do regime.</span></div>
+        <div class="dd-step"><b>2. Separar regime específico e regra geral</b><span>Nem todo serviço de uma instituição financeira é “financeiro” para fins do regime. O material destaca tarifas/comissões que podem permanecer nas normas gerais.</span></div>
+        <div class="dd-step"><b>3. Aferir a base</b><span>Receitas sujeitas ao regime menos deduções legalmente vinculadas. Despesas de captação podem exigir rateio entre bases.</span></div>
+        <div class="dd-step"><b>4. Calcular débito e confrontar créditos</b><span>O modelo preserva créditos “de trás” e admite créditos “para frente” nas hipóteses legalmente estruturadas com informação via DeRE.</span></div>
+        <div class="dd-step"><b>5. Controlar duplicidades</b><span>Valor utilizado como dedução da base não pode ser simultaneamente apropriado como crédito.</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="section alt" id="eixos">
+<div class="wrap">
+  <div class="sec-head"><h2>O que pode mudar?</h2><p>Use estes quatro eixos como roteiro mental para qualquer regime específico.</p></div>
+  <div class="axis">
+    <article class="card"><div class="icon">01</div><h3>Base</h3><p>Valor da operação pode ceder espaço a quantidade física, receita líquida, margem ou bases com redutores próprios.</p></article>
+    <article class="card"><div class="icon">02</div><h3>Alíquota</h3><p>Pode ser percentual reduzido da alíquota-padrão, nacionalmente uniforme ou específica por unidade de medida.</p></article>
+    <article class="card"><div class="icon">03</div><h3>Crédito</h3><p>O regime pode preservar, limitar, vedar ou criar forma própria de aproveitamento de créditos.</p></article>
+    <article class="card"><div class="icon">04</div><h3>Apuração</h3><p>Pode concentrar o recolhimento, usar regime de caixa, impor escrituração específica ou deslocar o momento da incidência.</p></article>
+  </div>
+</div>
+</section>
+
+
+<section class="section alt" id="narrativa">
+<div class="wrap">
+  <div class="sec-head"><h2>Quatro mudanças de lógica</h2><p>Em vez de decorar listas, observe o que muda na mecânica do imposto.</p></div>
+  <div class="visual-story">
+    <article class="story-row reveal"><div class="story-image"><img src="https://images.unsplash.com/photo-1759499693571-7f1ccac5b51e?auto=format&fit=crop&w=1800&q=82" alt="Posto de combustível"></div><div class="story-copy"><div class="ey">01 · base física</div><h3>Combustíveis: o preço sai do centro</h3><p>No monofásico, a referência deixa de ser simplesmente o valor da operação. A quantidade do combustível passa a comandar a apuração, com alíquota específica por unidade.</p><div class="formula-line">quantidade × alíquota específica</div></div></article>
+    <article class="story-row reveal"><div class="story-image"><img src="https://images.unsplash.com/photo-1719381565370-86f9d7a9fc34?auto=format&fit=crop&w=1800&q=82" alt="Informações financeiras"></div><div class="story-copy"><div class="ey">02 · margem econômica</div><h3>Financeiro: tributar o serviço, não o fluxo bruto</h3><p>Receitas, margens e deduções variam conforme a operação. É um regime desenhado para capturar a remuneração econômica do serviço financeiro.</p><div class="formula-line">receitas / margens − deduções legais</div></div></article>
+    <article class="story-row reveal"><div class="story-image"><img src="https://images.unsplash.com/photo-1781512436292-f2687f67f605?auto=format&fit=crop&w=1800&q=82" alt="Edifício residencial"></div><div class="story-copy"><div class="ey">03 · redutores próprios</div><h3>Imóveis: um IVA adaptado ao estoque e ao tempo</h3><p>Alienação e locação têm reduções de alíquota e mecanismos próprios. O setor imobiliário mostra como o regime específico pode combinar vários ajustes ao mesmo tempo.</p><div class="formula-line">valor da operação + redutores legais</div></div></article>
+    <article class="story-row reveal"><div class="story-image"><img src="https://images.unsplash.com/photo-1767868277770-d8cb69800992?auto=format&fit=crop&w=1800&q=82" alt="Aeronave em aeroporto"></div><div class="story-copy"><div class="ey">04 · rota e modalidade</div><h3>Transporte: o trajeto também importa</h3><p>Rodoviário, ferroviário, hidroviário e aéreo não recebem tratamento idêntico. A modalidade, a natureza do serviço e, em certos casos, a rota definem a regra aplicável.</p><div class="formula-line">modalidade + rota → tratamento tributário</div></div></article>
+  </div>
+</div>
+</section>
+
+<section class="section" id="matriz">
+<div class="wrap">
+  <div class="sec-head"><h2>Matriz de leitura rápida</h2><p>Não substitui a leitura do capítulo específico. É um quadro para exposição oral e comparação estrutural.</p></div>
+  <p class="ae-arraste">Arraste para os lados para ver todas as colunas.</p><div class="matrix-wrap">
+  <table>
+    <thead><tr><th>Regime</th><th>Base / lógica</th><th>Alíquota</th><th>Crédito</th><th>Ideia-chave</th></tr></thead>
+    <tbody>
+      <tr><td>Combustíveis</td><td>Quantidade do combustível</td><td>Específica por unidade; uniforme nacionalmente</td><td>Vedado para revenda; admitido em outras hipóteses do regime regular</td><td><span class="pill coral">monofásico</span></td></tr>
+      <tr><td>Financeiro</td><td>Receitas, margens e deduções conforme operação</td><td>Nacionalmente uniforme, calibrada por carga setorial</td><td>Regras próprias por operação</td><td><span class="pill">margem financeira</span></td></tr>
+      <tr><td>Planos de saúde</td><td>Receitas recebidas menos deduções legais</td><td>Referências reduzidas em 60%</td><td>Em regra, vedado ao adquirente</td><td><span class="pill">regime de caixa</span></td></tr>
+      <tr><td>Prognósticos</td><td>Receita própria da atividade</td><td>Regra específica nacional</td><td>Tratamento próprio</td><td><span class="pill">arrecadação líquida</span></td></tr>
+      <tr><td>Imóveis</td><td>Valor da operação + redutores legais</td><td>-50%; locação/cessão/arrendamento: -70%</td><td>Regras próprias</td><td><span class="pill green">redutor social / ajuste</span></td></tr>
+      <tr><td>Cooperativas</td><td>Operações cooperativas delimitadas</td><td>Zero nas hipóteses do art. 271</td><td>Transferência de créditos antecedentes</td><td><span class="pill green">optativo</span></td></tr>
+      <tr><td>Bares e restaurantes</td><td>Valor da operação, com exclusões legais</td><td>-40%</td><td>Vedado ao adquirente</td><td><span class="pill coral">consumo final</span></td></tr>
+      <tr><td>Hotelaria / parques</td><td>Valor da operação</td><td>-40%</td><td>Fornecedor pode creditar; adquirente não</td><td><span class="pill">turismo</span></td></tr>
+      <tr><td>Transportes específicos</td><td>Valor do serviço</td><td>0% ou -40%, conforme modalidade</td><td>Varia por hipótese</td><td><span class="pill">rota / modalidade</span></td></tr>
+      <tr><td>Agências de turismo</td><td>Passagem: valor da operação; intermediação: valor menos repasses</td><td>Segue o serviço relacionado</td><td>Regras diferentes por tipo</td><td><span class="pill">intermediação líquida</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+</div>
+</section>
+
+<section class="section alt" id="detalhes">
+<div class="wrap">
+  <div class="sec-head"><h2>Regime por regime</h2><p>Blocos expansíveis para aprofundar apenas o que for necessário durante a apresentação.</p></div>
+  <div class="detail-grid">
+
+    <details id="r-comb"><summary>Combustíveis · arts. 172 a 180</summary><div class="detail-body">
+      <b>Ruptura central:</b> o IBS e a CBS incidem uma única vez, e a base deixa de ser o preço para ser a quantidade do combustível.
+      <ul><li>Alíquotas específicas por unidade de medida, uniformes em todo o território nacional e diferenciadas por produto.</li><li>Contribuintes concentram-se em produtores, refinarias, formuladores, importadores e demais agentes definidos em lei.</li><li>Crédito é vedado quando a aquisição monofásica se destina à distribuição, comercialização ou revenda; fora dessas hipóteses, o contribuinte regular pode creditar nos termos legais.</li></ul>
+      <div class="legal">LC 214/2025 consolidada, arts. 172 a 180. LC 227/2026 alterou pontos relevantes do capítulo; LC 235/2026 também interferiu na calibração para 2026.</div>
+    <a class="ae-voltar-regimes" href="#detalhes">↑ Voltar aos regimes</a></div></details>
+
+    <details id="r-fin"><summary>Serviços financeiros · arts. 181 a 233</summary><div class="detail-body">
+      <b>Ruptura central:</b> a tributação acompanha a economia do serviço financeiro, com bases líquidas, margens, receitas e deduções próprias conforme a operação.
+      <ul><li>A lista legal abrange crédito, câmbio, títulos e valores mobiliários, securitização, factoring, arrendamento, consórcios, seguros, previdência, capitalização, intermediação, arranjos de pagamento e outras operações previstas no capítulo.</li><li>Alíquotas são nacionalmente uniformes e há regras próprias de crédito e de determinação da base para cada segmento.</li><li>A DeRE é peça central de cumprimento acessório para entidades abrangidas pelo ecossistema declaratório.</li></ul>
+      <div class="legal">LC 214/2025 consolidada, arts. 181 a 233; Decreto 12.955/2026, regulamentação da CBS; regulamentação do IBS em atos próprios do CGIBS.</div>
+    <a class="ae-voltar-regimes" href="#detalhes">↑ Voltar aos regimes</a></div></details>
+
+    <details id="r-saude"><summary>Planos de saúde · arts. 234 a 243</summary><div class="detail-body">
+      <b>Ruptura central:</b> base por fluxo econômico efetivamente recebido e pago, com deduções dos eventos assistenciais e demais itens previstos em lei.
+      <ul><li>Base inclui prêmios e contraprestações recebidos e determinadas receitas financeiras de ativos garantidores.</li><li>Deduz eventos assistenciais pagos, cancelamentos/restituições e valores específicos de intermediação e administração.</li><li>Alíquotas nacionalmente uniformes correspondem às referências reduzidas em <b>60%</b>.</li><li>Em regra, o adquirente não aproveita crédito; há exceção legal específica ligada a benefícios a empregados.</li></ul>
+      <div class="legal">LC 214/2025 consolidada, arts. 234 a 243. Para receitas sujeitas ao regime específico, a orientação operacional da DeRE veda o destaque de IBS/CBS na nota fiscal.</div>
+    <a class="ae-voltar-regimes" href="#detalhes">↑ Voltar aos regimes</a></div></details>
+
+    <details id="r-prog"><summary>Concursos de prognósticos · arts. 244 a 251</summary><div class="detail-body">
+      <b>Ruptura central:</b> a tributação não recai simplesmente sobre todo o valor apostado; a lei parte da receita própria da atividade, com deduções legalmente definidas.
+      <ul><li>Abrange modalidades lotéricas, apostas de quota fixa, sweepstakes, turfe, demais apostas e fantasy sport.</li><li>Integra o mesmo núcleo operacional da DeRE ao lado de serviços financeiros e planos de saúde.</li><li>A apuração e as obrigações acessórias devem seguir o capítulo específico e a regulamentação técnica.</li></ul>
+      <div class="legal">LC 214/2025 consolidada, arts. 244 a 251; Decreto 12.955/2026; documentação DeRE.</div>
+    <a class="ae-voltar-regimes" href="#detalhes">↑ Voltar aos regimes</a></div></details>
+
+    <details id="r-imob"><summary>Bens imóveis · regime próprio</summary><div class="detail-body">
+      <b>Ruptura central:</b> o regime combina alíquotas reduzidas com mecanismos próprios para neutralizar estoques, custo histórico e características econômicas do mercado imobiliário.
+      <ul><li>Alíquota aplicável às operações do capítulo: redução de <b>50%</b>.</li><li>Locação, cessão onerosa e arrendamento: redução de <b>70%</b>.</li><li>Há redutor de ajuste, redutor social e disciplina própria de incorporação, parcelamento, locação e alienação.</li><li>Pessoa física pode tornar-se contribuinte quando ultrapassados os critérios legais de habitualidade/volume.</li></ul>
+      <div class="legal">LC 214/2025 consolidada, capítulo dos bens imóveis; Decreto 12.955/2026, capítulo correspondente da CBS.</div>
+    <a class="ae-voltar-regimes" href="#detalhes">↑ Voltar aos regimes</a></div></details>
+
+    <details id="r-coop"><summary>Sociedades cooperativas · arts. 271 e 272</summary><div class="detail-body">
+      <b>Ruptura central:</b> regime optativo desenhado para preservar a lógica do ato cooperativo dentro do IVA.
+      <ul><li>Alíquota zero na operação em que associado fornece bem ou serviço à cooperativa e, nas condições legais, na operação inversa para associado sujeito ao regime regular.</li><li>Aplica-se também a determinadas operações entre cooperativas e seus níveis de organização.</li><li>Associado sujeito ao regime regular pode transferir à cooperativa os créditos antecedentes vinculados aos bens e serviços fornecidos.</li></ul>
+      <div class="legal">LC 214/2025 consolidada, arts. 271 e 272.</div>
+    <a class="ae-voltar-regimes" href="#detalhes">↑ Voltar aos regimes</a></div></details>
+
+    <details id="r-consumo"><summary>Bares, restaurantes, hotelaria e parques</summary><div class="detail-body">
+      <b>Ruptura central:</b> tratamento procura acomodar setores intensivos em consumo final e com baixa recuperação de créditos pelo cliente.
+      <ul><li><b>Bares e restaurantes:</b> redução de 40%; base exclui gorjeta em condições legais e valores não repassados por plataformas de entrega/intermediação. Adquirente não toma crédito.</li><li><b>Hotelaria, parques de diversão e temáticos:</b> redução de 40%; fornecedor mantém o regime de créditos nas aquisições, mas o adquirente do serviço não toma crédito.</li><li>Bebidas alcoólicas e outras hipóteses expressamente excluídas não entram automaticamente no regime de bares e restaurantes.</li></ul>
+      <div class="legal">LC 214/2025 consolidada, arts. 273 a 283.</div>
+    <a class="ae-voltar-regimes" href="#detalhes">↑ Voltar aos regimes</a></div></details>
+
+    <details id="r-transp"><summary>Transportes específicos · arts. 284 a 287</summary><div class="detail-body">
+      <b>Ruptura central:</b> a modalidade e a rota definem o tratamento.
+      <ul><li>Ferroviário e hidroviário urbano, semiurbano e metropolitano: redução de 100% e restrições de crédito previstas no art. 285.</li><li>Rodoviário, ferroviário e hidroviário intermunicipal e interestadual: redução de 40%.</li><li>Transporte aéreo regional coletivo de passageiros ou de carga: redução de 40%.</li><li>“Aéreo regional” depende dos critérios territoriais legais, envolvendo Amazônia Legal e a hierarquia urbana do IBGE, com rotas definidas em ato próprio. <b>No Maranhão, a Amazônia Legal alcança as áreas dos municípios situadas a oeste do meridiano 44º.</b></li></ul>
+      <div class="legal">LC 214/2025 consolidada, arts. 284 a 287. Atenção: transporte público urbano rodoviário e metroviário também possui tratamento próprio no Título IV.</div>
+    <a class="ae-voltar-regimes" href="#detalhes">↑ Voltar aos regimes</a></div></details>
+
+    <details id="r-tur"><summary>Agências de turismo · a partir do art. 288</summary><div class="detail-body">
+      <b>Ruptura central:</b> a lei separa venda de passagens aéreas e demais serviços de intermediação.
+      <ul><li>Na venda de passagens, a tributação acompanha o tratamento do transporte aéreo aplicável.</li><li>Nas demais intermediações, a base considera o valor da operação deduzido dos valores repassados aos fornecedores intermediados.</li><li>O direito a crédito também varia conforme a natureza da operação intermediada.</li></ul>
+      <div class="legal">LC 214/2025 consolidada, seção das agências de turismo.</div>
+    <a class="ae-voltar-regimes" href="#detalhes">↑ Voltar aos regimes</a></div></details>
+
+    <details id="r-saf"><summary>Sociedade Anônima do Futebol — SAF</summary><div class="detail-body">
+      <b>Ruptura central:</b> as operações da SAF são integradas a um regime tributário próprio, articulado com o Regime de Tributação Específica do Futebol (TEF).
+      <ul><li>A lógica não é simplesmente aplicar a alíquota-padrão do IBS/CBS às receitas do clube.</li><li>Para exposição, a chave é separar o regime da SAF das reduções setoriais comuns e das regras gerais do IVA.</li></ul>
+      <div class="legal">Fundamento constitucional: art. 156-A, § 6º, IV, da CF. Disciplina legal no Título V da LC 214/2025 e legislação específica da SAF/TEF.</div>
+    <a class="ae-voltar-regimes" href="#detalhes">↑ Voltar aos regimes</a></div></details>
+
+    <details id="r-trat"><summary>Tratados, convenções e missões diplomáticas</summary><div class="detail-body">
+      <b>Ruptura central:</b> o tratamento tributário precisa respeitar compromissos internacionais internalizados e regras próprias para missões e organismos.
+      <ul><li>Tratado bilateral envolve dois Estados; convenções multilaterais alcançam pluralidade de partes.</li><li>Quando houver disciplina internacional aplicável, ela deve ser lida conjuntamente com IBS/CBS e com os atos de regulamentação.</li><li>O tratamento de missões diplomáticas pode envolver mecanismos de restituição/reembolso quando não houver exoneração direta compatível com o instrumento internacional.</li></ul>
+      <div class="legal">LC 214/2025, disposições específicas sobre tratados, organismos internacionais e missões diplomáticas; atos conjuntos de regulamentação quando exigidos.</div>
+    <a class="ae-voltar-regimes" href="#detalhes">↑ Voltar aos regimes</a></div></details>
+
+    <details id="r-dere"><summary>DeRE — a obrigação acessória dos regimes específicos</summary><div class="detail-body">
+      <b>Escopo operacional atual:</b> serviços financeiros, planos de assistência à saúde e concursos de prognósticos.
+      <ul><li>A documentação técnica contém manual, leiautes, tabelas, regras de validação, XSD e manuais de integração.</li><li>O ecossistema declaratório não significa que todos os regimes específicos da LC 214 sejam reportados pela DeRE.</li><li>A versão técnica disponível no portal do CGIBS em setembro de 2026 já possui componentes em v1.2.0.</li></ul>
+      <div class="legal">Ato Conjunto RFB/CGIBS nº 3/2026 e documentação técnica da DeRE publicada por RFB/CGIBS.</div>
+    <a class="ae-voltar-regimes" href="#detalhes">↑ Voltar aos regimes</a></div></details>
+
+  </div>
+</div>
+</section>
+
+<section class="section" id="calculo">
+<div class="wrap">
+  <div class="sec-head"><h2>Calculadora didática</h2><p>Mostra a diferença entre redução de alíquota e redução de base. O valor informado é uma alíquota-padrão hipotética combinada de IBS + CBS.</p></div>
+  <div class="calculator">
+    <div class="calc-panel">
+      <label for="rate">Alíquota-padrão hipotética</label>
+      <input id="rate" type="number" value="28" min="0" max="100" step="0.1">
+      <label for="regimeSel">Regime para demonstração</label>
+      <select id="regimeSel">
+        <option value="0.40">Planos de saúde — redução de 60%</option>
+        <option value="0.60">Bares e restaurantes — redução de 40%</option>
+        <option value="0.60">Hotelaria e parques — redução de 40%</option>
+        <option value="0.60">Transporte aéreo regional — redução de 40%</option>
+        <option value="0.50">Bens imóveis — redução de 50%</option>
+        <option value="0.30">Locação/cessão/arrendamento — redução de 70%</option>
+      </select>
+      <div class="result">
+        <div class="result-box"><small>alíquota efetiva</small><strong id="eff">11,20%</strong></div>
+        <div class="result-box"><small>economia nominal</small><strong id="save">16,80 p.p.</strong></div>
+      </div>
+    </div>
+    <div class="calc-explain">
+      <div class="kicker">Exemplo de quadro</div>
+      <h3 id="calcTitle">Planos de saúde</h3>
+      <p id="calcText">Com redução de 60%, aplica-se 40% da alíquota-padrão hipotética.</p>
+      <div class="formula" id="formula">28,00% × 40% = 11,20%</div>
+      <p><b>Não é redução da base de cálculo.</b> A base continua sendo determinada pelas regras do respectivo regime; a redução percentual incide sobre a alíquota aplicável.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="section alt" id="dere">
+<div class="wrap">
+  <div class="sec-head"><h2>DeRE: onde a exceção vira sistema</h2><p>Para três grandes grupos, o regime específico ganha um ecossistema declaratório próprio.</p></div>
+  <div class="dere">
+    <div class="dere-flow">
+      <div class="step"><span>1</span><div><b>Eventos de tabela</b><br><small>Cadastro e estrutura que sustentam a escrituração do regime.</small></div></div>
+      <div class="step"><span>2</span><div><b>Escrituração setorial</b><br><small>Informações seguem leiautes e validações próprias, não apenas os DF-e tradicionais.</small></div></div>
+      <div class="step"><span>3</span><div><b>Apuração</b><br><small>Serviços financeiros, planos de saúde e prognósticos utilizam regras setoriais de base e débito.</small></div></div>
+      <div class="step"><span>4</span><div><b>Integração IBS + CBS</b><br><small>A obrigação foi desenhada conjuntamente por RFB e CGIBS.</small></div></div>
+    </div>
+    <aside class="callout"><h3>Não confunda.</h3><p><b>DeRE não é sinônimo de “todos os regimes específicos”.</b> A documentação hoje se concentra no ecossistema de serviços financeiros, planos de assistência à saúde e concursos de prognósticos.</p><p style="margin-bottom:0">Esse recorte é útil em fiscalização: primeiro identifique o regime material; depois identifique a obrigação acessória correspondente.</p></aside>
+  </div>
+</div>
+</section>
+
+<section class="section" id="fontes">
+<div class="wrap">
+  <div class="sec-head"><h2>Fontes oficiais</h2><p>Links diretos para conferência durante ou depois da apresentação.</p></div>
+  <div class="sources">
+    <a class="source" href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm" target="_blank" rel="noopener"><b>LC 214/2025 — texto compilado</b><small>Base legal dos regimes específicos do IBS e da CBS.</small></a>
+    <a class="source" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm" target="_blank" rel="noopener"><b>Constituição Federal — art. 156-A</b><small>Autorização constitucional dos regimes específicos.</small></a>
+    <a class="source" href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm" target="_blank" rel="noopener"><b>Decreto 12.955/2026</b><small>Regulamento da CBS, inclusive capítulos setoriais.</small></a>
+    <a class="source" href="https://cgibs.gov.br/declaracao-de-regimes-especificos-dere" target="_blank" rel="noopener"><b>DeRE — CGIBS</b><small>Versões atuais de manual, leiautes, validações e XSD.</small></a>
+  </div>
+
+</div>
+</section><div data-ae-rodape data-ae-slug="regimes"></div>
+</main>
+
+<footer class="footer"><div class="wrap footer-in"><div><b style="color:#002D64">Prazos da Reforma</b> · material de apoio à apresentação</div><div>Diego Secchin · Auditor Fiscal</div></div></footer>
+<div class="presenter-hint">↑ ↓ ou PgUp/PgDn · ESC sai do modo apresentação</div>
+
+<script>
+const $=(s)=>document.querySelector(s);
+const $$=(s)=>[...document.querySelectorAll(s)];
+
+$$('.regime').forEach(card=>card.addEventListener('click',()=>{
+  const el=document.getElementById(card.dataset.target);
+  if(el){ el.open=true; el.scrollIntoView({behavior:'smooth',block:'center'}); el.classList.add('focus-flash'); setTimeout(()=>el.classList.remove('focus-flash'),900); }
+}));
+
+const btn=$('#presentBtn');
+function setPresenter(on){
+  document.body.classList.toggle('presenter',on);
+  btn.textContent=on?'Sair da apresentação':'Modo apresentação';
+  if(on) document.documentElement.requestFullscreen?.().catch(()=>{});
+  else if(document.fullscreenElement) document.exitFullscreen?.();
+}
+btn.addEventListener('click',()=>setPresenter(!document.body.classList.contains('presenter')));
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape' && document.body.classList.contains('presenter')) setPresenter(false);
+  if(!document.body.classList.contains('presenter')) return;
+  const sections=[...document.querySelectorAll('.hero,.section')];
+  const y=window.scrollY+window.innerHeight*.42;
+  let i=sections.findIndex((s,idx)=>idx===sections.length-1 || sections[idx+1].offsetTop>y);
+  if(['ArrowDown','PageDown',' '].includes(e.key)){e.preventDefault(); sections[Math.min(i+1,sections.length-1)].scrollIntoView({behavior:'smooth'});}
+  if(['ArrowUp','PageUp'].includes(e.key)){e.preventDefault(); sections[Math.max(i-1,0)].scrollIntoView({behavior:'smooth'});}
+});
+
+const rate=$('#rate'), sel=$('#regimeSel'), eff=$('#eff'), save=$('#save'), formula=$('#formula'), title=$('#calcTitle'), ctext=$('#calcText');
+const labels={
+  'Planos de saúde — redução de 60%':['Planos de saúde','60%','40%'],
+  'Bares e restaurantes — redução de 40%':['Bares e restaurantes','40%','60%'],
+  'Hotelaria e parques — redução de 40%':['Hotelaria e parques','40%','60%'],
+  'Transporte aéreo regional — redução de 40%':['Transporte aéreo regional','40%','60%'],
+  'Bens imóveis — redução de 50%':['Bens imóveis','50%','50%'],
+  'Locação/cessão/arrendamento — redução de 70%':['Locação, cessão onerosa e arrendamento','70%','30%']
+};
+function br(n){return n.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function calc(){
+  const r=Math.max(0,Number(rate.value)||0), factor=Number(sel.value), out=r*factor, sv=r-out;
+  eff.textContent=br(out)+'%'; save.textContent=br(sv)+' p.p.';
+  const meta=labels[sel.options[sel.selectedIndex].text];
+  title.textContent=meta[0]; ctext.textContent=`Com redução de ${meta[1]}, aplica-se ${meta[2]} da alíquota-padrão hipotética.`;
+  formula.textContent=`${br(r)}% × ${meta[2]} = ${br(out)}%`;
+}
+rate.addEventListener('input',calc); sel.addEventListener('change',calc); calc();
+
+const revealObs=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');revealObs.unobserve(e.target);}});
+},{threshold:.10});
+document.querySelectorAll('.reveal').forEach(el=>revealObs.observe(el));
+
+
+const ANNEX_PDF = "https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-anexo-pl.pdf";
+const ANNEX_DATA = {"II": {"title": "Educação", "desc": "Serviços educacionais submetidos à redução de 60%.", "cls": "NBS", "page": "2"}, "III": {"title": "Saúde", "desc": "Serviços de saúde humana submetidos à redução de 60%.", "cls": "NBS", "page": "2"}, "IV": {"title": "Dispositivos médicos", "desc": "Dispositivos médicos submetidos à redução de 60%.", "cls": "NCM/SH", "page": "2"}, "V": {"title": "Acessibilidade", "desc": "Dispositivos de acessibilidade submetidos à redução de 60%.", "cls": "NCM/SH", "page": "4"}, "VII": {"title": "Alimentos", "desc": "Alimentos destinados ao consumo humano com redução de 60%.", "cls": "NCM/SH", "page": "5"}, "VIII": {"title": "Higiene e limpeza", "desc": "Produtos majoritariamente consumidos por famílias de baixa renda.", "cls": "NCM/SH", "page": "5"}, "IX": {"title": "Insumos agro e aquícolas", "desc": "Insumos com redução de 60% e interface com diferimento.", "cls": "NCM/SH / NBS", "page": "5"}, "XI": {"title": "Segurança nacional e cibernética", "desc": "Bens e serviços ligados à soberania, segurança da informação e cibernética.", "cls": "NCM/SH / NBS", "page": "7"}, "XII": {"title": "Dispositivos médicos — zero", "desc": "Dispositivos médicos com alíquota reduzida a zero.", "cls": "NCM/SH", "page": "8"}, "XIII": {"title": "Acessibilidade — zero", "desc": "Dispositivos de acessibilidade com alíquota reduzida a zero.", "cls": "NCM/SH", "page": "8"}, "XIV": {"title": "Medicamentos — zero", "desc": "Medicamentos submetidos à redução a zero.", "cls": "NCM/SH", "page": "8"}, "XV": {"title": "Hortícolas, frutas e ovos", "desc": "Produtos submetidos à redução de 100% das alíquotas.", "cls": "NCM/SH", "page": "12"}};
+
+function openAnnex(n){
+  const d=ANNEX_DATA[n]; if(!d) return;
+  const modal=document.getElementById('annexModal');
+  document.getElementById('annexModalLabel').textContent='ANEXO '+n+' · LC 214/2025';
+  document.getElementById('annexModalTitle').textContent=d.title;
+  document.getElementById('annexSummaryDesc').textContent=d.desc;
+  document.getElementById('annexClass').textContent=d.cls;
+  const url=ANNEX_PDF+'#page='+d.page+'&zoom=page-width';
+  document.getElementById('annexFrame').src=url;
+  document.getElementById('annexOfficialLink').href=url;
+  modal.classList.add('open'); document.body.style.overflow='hidden';
+}
+function closeAnnex(){
+  const modal=document.getElementById('annexModal');
+  modal.classList.remove('open'); document.body.style.overflow='';
+  document.getElementById('annexFrame').src='';
+}
+document.querySelectorAll('.annex-card').forEach(b=>b.addEventListener('click',()=>openAnnex(b.dataset.annex)));
+document.querySelectorAll('[data-annex-open]').forEach(b=>b.addEventListener('click',()=>openAnnex(b.dataset.annexOpen)));
+document.getElementById('annexClose')?.addEventListener('click',closeAnnex);
+document.getElementById('annexModal')?.addEventListener('click',e=>{if(e.target.id==='annexModal')closeAnnex();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape' && document.getElementById('annexModal')?.classList.contains('open')) closeAnnex();});
+
+document.querySelectorAll('[data-open-detail]').forEach(btn=>btn.addEventListener('click',()=>{
+  const el=document.getElementById(btn.dataset.openDetail);
+  if(el){el.open=true;el.scrollIntoView({behavior:'smooth',block:'center'});}
+}));
+document.querySelectorAll('[data-scroll]').forEach(btn=>btn.addEventListener('click',()=>{
+  document.getElementById(btn.dataset.scroll)?.scrollIntoView({behavior:'smooth',block:'start'});
+}));
+
+</script>
+<script src="/assets/area-educacional/moldura.js" defer></script></body>
+</html>

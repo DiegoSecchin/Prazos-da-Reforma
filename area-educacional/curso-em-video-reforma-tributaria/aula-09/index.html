@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><link rel="stylesheet" href="/assets/cores.css"/>
+<title>Aula 09 - Imposto Seletivo | Prazos da Reforma</title><style>
+:root{
+  --blue:var(--pr-titulo);
+  --coral:var(--pr-alerta);
+  --bg:var(--pr-fundo);
+  --title:var(--pr-texto);
+  --surface:var(--pr-superficie);
+}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;background:var(--pr-fundo);color:var(--pr-texto);font-family:var(--pr-fonte-texto)}
+body{overflow:hidden}
+button,input{font:inherit}
+.app{height:100vh;display:grid;grid-template-rows:58px 1fr 48px;background:var(--pr-fundo)}
+.topbar{display:flex;align-items:center;gap:18px;padding:0 22px;border-top:6px solid var(--pr-cab);border-bottom:1px solid color-mix(in srgb,var(--pr-cab) 18%,transparent);background:var(--pr-fundo)}
+.brand{font-size:20px;font-weight:700;color:var(--pr-titulo);letter-spacing:.02em;white-space:nowrap}
+.crumb{font-size:12px;color:var(--pr-titulo);font-weight:700;letter-spacing:.04em;text-transform:uppercase;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.topbar .spacer{flex:1}
+.topbar button{border:0;background:transparent;color:var(--pr-titulo);font-weight:700;cursor:pointer;padding:8px 7px}
+.topbar button:hover{background:var(--pr-superficie)}
+.pill{display:inline-flex;align-items:center;padding:6px 12px;border-radius:999px;background:var(--pr-cab);color:var(--pr-cab-texto);font-size:13px;font-weight:700;white-space:nowrap}
+.workspace{display:grid;grid-template-columns:278px 1fr;min-height:0}
+.index{border-right:1px solid color-mix(in srgb,var(--pr-cab) 18%,transparent);background:var(--pr-superficie);overflow:auto;padding:18px 14px;position:relative}
+.index-title{font-size:12px;font-weight:700;color:var(--pr-titulo);letter-spacing:.08em;text-transform:uppercase;margin:0 8px 12px}
+.index input{width:100%;border:1px solid color-mix(in srgb,var(--pr-cab) 28%,transparent);background:var(--pr-fundo);padding:9px 10px;color:var(--pr-texto);font-size:14px;margin-bottom:10px}
+.index .group{font-size:12px;color:var(--pr-titulo);font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:15px 8px 6px}
+.index button.nav{width:100%;border:0;border-left:3px solid transparent;background:transparent;text-align:left;padding:9px 10px;color:var(--pr-titulo);cursor:pointer;font-size:14px}
+.index button.nav:hover{background:color-mix(in srgb,var(--pr-fundo) 65%,transparent)}
+.index button.nav.active{background:var(--pr-fundo);border-left-color:var(--pr-destaque);font-weight:700}
+.viewport{position:relative;overflow:hidden;background:var(--pr-fundo)}
+.screen{position:absolute;inset:0;display:none;overflow:auto;padding:26px 34px 42px;background:var(--pr-fundo)}
+.screen.active{display:block}
+.screen.dense .content{max-width:1180px}
+.content{max-width:1120px;margin:0 auto}
+
+
+
+.eyebrow{font-size:12px;color:var(--pr-titulo);font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px}
+h1,h2,h3{margin-top:0;color:var(--pr-texto)}
+h1{font-size:42px;line-height:1.08;margin-bottom:14px}
+h2{font-size:32px;line-height:1.12;margin-bottom:18px}
+h3{font-size:21px;color:var(--pr-titulo);margin:22px 0 9px}
+p,li{font-size:16px;line-height:1.48}
+p{margin:10px 0}
+ul{padding-left:22px}
+li{margin:5px 0}
+strong{font-weight:700}
+.legal-pill{display:inline-flex;align-items:center;vertical-align:baseline;padding:4px 8px;margin:1px 3px;border-radius:999px;background:var(--pr-superficie);color:var(--pr-titulo);font: 700 12px/1.2 var(--pr-fonte-mono);border:1px solid color-mix(in srgb,var(--pr-cab) 16%,transparent);white-space:nowrap}
+.seal{display:inline-flex;align-items:center;font-size:12px;font-weight:700;line-height:1;padding:5px 9px;border-radius:999px;margin:0 8px 4px 0}
+.seal.attention{background:var(--pr-fundo);color:var(--pr-titulo);border:0;border-left:5px solid var(--pr-destaque);border-radius:0;padding-left:9px}
+.seal.interpretation{background:transparent;color:var(--pr-titulo);border:1px solid var(--pr-cab)}
+.seal.unconfirmed{background:var(--pr-cab);color:var(--pr-cab-texto);border:1px solid var(--pr-cab)}
+.nucleus{display:inline-flex;align-items:center;padding:5px 9px;margin:0 8px 7px 0;background:var(--pr-superficie);color:var(--pr-titulo);font-size:12px;font-weight:700;border-bottom:3px solid var(--pr-destaque);letter-spacing:.04em}
+.table-wrap{width:100%;overflow-x:auto;margin:15px 0}
+table{width:100%;border-collapse:collapse;min-width:680px;background:var(--pr-fundo)}
+th,td{border:1px solid color-mix(in srgb,var(--pr-cab) 18%,transparent);padding:10px 11px;text-align:left;vertical-align:top;font-size:14px;line-height:1.38}
+th{background:var(--pr-superficie);color:var(--pr-titulo);font-weight:700}
+.map-intro{font-size:16px;max-width:900px}
+.map-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.map-card{border:1px solid color-mix(in srgb,var(--pr-cab) 18%,transparent);border-top:4px solid var(--pr-cab);background:var(--pr-fundo);padding:15px}
+.map-card h3{font-size:18px;margin:0 0 9px}
+.map-card button{display:block;width:100%;background:transparent;border:0;border-top:1px solid color-mix(in srgb,var(--pr-cab) 12%,transparent);color:var(--pr-titulo);text-align:left;padding:8px 2px;cursor:pointer;font-size:14px}
+.map-card button:hover{color:var(--pr-destaque)}
+.cover{min-height:calc(100vh - 148px);display:grid;grid-template-columns:1.15fr .85fr;align-items:stretch;border:1px solid color-mix(in srgb,var(--pr-cab) 15%,transparent)}
+.cover-left{padding:42px;background:var(--pr-fundo);display:flex;flex-direction:column;justify-content:center}
+.cover-right{background:var(--pr-cab);color:var(--pr-cab-texto);padding:42px;display:flex;flex-direction:column;justify-content:center;border-left:12px solid var(--pr-destaque)}
+.cover .course{color:var(--pr-destaque);font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:16px}
+.cover h1{font-size:46px;line-height:1.08;color:var(--pr-cab-texto);margin:0 0 20px}
+.cover .subtitle{font-size:19px;line-height:1.4;color:var(--pr-cab-texto);margin-bottom:28px}
+.cover-left .big06{font-size:108px;font-weight:700;color:var(--pr-titulo);line-height:.85}
+.cover-left .label{font-size:16px;color:var(--pr-titulo);font-weight:700;margin-top:12px}
+.cover-left .line{width:92px;height:7px;background:var(--pr-destaque);margin:20px 0}
+.cover-left .mini{font-size:15px;line-height:1.45;color:var(--pr-titulo);max-width:330px}
+.closing-box{padding:22px;border:1px solid color-mix(in srgb,var(--pr-cab) 20%,transparent);border-left:6px solid var(--pr-destaque);background:var(--pr-superficie);margin-top:18px}
+.footer{display:flex;align-items:center;padding:0 18px;background:var(--pr-cab);border-top:5px solid var(--pr-destaque);color:var(--pr-cab-texto)}
+.footer .spacer{flex:1}
+.footer button{background:transparent;color:var(--pr-cab-texto);border:1px solid color-mix(in srgb,var(--pr-fundo) 50%,transparent);padding:5px 10px;cursor:pointer;margin-left:7px}
+.footer .counter{font-size:12px;font-weight:700}
+.drawer{position:absolute;top:58px;right:0;bottom:48px;width:430px;background:var(--pr-fundo);border-left:2px solid var(--pr-cab);transform:translateX(100%);transition:transform .16s ease;z-index:50;overflow:auto;padding:22px}
+.drawer.open{transform:translateX(0)}
+.drawer h2{font-size:27px;margin-bottom:8px}
+.drawer .intro{font-size:14px;color:var(--pr-titulo);margin-bottom:15px}
+.norm-entry{padding:13px 0;border-bottom:1px solid color-mix(in srgb,var(--pr-cab) 15%,transparent)}
+.norm-entry h3{font-size:16px;margin:7px 0;color:var(--pr-titulo)}
+.norm-entry p{font-size:14px;line-height:1.42}
+.menu-btn{display:none}
+@media(max-width:860px){
+ body{overflow:hidden}.topbar{gap:9px;padding:0 12px}.brand{font-size:16px}.crumb{display:none}.pill{font-size:12px;padding:5px 9px}.menu-btn{display:inline-block!important}
+ .workspace{grid-template-columns:1fr}.index{position:absolute;left:0;top:58px;bottom:48px;width:min(82vw,320px);z-index:60;transform:translateX(-102%);transition:transform .16s ease;box-shadow:4px 0 0 rgba(0,45,100,.15)}
+ .index.open{transform:translateX(0)}.screen{padding:20px 16px 34px}.map-grid{grid-template-columns:1fr}.cover{grid-template-columns:1fr;min-height:auto}.cover-left{padding:28px}.cover-right{padding:30px;border-left:0;border-top:10px solid var(--pr-destaque)}
+ .cover h1{font-size:34px}h1{font-size:34px}h2{font-size:27px}.drawer{width:min(92vw,430px)}table{min-width:720px}
+}
+
+/* ajustes de 16/09/2026 */
+.cover .credits{font-size:16px;line-height:1.45;color:var(--pr-cab-texto);opacity:.95;margin-top:18px;border-top:1px solid color-mix(in srgb,var(--pr-fundo) 35%,transparent);padding-top:16px}
+p,li{font-size:19px}
+th,td{font-size:17px}
+.map-intro{font-size:19px}
+.map-card button{font-size:16px}
+.map-card h3{font-size:20px}
+h3{font-size:23px}
+.content{max-width:1180px}
+.screen.dense .content{max-width:1220px}
+@media (max-width:860px){p,li{font-size:17px}th,td{font-size:15px}.cover .credits{font-size:14px}}
+</style><meta name="description" content="Imposto Seletivo. Material de apoio do curso em vídeo sobre a Reforma Tributária."><link rel="canonical" href="https://prazosdareforma.com.br/area-educacional/curso-em-video-reforma-tributaria/aula-09/"><link rel="stylesheet" href="../curso.css"></head>
+<body class="course-lesson" data-lesson="09"><div class="app">
+<header class="topbar"><button aria-label="Abrir índice" class="menu-btn" id="menubtn">☰</button>
+<a class="course-home" href="../">← Aulas</a><a class="brand" href="/">Prazos da Reforma</a><div class="crumb" id="crumb">AULA 09 · CAPA</div><div class="spacer"></div>
+<button id="mapbtn">Mapa</button><div class="pill">Diego Secchin</div></header>
+<div class="workspace"><nav class="index" id="index"><div class="index-title">Aula 09</div><input id="search" placeholder="Buscar na aula…" type="search"/><button class="nav" data-search="capa abertura regimes diferenciados" data-target="capa"><strong>Capa</strong></button>
+<button class="nav" data-search="mapa da aula percurso" data-target="mapa"><strong>Mapa da aula</strong></button>
+<div class="group">O tributo</div>
+<button class="nav" data-search="sede constitucional o tributo sete comandos que estruturam o imposto compete à união instituir imposto sobre produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente , nos termos de lei complementar. cf, art. 153, viii inciso do §6º comando i não incide sobre" data-target="sede"><strong>Sede constitucional</strong></button>
+<button class="nav" data-search="federal na competência o tributo federal na competência, subnacional na receita o produto da arrecadação do imposto seletivo entra na repartição federativa junto com o ipi : 50% na forma do inciso i — fpe, fpm e fundos regionais — e 10% aos estados e ao distrito federal proporcionalmente às exportações" data-target="receita"><strong>Federal na competência</strong></button>
+<button class="nav" data-search="instituído, sem alíquotas o tributo criado, instituído e ainda sem poder ser cobrado núcleo o imposto seletivo é instituído por lei complementar lc 214/2025, art. 409 , mas as suas alíquotas são fixadas por lei ordinária cf, art. 153, §6º, vi . não é detalhe formal: é o que explica por que o" data-target="instituicao"><strong>Instituído, sem alíquotas</strong></button>
+<div class="group">Incidência</div>
+<button class="nav" data-search="o rol taxativo incidência sete categorias, e nada além delas consideram-se prejudiciais à saúde ou ao meio ambiente os bens classificados nos códigos da ncm/sh, o carvão mineral e os serviços listados no anexo xvii , referentes a: art. 409, §1º inciso categoria i veículos ii embarcações e aeronaves iii" data-target="rol"><strong>O rol taxativo</strong></button>
+<button class="nav" data-search="incidência única, sem crédito incidência uma vez só — e crédito nenhum, em nenhuma direção núcleo o imposto seletivo incide uma única vez sobre o bem ou serviço, vedado qualquer tipo de aproveitamento de crédito com operações anteriores ou geração de créditos para operações posteriores. lc 214/2025, art. 410 atenção não confundir com a monofasia" data-target="unica"><strong>Incidência única, sem crédito</strong></button>
+<button class="nav" data-search="quem administra incidência administração e contencioso são federais compete à receita federal do brasil a administração e a fiscalização do imposto seletivo. lc 214/2025, art. 411 o contencioso administrativo segue o decreto nº 70.235/1972 — o rito federal clássico, não o contencioso do ibs e da cbs. art." data-target="administracao"><strong>Quem administra</strong></button>
+<button class="nav" data-search="momento do fato gerador incidência oito momentos, e o primeiro deles é a regra inciso momento i primeiro fornecimento do bem, a qualquer título ii arrematação em leilão público iii transferência não onerosa de bem produzido iv incorporação do bem ao ativo imobilizado pelo fabricante v extração de bem mineral vi consumo do bem" data-target="fato-gerador"><strong>Momento do fato gerador</strong></button>
+<button class="nav" data-search="não incidência incidência três hipóteses, e uma delas liga esta aula à de regimes operações com energia elétrica e com telecomunicações (ii); bens e serviços cujas alíquotas sejam reduzidas nos termos do §1º do art. 9º da ec 132 (iii) — ou seja, o rol da redução de 60% ; e, por comando constitucional," data-target="nao-incidencia"><strong>Não incidência</strong></button>
+<div class="group">Base de cálculo</div>
+<button class="nav" data-search="a base, por hipótese base de cálculo seis bases, conforme o fato gerador hipótese base comercialização valor de venda arrematação valor de arremate transação não onerosa, consumo do bem, extração mineral e fumígenos valor de referência incorporação ao ativo imobilizado valor contábil concursos de prognósticos e fantasy sport receita própria da entidade, na" data-target="base"><strong>A base, por hipótese</strong></button>
+<button class="nav" data-search="o que entra na base base de cálculo na alíquota ad valorem , a base é o valor integral a base é o valor integral cobrado na operação a qualquer título , incluindo: acréscimos decorrentes de ajuste do valor da operação; juros, multas, acréscimos e encargos; descontos concedidos sob condição ; o transporte cobrado como parte do valor da" data-target="base-ad-valorem"><strong>O que entra na base</strong></button>
+<button class="nav" data-search="o que fica fora base de cálculo fora da base, e o abatimento das devoluções não integram a base do imposto seletivo: o montante da cbs, do ibs e do próprio seletivo incidentes na operação; os descontos incondicionais — a parcela redutora que consta do documento fiscal e não depende de evento posterior; a bonificação" data-target="fora-da-base"><strong>O que fica fora</strong></button>
+<button class="nav" data-search="partes relacionadas base de cálculo piso de valor de mercado entre partes relacionadas na comercialização entre partes relacionadas , sujeita a alíquota ad valorem e na ausência de valor de referência , a base não pode ser inferior ao valor de mercado dos bens — o valor praticado em operações comparáveis entre partes" data-target="partes-relacionadas"><strong>Partes relacionadas</strong></button>
+<div class="group">Alíquotas</div>
+<button class="nav" data-search="veículos alíquotas veículos: alíquota graduada por dez critérios as alíquotas dos veículos do anexo xvii são estabelecidas em lei ordinária e graduadas , veículo a veículo, conforme: art. 419, parágrafo único grupo critérios desempenho potência, eficiência energética, desempenho estrutural e tecnologias assistivas à direção, categoria do veículo ambiental" data-target="veiculos"><strong>Veículos</strong></button>
+<button class="nav" data-search="aeronaves e embarcações alíquotas aeronaves e embarcações: graduação ambiental as alíquotas das aeronaves e embarcações do anexo xvii são estabelecidas em lei ordinária e podem ser graduadas conforme critérios de sustentabilidade ambiental . lc 214/2025, art. 421 a lei ordinária poderá prever alíquota zero para embarcações e aeronaves de" data-target="aeronaves"><strong>Aeronaves e embarcações</strong></button>
+<button class="nav" data-search="fumígenos, bebidas e minerais alíquotas duas alíquotas somadas, um teto e um escalonamento para os demais bens e serviços do anexo xvii, as alíquotas são as previstas em lei ordinária. e há regras estruturais: regra conteúdo dispositivo cumulação alíquota ad valorem somada a alíquota específica para fumígenos da posição 24.02 e para bebidas" data-target="demais"><strong>Fumígenos, bebidas e minerais</strong></button>
+<div class="group">Operação e fechamento</div>
+<button class="nav" data-search="quem paga operação e fechamento contribuinte e responsável situação contribuinte primeiro fornecimento, incorporação ao ativo, transferência não onerosa ou consumo o fabricante entrada de bem estrangeiro no território nacional o importador arrematação o arrematante extração o produtor-extrativista concursos de prognósticos e fantasy sport o fornecedor do serviço, ainda" data-target="sujeicao"><strong>Quem paga</strong></button>
+<button class="nav" data-search="apuração e pagamento operação e fechamento apuração mensal, pagamento centralizado período de apuração mensal , com prazo de conclusão e vencimento definidos em regulamento art. 430 ; a apuração consolida as operações de todos os estabelecimentos do contribuinte art. 431 ; o pagamento é feito pelo próprio sujeito passivo art." data-target="apuracao"><strong>Apuração e pagamento</strong></button>
+<button class="nav" data-search="importação operação e fechamento na importação, o seletivo pega carona nas regras gerais aplicam-se ao seletivo, na importação de bens materiais, as regras gerais do sistema quanto a fato gerador, não incidência, momento de ocorrência e sujeição passiva. art. 434 as alíquotas na importação são fixadas em lei ordinária ; na alíquota ad" data-target="importacao"><strong>Importação</strong></button>
+<button class="nav" data-search="o que não dizer operação e fechamento oito frases que criam erro novo “o seletivo é a terceira parcela do iva.” é imposto federal autônomo e seletivo. “é monofásico igual aos combustíveis.” lá há crédito para quem não revende; aqui não há crédito nenhum. “o seletivo entra na base do ibs e da" data-target="erros"><strong>O que não dizer</strong></button>
+<button class="nav" data-search="conexões operação e fechamento o que esta aula recebe e o que entrega aula ponto de contato abertura o seletivo está fora do iva dual; criado na constituição e instituído na lei complementar fato gerador o art. 412 remete aos negócios jurídicos do art. 4º, §2º base de cálculo valor integral, descontos e" data-target="conexoes"><strong>Conexões</strong></button>
+<button class="nav" data-search="cinco mensagens finais operação e fechamento o que precisa permanecer depois da aula imposto federal autônomo, fora do iva dual, sobre um rol taxativo de sete categorias. incide uma única vez e não gera nem aproveita crédito em direção nenhuma. integra a base do ibs e da cbs; eles não integram a dele." data-target="encerramento"><strong>Cinco mensagens finais</strong></button>
+</nav>
+<main class="viewport"><article class="screen active" data-label="AULA 09 · CAPA" id="capa"><div class="content">
+<div class="cover">
+<div class="cover-left"><div class="big06">09</div><div class="line"></div>
+<div class="label">Prazos da Reforma · REFORMA TRIBUTÁRIA</div>
+<div class="mini">Imposto federal autônomo, fora do IVA dual: incide uma única vez, não gera crédito e integra a base do IBS e da CBS.</div></div>
+<div class="cover-right"><div class="course">Aula 09</div>
+<h1>Imposto Seletivo</h1><div class="subtitle">Rol taxativo, incidência única, base de cálculo, alíquotas e a ligação com o IVA dual</div><div class="credits">Diego Manoel Ribeiro Secchin<br/>Auditor Fiscal da Receita Estadual do Maranhão<br/>MBA em Direito Tributário<br/>Integrante do Grupo de Trabalho 75 — Normas Gerais IBS/CBS</div>
+<div><span class="pill">Diego Secchin</span></div></div>
+</div></div></article><article class="screen" data-label="AULA 09 · MAPA" id="mapa"><div class="content"><div class="eyebrow">Mapa da aula</div><h2>O caminho da aula</h2>
+<p class="map-intro">Começamos pela sede constitucional e pelo estado normativo do imposto. Depois, o que faz incidir: rol taxativo, incidência única e fato gerador. Em seguida, a base de cálculo e as alíquotas, categoria por categoria. Por fim, quem paga, como se apura e as conexões com o resto do curso.</p>
+<div class="map-grid">
+<div class="map-card"><h3>O tributo</h3><button data-target="sede">Sede constitucional</button><button data-target="receita">Federal na competência</button><button data-target="instituicao">Instituído, sem alíquotas</button></div>
+<div class="map-card"><h3>Incidência</h3><button data-target="rol">O rol taxativo</button><button data-target="unica">Incidência única, sem crédito</button><button data-target="administracao">Quem administra</button><button data-target="fato-gerador">Momento do fato gerador</button><button data-target="nao-incidencia">Não incidência</button></div>
+<div class="map-card"><h3>Base de cálculo</h3><button data-target="base">A base, por hipótese</button><button data-target="base-ad-valorem">O que entra na base</button><button data-target="fora-da-base">O que fica fora</button><button data-target="partes-relacionadas">Partes relacionadas</button></div>
+<div class="map-card"><h3>Alíquotas</h3><button data-target="veiculos">Veículos</button><button data-target="aeronaves">Aeronaves e embarcações</button><button data-target="demais">Fumígenos, bebidas e minerais</button></div>
+<div class="map-card"><h3>Operação e fechamento</h3><button data-target="sujeicao">Quem paga</button><button data-target="apuracao">Apuração e pagamento</button><button data-target="importacao">Importação</button><button data-target="erros">O que não dizer</button><button data-target="conexoes">Conexões</button><button data-target="encerramento">Cinco mensagens finais</button></div>
+</div></div></article><article class="screen dense" data-label="AULA 09 · Sede constitucional" id="sede"><div class="content"><div class="eyebrow">Fundamento</div><h2>Sete comandos que estruturam o imposto</h2>
+<p>Compete à União instituir imposto sobre <strong>produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente</strong>, nos termos de lei complementar. <span class="legal-pill">CF, art. 153, VIII</span></p>
+<div class="table-wrap"><table><thead><tr><th>Inciso do §6º</th><th>Comando</th></tr></thead><tbody><tr><td>I</td><td><strong>Não incide</strong> sobre exportações nem sobre operações com energia elétrica e telecomunicações</td></tr><tr><td>II</td><td><strong>Incide uma única vez</strong> sobre o bem ou serviço</td></tr><tr><td>III</td><td><strong>Não integra a própria base de cálculo</strong></td></tr><tr><td>IV</td><td><strong>Integra a base</strong> do ICMS, do ISS, do IBS e da CBS. A partir de 2033, apenas do IBS e da CBS</td></tr><tr><td>V</td><td>Pode ter o <strong>mesmo fato gerador e base</strong> de outros tributos</td></tr><tr><td>VI</td><td>Tem as <strong>alíquotas fixadas em lei ordinária</strong>, específicas por unidade de medida ou <em>ad valorem</em></td></tr><tr><td>VII</td><td>Na <strong>extração</strong>, é cobrado independentemente da destinação, com alíquota máxima de <strong>1% do valor de mercado</strong></td></tr></tbody></table></div>
+<p><span class="seal attention">ATENÇÃO</span> Guarde o inciso IV: o Seletivo <strong>entra</strong> na base do IBS e da CBS, mas eles <strong>não entram</strong> na base dele.</p>
+</div></article><article class="screen" data-label="AULA 09 · Federal na competência" id="receita"><div class="content"><div class="eyebrow">Repartição</div><h2>Federal na competência, subnacional na receita</h2>
+<p>O produto da arrecadação do Imposto Seletivo entra na repartição federativa <strong>junto com o IPI</strong>: 50% na forma do inciso I — FPE, FPM e fundos regionais — e <strong>10% aos Estados e ao Distrito Federal</strong> proporcionalmente às exportações de produtos industrializados, com repasse de 25% aos Municípios. <span class="legal-pill">CF, art. 159, I e II, e §3º</span></p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> Esse ponto é frequentemente omitido e interessa diretamente a um público fazendário estadual: <strong>o Seletivo é federal na competência, mas parcialmente estadual e municipal na receita</strong>.</p>
+<p>Ressalvados o ICMS, o Imposto de Importação, o Imposto de Exportação, o IBS e o próprio Seletivo, nenhum outro imposto pode incidir sobre operações com derivados de petróleo, combustíveis e minerais do País. <span class="legal-pill">CF, art. 155, §3º</span></p>
+</div></article><article class="screen" data-label="AULA 09 · Instituído, sem alíquotas" id="instituicao"><div class="content"><div class="eyebrow">Estado normativo</div><h2>Criado, instituído e ainda sem poder ser cobrado</h2>
+<span class="nucleus">NÚCLEO</span>
+<p>O Imposto Seletivo é <strong>instituído por lei complementar</strong> <span class="legal-pill">LC 214/2025, art. 409</span>, mas as suas <strong>alíquotas são fixadas por lei ordinária</strong> <span class="legal-pill">CF, art. 153, §6º, VI</span>. Não é detalhe formal: é o que explica por que o imposto existe e ainda não pode ser cobrado.</p>
+<p>A cobrança está constitucionalmente programada para <strong>2027</strong>, quando o IPI também tem as alíquotas reduzidas a zero, salvo industrialização incentivada na Zona Franca, e passa a não incidir de forma cumulativa com o Seletivo. <span class="legal-pill">ADCT, art. 126, I, “b”, e III, “b”</span></p>
+<p><span class="seal attention">ATENÇÃO</span> Até a data de corte desta aula <strong>não há lei fixando as alíquotas</strong>. Para valerem em 2027, precisam ser publicadas em 2026 e, pela noventena, até <strong>3 de outubro de 2026</strong>.</p>
+<p>Falta ainda o <strong>regulamento próprio</strong>, a ser editado pelo chefe do Poder Executivo da União. <span class="legal-pill">LC 214/2025, art. 438</span></p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> “Extrafiscal” é qualificação jurídico-econômica. A Constituição não usa a expressão.</p>
+</div></article><article class="screen" data-label="AULA 09 · O rol taxativo" id="rol"><div class="content"><div class="eyebrow">LC 214/2025, art. 409</div><h2>Sete categorias, e nada além delas</h2>
+<p>Consideram-se prejudiciais à saúde ou ao meio ambiente os bens classificados nos códigos da NCM/SH, <strong>o carvão mineral</strong> e os serviços listados no <strong>Anexo XVII</strong>, referentes a: <span class="legal-pill">art. 409, §1º</span></p>
+<div class="table-wrap"><table><thead><tr><th>Inciso</th><th>Categoria</th></tr></thead><tbody><tr><td>I</td><td>Veículos</td></tr><tr><td>II</td><td>Embarcações e aeronaves</td></tr><tr><td>III</td><td>Produtos fumígenos</td></tr><tr><td>IV</td><td>Bebidas alcoólicas</td></tr><tr><td>V</td><td>Bebidas açucaradas</td></tr><tr><td>VI</td><td>Bens minerais</td></tr><tr><td>VII</td><td>Concursos de prognósticos e <em>fantasy sport</em></td></tr></tbody></table></div>
+<p><span class="seal attention">ATENÇÃO</span> Fumígenos e bebidas alcoólicas só são alcançados quando acondicionados em <strong>embalagem primária</strong> — a que fica em contato direto com o produto e se destina ao consumidor final. <span class="legal-pill">art. 409, §2º</span></p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> É rol taxativo com dupla chave: a categoria do §1º <strong>e</strong> a classificação no Anexo XVII. Estar no setor não basta.</p>
+</div></article><article class="screen" data-label="AULA 09 · Incidência única, sem crédito" id="unica"><div class="content"><div class="eyebrow">LC 214/2025, art. 410</div><h2>Uma vez só — e crédito nenhum, em nenhuma direção</h2>
+<span class="nucleus">NÚCLEO</span>
+<p>O Imposto Seletivo <strong>incide uma única vez</strong> sobre o bem ou serviço, <strong>vedado qualquer tipo de aproveitamento de crédito</strong> com operações anteriores ou geração de créditos para operações posteriores. <span class="legal-pill">LC 214/2025, art. 410</span></p>
+<p><span class="seal attention">ATENÇÃO</span> Não confundir com a monofasia dos combustíveis no IBS e na CBS. Lá, a incidência é única <strong>mas há crédito</strong> para o adquirente que não revende. Aqui não há crédito em direção nenhuma.</p>
+<p>E, apesar da incidência única, o Seletivo <strong>integra a base de cálculo</strong> do IBS, da CBS e, até 2032, do ICMS e do ISS. <span class="legal-pill">CF, art. 153, §6º, IV</span></p>
+</div></article><article class="screen" data-label="AULA 09 · Quem administra" id="administracao"><div class="content"><div class="eyebrow">Competência administrativa</div><h2>Administração e contencioso são federais</h2>
+<p>Compete à <strong>Receita Federal do Brasil</strong> a administração e a fiscalização do Imposto Seletivo. <span class="legal-pill">LC 214/2025, art. 411</span></p>
+<p>O contencioso administrativo segue o <strong>Decreto nº 70.235/1972</strong> — o rito federal clássico, não o contencioso do IBS e da CBS. <span class="legal-pill">art. 411, parágrafo único</span></p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> Para o público fazendário estadual, a consequência prática é direta: o Estado recebe parcela da receita, mas não fiscaliza nem julga o Seletivo.</p>
+</div></article><article class="screen" data-label="AULA 09 · Momento do fato gerador" id="fato-gerador"><div class="content"><div class="eyebrow">LC 214/2025, art. 412</div><h2>Oito momentos, e o primeiro deles é a regra</h2>
+<div class="table-wrap"><table><thead><tr><th>Inciso</th><th>Momento</th></tr></thead><tbody><tr><td>I</td><td><strong>Primeiro fornecimento</strong> do bem, a qualquer título</td></tr><tr><td>II</td><td>Arrematação em leilão público</td></tr><tr><td>III</td><td>Transferência não onerosa de bem produzido</td></tr><tr><td>IV</td><td>Incorporação do bem ao <strong>ativo imobilizado pelo fabricante</strong></td></tr><tr><td>V</td><td>Extração de bem mineral</td></tr><tr><td>VI</td><td>Consumo do bem pelo fabricante</td></tr><tr><td>VII</td><td>Fornecimento ou pagamento do serviço, <strong>o que ocorrer primeiro</strong></td></tr><tr><td>VIII</td><td>Importação de bens e serviços</td></tr></tbody></table></div>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> Os incisos III, IV e VI fecham as saídas: transferir sem cobrar, imobilizar ou consumir a própria produção não afasta o imposto. Como a incidência é única e sem crédito, o desenho precisa capturar o momento em que o bem sai do ciclo produtivo, oneroso ou não.</p>
+</div></article><article class="screen" data-label="AULA 09 · Não incidência" id="nao-incidencia"><div class="content"><div class="eyebrow">LC 214/2025, art. 413</div><h2>Três hipóteses, e uma delas liga esta aula à de regimes</h2>
+<ul><li>operações com <strong>energia elétrica</strong> e com <strong>telecomunicações</strong> (II);</li><li>bens e serviços cujas alíquotas sejam reduzidas nos termos do §1º do art. 9º da EC 132 (III) — ou seja, <strong>o rol da redução de 60%</strong>;</li><li>e, por comando constitucional, as <strong>exportações</strong>. <span class="legal-pill">CF, art. 153, §6º, I</span></li></ul>
+<span class="nucleus">NÚCLEO</span>
+<p>O inciso I do art. 413 foi <strong>vetado</strong>.</p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> A hipótese do inciso III é uma trava de coerência do sistema: aquilo que a Constituição escolheu desonerar em 60% por ser socialmente prioritário não pode, ao mesmo tempo, ser tributado como prejudicial à saúde ou ao meio ambiente.</p>
+</div></article><article class="screen dense" data-label="AULA 09 · A base, por hipótese" id="base"><div class="content"><div class="eyebrow">LC 214/2025, art. 414</div><h2>Seis bases, conforme o fato gerador</h2>
+<div class="table-wrap"><table><thead><tr><th>Hipótese</th><th>Base</th></tr></thead><tbody><tr><td>Comercialização</td><td>Valor de venda</td></tr><tr><td>Arrematação</td><td>Valor de arremate</td></tr><tr><td>Transação não onerosa, consumo do bem, extração mineral e fumígenos</td><td><strong>Valor de referência</strong></td></tr><tr><td>Incorporação ao ativo imobilizado</td><td>Valor contábil</td></tr><tr><td>Concursos de prognósticos e <em>fantasy sport</em></td><td>Receita própria da entidade, na forma do art. 245</td></tr><tr><td>Demais hipóteses</td><td>Valor de mercado do bem</td></tr></tbody></table></div>
+<p>Nas alíquotas <strong>específicas</strong>, a base é expressa em unidade de medida. <span class="legal-pill">art. 414, §1º</span></p>
+<p>O <strong>valor de referência</strong> tem metodologia definida por ato do chefe do Poder Executivo da União, com base em cotações, índices ou preços vigentes na data do fato gerador, em bolsas, agências de pesquisa ou agências governamentais. Nos fumígenos, leva em conta o <strong>preço de venda no varejo</strong>. <span class="legal-pill">art. 414, §§2º e 3º</span></p>
+<p><span class="seal attention">ATENÇÃO</span> A LC 227/2026 estendeu o valor de referência dos fumígenos da comercialização para a <strong>comercialização e importação</strong>, e acrescentou o valor de mercado como base residual.</p>
+</div></article><article class="screen" data-label="AULA 09 · O que entra na base" id="base-ad-valorem"><div class="content"><div class="eyebrow">LC 214/2025, art. 415</div><h2>Na alíquota <em>ad valorem</em>, a base é o valor integral</h2>
+<p>A base é o <strong>valor integral cobrado na operação a qualquer título</strong>, incluindo:</p>
+<ul><li>acréscimos decorrentes de ajuste do valor da operação;</li><li>juros, multas, acréscimos e encargos;</li><li><strong>descontos concedidos sob condição</strong>;</li><li>o transporte cobrado como parte do valor da operação, próprio ou por conta e ordem;</li><li>tributos e preços públicos, inclusive tarifas, incidentes sobre a operação ou suportados pelo fornecedor;</li><li>demais importâncias cobradas como parte do valor, inclusive seguros e taxas.</li></ul>
+<p>Valor em moeda estrangeira é convertido pela taxa apurada pelo Banco Central, nos termos do regulamento.</p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> É a mesma gramática da base do IBS e da CBS: desconto <strong>condicional</strong> entra na base; desconto <strong>incondicional</strong> não.</p>
+</div></article><article class="screen dense" data-label="AULA 09 · O que fica fora" id="fora-da-base"><div class="content"><div class="eyebrow">LC 214/2025, arts. 417 e 418</div><h2>Fora da base, e o abatimento das devoluções</h2>
+<p><strong>Não integram</strong> a base do Imposto Seletivo:</p>
+<ul><li>o montante da CBS, do IBS e <strong>do próprio Seletivo</strong> incidentes na operação;</li><li>os <strong>descontos incondicionais</strong> — a parcela redutora que consta do documento fiscal e não depende de evento posterior;</li><li>a <strong>bonificação</strong> que atenda às mesmas condições do desconto incondicional.</li></ul>
+<p><span class="seal attention">ATENÇÃO</span> A exclusão da bonificação <strong>não se aplica</strong> à tributação por alíquota específica: ali a base, expressa em unidade de medida, <strong>deve considerar os bens fornecidos em bonificação</strong>. <span class="legal-pill">art. 417, §3º</span></p>
+<p>E, <strong>até 31 de dezembro de 2032</strong>, também não integram a base o <strong>ICMS</strong> e o <strong>ISS</strong>. <span class="legal-pill">art. 417, §4º</span></p>
+<p>As devoluções de bens vendidos geram direito ao <strong>abatimento</strong> do Seletivo cobrado na respectiva operação, no período de apuração da devolução ou nos subsequentes. <span class="legal-pill">art. 418</span></p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> O abatimento por devolução não é crédito: é o desfazimento da própria operação tributada.</p>
+</div></article><article class="screen" data-label="AULA 09 · Partes relacionadas" id="partes-relacionadas"><div class="content"><div class="eyebrow">LC 214/2025, art. 416</div><h2>Piso de valor de mercado entre partes relacionadas</h2>
+<p>Na comercialização <strong>entre partes relacionadas</strong>, sujeita a alíquota <em>ad valorem</em> e <strong>na ausência de valor de referência</strong>, a base <strong>não pode ser inferior ao valor de mercado</strong> dos bens — o valor praticado em operações comparáveis entre partes não relacionadas. <span class="legal-pill">LC 214/2025, art. 416</span></p>
+<p>A definição de partes relacionadas é a mesma da regra geral do sistema. <span class="legal-pill">art. 5º, §§2º a 5º</span></p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> Repare na ordem: primeiro o valor de referência, quando houver; só na falta dele entra o piso de valor de mercado. Não são duas regras concorrentes.</p>
+</div></article><article class="screen dense" data-label="AULA 09 · Veículos" id="veiculos"><div class="content"><div class="eyebrow">LC 214/2025, arts. 419 e 420</div><h2>Veículos: alíquota graduada por dez critérios</h2>
+<p>As alíquotas dos veículos do Anexo XVII são estabelecidas em <strong>lei ordinária</strong> e <strong>graduadas</strong>, veículo a veículo, conforme: <span class="legal-pill">art. 419, parágrafo único</span></p>
+<div class="table-wrap"><table><thead><tr><th>Grupo</th><th>Critérios</th></tr></thead><tbody><tr><td>Desempenho</td><td>Potência, eficiência energética, desempenho estrutural e tecnologias assistivas à direção, categoria do veículo</td></tr><tr><td>Ambiental</td><td>Emissão de CO₂ no ciclo do poço à roda, pegada de carbono, reciclabilidade de materiais, reciclabilidade veicular</td></tr><tr><td>Industrial</td><td>Densidade tecnológica e realização de etapas fabris no País</td></tr></tbody></table></div>
+<span class="nucleus">NÚCLEO</span>
+<p>A alíquota é <strong>reduzida a zero</strong> para veículos destinados a adquirentes cujo direito à alíquota zero do IBS e da CBS tenha sido reconhecido pela Receita Federal — pessoas com deficiência, com TEA e taxistas. <span class="legal-pill">art. 420</span></p>
+<p>Para pessoas com deficiência e TEA, a redução alcança veículo de até <strong>R$ 200.000,00</strong>, e aplicam-se, no que couber, as regras do regime diferenciado, inclusive quanto à alienação e ao intervalo de fruição.</p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> É o ponto em que a aula de regimes diferenciados e a do Seletivo se encontram: o mesmo reconhecimento administrativo zera três tributos.</p>
+</div></article><article class="screen" data-label="AULA 09 · Aeronaves e embarcações" id="aeronaves"><div class="content"><div class="eyebrow">LC 214/2025, art. 421</div><h2>Aeronaves e embarcações: graduação ambiental</h2>
+<p>As alíquotas das aeronaves e embarcações do Anexo XVII são estabelecidas em <strong>lei ordinária</strong> e podem ser graduadas conforme <strong>critérios de sustentabilidade ambiental</strong>. <span class="legal-pill">LC 214/2025, art. 421</span></p>
+<p>A lei ordinária <strong>poderá prever alíquota zero</strong> para embarcações e aeronaves de <strong>zero emissão de dióxido de carbono</strong> ou com alta eficiência energético-ambiental. <span class="legal-pill">art. 421, parágrafo único</span></p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> É o desenho extrafiscal em estado puro: a mesma categoria de bem pode ser tributada ou zerada conforme o seu perfil ambiental.</p>
+</div></article><article class="screen dense" data-label="AULA 09 · Fumígenos, bebidas e minerais" id="demais"><div class="content"><div class="eyebrow">LC 214/2025, art. 422</div><h2>Duas alíquotas somadas, um teto e um escalonamento</h2>
+<p>Para os demais bens e serviços do Anexo XVII, as alíquotas são as previstas em lei ordinária. E há regras estruturais:</p>
+<div class="table-wrap"><table><thead><tr><th>Regra</th><th>Conteúdo</th><th>Dispositivo</th></tr></thead><tbody><tr><td><strong>Cumulação</strong></td><td>Alíquota <em>ad valorem</em> <strong>somada</strong> a alíquota específica para fumígenos da posição 24.02 e para bebidas alcoólicas, onde a específica considera o produto do <strong>teor alcoólico pelo volume</strong></td><td><span class="legal-pill">§1º</span></td></tr><tr><td><strong>Teto</strong></td><td><strong>0,25%</strong> nas operações com bens minerais extraídos</td><td><span class="legal-pill">§2º</span></td></tr><tr><td><strong>Escalonamento</strong></td><td>Para fumígenos, bebidas alcoólicas e bebidas açucaradas, as alíquotas são fixadas de forma escalonada, incorporando <strong>de 2029 a 2033</strong> o diferencial entre as alíquotas de ICMS desses produtos e as alíquotas modais do imposto</td><td><span class="legal-pill">§5º</span></td></tr><tr><td><strong>Progressividade</strong></td><td>As alíquotas <em>ad valorem</em> de bebidas alcoólicas podem ser diferenciadas por categoria e progressivas conforme o teor alcoólico</td><td><span class="legal-pill">§4º</span></td></tr><tr><td><strong>Pequenos produtores</strong></td><td>As alíquotas podem ser progressivas em função do volume de produção e diferenciadas por categoria</td><td><span class="legal-pill">§§7º e 8º</span></td></tr></tbody></table></div>
+<p><span class="seal attention">ATENÇÃO</span> O ajuste do escalonamento <strong>não condiciona</strong> a fixação das alíquotas à manutenção da carga tributária dos setores. <span class="legal-pill">§6º, II</span></p>
+<p>Há ainda uma alíquota zerada por destinação: o <strong>gás natural</strong> destinado a insumo em processo industrial, mediante declaração. Dado destino diverso, o adquirente responde e o importador é contribuinte, com multa e juros. <span class="legal-pill">art. 423</span></p>
+</div></article><article class="screen dense" data-label="AULA 09 · Quem paga" id="sujeicao"><div class="content"><div class="eyebrow">LC 214/2025, arts. 424 e 425</div><h2>Contribuinte e responsável</h2>
+<div class="table-wrap"><table><thead><tr><th>Situação</th><th>Contribuinte</th></tr></thead><tbody><tr><td>Primeiro fornecimento, incorporação ao ativo, transferência não onerosa ou consumo</td><td><strong>O fabricante</strong></td></tr><tr><td>Entrada de bem estrangeiro no território nacional</td><td>O importador</td></tr><tr><td>Arrematação</td><td>O arrematante</td></tr><tr><td>Extração</td><td>O produtor-extrativista</td></tr><tr><td>Concursos de prognósticos e <em>fantasy sport</em></td><td>O fornecedor do serviço, <strong>ainda que residente ou domiciliado no exterior</strong></td></tr></tbody></table></div>
+<p>São <strong>responsáveis</strong>, sem prejuízo da pena de perdimento: o <strong>transportador</strong>, quanto aos produtos tributados que transportar desacompanhados de documentação fiscal; o <strong>possuidor ou detentor</strong>, quanto aos que mantiver para venda ou industrialização nas mesmas condições; e quem detiver produtos saídos com imunidade para exportação e encontrados no País em situação diversa, com exceções para trânsito a lojas francas, uso de bordo e remessas a recintos alfandegados. <span class="legal-pill">art. 425</span></p>
+<p>Se o fabricante concorreu para essa última hipótese, responde <strong>solidariamente</strong>.</p>
+</div></article><article class="screen" data-label="AULA 09 · Apuração e pagamento" id="apuracao"><div class="content"><div class="eyebrow">LC 214/2025, arts. 430 a 433</div><h2>Apuração mensal, pagamento centralizado</h2>
+<ul><li>período de apuração <strong>mensal</strong>, com prazo de conclusão e vencimento definidos em regulamento <span class="legal-pill">art. 430</span>;</li><li>a apuração <strong>consolida as operações de todos os estabelecimentos</strong> do contribuinte <span class="legal-pill">art. 431</span>;</li><li>o pagamento é feito pelo próprio sujeito passivo <span class="legal-pill">art. 432</span>;</li><li>e é <strong>centralizado em um único estabelecimento</strong>, podendo ocorrer na liquidação financeira da operação — <strong>split payment</strong> <span class="legal-pill">art. 433</span>.</li></ul>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> O split payment do Seletivo segue a mesma disciplina dos arts. 31 a 35, estudada na aula de créditos. É o mesmo instrumento, aplicado a um tributo sem crédito.</p>
+<p>As alíquotas específicas são <strong>atualizadas pelo IPCA uma vez por ano</strong>, nos termos de lei ordinária <span class="legal-pill">art. 436</span>, e a Receita Federal pode instituir domicílio tributário eletrônico próprio para notificações e intimações <span class="legal-pill">art. 437</span>.</p>
+</div></article><article class="screen dense" data-label="AULA 09 · Importação" id="importacao"><div class="content"><div class="eyebrow">LC 214/2025, arts. 434 e 435</div><h2>Na importação, o Seletivo pega carona nas regras gerais</h2>
+<p>Aplicam-se ao Seletivo, na importação de bens materiais, as regras gerais do sistema quanto a fato gerador, não incidência, momento de ocorrência e sujeição passiva. <span class="legal-pill">art. 434</span></p>
+<ul><li>as alíquotas na importação são fixadas em <strong>lei ordinária</strong>;</li><li>na alíquota <em>ad valorem</em>, a base é o <strong>valor aduaneiro acrescido do Imposto de Importação</strong>;</li><li>para <strong>fumígenos</strong>, a base é a <strong>maior</strong> entre essa e o valor de referência do varejo — regra incluída pela LC 227/2026;</li><li>o pagamento ocorre <strong>no registro da declaração de importação</strong>;</li><li>há <strong>suspensão</strong> nos regimes aduaneiros especiais, alcançando, nas lojas francas, também os bens do mercado interno; e suspensão <strong>parcial</strong>, proporcional ao tempo de permanência, na admissão temporária para utilização econômica.</li></ul>
+<p>São <strong>isentas</strong> as bagagens de viajantes e tripulantes sob tributação especial e as remessas internacionais sob tributação simplificada. <span class="legal-pill">art. 435</span></p>
+</div></article><article class="screen" data-label="AULA 09 · O que não dizer" id="erros"><div class="content"><div class="eyebrow">Aplicação</div><h2>Oito frases que criam erro novo</h2>
+<ol><li>“O Seletivo é a terceira parcela do IVA.” É imposto federal autônomo e seletivo.</li><li>“É monofásico igual aos combustíveis.” Lá há crédito para quem não revende; aqui não há crédito nenhum.</li><li>“O Seletivo entra na base do IBS e da CBS, e eles na dele.” A via é de mão única.</li><li>“A Constituição diz que é extrafiscal.” É qualificação, não texto.</li><li>“As alíquotas já estão definidas.” Dependem de lei ordinária ainda não editada.</li><li>“Todo mineral paga até 1%.” O teto constitucional da extração é 1%; a lei complementar fixou <strong>0,25%</strong>.</li><li>“Bebida açucarada tem teto de 2%.” Esse teto foi rejeitado e não consta da lei.</li><li>“É imposto federal, não interessa ao Estado.” Parte relevante da receita é estadual e municipal.</li></ol>
+</div></article><article class="screen" data-label="AULA 09 · Conexões" id="conexoes"><div class="content"><div class="eyebrow">Integração</div><h2>O que esta aula recebe e o que entrega</h2>
+<div class="table-wrap"><table><thead><tr><th>Aula</th><th>Ponto de contato</th></tr></thead><tbody><tr><td>Abertura</td><td>O Seletivo está fora do IVA dual; criado na Constituição e instituído na lei complementar</td></tr><tr><td>Fato gerador</td><td>O art. 412 remete aos negócios jurídicos do art. 4º, §2º</td></tr><tr><td>Base de cálculo</td><td>Valor integral, descontos e a definição de partes relacionadas do art. 5º</td></tr><tr><td>Alíquotas de referência</td><td>A receita estimada do Seletivo <strong>entra na equação</strong> da referência da CBS <span class="legal-pill">ADCT, art. 130, I</span></td></tr><tr><td>Regimes diferenciados</td><td>O Seletivo não incide sobre o rol de redução de 60%; e a alíquota zero dos veículos de PcD e TEA é a mesma do art. 149</td></tr><tr><td>Créditos e split payment</td><td>O pagamento pode ocorrer na liquidação financeira, pelos arts. 31 a 35</td></tr></tbody></table></div>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> A ligação com a aula de alíquotas é a menos intuitiva e a mais importante: definir as alíquotas do Seletivo é condição para calcular a alíquota de referência da CBS de 2027.</p>
+</div></article><article class="screen" data-label="AULA 09 · Cinco mensagens finais" id="encerramento"><div class="content"><div class="eyebrow">Síntese</div><h2>O que precisa permanecer depois da aula</h2>
+<div class="closing-box"><ol><li>Imposto federal autônomo, fora do IVA dual, sobre um rol taxativo de sete categorias.</li><li>Incide uma única vez e <strong>não gera nem aproveita crédito</strong> em direção nenhuma.</li><li>Integra a base do IBS e da CBS; eles não integram a dele.</li><li>Instituído por lei complementar, com alíquotas em lei ordinária — que ainda não existem.</li><li>É federal na competência, mas parte relevante da receita é estadual e municipal.</li></ol>
+</div>
+</div></article></main></div>
+<footer class="footer"><span class="counter" id="counter">1 / 23</span><nav class="course-pagination" aria-label="Aulas do curso"><a href="../aula-08/">← Aula anterior</a><a href="../">Todas as aulas</a><a href="../">Concluir e voltar →</a></nav><div class="spacer"></div><div class="course-buttons"><button aria-label="Anterior" id="prev">←</button><button aria-label="Próximo" id="next">→</button></div></footer>
+</div>
+<script>
+const screens=[...document.querySelectorAll('.screen')];
+const navs=[...document.querySelectorAll('.nav')];
+const counter=document.getElementById('counter'), crumb=document.getElementById('crumb');
+const index=document.getElementById('index'), drawer=document.getElementById('drawer')||{classList:{toggle(){},remove(){},add(){}}};
+let current=0;
+function showById(id){
+  const i=screens.findIndex(s=>s.id===id); if(i<0)return;
+  screens.forEach(s=>s.classList.remove('active')); navs.forEach(n=>n.classList.remove('active'));
+  screens[i].classList.add('active'); current=i;
+  const nav=navs.find(n=>n.dataset.target===id); if(nav){nav.classList.add('active'); nav.scrollIntoView({block:'nearest'});}
+  counter.textContent=(i+1)+' / '+screens.length; crumb.textContent=screens[i].dataset.label||'AULA 06';
+  index.classList.remove('open');
+}
+navs.forEach(n=>n.addEventListener('click',()=>showById(n.dataset.target)));
+document.querySelectorAll('[data-target]').forEach(b=>{ if(!b.classList.contains('nav')) b.addEventListener('click',()=>showById(b.dataset.target));});
+document.getElementById('prev').onclick=()=>showById(screens[Math.max(0,current-1)].id);
+document.getElementById('next').onclick=()=>showById(screens[Math.min(screens.length-1,current+1)].id);
+document.getElementById('mapbtn').onclick=()=>showById('mapa');
+var _sb=document.getElementById('statebtn'); if(_sb) _sb.onclick=()=>drawer.classList.toggle('open');
+document.getElementById('menubtn').onclick=()=>index.classList.toggle('open');
+document.getElementById('search').addEventListener('input',e=>{
+ const q=e.target.value.toLowerCase().trim();
+ navs.forEach(n=>n.style.display=(!q||n.dataset.search.includes(q)||n.innerText.toLowerCase().includes(q))?'block':'none');
+});
+document.addEventListener('keydown',e=>{
+ if(e.key==='ArrowRight') document.getElementById('next').click();
+ if(e.key==='ArrowLeft') document.getElementById('prev').click();
+ if(e.key==='Escape'){drawer.classList.remove('open');index.classList.remove('open');}
+});
+showById('capa');
+</script>
+<script src="../curso.js"></script><style id="v10-sistema">
+/* v10 · sistema único de cores nas páginas próprias dos guias e do curso. Só usa variáveis de /assets/cores.css. */
+main a:not([class]),article a:not([class]),section a:not([class]),.wrap a:not([class]){color:var(--pr-link);text-decoration:underline;text-underline-offset:.15em}
+main a:not([class]):visited,article a:not([class]):visited,section a:not([class]):visited,.wrap a:not([class]):visited{color:var(--pr-link-visitado)}
+main a:not([class]):hover,article a:not([class]):hover,section a:not([class]):hover{color:var(--pr-link-hover)}
+.top a,.top a:visited{color:var(--pr-cab-texto)}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--pr-foco)!important;outline-offset:2px!important}
+.cover .course{color:var(--pr-escuro-destaque)}
+.path-no{color:var(--pr-suave)}
+
+</style>
+</body></html>

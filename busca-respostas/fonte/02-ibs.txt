@@ -1,0 +1,97 @@
+# Categoria: IBS. Fonte: glossário e calendário de prazos do site.
+
+id: ibs-001
+pergunta: O que é o IBS?
+variacoes: O que significa IBS? | O que é o imposto sobre bens e serviços? | Qual o conceito de IBS? | Explique o IBS | IBS o que é?
+palavras-chave: ibs; imposto sobre bens e serviços; icms; iss; estados; municípios; destino
+siglas: IBS
+categoria: ibs
+tema: IBS
+resposta-curta: O IBS é o Imposto sobre Bens e Serviços, que substitui o ICMS e o ISS na tributação do consumo. É compartilhado entre estados e municípios e gerido pelo Comitê Gestor do IBS, e a receita vai para o ente onde o consumo ocorre.
+base-legal: CF, art. 156-A (EC 132/2023); LC 214/2025
+pagina: /glossario
+ancora: ibs-imposto-sobre-bens-e-servicos
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2027-02-15
+relacionadas: cg-001; ibs-002; ibs-003
+---
+id: ibs-002
+pergunta: Quem paga o IBS?
+variacoes: Quem é contribuinte do IBS? | Quem recolhe o IBS? | Quem é o sujeito passivo do IBS? | Quem deve pagar IBS? | Quem é obrigado a recolher o IBS?
+palavras-chave: ibs; contribuinte; sujeito passivo; recolhe; paga; empresas; pessoas físicas
+siglas: IBS; CBS
+categoria: ibs
+tema: contribuinte
+resposta-curta: Recolhe o IBS o contribuinte, que é quem realiza, de forma habitual ou em volume que caracterize atividade econômica, operações com bens ou serviços sujeitas ao imposto. Podem ser empresas e também pessoas físicas, em situações definidas em lei.
+base-legal: LC 214/2025, arts. 21 a 26
+pagina: /glossario
+ancora: contribuinte-do-ibs-e-da-cbs
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2027-02-15
+relacionadas: ibs-001; cbs-001
+---
+id: ibs-003
+pergunta: Qual a alíquota do IBS?
+variacoes: Quanto é o IBS? | Qual o percentual do IBS? | Quanto vai ser a alíquota do IBS? | Qual a alíquota-padrão do IBS? | Qual a alíquota do IBS em 2026?
+palavras-chave: ibs; alíquota; percentual; alíquota-padrão; 0,1%; estado; município; referência
+siglas: IBS
+categoria: ibs
+tema: IBS
+resposta-curta: Em 2026, a alíquota-teste do IBS é de 0,1%. A alíquota-padrão é a soma das alíquotas fixadas pelo Estado e pelo Município de destino e, sem lei específica do ente, aplica-se a alíquota de referência do sistema de transição.
+base-legal: CF, art. 156-A; LC 214/2025; Resolução CGIBS nº 6/2026, arts. 467 a 472
+pagina: /glossario
+ancora: aliquota-padrao-do-ibs
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2027-02-15
+relacionadas: ibs-006; vig-006
+---
+id: ibs-004
+pergunta: O que é o cashback do IBS?
+variacoes: O que é cashback? | Como funciona o cashback da reforma tributária? | O que é a devolução personalizada do IBS? | Quem recebe o cashback? | Cashback da CBS e do IBS
+palavras-chave: cashback; devolução; cadúnico; baixa renda; essenciais; 2027; 2029
+siglas: IBS; CBS
+categoria: ibs
+tema: cashback
+resposta-curta: O cashback é a devolução de parte do IBS e da CBS a famílias de baixa renda inscritas no CadÚnico, com devolução maior em itens essenciais. Ele opera depois da compra, e não por isenção na origem. O efeito da CBS é imediato em 1º de janeiro de 2027 e o do IBS vem a partir de 1º de janeiro de 2029.
+base-legal: CF, art. 156-A, § 5º, VIII (EC 132/2023); LC 214/2025, arts. 112 a 124
+pagina: /glossario
+ancora: cashback-do-ibs
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2027-02-15
+relacionadas: ibs-001; cbs-001
+---
+id: ibs-005
+pergunta: Como o IBS é dividido entre estados e municípios?
+variacoes: Como é distribuída a receita do IBS? | Para quem vai o dinheiro do IBS? | Como funciona a distribuição da arrecadação do IBS? | O IBS é cobrado no destino ou na origem? | Qual o princípio do destino no IBS?
+palavras-chave: ibs; distribuição; arrecadação; destino; estados; municípios; receita; cgibs
+siglas: IBS; CGIBS
+categoria: ibs
+tema: distribuição da receita
+resposta-curta: A receita do IBS é arrecadada de forma centralizada pelo CGIBS e repartida entre estados, Distrito Federal e municípios segundo o ente de destino da operação. Durante a transição, parte da receita é retida e redistribuída para suavizar a perda de quem hoje arrecada mais ICMS e ISS.
+base-legal: LC 227/2026, arts. 103 a 131
+pagina: /glossario
+ancora: distribuicao-do-produto-da-arrecadacao-do-ibs
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2027-02-15
+relacionadas: ibs-001; cg-001
+---
+id: ibs-006
+pergunta: O que é a alíquota de referência?
+variacoes: O que é alíquota de referência do IBS e da CBS? | Quem fixa a alíquota de referência? | Para que serve a alíquota de referência? | O que significa alíquota de referência? | Como funciona a alíquota de referência?
+palavras-chave: alíquota de referência; senado; tcu; resolução; piso; ibs; cbs
+siglas: IBS; CBS
+categoria: ibs
+tema: alíquota de referência
+resposta-curta: É a alíquota-padrão de IBS e de CBS que cada nível de governo aplica quando não há regime diferenciado ou específico para a operação. O Senado Federal a fixa por resolução, com base em cálculo do TCU, e ela funciona como referência: à falta de alíquota própria, vale a de referência.
+base-legal: CF, art. 156-A, § 1º (EC 132/2023); LC 214/2025, arts. 14 a 20
+pagina: /glossario
+ancora: aliquota-de-referencia
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2027-02-15
+relacionadas: cbs-002; ibs-003

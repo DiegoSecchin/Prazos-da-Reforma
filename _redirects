@@ -1,16 +1,105 @@
-# Consolidação Educacional — TCE/MA
-/tce-ma /educacional/concursos/tce-ma/ 301
-/tce-ma/ /educacional/concursos/tce-ma/ 301
-/tce-ma/geografia /educacional/concursos/tce-ma/geografia/ 301
-/tce-ma/geografia/ /educacional/concursos/tce-ma/geografia/ 301
-/educacional/concursos/tribunal-de-contas-do-estado-do-maranhao /educacional/concursos/tce-ma/ 301
-/educacional/concursos/tribunal-de-contas-do-estado-do-maranhao/ /educacional/concursos/tce-ma/ 301
+# Separação da área educacional (20/11/2026): endereços antigos levam a https://prazoparaaprovacao.com.br
+/educacional                      https://prazoparaaprovacao.com.br/educacional/ 301
+/educacional/                     https://prazoparaaprovacao.com.br/educacional/ 301
+/educacional/index.html           https://prazoparaaprovacao.com.br/educacional/ 301
+/educacional/concursos            https://prazoparaaprovacao.com.br/educacional/concursos/ 301
+/educacional/concursos/*          https://prazoparaaprovacao.com.br/educacional/concursos/:splat 301
+/educacional/cards/*              https://prazoparaaprovacao.com.br/educacional/cards/:splat 301
+/educacional/_next/*              https://prazoparaaprovacao.com.br/educacional/_next/:splat 301
+/educacional/favicon.svg          https://prazoparaaprovacao.com.br/educacional/favicon.svg 301
+/educacional/og.png               https://prazoparaaprovacao.com.br/educacional/og.png 301
+/tce-ma                           https://prazoparaaprovacao.com.br/educacional/concursos/tce-ma/ 301
+/tce-ma/                          https://prazoparaaprovacao.com.br/educacional/concursos/tce-ma/ 301
+/tce-ma/index.html                https://prazoparaaprovacao.com.br/educacional/concursos/tce-ma/ 301
+/tce-ma/geografia                 https://prazoparaaprovacao.com.br/educacional/concursos/tce-ma/geografia/ 301
+/tce-ma/geografia/                https://prazoparaaprovacao.com.br/educacional/concursos/tce-ma/geografia/ 301
+/tce-ma/geografia/index.html      https://prazoparaaprovacao.com.br/educacional/concursos/tce-ma/geografia/ 301
+/direito-tributario-e-reforma     https://prazoparaaprovacao.com.br/educacional/concursos/direito-tributario-e-reforma/ 301
+/direito-tributario-e-reforma/    https://prazoparaaprovacao.com.br/educacional/concursos/direito-tributario-e-reforma/ 301
+/direito-tributario-e-reforma/index.html https://prazoparaaprovacao.com.br/educacional/concursos/direito-tributario-e-reforma/ 301
+/material-para-concursos-publicos    https://prazoparaaprovacao.com.br/material-para-concursos-publicos/ 301
+/material-para-concursos-publicos/*  https://prazoparaaprovacao.com.br/material-para-concursos-publicos/:splat 301
+/radar-das-carreiras              https://prazoparaaprovacao.com.br/radar-das-carreiras/ 301
+/radar-das-carreiras/*            https://prazoparaaprovacao.com.br/radar-das-carreiras/:splat 301
+/questoes-de-concurso             https://prazoparaaprovacao.com.br/questoes-de-concurso/ 301
+/questoes-de-concurso/            https://prazoparaaprovacao.com.br/questoes-de-concurso/ 301
+/questoes-de-concurso/index.html  https://prazoparaaprovacao.com.br/questoes-de-concurso/ 301
+/questoes-de-concurso/app.js      https://prazoparaaprovacao.com.br/questoes-de-concurso/app.js 301
+/questoes-de-concurso/styles.css  https://prazoparaaprovacao.com.br/questoes-de-concurso/styles.css 301
+/assets/cards-tce/*               https://prazoparaaprovacao.com.br/assets/cards-tce/:splat 301
+/data/arquivo/*                   https://prazoparaaprovacao.com.br/ 301
+/data/banco-2000/*                https://prazoparaaprovacao.com.br/ 301
+/data/banco-questoes-relatorio.json https://prazoparaaprovacao.com.br/ 301
+/assets/abertura-estudo.css       https://prazoparaaprovacao.com.br/ 301
+/assets/tce-ma-colecao.css        https://prazoparaaprovacao.com.br/ 301
+/assets/radar-carreiras-atual.css https://prazoparaaprovacao.com.br/ 301
+/assets/retomar-estudo-registro.js https://prazoparaaprovacao.com.br/ 301
+/assets/prazo-para-aprovacao/maranhao.webp https://prazoparaaprovacao.com.br/ 301
 
-# Preparatório Geral — Concursos
-/educacional/concursos/preparatorio-geral /educacional/concursos/preparatorio-geral/index.html 200
-/educacional/concursos/preparatorio-geral/ /educacional/concursos/preparatorio-geral/index.html 200
-/educacional/concursos/preparatorio-geral/questoes /educacional/concursos/preparatorio-geral/questoes/index.html 200
-/educacional/concursos/preparatorio-geral/questoes/ /educacional/concursos/preparatorio-geral/questoes/index.html 200
+# Curso em vídeo: endereço novo na Área Educacional
+/area-educacional/curso-em-video-reforma-tributaria/ /area-educacional/curso-em-video-reforma-tributaria/index.html 200
+/area-educacional/curso-em-video-reforma-tributaria/aula-01/ /area-educacional/curso-em-video-reforma-tributaria/aula-01/index.html 200
+/area-educacional/curso-em-video-reforma-tributaria/aula_01.html /area-educacional/curso-em-video-reforma-tributaria/aula-01/ 301
+/area-educacional/curso-em-video-reforma-tributaria/aula-02/ /area-educacional/curso-em-video-reforma-tributaria/aula-02/index.html 200
+/area-educacional/curso-em-video-reforma-tributaria/aula_02.html /area-educacional/curso-em-video-reforma-tributaria/aula-02/ 301
+/area-educacional/curso-em-video-reforma-tributaria/aula-03/ /area-educacional/curso-em-video-reforma-tributaria/aula-03/index.html 200
+/area-educacional/curso-em-video-reforma-tributaria/aula_03.html /area-educacional/curso-em-video-reforma-tributaria/aula-03/ 301
+/area-educacional/curso-em-video-reforma-tributaria/aula-04/ /area-educacional/curso-em-video-reforma-tributaria/aula-04/index.html 200
+/area-educacional/curso-em-video-reforma-tributaria/aula_04.html /area-educacional/curso-em-video-reforma-tributaria/aula-04/ 301
+/area-educacional/curso-em-video-reforma-tributaria/aula-05/ /area-educacional/curso-em-video-reforma-tributaria/aula-05/index.html 200
+/area-educacional/curso-em-video-reforma-tributaria/aula_05.html /area-educacional/curso-em-video-reforma-tributaria/aula-05/ 301
+/area-educacional/curso-em-video-reforma-tributaria/aula-06/ /area-educacional/curso-em-video-reforma-tributaria/aula-06/index.html 200
+/area-educacional/curso-em-video-reforma-tributaria/aula_06.html /area-educacional/curso-em-video-reforma-tributaria/aula-06/ 301
+/area-educacional/curso-em-video-reforma-tributaria/aula-07/ /area-educacional/curso-em-video-reforma-tributaria/aula-07/index.html 200
+/area-educacional/curso-em-video-reforma-tributaria/aula_07.html /area-educacional/curso-em-video-reforma-tributaria/aula-07/ 301
+/area-educacional/curso-em-video-reforma-tributaria/aula-08/ /area-educacional/curso-em-video-reforma-tributaria/aula-08/index.html 200
+/area-educacional/curso-em-video-reforma-tributaria/aula_08.html /area-educacional/curso-em-video-reforma-tributaria/aula-08/ 301
+/area-educacional/curso-em-video-reforma-tributaria/aula-09/ /area-educacional/curso-em-video-reforma-tributaria/aula-09/index.html 200
+/area-educacional/curso-em-video-reforma-tributaria/aula_09.html /area-educacional/curso-em-video-reforma-tributaria/aula-09/ 301
+
+# Curso em vídeo: endereços antigos
+/guias-praticos/curso-em-video-reforma-tributaria /area-educacional/curso-em-video-reforma-tributaria/ 301
+/guias-praticos/curso-em-video-reforma-tributaria/aula_01.html /area-educacional/curso-em-video-reforma-tributaria/aula-01/ 301
+/guias-praticos/curso-em-video-reforma-tributaria/aula_02.html /area-educacional/curso-em-video-reforma-tributaria/aula-02/ 301
+/guias-praticos/curso-em-video-reforma-tributaria/aula_03.html /area-educacional/curso-em-video-reforma-tributaria/aula-03/ 301
+/guias-praticos/curso-em-video-reforma-tributaria/aula_04.html /area-educacional/curso-em-video-reforma-tributaria/aula-04/ 301
+/guias-praticos/curso-em-video-reforma-tributaria/aula_05.html /area-educacional/curso-em-video-reforma-tributaria/aula-05/ 301
+/guias-praticos/curso-em-video-reforma-tributaria/aula_06.html /area-educacional/curso-em-video-reforma-tributaria/aula-06/ 301
+/guias-praticos/curso-em-video-reforma-tributaria/aula_07.html /area-educacional/curso-em-video-reforma-tributaria/aula-07/ 301
+/guias-praticos/curso-em-video-reforma-tributaria/aula_08.html /area-educacional/curso-em-video-reforma-tributaria/aula-08/ 301
+/guias-praticos/curso-em-video-reforma-tributaria/aula_09.html /area-educacional/curso-em-video-reforma-tributaria/aula-09/ 301
+/guias-praticos/curso-em-video-reforma-tributaria/* /area-educacional/curso-em-video-reforma-tributaria/:splat 301
+
+# Biblioteca comentada
+/guias-praticos/acervo-ibs-cbs /area-educacional/acervo-ibs-cbs/ 301
+/guias-praticos/acervo-ibs-cbs/* /area-educacional/acervo-ibs-cbs/:splat 301
+
+# Compras governamentais: guia unificado
+/guias-praticos/compras-governamentais-parte-1 /guias-praticos/compras-governamentais/ 301
+/guias-praticos/compras-governamentais-parte-1/ /guias-praticos/compras-governamentais/ 301
+/guias-praticos/compras-governamentais-parte-2 /guias-praticos/compras-governamentais/ 301
+/guias-praticos/compras-governamentais-parte-2/ /guias-praticos/compras-governamentais/ 301
+
+# Split Payment: guia prático
+/guias-praticos/split-payment-atualizacao /guias-praticos/split-payment/ 301
+/guias-praticos/split-payment-atualizacao/ /guias-praticos/split-payment/ 301
+/guias-praticos/split-payment-atualizacao/index.html /guias-praticos/split-payment/ 301
+/guias-praticos/split-payment-atualizacao/capa.html /guias-praticos/split-payment/ 301
+
+# LC 236/2026: página na Área Educacional
+/guias-praticos/lc-236-ctn /area-educacional/lc-236-ctn/ 301
+/guias-praticos/lc-236-ctn/* /area-educacional/lc-236-ctn/:splat 301
+
+# Cópia antiga da home com as questões de concurso: o mesmo conteúdo abre em /questoes/
+/questoes-de-concurso/reforma-tributaria.html /questoes/ 302!
+/questoes-de-concurso/reforma-tributaria /questoes/ 302!
+/questoes-de-concurso/reforma-tributaria/ /questoes/ 302!
 
 # Rotas dinâmicas dos Guias Práticos
 /guias-praticos/* /guias-praticos/index.html 200
+
+# PJT: enquanto o site próprio não existe, os endereços antigos levam à Home (temporário)
+/pjt                              / 302
+/pjt/*                            / 302
+/prazos-judiciais-tributarios     / 302
+/prazos-judiciais-tributarios/    / 302

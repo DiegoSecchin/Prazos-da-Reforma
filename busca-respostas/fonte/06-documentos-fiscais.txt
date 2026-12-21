@@ -1,0 +1,82 @@
+# Categoria: documentos fiscais. Fonte: glossário e calendário de prazos do site.
+
+id: df-001
+pergunta: O que muda na nota fiscal com a reforma tributária?
+variacoes: Como fica a NF-e com a reforma? | O que muda na nota fiscal eletrônica com IBS e CBS? | Quais campos novos a nota fiscal passa a ter? | A nota fiscal vai ter IBS e CBS? | NF-e na reforma tributária
+palavras-chave: nota fiscal; nf-e; documento fiscal; campos; ibs; cbs; imposto seletivo; cclasstrib; cst; apuração
+siglas: NF-e; IBS; CBS; IS
+categoria: documentos-fiscais
+tema: NF-e
+resposta-curta: A NF-e passa a ter grupos de campos próprios para IBS, CBS e Imposto Seletivo, além dos novos códigos de classificação e de situação tributária. A nota deixa de apenas registrar a operação e passa a ser o insumo direto da apuração dos novos tributos.
+base-legal: NT NF-e/NFC-e 2025.002, v.1.52
+pagina: /glossario
+ancora: nf-e-no-regime-pos-reforma
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2027-02-15
+relacionadas: df-002; df-003; df-004; df-005
+---
+id: df-002
+pergunta: Quando os campos de IBS e CBS passam a ser obrigatórios nos documentos fiscais?
+variacoes: Qual o cronograma dos documentos fiscais eletrônicos? | Quando a nota fiscal precisa ter IBS e CBS? | Quais as etapas do Ato Conjunto 4 para os DF-e? | Quando começa a obrigatoriedade do IBS e da CBS na NF-e? | Quando a NFS-e passa a ter IBS e CBS?
+palavras-chave: documentos fiscais; df-e; nf-e; nfs-e; obrigatoriedade; campos; ato conjunto 4; ato conjunto 7; etapas; 03/08/2026; 01/10/2026; 01/12/2026; 01/01/2027; 01/03/2027
+siglas: DF-e; NF-e; NFS-e; IBS; CBS
+categoria: documentos-fiscais
+tema: DF-e
+resposta-curta: O Ato Conjunto RFB/CGIBS nº 4/2026, alterado pelo Ato Conjunto nº 7/2026, fixa um cronograma escalonado: 3 de agosto de 2026 (NF-e, NFC-e, CT-e e outros), 1º de outubro de 2026, 1º de dezembro de 2026 (NF-e do não contribuinte do ICMS), 1º de janeiro de 2027 e 1º de março de 2027. Cada documento fiscal tem a sua etapa.
+base-legal: Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, com a redação do Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026
+pagina: /documentos-fiscais
+ancora: sec-documentos
+estado: confirmado
+verificado-em: 2026-11-23
+revisar-em: 2026-12-23
+relacionadas: df-001; df-005
+linha-do-tempo: 3 de agosto de 2026: NF-e, NFC-e, CT-e e outros | 1º de outubro de 2026: NFS-e dos serviços do ISS da alínea d | 1º de dezembro de 2026: NF-e do não contribuinte do ICMS | 1º de janeiro de 2027: NFS-e das alíneas e a h, NFGas, NFAg e Duimp | 1º de março de 2027: NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01, BP-e semiurbano, metropolitano e aéreo e NF-e ABI
+---
+id: df-003
+pergunta: O que é o CST-IBS/CBS?
+variacoes: O que é o código de situação tributária? | Para que serve o CST na nota fiscal? | O que é CST? | Qual a diferença entre CST e cClassTrib? | CST do IBS e da CBS
+palavras-chave: cst; código de situação tributária; documento fiscal; tributação integral; isenção; imunidade; redução; cclasstrib
+siglas: CST; IBS; CBS
+categoria: documentos-fiscais
+tema: CST
+resposta-curta: O CST-IBS/CBS é o código que informa, no documento fiscal, a situação tributária de cada item perante o IBS e a CBS: tributação integral, isenção, imunidade, redução, monofasia ou diferimento. O CST identifica a situação tributária, e o cClassTrib identifica a regra específica aplicável.
+base-legal: Informe Técnico 2025.002, v.1.60, de junho de 2026; LC 214/2025
+pagina: /glossario
+ancora: cst-ibs-cbs-codigo-de-situacao-tributaria
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2027-02-15
+relacionadas: df-001; df-004
+---
+id: df-004
+pergunta: O que é o cClassTrib?
+variacoes: O que é o código de classificação tributária? | Para que serve o cClassTrib? | O que significa cClassTrib na nota fiscal? | Como funciona o cClassTrib? | cClassTrib o que é?
+palavras-chave: cclasstrib; código de classificação tributária; documento fiscal; item; lc 214; tributação reduzida; monofásica
+siglas: IBS; CBS
+categoria: documentos-fiscais
+tema: cClassTrib
+resposta-curta: O cClassTrib é um código numérico que indica, de forma padronizada, o tratamento tributário de cada item de um documento fiscal eletrônico perante o IBS e a CBS. Ele vincula o item ao dispositivo da LC 214/2025 aplicável à operação, como tributação normal, reduzida, isenta ou monofásica.
+base-legal: Informe Técnico 2025.002, v.1.60, de junho de 2026; LC 214/2025
+pagina: /glossario
+ancora: cclasstrib-codigo-de-classificacao-tributaria
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2027-02-15
+relacionadas: df-001; df-003
+---
+id: df-005
+pergunta: O que é a apuração assistida?
+variacoes: Como funciona a apuração assistida do IBS e da CBS? | O que significa apuração assistida? | A apuração assistida é obrigatória em 2026? | Apuração assistida o que é? | Como o Fisco pré-calcula o IBS e a CBS?
+palavras-chave: apuração assistida; pré-calcula; documentos fiscais; escrituração; informativo; 2026; ibs; cbs
+siglas: IBS; CBS
+categoria: documentos-fiscais
+tema: apuração assistida
+resposta-curta: É o modelo em que o sistema do Fisco pré-calcula o IBS e a CBS a partir dos documentos fiscais eletrônicos, cabendo ao contribuinte conferir e ajustar. Em 2026 ela tem caráter informativo: a escrituração é obrigatória, mas o recolhimento é dispensado para quem cumpre as obrigações acessórias.
+base-legal: LC 214/2025, art. 348; Ato Conjunto RFB/CGIBS nº 1/2025
+pagina: /glossario
+ancora: apuracao-assistida
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2027-02-15
+relacionadas: df-001; vig-006

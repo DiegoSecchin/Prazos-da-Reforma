@@ -1,0 +1,272 @@
+/* Motor de respostas diretas do Prazos da Reforma.
+   Busca lexical no navegador, offline, sem API e sem host externo.
+   Não coleta nem envia o que a pessoa digita.
+   Funciona no navegador (window.PrazoRespostas) e no Node (module.exports), para os testes. */
+(function (raiz, fabrica) {
+  if (typeof module === 'object' && module.exports) module.exports = fabrica();
+  else raiz.PrazoRespostas = fabrica();
+})(typeof self !== 'undefined' ? self : this, function () {
+  'use strict';
+
+  /* Parâmetros ajustáveis (calibrados em busca-respostas/testes/). */
+  var CFG = {
+    k1: 1.2, b: 0.6,
+    pesoCampo: { pergunta: 3, variacoes: 3, chaves: 2, siglas: 2, tema: 1, resposta: 0.6 },
+    cobertura: 0.8,        /* fração mínima do peso das palavras da consulta presentes nos campos de pergunta, variações e palavras-chave */
+    coberturaPergunta: 0.6, /* fração mínima presente na pergunta ou nas variações */
+    pontuacaoMin: 0.45,    /* pontuação mínima relativa (0 a 1) */
+    margem: 0.12,          /* diferença relativa mínima para o segundo colocado, se ele não for relacionado */
+    bonusTipo: 1.2, malusTipo: 0.85,
+    pesoFuzzy: 0.8, pesoPrefixo: 0.7,
+    minPalavras: 1
+  };
+
+  var PARADAS = ('a o as os um uma uns umas de do da dos das em no na nos nas por para pra pro com sem e ou que se ao aos ' +
+    'ja ser sao eh foi vai vao ha tem ter mais menos muito pelo pela pelos pelas qual quais esse essa este esta isso isto ' +
+    'aquele aquela sobre entre sera seria fica ficar ficam eu me meu minha seu sua nosso gostaria saber queria preciso ' +
+    'favor pode poderia diga explique explica quero mesmo so la aqui tambem ainda quando qdo qnd quanto quanta quem como ' +
+    'num numa dum duma cada dia hoje agora vez verdade realmente exatamente ano imposto').split(' ').reduce(function (o, w) { o[w] = 1; return o; }, {});
+
+  function normalizar(s) {
+    s = String(s == null ? '' : s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+    s = s.replace(/(\d)\.(\d{3})(?!\d)/g, '$1$2');      /* 1.399 -> 1399 */
+    s = s.replace(/(\d),(\d)/g, '$1_$2');                 /* 11,3 -> 11_3 */
+    s = s.replace(/([a-z0-9])-([a-z0-9])/g, '$1$2');     /* nf-e -> nfe */
+    s = s.replace(/n[º°]\s*(\d)/g, 'n $1');
+    return s;
+  }
+  function singular(w) {
+    var n = w.length;
+    if (n <= 3 || /^[\d_]+$/.test(w)) return w;
+    if (/[oa]es$/.test(w)) return w.slice(0, -3) + 'ao';
+    if (n > 4 && /ais$/.test(w)) return w.slice(0, -2) + 'l';
+    if (n > 4 && /eis$/.test(w)) return w.slice(0, -3) + 'el';
+    if (/ns$/.test(w)) return w.slice(0, -2) + 'm';
+    if (/[rz]es$/.test(w)) return w.slice(0, -2);
+    if (/s$/.test(w) && !/(ss|us|is)$/.test(w)) return w.slice(0, -1);
+    return w;
+  }
+  function brutas(texto) { return normalizar(texto).split(/[^a-z0-9_]+/).filter(Boolean); }
+
+  /* Tipo de pergunta, detectado no texto normalizado. */
+  var TIPOS = [
+    ['quando', /\b(quando|qdo|qnd|que dia|em que (ano|data|momento)|a partir de quando|desde quando|qual (e )?(a )?data|data (de|do|da))\b/],
+    ['prazo', /\b(prazo|ate quando|data limite|vence|vencimento|ate que dia)\b/],
+    ['quanto', /\b(quanto|quanta|quantos|quantas|qual (e )?(a |o )?(aliquota|valor|percentual|taxa|patamar)|aliquota de)\b/],
+    ['quem', /\b(quem)\b/],
+    ['oque', /\b(o que (e|sao|significa|quer dizer)|oque|que e|defin(a|e|icao)|conceito de|significado)\b/],
+    ['muda', /\b(o que (muda|mudou|mudara|vai mudar)|mudanca|mudancas)\b/],
+    ['como', /\b(como)\b/]
+  ];
+  function tipoDe(texto) {
+    var n = normalizar(texto);
+    for (var i = 0; i < TIPOS.length; i++) if (TIPOS[i][1].test(n)) return TIPOS[i][0];
+    return '';
+  }
+
+  function chaveExata(t) { return normalizar(t).replace(/[^a-z0-9_]+/g, ' ').trim(); }
+  function dl(a, b, max) { /* distância de Damerau-Levenshtein limitada */
+    var la = a.length, lb = b.length;
+    if (Math.abs(la - lb) > max) return max + 1;
+    var d = [], i, j, c;
+    for (i = 0; i <= la; i++) { d[i] = [i]; }
+    for (j = 1; j <= lb; j++) d[0][j] = j;
+    for (i = 1; i <= la; i++) for (j = 1; j <= lb; j++) {
+      c = a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1;
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + c);
+      if (i > 1 && j > 1 && a.charAt(i - 1) === b.charAt(j - 2) && a.charAt(i - 2) === b.charAt(j - 1))
+        d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+    }
+    return d[la][lb];
+  }
+
+  function criar(indice, opcoes) {
+    var cfg = {}; var k;
+    for (k in CFG) cfg[k] = CFG[k];
+    if (opcoes) for (k in opcoes) cfg[k] = opcoes[k];
+
+    /* Sinônimos: grupos de expressões equivalentes; o primeiro termo é o canônico. */
+    var frases = [];
+    (indice.sinonimos || []).forEach(function (g) {
+      var canon = brutas(g[0]).join(' ');
+      g.forEach(function (f) {
+        var ws = brutas(f); if (!ws.length) return;
+        frases.push({ re: new RegExp('(^|[^a-z0-9_])' + ws.join('[^a-z0-9_]+') + '(?=$|[^a-z0-9_])', 'g'), canon: canon, n: ws.length, len: ws.join(' ').length });
+      });
+    });
+    frases.sort(function (a, b) { return b.len - a.len; });
+    var formas = {}; /* palavra de sinônimo (uma só) -> forma principal (uma só), para tolerar erro de digitação */
+    (indice.sinonimos || []).forEach(function (g) {
+      var c = brutas(g[0]); if (c.length !== 1) return;
+      g.forEach(function (f) { var ws = brutas(f); if (ws.length === 1 && ws[0].length >= 5) formas[singular(ws[0])] = singular(c[0]); });
+    });
+    var entidades = {}; (indice.entidades || []).forEach(function (e) { entidades[singular(brutas(e).join('_'))] = 1; });
+
+    /* Dicionário de palavras escritas (antes dos sinônimos), para corrigir erro de digitação na consulta. */
+    var escritas = {};
+    function juntar(txt) { brutas(txt).forEach(function (w) { escritas[w] = 1; }); }
+    (indice.itens || []).forEach(function (it) {
+      [it.pergunta, (it.variacoes || []).join(' '), (it.chaves || []).join(' '), (it.siglas || []).join(' '), it.tema].forEach(juntar);
+    });
+    (indice.sinonimos || []).forEach(function (g) { g.forEach(juntar); });
+    var listaEscritas = Object.keys(escritas);
+    function corrigir(n) {
+      return n.split(/([^a-z0-9_]+)/).map(function (w) {
+        if (!w || !/^[a-z]+$/.test(w) || w.length < 5 || escritas[w] || PARADAS[w]) return w;
+        var max = w.length >= 7 ? 2 : 1, melhor = null, i, d;
+        for (i = 0; i < listaEscritas.length; i++) {
+          var v = listaEscritas[i]; if (v.length < 5 || Math.abs(v.length - w.length) > max) continue;
+          d = dl(w, v, max);
+          if (d <= max && (!melhor || d < melhor.d)) melhor = { w: v, d: d };
+        }
+        return melhor ? melhor.w : w;
+      }).join('');
+    }
+    function tokens(texto, corrigirErros) {
+      var n = normalizar(texto);
+      if (corrigirErros) n = corrigir(n);
+      frases.forEach(function (f) { n = n.replace(f.re, function (m, pre) { return pre + ' ' + f.canon + ' '; }); });
+      return n.split(/[^a-z0-9_]+/).filter(Boolean).map(singular);
+    }
+    function conteudo(texto, corrigirErros) { return tokens(texto, corrigirErros).filter(function (w) { return !PARADAS[w] && (w.length > 1 || /\d/.test(w)); }); }
+
+    /* Prepara os itens. */
+    var itens = (indice.itens || []).map(function (it) {
+      var campos = {
+        pergunta: conteudo(it.pergunta),
+        variacoes: conteudo((it.variacoes || []).join(' ')),
+        chaves: conteudo((it.chaves || []).join(' ')),
+        siglas: conteudo((it.siglas || []).join(' ')),
+        tema: conteudo([it.tema, it.categoria].join(' ')),
+        resposta: conteudo([it.resposta, it.completa].join(' '))
+      };
+      var tf = {}, chave = {}, tamanho = 0;
+      Object.keys(campos).forEach(function (c) {
+        campos[c].forEach(function (w) {
+          tf[w] = (tf[w] || 0) + cfg.pesoCampo[c]; tamanho += cfg.pesoCampo[c];
+          if (c !== 'resposta') chave[w] = 1;
+        });
+      });
+      var qtok = {}, qsets = [];
+      [it.pergunta].concat(it.variacoes || []).forEach(function (q) {
+        var set = {}, n = 0; conteudo(q).forEach(function (w) { if (!set[w]) { set[w] = 1; n++; } qtok[w] = 1; });
+        qsets.push({ set: set, n: n });
+      });
+      var tipos = {};
+      [it.pergunta].concat(it.variacoes || []).forEach(function (q) { var t = tipoDe(q); if (t) tipos[t] = 1; });
+      if (tipos.prazo) tipos.quando = 1; if (tipos.quando) tipos.prazo = 1;
+      return { it: it, tf: tf, chave: chave, tam: tamanho, tipo: tipoDe(it.pergunta), tipos: tipos, qtok: qtok, qsets: qsets };
+    });
+    var porId = {}, exatas = {};
+    itens.forEach(function (x) {
+      porId[x.it.id] = x.it;
+      [x.it.pergunta].concat(x.it.variacoes || []).forEach(function (q) { exatas[chaveExata(q)] = x.it; });
+    });
+    var N = itens.length, tamMedio = 0, df = {}, vocab = {};
+    itens.forEach(function (x) { tamMedio += x.tam; Object.keys(x.tf).forEach(function (w) { df[w] = (df[w] || 0) + 1; }); Object.keys(x.chave).forEach(function (w) { vocab[w] = 1; }); });
+    tamMedio = N ? tamMedio / N : 1;
+    function idf(w) { var n = df[w] || 0; return Math.log(1 + (N - n + 0.5) / (n + 0.5)); }
+    var idfMax = Math.log(1 + (N + 0.5) / 0.5);
+    var listaVocab = Object.keys(vocab);
+
+    /* Resolve cada palavra da consulta: exata, aproximada (erro de digitação) ou prefixo (última palavra). */
+    function resolver(w, ultima) {
+      if (vocab[w] || df[w]) return { w: w, peso: 1 };
+      if (/^[\d_]+$/.test(w)) return null;
+      var melhor = null, max = w.length >= 7 ? 2 : (w.length >= 5 ? 1 : 0), i, d, v;
+      if (max) for (i = 0; i < listaVocab.length; i++) {
+        v = listaVocab[i]; if (/^[\d_]+$/.test(v) || v.length < 5) continue;
+        d = dl(w, v, max);
+        if (d <= max && (!melhor || d < melhor.d || (d === melhor.d && (df[v] || 0) > (df[melhor.w] || 0)))) melhor = { w: v, d: d };
+      }
+      if (max) Object.keys(formas).forEach(function (f) {
+        var d2 = dl(w, f, max);
+        if (d2 <= max && (!melhor || d2 < melhor.d)) melhor = { w: formas[f], d: d2 };
+      });
+      if (melhor) return { w: melhor.w, peso: cfg.pesoFuzzy };
+      if (ultima && w.length >= 4) {
+        for (i = 0; i < listaVocab.length; i++) if (listaVocab[i].indexOf(w) === 0) return { w: listaVocab[i], peso: cfg.pesoPrefixo };
+      }
+      return null;
+    }
+
+    function responder(consulta) {
+      var vazio = { item: null, motivo: 'vazia', candidatos: [] };
+      var igual = exatas[chaveExata(consulta)];
+      if (igual) return { item: igual, motivo: 'exata', score: 9, cobertura: 1, candidatos: [{ id: igual.id }] };
+      var ws = conteudo(consulta, true);
+      if (ws.length < cfg.minPalavras) return vazio;
+      var tipoExplicito = tipoDe(consulta), tipoQ = tipoExplicito || (ws.length <= 3 ? 'oque' : '');
+      var q = [], vistos = {};
+      ws.forEach(function (w, i) {
+        if (vistos[w]) return; vistos[w] = 1;
+        var r = resolver(w, i === ws.length - 1);
+        q.push({ orig: w, r: r, ent: !!entidades[w] || (r && !!entidades[r.w]), ano: /^20\d\d$/.test(w) });
+      });
+      var denom = 0;
+      q.forEach(function (x) { x.id = x.r ? idf(x.r.w) : idfMax; denom += x.id; });
+      if (!denom) return vazio;
+      var res = itens.map(function (x) {
+        var s = 0, cob = 0, falta = [];
+        q.forEach(function (t) {
+          if (!t.r) { falta.push(t.orig); return; }
+          var f = x.tf[t.r.w] || 0;
+          if (!f) { falta.push(t.orig); return; }
+          var tfn = f * (cfg.k1 + 1) / (f + cfg.k1 * (1 - cfg.b + cfg.b * x.tam / tamMedio));
+          s += t.id * tfn * t.r.peso;
+          if (x.chave[t.r.w]) cob += t.id * t.r.peso; else falta.push(t.orig);
+        });
+        var maxS = 0; q.forEach(function (t) { maxS += t.id * (cfg.k1 + 1) * 0.75; });
+        var rel = maxS ? s / maxS : 0;
+        if (tipoQ && x.tipo) rel *= (tipoQ === x.tipo ? cfg.bonusTipo : cfg.malusTipo);
+        var bloqueio = '';
+        q.forEach(function (t) {
+          if (bloqueio) return;
+          if (t.ent && !(t.r && x.chave[t.r.w])) bloqueio = 'entidade:' + t.orig;
+          if (t.ano && !(t.r && x.tf[t.r.w])) bloqueio = 'ano:' + t.orig;
+        });
+        if (!bloqueio && tipoExplicito && !x.tipos[tipoExplicito]) bloqueio = 'tipo:' + tipoExplicito;
+        var cq = 0, qset = {}, nq = 0;
+        q.forEach(function (t) { if (t.r && !qset[t.r.w]) { qset[t.r.w] = 1; nq++; } if (t.r && x.qtok[t.r.w]) cq += t.id * t.r.peso; });
+        var sim = 0;
+        x.qsets.forEach(function (v) {
+          var inter = 0; Object.keys(qset).forEach(function (w) { if (v.set[w]) inter++; });
+          var uni = nq + v.n - inter; if (uni > 0 && inter / uni > sim) sim = inter / uni;
+        });
+        return { x: x, rel: rel, score: rel * (0.7 + 0.3 * sim), sim: sim, cobertura: cob / denom, coberturaPergunta: cq / denom, falta: falta, bloqueio: bloqueio };
+      }).sort(function (a, b) { return b.score - a.score; });
+      var cand = res.slice(0, 3).map(function (r) { return { id: r.x.it.id, score: +r.score.toFixed(3), cobertura: +r.cobertura.toFixed(3), coberturaPergunta: +r.coberturaPergunta.toFixed(3), bloqueio: r.bloqueio }; });
+      var elegiveis = res.filter(function (r) { return !r.bloqueio && r.score > 0 && r.cobertura >= cfg.cobertura && r.coberturaPergunta >= cfg.coberturaPergunta; });
+      if (!res[0] || res[0].score <= 0) return { item: null, motivo: 'sem-termos', candidatos: cand };
+      if (!elegiveis.length) {
+        var t0 = res[0];
+        return { item: null, motivo: t0.bloqueio || (t0.cobertura < cfg.cobertura ? 'cobertura-baixa' : 'pergunta-diferente'), candidatos: cand };
+      }
+      var topo = elegiveis[0], segundo = elegiveis[1];
+      if (topo.score < cfg.pontuacaoMin) return { item: null, motivo: 'pontuacao-baixa', candidatos: cand };
+      if (segundo && (topo.score - segundo.score) / topo.score < cfg.margem) return { item: null, motivo: 'ambigua', candidatos: cand };
+      return { item: topo.x.it, motivo: 'ok', score: topo.score, cobertura: topo.cobertura, candidatos: cand };
+    }
+    return { responder: responder, porId: function (id) { return porId[id] || null; }, tokens: function (q, c) { return conteudo(q, c); }, cfg: cfg, itens: itens.map(function (x) { return x.it; }), tipoDe: tipoDe, normalizar: normalizar };
+  }
+
+  /* Carregamento sob demanda: o índice só é baixado no primeiro uso. */
+  var estado = { motor: null, pedido: false, caminho: '/busca-respostas/indice.json' };
+  function carregar(cb) {
+    if (estado.motor) { if (cb) cb(estado.motor); return; }
+    if (estado.pedido) { if (cb) (estado.fila = estado.fila || []).push(cb); return; }
+    estado.pedido = true; estado.fila = cb ? [cb] : [];
+    try {
+      fetch(estado.caminho, { credentials: 'omit' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+        if (!j || !Array.isArray(j.itens)) return;
+        estado.motor = criar(j);
+        estado.fila.forEach(function (f) { try { f(estado.motor); } catch (_) { } });
+        estado.fila = [];
+      }).catch(function () { estado.pedido = false; });
+    } catch (_) { estado.pedido = false; }
+  }
+  function responderAgora(consulta) { return estado.motor ? estado.motor.responder(consulta) : null; }
+  function porIdAgora(id) { return estado.motor ? estado.motor.porId(id) : null; }
+
+  return { criar: criar, carregar: carregar, responder: responderAgora, porId: porIdAgora, pronto: function () { return !!estado.motor; }, normalizar: normalizar, tipoDe: tipoDe, CFG: CFG, _estado: estado };
+});

@@ -1,0 +1,67 @@
+# Categoria: prazos. Fonte: calendário de prazos do site (edição de 09/11/2026).
+
+id: pz-001
+pergunta: Qual o prazo para optar pelo Simples Nacional em 2027?
+variacoes: Até quando posso optar pelo regime regular de IBS e CBS no Simples? | Quando termina a opção pelo Simples para 2027? | Qual o prazo para cancelar a opção do Simples em 2026? | Qual a janela de opção do Simples no segundo semestre de 2027? | Prazos do Simples Nacional na reforma
+palavras-chave: simples nacional; opção; regime regular; prazo; 15 de outubro; 30 de outubro; cancelamento; 20 de dezembro; res. cgsn 194
+siglas: CGSN; IBS; CBS
+categoria: prazos
+tema: Simples Nacional
+resposta-curta: A opção pelo Simples para 2027 ficou aberta de 1º de setembro a 15 de outubro de 2026, e a opção pelo regime regular de IBS e CBS no primeiro semestre foi até 30 de outubro de 2026. O prazo de cancelamento terminou em 20 de dezembro de 2026.
+resposta-completa: Para quem não adotou o regime regular no primeiro semestre, há nova janela de 1º a 31 de março de 2027, com efeitos de 1º de julho a 31 de dezembro de 2027.
+base-legal: Res. CGSN nº 186/2026, arts. 1º e 2º, com redação da Res. CGSN nº 194/2026; Res. CGSN nº 190/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-21
+revisar-em: 2027-03-31
+relacionadas: vig-001
+linha-do-tempo: 15 de outubro de 2026: fim da opção pelo Simples | 30 de outubro de 2026: fim da opção pelo regime regular no 1º semestre | 20 de dezembro de 2026: fim dos cancelamentos | 31 de março de 2027: fim da opção do 2º semestre
+---
+id: pz-002
+pergunta: Até quando a NFS-e nacional pode ser emitida sem os campos de IBS e CBS?
+variacoes: Qual o prazo da tolerância da NFS-e? | Até quando a NFS-e não é rejeitada sem IBS e CBS? | Quando termina a tolerância da NFS-e nacional? | A NFS-e pode ser emitida sem os campos de IBS e CBS? | Tolerância NFS-e 31 de dezembro de 2026
+palavras-chave: nfs-e; tolerância; rejeição; campos; ibs; cbs; 31 de dezembro de 2026; se/cgnfs-e
+siglas: NFS-e; IBS; CBS
+categoria: prazos
+tema: NFS-e
+resposta-curta: A orientação da SE/CGNFS-e de 7 de agosto de 2026 mantém, até 31 de dezembro de 2026, a não rejeição da NFS-e pelo sistema nacional por ausência dos campos de IBS e CBS. A obrigação de preenchimento continua exigível conforme o enquadramento.
+base-legal: Orientação SE/CGNFS-e de 07/08/2026, item 3; Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, III
+pagina: /documentos-fiscais
+ancora: sec-documentos
+estado: confirmado
+verificado-em: 2026-12-21
+revisar-em: 2027-01-15
+relacionadas: df-002
+---
+id: pz-003
+pergunta: Qual o prazo do CIB nos municípios?
+variacoes: Até quando os municípios devem inscrever no CIB? | Qual o prazo do Cadastro Imobiliário Brasileiro? | Qual o prazo do CIB nas capitais? | Quando termina o prazo do CIB? | CIB prazo 31 de dezembro de 2026
+palavras-chave: cib; cadastro imobiliário brasileiro; municípios; capitais; prazo; sinter; imóveis; 31 de dezembro de 2026
+siglas: CIB
+categoria: prazos
+tema: CIB
+resposta-curta: As capitais estaduais e o Distrito Federal tinham até 31 de dezembro de 2025, e os demais municípios têm até 31 de dezembro de 2026, para incluir o código do CIB em seus sistemas. Esse prazo é dos entes; segundo a Receita Federal, a obrigação relativa aos imóveis urbanos começa em 2026 nas capitais e no DF e em janeiro de 2027 nos demais municípios.
+base-legal: LC 214/2025, art. 266; Decreto nº 12.955/2026, art. 386; IN RFB nº 2.275/2025
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-21
+revisar-em: 2027-02-15
+relacionadas: vig-001
+---
+id: pz-004
+pergunta: Até quando habilitar-se ao FCBF?
+variacoes: Qual o prazo do FCBF? | Qual o prazo para habilitação no Fundo de Compensação de Benefícios Fiscais? | Quando começam os repasses do FCBF? | Como se habilitar ao FCBF? | FCBF habilitação e-CAC
+palavras-chave: fcbf; fundo de compensação de benefícios fiscais; habilitação; e-cac; prazo; 31 de dezembro de 2028; repasses; 2029
+siglas: FCBF
+categoria: prazos
+tema: FCBF
+resposta-curta: A habilitação ao Fundo de Compensação de Benefícios Fiscais (FCBF) pode ser requerida pelo e-CAC de 1º de janeiro de 2026 a 31 de dezembro de 2028. O período compensável começa em 1º de janeiro de 2029 e vai até 31 de dezembro de 2032, e os pagamentos dependem da escrituração e da autorização de cada caso.
+base-legal: LC 214/2025, arts. 384, 388, parágrafo único, 391 e 392; Portaria RFB nº 635/2025
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-21
+revisar-em: 2027-02-15
+relacionadas: vig-001

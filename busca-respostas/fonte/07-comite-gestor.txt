@@ -1,0 +1,49 @@
+# Categoria: Comitê Gestor do IBS. Fonte: glossário e calendário de prazos do site.
+
+id: cg-001
+pergunta: O que é o Comitê Gestor do IBS?
+variacoes: O que é o CGIBS? | O que é o Comitê Gestor? | O que faz o Comitê Gestor do IBS? | Quem administra o IBS? | Explique o CGIBS
+palavras-chave: cgibs; comitê gestor; ibs; administração compartilhada; estados; municípios; arrecadação; distribuição
+siglas: CGIBS; IBS
+categoria: comite-gestor
+tema: CGIBS
+resposta-curta: O Comitê Gestor do IBS (CGIBS) é a entidade pública, sob regime especial, que administra o IBS de forma compartilhada entre estados, Distrito Federal e municípios, arrecadando, compensando créditos e distribuindo a receita a cada ente. Tem competência normativa própria sobre o IBS e atua em conjunto com a Receita Federal nos temas comuns ao IBS e à CBS.
+base-legal: CF, art. 156-B (EC 132/2023); LC 214/2025; LC 227/2026
+pagina: /glossario
+ancora: cgibs-comite-gestor-do-ibs
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2027-02-15
+relacionadas: cg-002; cg-003; ibs-005
+---
+id: cg-002
+pergunta: Qual lei criou o Comitê Gestor do IBS?
+variacoes: Qual a lei do CGIBS? | Quando foi criado o Comitê Gestor do IBS? | Em que lei está o Comitê Gestor? | Qual norma institui o CGIBS? | A LC 227 criou o Comitê Gestor?
+palavras-chave: cgibs; comitê gestor; lc 227; lei complementar 227; criação; art. 156-b; 2026
+siglas: CGIBS; LC
+categoria: comite-gestor
+tema: CGIBS
+resposta-curta: A LC 227/2026, de 13 de janeiro de 2026, institui e organiza o Comitê Gestor do IBS. A base constitucional é o art. 156-B da Constituição, incluído pela EC 132/2023.
+base-legal: CF, art. 156-B (EC 132/2023); LC 227/2026
+pagina: /glossario
+ancora: cgibs-comite-gestor-do-ibs
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2027-02-15
+relacionadas: cg-001; cg-003
+---
+id: cg-003
+pergunta: Qual é o regulamento do IBS e da CBS?
+variacoes: Qual o regulamento do IBS? | Qual o regulamento da CBS? | Qual a resolução do CGIBS que regulamenta o IBS? | Qual o decreto que regulamenta a CBS? | Onde está o regulamento do IBS e da CBS?
+palavras-chave: regulamento; ibs; cbs; resolução cgibs 6; decreto 12.955; 30 de abril de 2026
+siglas: IBS; CBS; CGIBS
+categoria: comite-gestor
+tema: regulamento
+resposta-curta: O Regulamento do IBS é a Resolução CGIBS nº 6/2026 e o Regulamento da CBS é o Decreto nº 12.955/2026, ambos de 30 de abril de 2026, com estrutura espelhada: um livro de disposições comuns e um livro de regras específicas de cada tributo.
+base-legal: Res. CGIBS nº 6/2026; Decreto nº 12.955/2026; LC 214/2025; LC 227/2026
+pagina: /glossario
+ancora: regulamento-do-ibs-e-da-cbs
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2027-02-15
+relacionadas: cg-001; cg-002

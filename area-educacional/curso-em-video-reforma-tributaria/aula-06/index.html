@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><link rel="stylesheet" href="/assets/cores.css"/>
+<title>Aula 06 - Regimes diferenciados: enquadramento, sistema e aplicação | Prazos da Reforma</title><style>
+:root{
+  --blue:var(--pr-titulo);
+  --coral:var(--pr-alerta);
+  --bg:var(--pr-fundo);
+  --title:var(--pr-texto);
+  --surface:var(--pr-superficie);
+}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;background:var(--pr-fundo);color:var(--pr-texto);font-family:var(--pr-fonte-texto)}
+body{overflow:hidden}
+button,input{font:inherit}
+.app{height:100vh;display:grid;grid-template-rows:58px 1fr 48px;background:var(--pr-fundo)}
+.topbar{display:flex;align-items:center;gap:18px;padding:0 22px;border-top:6px solid var(--pr-cab);border-bottom:1px solid color-mix(in srgb,var(--pr-cab) 18%,transparent);background:var(--pr-fundo)}
+.brand{font-size:20px;font-weight:700;color:var(--pr-titulo);letter-spacing:.02em;white-space:nowrap}
+.crumb{font-size:12px;color:var(--pr-titulo);font-weight:700;letter-spacing:.04em;text-transform:uppercase;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.topbar .spacer{flex:1}
+.topbar button{border:0;background:transparent;color:var(--pr-titulo);font-weight:700;cursor:pointer;padding:8px 7px}
+.topbar button:hover{background:var(--pr-superficie)}
+.pill{display:inline-flex;align-items:center;padding:6px 12px;border-radius:999px;background:var(--pr-cab);color:var(--pr-cab-texto);font-size:13px;font-weight:700;white-space:nowrap}
+.workspace{display:grid;grid-template-columns:278px 1fr;min-height:0}
+.index{border-right:1px solid color-mix(in srgb,var(--pr-cab) 18%,transparent);background:var(--pr-superficie);overflow:auto;padding:18px 14px;position:relative}
+.index-title{font-size:12px;font-weight:700;color:var(--pr-titulo);letter-spacing:.08em;text-transform:uppercase;margin:0 8px 12px}
+.index input{width:100%;border:1px solid color-mix(in srgb,var(--pr-cab) 28%,transparent);background:var(--pr-fundo);padding:9px 10px;color:var(--pr-texto);font-size:14px;margin-bottom:10px}
+.index .group{font-size:12px;color:var(--pr-titulo);font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:15px 8px 6px}
+.index button.nav{width:100%;border:0;border-left:3px solid transparent;background:transparent;text-align:left;padding:9px 10px;color:var(--pr-titulo);cursor:pointer;font-size:14px}
+.index button.nav:hover{background:color-mix(in srgb,var(--pr-fundo) 65%,transparent)}
+.index button.nav.active{background:var(--pr-fundo);border-left-color:var(--pr-destaque);font-weight:700}
+.viewport{position:relative;overflow:hidden;background:var(--pr-fundo)}
+.screen{position:absolute;inset:0;display:none;overflow:auto;padding:26px 34px 42px;background:var(--pr-fundo)}
+.screen.active{display:block}
+.screen.dense .content{max-width:1180px}
+.content{max-width:1120px;margin:0 auto}
+
+
+
+.eyebrow{font-size:12px;color:var(--pr-titulo);font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px}
+h1,h2,h3{margin-top:0;color:var(--pr-texto)}
+h1{font-size:42px;line-height:1.08;margin-bottom:14px}
+h2{font-size:32px;line-height:1.12;margin-bottom:18px}
+h3{font-size:21px;color:var(--pr-titulo);margin:22px 0 9px}
+p,li{font-size:16px;line-height:1.48}
+p{margin:10px 0}
+ul{padding-left:22px}
+li{margin:5px 0}
+strong{font-weight:700}
+.legal-pill{display:inline-flex;align-items:center;vertical-align:baseline;padding:4px 8px;margin:1px 3px;border-radius:999px;background:var(--pr-superficie);color:var(--pr-titulo);font: 700 12px/1.2 var(--pr-fonte-mono);border:1px solid color-mix(in srgb,var(--pr-cab) 16%,transparent);white-space:nowrap}
+.seal{display:inline-flex;align-items:center;font-size:12px;font-weight:700;line-height:1;padding:5px 9px;border-radius:999px;margin:0 8px 4px 0}
+.seal.attention{background:var(--pr-fundo);color:var(--pr-titulo);border:0;border-left:5px solid var(--pr-destaque);border-radius:0;padding-left:9px}
+.seal.interpretation{background:transparent;color:var(--pr-titulo);border:1px solid var(--pr-cab)}
+.seal.unconfirmed{background:var(--pr-cab);color:var(--pr-cab-texto);border:1px solid var(--pr-cab)}
+.nucleus{display:inline-flex;align-items:center;padding:5px 9px;margin:0 8px 7px 0;background:var(--pr-superficie);color:var(--pr-titulo);font-size:12px;font-weight:700;border-bottom:3px solid var(--pr-destaque);letter-spacing:.04em}
+.table-wrap{width:100%;overflow-x:auto;margin:15px 0}
+table{width:100%;border-collapse:collapse;min-width:680px;background:var(--pr-fundo)}
+th,td{border:1px solid color-mix(in srgb,var(--pr-cab) 18%,transparent);padding:10px 11px;text-align:left;vertical-align:top;font-size:14px;line-height:1.38}
+th{background:var(--pr-superficie);color:var(--pr-titulo);font-weight:700}
+.map-intro{font-size:16px;max-width:900px}
+.map-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.map-card{border:1px solid color-mix(in srgb,var(--pr-cab) 18%,transparent);border-top:4px solid var(--pr-cab);background:var(--pr-fundo);padding:15px}
+.map-card h3{font-size:18px;margin:0 0 9px}
+.map-card button{display:block;width:100%;background:transparent;border:0;border-top:1px solid color-mix(in srgb,var(--pr-cab) 12%,transparent);color:var(--pr-titulo);text-align:left;padding:8px 2px;cursor:pointer;font-size:14px}
+.map-card button:hover{color:var(--pr-destaque)}
+.cover{min-height:calc(100vh - 148px);display:grid;grid-template-columns:1.15fr .85fr;align-items:stretch;border:1px solid color-mix(in srgb,var(--pr-cab) 15%,transparent)}
+.cover-left{padding:42px;background:var(--pr-fundo);display:flex;flex-direction:column;justify-content:center}
+.cover-right{background:var(--pr-cab);color:var(--pr-cab-texto);padding:42px;display:flex;flex-direction:column;justify-content:center;border-left:12px solid var(--pr-destaque)}
+.cover .course{color:var(--pr-destaque);font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:16px}
+.cover h1{font-size:46px;line-height:1.08;color:var(--pr-cab-texto);margin:0 0 20px}
+.cover .subtitle{font-size:19px;line-height:1.4;color:var(--pr-cab-texto);margin-bottom:28px}
+.cover-left .big06{font-size:108px;font-weight:700;color:var(--pr-titulo);line-height:.85}
+.cover-left .label{font-size:16px;color:var(--pr-titulo);font-weight:700;margin-top:12px}
+.cover-left .line{width:92px;height:7px;background:var(--pr-destaque);margin:20px 0}
+.cover-left .mini{font-size:15px;line-height:1.45;color:var(--pr-titulo);max-width:330px}
+.closing-box{padding:22px;border:1px solid color-mix(in srgb,var(--pr-cab) 20%,transparent);border-left:6px solid var(--pr-destaque);background:var(--pr-superficie);margin-top:18px}
+.footer{display:flex;align-items:center;padding:0 18px;background:var(--pr-cab);border-top:5px solid var(--pr-destaque);color:var(--pr-cab-texto)}
+.footer .spacer{flex:1}
+.footer button{background:transparent;color:var(--pr-cab-texto);border:1px solid color-mix(in srgb,var(--pr-fundo) 50%,transparent);padding:5px 10px;cursor:pointer;margin-left:7px}
+.footer .counter{font-size:12px;font-weight:700}
+.drawer{position:absolute;top:58px;right:0;bottom:48px;width:430px;background:var(--pr-fundo);border-left:2px solid var(--pr-cab);transform:translateX(100%);transition:transform .16s ease;z-index:50;overflow:auto;padding:22px}
+.drawer.open{transform:translateX(0)}
+.drawer h2{font-size:27px;margin-bottom:8px}
+.drawer .intro{font-size:14px;color:var(--pr-titulo);margin-bottom:15px}
+.norm-entry{padding:13px 0;border-bottom:1px solid color-mix(in srgb,var(--pr-cab) 15%,transparent)}
+.norm-entry h3{font-size:16px;margin:7px 0;color:var(--pr-titulo)}
+.norm-entry p{font-size:14px;line-height:1.42}
+.menu-btn{display:none}
+@media(max-width:860px){
+ body{overflow:hidden}.topbar{gap:9px;padding:0 12px}.brand{font-size:16px}.crumb{display:none}.pill{font-size:12px;padding:5px 9px}.menu-btn{display:inline-block!important}
+ .workspace{grid-template-columns:1fr}.index{position:absolute;left:0;top:58px;bottom:48px;width:min(82vw,320px);z-index:60;transform:translateX(-102%);transition:transform .16s ease;box-shadow:4px 0 0 rgba(0,45,100,.15)}
+ .index.open{transform:translateX(0)}.screen{padding:20px 16px 34px}.map-grid{grid-template-columns:1fr}.cover{grid-template-columns:1fr;min-height:auto}.cover-left{padding:28px}.cover-right{padding:30px;border-left:0;border-top:10px solid var(--pr-destaque)}
+ .cover h1{font-size:34px}h1{font-size:34px}h2{font-size:27px}.drawer{width:min(92vw,430px)}table{min-width:720px}
+}
+
+/* ajustes de 16/09/2026 */
+.cover .credits{font-size:16px;line-height:1.45;color:var(--pr-cab-texto);opacity:.95;margin-top:18px;border-top:1px solid color-mix(in srgb,var(--pr-fundo) 35%,transparent);padding-top:16px}
+p,li{font-size:19px}
+th,td{font-size:17px}
+.map-intro{font-size:19px}
+.map-card button{font-size:16px}
+.map-card h3{font-size:20px}
+h3{font-size:23px}
+.content{max-width:1180px}
+.screen.dense .content{max-width:1220px}
+@media (max-width:860px){p,li{font-size:17px}th,td{font-size:15px}.cover .credits{font-size:14px}}
+</style><meta name="description" content="Regimes diferenciados: enquadramento, sistema e aplicação. Material de apoio do curso em vídeo sobre a Reforma Tributária."><link rel="canonical" href="https://prazosdareforma.com.br/area-educacional/curso-em-video-reforma-tributaria/aula-06/"><link rel="stylesheet" href="../curso.css"></head>
+<body class="course-lesson" data-lesson="06"><div class="app">
+<header class="topbar"><button aria-label="Abrir índice" class="menu-btn" id="menubtn">☰</button>
+<a class="course-home" href="../">← Aulas</a><a class="brand" href="/">Prazos da Reforma</a><div class="crumb" id="crumb">AULA 06 · CAPA</div><div class="spacer"></div>
+<button id="mapbtn">Mapa</button><div class="pill">Diego Secchin</div></header>
+<div class="workspace"><nav class="index" id="index"><div class="index-title">Aula 06</div><input id="search" placeholder="Buscar na aula…" type="search"/><button class="nav" data-search="capa abertura" data-target="capa"><strong>Capa</strong></button>
+<button class="nav" data-search="mapa da aula" data-target="mapa"><strong>Mapa da aula</strong></button>
+<div class="group">Enquadramento</div>
+<button class="nav" data-search="famílias de bens e serviços enquadramento ensinar famílias jurídicas, não anexos anexos não se decoram. o que importa é reconhecer a família jurídica e o critério que a delimita: família o que decide o enquadramento educação e saúde serviço relacionado no anexo e classificado na nbs dispositivos médicos e de acessibilidade" data-target="familias"><strong>Famílias de bens e serviços</strong></button>
+<button class="nav" data-search="listas, ncm, nbs e requisitos enquadramento o novo problema fiscal é classificatório núcleo interpretação o novo sistema substitui boa parte da fragmentação política dos benefícios por uma grande complexidade classificatória nacional . o benefício não decorre do nome comercial do produto, do setor ou do cnae. o enquadramento pode exigir, ao mesmo" data-target="listas"><strong>Listas, NCM, NBS e requisitos</strong></button>
+<button class="nav" data-search="anexos e listas versionáveis enquadramento anexos e listas são conteúdo versionável núcleo lista revisão dispositivo dispositivos médicos (anexo iv) e de acessibilidade (anexo v) a cada 120 dias, só para incluir itens novos com as mesmas finalidades arts. 131, §2º, e 132, §2º nutrição enteral e fórmulas (anexo vi) a cada" data-target="versionaveis"><strong>Anexos e listas versionáveis</strong></button>
+<button class="nav" data-search="riscos fazendários enquadramento fiscalização: menos concessão local, mais controle de enquadramento núcleo interpretação a mudança relevante é a passagem de um problema predominantemente federativo de concessão de benefícios para um problema nacional de enquadramento, dados e parametrização . risco ponto de controle ncm/nbs incorreto confronto entre item, descrição, cadastro e lista" data-target="fazenda"><strong>Riscos fazendários</strong></button>
+<button class="nav" data-search="motor de regras e regulamentação enquadramento o motor tributário não pode operar com “setor = alíquota” muitos regimes exigem matrizes condicionais . um dispositivo médico do anexo iv tem 60% na venda comum e zero na venda ao sus; um medicamento depende de registro, finalidade e lista; um serviço escolar só recebe redução se for o" data-target="motor"><strong>Motor de regras e regulamentação</strong></button>
+<div class="group">Sistema</div>
+<button class="nav" data-search="benefícios do sistema anterior sistema do benefício local à exceção nacional no icms, o modelo histórico admite isenções, reduções de base, créditos presumidos e outros favores, condicionados ao sistema de convênios lc 24/1975 ; a remissão e a reinstituição de benefícios estaduais foram tratadas depois lc 160/2017 . no iss, a" data-target="beneficios"><strong>Benefícios do sistema anterior</strong></button>
+<button class="nav" data-search="os benefícios antigos em 2026 sistema os benefícios de icms e iss não acabaram em 2026 seria incorreto afirmar que os benefícios antigos desapareceram com o início do ibs e da cbs. entre 2029 e 2032, as alíquotas de icms e iss são reduzidas gradualmente, com redução proporcional dos benefícios ou incentivos ainda existentes. adct, art." data-target="beneficios-transicao"><strong>Os benefícios antigos em 2026</strong></button>
+<button class="nav" data-search="impacto sobre a alíquota de referência sistema exceções têm custo sistêmico núcleo a constituição e a lei complementar mandam considerar os regimes diferenciados na calibragem das alíquotas de referência. ec 132/2023, art. 9º, caput cf, art. 156-a, §§9º e 11 lc 214/2025, art. 126, caput no cálculo, a receita das operações" data-target="referencia"><strong>Impacto sobre a alíquota de referência</strong></button>
+<button class="nav" data-search="revisão periódica das exceções sistema regimes diferenciados também entram em revisão a constituição submete os regimes diferenciados a avaliação quinquenal de custo-benefício , que deve examinar também o impacto na igualdade entre homens e mulheres; a lei pode fixar transição para a alíquota-padrão sem a trava do percentual fechado. ec 132/2023," data-target="avaliacao"><strong>Revisão periódica das exceções</strong></button>
+<button class="nav" data-search="transição 2026–2033 sistema as reduções acompanham as alíquotas de cada fase período regra dispositivo 2026 ibs à alíquota estadual de 0,1% e cbs a 0,9%. as alíquotas se aplicam com a respectiva redução nos regimes diferenciados; não se aplicam ao simples nacional; nos regimes específicos, observam as bases próprias, exceto combustíveis" data-target="transicao"><strong>Transição 2026–2033</strong></button>
+<button class="nav" data-search="automóveis de pcd, tea e taxistas sistema automóveis: a alíquota zero mais regulada do capítulo elemento regra dispositivo bem automóvel de passageiros de fabricação nacional, com no mínimo quatro portas art. 149, caput taxista condutor autônomo titular de autorização, permissão ou concessão; veículo elétrico ou de até 2.000 cm³ com combustível renovável, flex ou híbrido" data-target="veiculos"><strong>Automóveis de PcD, TEA e taxistas</strong></button>
+<button class="nav" data-search="stf e veículos pcd/tea sistema o texto visível da lei não basta: adis 7779 e 7790 dado conteúdo ações adi 7779 e adi 7790, julgadas em conjunto órgão e relator plenário do stf; relator ministro alexandre de moraes julgamento 3 de agosto de 2026, por unanimidade autores adi 7779: instituto nacional de direitos da pessoa com" data-target="juris"><strong>STF e veículos PcD/TEA</strong></button>
+<div class="group">Aplicação</div>
+<button class="nav" data-search="exemplos: 60% e 30% aplicação a conta inversa evita o erro mais comum atenção alíquota-padrão combinada de 25% , exclusivamente hipotética, usada só para o cálculo. exemplo cálculo resultado a — redução de 60% restam 40% da alíquota: 25% × 40% 10% . em operação de r$ 1.000, débito ilustrativo de r$ 100," data-target="exemplos"><strong>Exemplos: 60% e 30%</strong></button>
+<button class="nav" data-search="exemplos: enquadramento aplicação a classificação é da operação, não do contribuinte exemplo c um serviço de educação do anexo ii recebe redução de 60%. a venda de outro bem pela mesma instituição não passa a ter 60% — a lei diz isso expressamente. a classificação é da operação, não um status" data-target="exemplos-enquadramento"><strong>Exemplos: enquadramento</strong></button>
+<button class="nav" data-search="exemplo: custo sistêmico aplicação por que ampliar exceções pressiona a alíquota-padrão atenção valores exclusivamente hipotéticos. não é previsão de arrecadação. etapa valor ilustrativo base econômica toda tributada a 25% r$ 100 milhões → arrecadação bruta de r$ 25 milhões r$ 20 milhões dessa base passam a ter redução de 60% tributação" data-target="exemplo-sistemico"><strong>Exemplo: custo sistêmico</strong></button>
+<button class="nav" data-search="erros conceituais aplicação onze erros que comprometem a leitura do sistema tratar diferenciado, específico e favorecido como sinônimos. dizer que “redução de 60%” significa “alíquota de 60%”. transformar 40% e 70% em faixas gerais de regimes diferenciados. equiparar alíquota zero e isenção quanto aos créditos. presumir que todo serviço de educação," data-target="erros"><strong>Erros conceituais</strong></button>
+<button class="nav" data-search="conexões com as demais aulas aplicação o que esta aula recebe — e o que entrega aula ponto de contato abertura arquitetura do iva dual e regra de uniformidade fato gerador identificação da operação e dos fornecimentos que a compõem base de cálculo arbitramento do art. 13 quando fornecimentos distintos não são especificados (art. 7º, §3º);" data-target="conexoes"><strong>Conexões com as demais aulas</strong></button>
+<button class="nav" data-search="cinco mensagens finais aplicação o que precisa permanecer depois da aula uniformidade é a regra; diferenciação precisa de autorização constitucional e disciplina nacional — e tem contrapartida na alíquota de referência. regime diferenciado, regime específico e regime favorecido são categorias distintas; o percentual não classifica. redução de 60% significa aplicar 40%" data-target="encerramento"><strong>Cinco mensagens finais</strong></button>
+</nav><main class="viewport"><article class="screen active" data-label="AULA 06 · CAPA" id="capa"><div class="content">
+<div class="cover"><div class="cover-left"><div class="big06">06</div><div class="line"></div>
+<div class="label">Prazos da Reforma · REFORMA TRIBUTÁRIA</div><div class="mini">O benefício não decorre do setor: decorre do enquadramento da operação nos requisitos legais.</div></div>
+<div class="cover-right"><div class="course">Aula 06</div><h1>Regimes diferenciados: enquadramento, sistema e aplicação</h1><div class="subtitle">Critérios de enquadramento, custo sistêmico das exceções, transição e aplicação</div><div class="credits">Diego Manoel Ribeiro Secchin<br/>Auditor Fiscal da Receita Estadual do Maranhão<br/>MBA em Direito Tributário<br/>Integrante do Grupo de Trabalho 75 — Normas Gerais IBS/CBS</div>
+<div><span class="pill">Diego Secchin</span></div></div></div></div></article><article class="screen" data-label="AULA 06 · MAPA" id="mapa"><div class="content"><div class="eyebrow">Mapa da aula</div><h2>O caminho da aula</h2>
+<p class="map-intro">Começamos pelas famílias de bens e serviços e pelos critérios que decidem o enquadramento. Depois, o custo sistêmico das exceções e a transição. Por fim, jurisprudência, exemplos e aplicação.</p><div class="map-grid"><div class="map-card"><h3>Enquadramento</h3><button data-target="familias">Famílias de bens e serviços</button><button data-target="listas">Listas, NCM, NBS e requisitos</button><button data-target="versionaveis">Anexos e listas versionáveis</button><button data-target="fazenda">Riscos fazendários</button><button data-target="motor">Motor de regras e regulamentação</button></div>
+<div class="map-card"><h3>Sistema</h3><button data-target="beneficios">Benefícios do sistema anterior</button><button data-target="beneficios-transicao">Os benefícios antigos em 2026</button><button data-target="referencia">Impacto sobre a alíquota de referência</button><button data-target="avaliacao">Revisão periódica das exceções</button><button data-target="transicao">Transição 2026–2033</button><button data-target="veiculos">Automóveis de PcD, TEA e taxistas</button><button data-target="juris">STF e veículos PcD/TEA</button></div>
+<div class="map-card"><h3>Aplicação</h3><button data-target="exemplos">Exemplos: 60% e 30%</button><button data-target="exemplos-enquadramento">Exemplos: enquadramento</button><button data-target="exemplo-sistemico">Exemplo: custo sistêmico</button><button data-target="erros">Erros conceituais</button><button data-target="conexoes">Conexões com as demais aulas</button><button data-target="encerramento">Cinco mensagens finais</button></div>
+</div></div></article><article class="screen dense" data-label="AULA 06 · Famílias de bens e serviços" id="familias"><div class="content"><div class="eyebrow">Principais contemplados</div><h2>Ensinar famílias jurídicas, não anexos</h2>
+<p>Anexos não se decoram. O que importa é reconhecer a <strong>família jurídica</strong> e o critério que a delimita:</p>
+<div class="table-wrap"><table><thead><tr><th>Família</th><th>O que decide o enquadramento</th></tr></thead><tbody><tr><td>Educação e saúde</td><td>Serviço relacionado no anexo e classificado na NBS</td></tr><tr><td>Dispositivos médicos e de acessibilidade</td><td>Anexo, NCM/SH e regularização; em alguns casos, o adquirente</td></tr><tr><td>Medicamentos</td><td>Registro sanitário, finalidade, adquirente e lista vigente</td></tr><tr><td>Alimentos, higiene e hortifrúti</td><td>Anexos específicos por NCM/SH</td></tr><tr><td>Produtos <em>in natura</em></td><td>Ausência de industrialização e de embalagem de apresentação</td></tr><tr><td>Insumos agropecuários e aquícolas</td><td>Anexo e registro no MAPA quando exigido</td></tr><tr><td>Cultura, audiovisual e eventos</td><td>Produção nacional e autoria ou interpretação majoritariamente brasileiras</td></tr><tr><td>Comunicação institucional</td><td>Adquirente: só a administração pública</td></tr><tr><td>Esporte</td><td>Educação desportiva e clubes filiados</td></tr><tr><td>Soberania e segurança</td><td>Administração pública adquirente ou sociedade com sócio brasileiro relevante</td></tr></tbody></table></div>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> Ciência, tecnologia e inovação entram por mais de uma porta: profissões científicas fiscalizadas por conselho no art. 127; eventos acadêmicos e científicos no art. 139, IV; P&amp;D de ICT sem fins lucrativos na alíquota zero do art. 156. <strong>Não há uma única “isenção de inovação”.</strong></p>
+</div></article><article class="screen" data-label="AULA 06 · Listas, NCM, NBS e requisitos" id="listas"><div class="content"><div class="eyebrow">Enquadramento</div><h2>O novo problema fiscal é classificatório</h2>
+<span class="nucleus">NÚCLEO</span>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> O novo sistema substitui boa parte da fragmentação política dos benefícios por uma <strong>grande complexidade classificatória nacional</strong>.</p>
+<p>O benefício não decorre do nome comercial do produto, do setor ou do CNAE. O enquadramento pode exigir, ao mesmo tempo:</p>
+<ul><li>NCM/SH para bens e NBS para serviços;</li><li>natureza jurídica do serviço;</li><li>registro ou regularização perante Anvisa, MAPA ou outro órgão;</li><li>condição do adquirente e condição do fornecedor;</li><li>conselho profissional e composição societária;</li><li>finalidade do produto, nacionalidade da produção e forma de processamento;</li><li>autorização pública ou enquadramento em projeto específico;</li><li>inclusão em lista legal ou ato periódico vigente.</li></ul>
+<p><strong>Reduções não se acumulam</strong> só porque duas descrições legais parecem incidir: sem previsão expressa, prevalece a maior redução, e a redução a zero precede os demais institutos. <span class="legal-pill">LC 214/2025, art. 7º-A</span></p>
+</div></article><article class="screen dense" data-label="AULA 06 · Anexos e listas versionáveis" id="versionaveis"><div class="content"><div class="eyebrow">Atualização</div><h2>Anexos e listas são conteúdo versionável</h2>
+<span class="nucleus">NÚCLEO</span>
+<div class="table-wrap"><table><thead><tr><th>Lista</th><th>Revisão</th><th>Dispositivo</th></tr></thead><tbody><tr><td>Dispositivos médicos (Anexo IV) e de acessibilidade (Anexo V)</td><td>A cada 120 dias, só para incluir itens novos com as mesmas finalidades</td><td><span class="legal-pill">arts. 131, §2º, e 132, §2º</span></td></tr><tr><td>Nutrição enteral e fórmulas (Anexo VI)</td><td>A cada 120 dias, só inclusão</td><td><span class="legal-pill">art. 134</span></td></tr><tr><td>Insumos agropecuários (Anexo IX)</td><td>A cada 120 dias, inclusive produtos para defensivos</td><td><span class="legal-pill">art. 138, §10</span></td></tr><tr><td>Medicamentos com alíquota zero</td><td>Lista divulgada a cada 120 dias</td><td><span class="legal-pill">art. 146, §3º</span></td></tr><tr><td>Emergência de saúde pública</td><td>Inclusão a qualquer tempo, limitada ao período</td><td><span class="legal-pill">arts. 144, §3º, e 146, §4º</span></td></tr><tr><td>Percentuais de crédito presumido</td><td>Anualmente, até setembro, para o ano seguinte</td><td><span class="legal-pill">arts. 168, §4º, e 169, §4º</span></td></tr></tbody></table></div>
+<p>Essas revisões periódicas dispensam a trava de compensação prévia da referência <strong>desde que</strong>, somadas a cada período, não elevem em mais de <strong>0,02 ponto percentual</strong> a referência da CBS, a estadual ou a municipal do IBS. <span class="legal-pill">LC 214/2025, art. 126, §3º</span></p>
+<p><strong>A versão aplicável é a vigente na data da operação.</strong> A camada conjunta de 2026 inclui a Portaria Conjunta MF/CGIBS nº 7, de 30/04/2026, e os Atos Conjuntos RFB/CGIBS nº 2 a 6/2026.</p>
+<p><span class="seal attention">ATENÇÃO</span> Ausência de um ato periódico na página oficial consultada não equivale a conclusão categórica de que ele não existe.</p>
+</div></article><article class="screen dense" data-label="AULA 06 · Riscos fazendários" id="fazenda"><div class="content"><div class="eyebrow">Administração Tributária</div><h2>Fiscalização: menos concessão local, mais controle de enquadramento</h2>
+<span class="nucleus">NÚCLEO</span>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> A mudança relevante é a passagem de um problema predominantemente federativo de concessão de benefícios para <strong>um problema nacional de enquadramento, dados e parametrização</strong>.</p>
+<div class="table-wrap"><table><thead><tr><th>Risco</th><th>Ponto de controle</th></tr></thead><tbody><tr><td>NCM/NBS incorreto</td><td>Confronto entre item, descrição, cadastro e lista legal vigente</td></tr><tr><td>Lista desatualizada</td><td>Versionamento normativo e data de efeito</td></tr><tr><td>Tratamento do componente aplicado à operação inteira</td><td>Segregação item a item e fornecimentos múltiplos (art. 7º)</td></tr><tr><td>Desconsideração de adquirente ou fornecedor</td><td>Cadastro, habilitação e qualificação do sujeito</td></tr><tr><td>Redução profissional por sociedade sem os requisitos</td><td>Sócios, participações e atividades (art. 127, §1º, II)</td></tr><tr><td>Zero onde a hipótese só permite 60%</td><td>Finalidade, adquirente e lista (arts. 133 e 146)</td></tr><tr><td>Crédito presumido sem documento ou pagamento</td><td>DF-e do adquirente e prova do pagamento (art. 126, §5º)</td></tr><tr><td>Dupla aplicação de reduções</td><td>Motor de regras compatível com o art. 7º-A</td></tr><tr><td>Regra temporal incorreta</td><td>Parâmetros por competência e fase de transição</td></tr></tbody></table></div>
+<p>A administração tributária estadual ou distrital do domicílio e a RFB reconhecem, previamente, o direito à alíquota zero na compra de automóveis. <span class="legal-pill">LC 214/2025, art. 153</span></p>
+<p>Dúvida de enquadramento é matéria típica de consulta. Pela norma geral do CTN, a solução de consulta e os pareceres vinculam o órgão que os emitiu, e a solução produz efeitos exclusivamente para o consulente. <span class="legal-pill">CTN, art. 107, §§2º e 3º, na redação da LC 236/2026</span></p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> A aplicação dessa norma geral às consultas sobre enquadramento no IBS e na CBS é leitura conjunta das duas leis.</p>
+</div></article><article class="screen dense" data-label="AULA 06 · Motor de regras e regulamentação" id="motor"><div class="content"><div class="eyebrow">Tecnologia e regulamentação</div><h2>O motor tributário não pode operar com “setor = alíquota”</h2>
+<p>Muitos regimes exigem <strong>matrizes condicionais</strong>. Um dispositivo médico do Anexo IV tem 60% na venda comum e zero na venda ao SUS; um medicamento depende de registro, finalidade e lista; um serviço escolar só recebe redução se for o serviço listado; uma sociedade profissional depende da estrutura societária.</p>
+<p>A lei exige cadastro com identificação única e documento fiscal eletrônico nas operações abrangidas. E a camada infralegal é móvel:</p>
+<ul><li>Regulamento do IBS: Resolução CGIBS nº 6, de 30/04/2026; alterado pela <strong>Resolução CGIBS nº 13, de 22/07/2026</strong>, que adiou para 1º/01/2027 dispositivos sobre pessoas físicas contribuintes e produtores rurais.</li><li>Regulamento da CBS: Decreto nº 12.955/2026.</li><li>Ato Conjunto RFB/CGIBS nº 2, de 27/05/2026: manual de integração da plataforma do split payment.</li><li>Ato Conjunto RFB/CGIBS nº 3, de 19/06/2026: documentação técnica da Declaração de Regimes Específicos (DeRE).</li></ul>
+<p>A harmonização é mandamento constitucional: o CGIBS edita regulamento único e uniformiza a interpretação e a aplicação da legislação do IBS <span class="legal-pill">CF, art. 156-B, caput, I</span>, com compartilhamento de informações fiscais e soluções integradas entre CGIBS, administração tributária da União e PGFN. <span class="legal-pill">CF, art. 156-B, §§6º e 7º</span></p>
+<p>No plano do CTN, as Fazendas podem compartilhar, por convênio, fiscalização, lançamento, cobrança e estrutura de processo administrativo fiscal. <span class="legal-pill">CTN, art. 199-A, na redação da LC 236/2026</span></p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> É essa norma geral que dá moldura expressa ao ambiente compartilhado de fiscalização entre as administrações do IBS e da CBS.</p>
+</div></article><article class="screen" data-label="AULA 06 · Benefícios do sistema anterior" id="beneficios"><div class="content"><div class="eyebrow">Comparação</div><h2>Do benefício local à exceção nacional</h2>
+<p>No ICMS, o modelo histórico admite isenções, reduções de base, créditos presumidos e outros favores, condicionados ao sistema de convênios <span class="legal-pill">LC 24/1975</span>; a remissão e a reinstituição de benefícios estaduais foram tratadas depois <span class="legal-pill">LC 160/2017</span>.</p>
+<p>No ISS, a alíquota mínima de 2% restringiu incentivos capazes de produzir carga inferior ao piso, com exceções legais. <span class="legal-pill">LC 116/2003, com a LC 157/2016</span> Ainda assim, cada ente tinha legislação e política fiscal próprias.</p>
+<span class="nucleus">NÚCLEO</span>
+<p>O IBS muda qualitativamente essa lógica: benefícios fora das hipóteses constitucionais são vedados <span class="legal-pill">CF, art. 156-A, §1º, X</span> e os regimes diferenciados precisam ser nacionalmente uniformes. <strong>O ente não pode, por decisão autônoma, criar “IBS reduzido para o setor X” para atrair atividade econômica.</strong></p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> Isso reduz uma das fontes clássicas de guerra fiscal. Não significa que desapareceram fundos, tratamentos regionais ou todas as formas de política fiscal do sistema brasileiro.</p>
+</div></article><article class="screen" data-label="AULA 06 · Os benefícios antigos em 2026" id="beneficios-transicao"><div class="content"><div class="eyebrow">Coexistência</div><h2>Os benefícios de ICMS e ISS não acabaram em 2026</h2>
+<p>Seria incorreto afirmar que os benefícios antigos desapareceram com o início do IBS e da CBS. Entre 2029 e 2032, as alíquotas de ICMS e ISS são reduzidas gradualmente, com <strong>redução proporcional dos benefícios ou incentivos</strong> ainda existentes. <span class="legal-pill">ADCT, art. 128, I a IV</span></p>
+<p>Os tributos antigos são extintos a partir de 2033. <span class="legal-pill">ADCT, art. 129</span></p>
+<p>A EC 132 criou, ainda, mecanismo de compensação de benefícios fiscais de ICMS qualificados.</p>
+
+<p><strong>Coexistência e transição precisam ser separadas do desenho permanente.</strong> Até 2032, o mesmo contribuinte pode conviver com benefício de ICMS em redução e regime diferenciado de IBS.</p>
+</div></article><article class="screen" data-label="AULA 06 · Impacto sobre a alíquota de referência" id="referencia"><div class="content"><div class="eyebrow">Sistema</div><h2>Exceções têm custo sistêmico</h2>
+<span class="nucleus">NÚCLEO</span>
+<p>A Constituição e a lei complementar mandam considerar os regimes diferenciados na calibragem das alíquotas de referência. <span class="legal-pill">EC 132/2023, art. 9º, caput</span><span class="legal-pill">CF, art. 156-A, §§9º e 11</span><span class="legal-pill">LC 214/2025, art. 126, caput</span></p>
+<p>No cálculo, a receita das operações com redução de 60% e com redução de 30% entra discriminada, e a de cada regime específico, em separado. <span class="legal-pill">LC 214/2025, art. 351, I, “b” e “c”, e II</span></p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> Mantidas as demais variáveis, quanto maior a parcela da base tributada com redução ou a zero, maior tende a ser a alíquota-padrão necessária para a mesma arrecadação. A relação é robusta, mas <strong>não autoriza dizer que cada novo benefício eleva a referência em proporção direta e conhecida</strong>: comportamento econômico, composição da base, créditos, inadimplência e transição interferem.</p>
+<p><span class="seal attention">ATENÇÃO</span> <strong>Redução percentual da alíquota não é redução percentual da carga.</strong> Com redução de 60%, aplica-se 40% da alíquota-padrão. Isso não significa preço 60% menor ao consumidor: a carga final depende de cadeia, créditos, margens e repasse — por isso a lei condiciona a redução dos medicamentos à repercussão nos preços.</p>
+</div></article><article class="screen" data-label="AULA 06 · Revisão periódica das exceções" id="avaliacao"><div class="content"><div class="eyebrow">Governança das exceções</div><h2>Regimes diferenciados também entram em revisão</h2>
+<p>A Constituição submete os regimes diferenciados a <strong>avaliação quinquenal de custo-benefício</strong>, que deve examinar também o impacto na igualdade entre homens e mulheres; a lei pode fixar transição para a alíquota-padrão sem a trava do percentual fechado. <span class="legal-pill">EC 132/2023, art. 9º, §§10 e 11</span></p>
+<p>A LC 214/2025 concretiza a avaliação para a cesta básica, os regimes diferenciados e os regimes específicos, com análise de eficiência, eficácia e efetividade. <span class="legal-pill">LC 214/2025, art. 475</span></p>
+<p><span class="seal attention">ATENÇÃO</span> O parâmetro de 26,5% não é “a alíquota vigente do IVA” nem teto constitucional automático. É <strong>gatilho legislativo</strong>: se a soma estimada superar 26,5% na avaliação quinquenal com dados de 2030, exige-se projeto de lei complementar propondo medidas de redução. <span class="legal-pill">LC 214/2025, art. 475, §§9º e 11</span></p>
+<p>O detalhamento do gatilho está na aula de alíquotas de referência.</p>
+</div></article><article class="screen dense" data-label="AULA 06 · Transição 2026–2033" id="transicao"><div class="content"><div class="eyebrow">Regras de transição</div><h2>As reduções acompanham as alíquotas de cada fase</h2>
+<div class="table-wrap"><table><thead><tr><th>Período</th><th>Regra</th><th>Dispositivo</th></tr></thead><tbody><tr><td>2026</td><td>IBS à <strong>alíquota estadual de 0,1%</strong> e CBS a 0,9%. As alíquotas se aplicam com a respectiva redução nos regimes diferenciados; não se aplicam ao Simples Nacional; nos regimes específicos, observam as bases próprias, exceto combustíveis e biocombustíveis.</td><td><span class="legal-pill">ADCT, art. 125, caput</span><span class="legal-pill">LC 214/2025, arts. 343, 346 e 348, III</span></td></tr><tr><td>2026</td><td>Dispensa do recolhimento para quem cumprir as obrigações acessórias.</td><td><span class="legal-pill">ADCT, art. 125, §4º</span><span class="legal-pill">LC 214/2025, art. 348, §1º</span></td></tr><tr><td>2027–2028</td><td>IBS a 0,05% estadual e 0,05% municipal. CBS reduzida em 0,1 ponto percentual — <strong>proporcionalmente</strong> nas operações com alíquota reduzida dos regimes diferenciados.</td><td><span class="legal-pill">ADCT, art. 127</span><span class="legal-pill">LC 214/2025, art. 347, caput e §1º, I</span></td></tr><tr><td>2029–2032</td><td>Substituição gradual de ICMS e ISS pelo IBS, com redução proporcional dos benefícios antigos. Créditos presumidos de IBS sobre resíduos sobem de 1,3% a 5,2%.</td><td><span class="legal-pill">ADCT, art. 128</span><span class="legal-pill">LC 214/2025, art. 170, §2º</span></td></tr><tr><td>2033</td><td>Extinção de ICMS e ISS. Crédito presumido de IBS sobre resíduos chega a 13%.</td><td><span class="legal-pill">ADCT, art. 129</span></td></tr></tbody></table></div>
+<p>As reduções dos regimes diferenciados <strong>são aplicadas sobre as alíquotas-padrão pertinentes em cada momento</strong>; não são percentuais autônomos desligados da transição. E, na devolução ou no cancelamento, aplica-se a mesma alíquota cobrada na operação original. <span class="legal-pill">LC 214/2025, art. 17</span></p>
+<p>Por isso 2026 tem importância operacional muito superior ao seu impacto arrecadatório: é o ano em que classificação e parametrização começam a rodar.</p>
+</div></article><article class="screen dense" data-label="AULA 06 · Automóveis de PcD, TEA e taxistas" id="veiculos"><div class="content"><div class="eyebrow">Alíquota zero com requisitos</div><h2>Automóveis: a alíquota zero mais regulada do capítulo</h2>
+<div class="table-wrap"><table><thead><tr><th>Elemento</th><th>Regra</th><th>Dispositivo</th></tr></thead><tbody><tr><td>Bem</td><td>Automóvel de passageiros de fabricação nacional, com no mínimo quatro portas</td><td><span class="legal-pill">art. 149, caput</span></td></tr><tr><td>Taxista</td><td>Condutor autônomo titular de autorização, permissão ou concessão; veículo elétrico ou de até 2.000 cm³ com combustível renovável, flex ou híbrido</td><td><span class="legal-pill">art. 149, I, e §2º, I</span></td></tr><tr><td>Pessoa com deficiência ou TEA</td><td>Preço ao consumidor até R$ 200 mil, benefício limitado a operação de R$ 100 mil, com atualização anual pela Tabela Fipe só para ampliar</td><td><span class="legal-pill">art. 149, II, e §§2º, II, e 6º</span></td></tr><tr><td>Comprovação</td><td>Laudo de serviço público de saúde, de serviço privado do SUS ou do Detran e clínicas credenciadas, estas solidárias em caso de laudo fraudulento</td><td><span class="legal-pill">art. 151</span></td></tr><tr><td>Intervalo</td><td>Dois anos para taxistas; três anos para pessoas com deficiência ou TEA; a qualquer tempo em perda total, furto ou roubo</td><td><span class="legal-pill">art. 152</span></td></tr><tr><td>Reconhecimento</td><td>Prévio, pela administração tributária estadual ou distrital do domicílio e pela RFB</td><td><span class="legal-pill">art. 153</span></td></tr><tr><td>Alienação antecipada</td><td>O alienante paga os tributos dispensados, com multa e juros, salvo seguradora, falecimento ou alienação fiduciária</td><td><span class="legal-pill">art. 155</span></td></tr></tbody></table></div>
+<p>Acessórios opcionais que não sejam equipamento original são tributados normalmente. <span class="legal-pill">art. 154</span></p>
+</div></article><article class="screen dense" data-label="AULA 06 · STF e veículos PcD/TEA" id="juris"><div class="content"><div class="eyebrow">Jurisprudência</div><h2>O texto visível da lei não basta: ADIs 7779 e 7790</h2>
+<div class="table-wrap"><table><thead><tr><th>Dado</th><th>Conteúdo</th></tr></thead><tbody><tr><td>Ações</td><td>ADI 7779 e ADI 7790, julgadas em conjunto</td></tr><tr><td>Órgão e relator</td><td>Plenário do STF; relator Ministro Alexandre de Moraes</td></tr><tr><td>Julgamento</td><td>3 de agosto de 2026, por unanimidade</td></tr><tr><td>Autores</td><td>ADI 7779: Instituto Nacional de Direitos da Pessoa com Deficiência Oceano Azul. ADI 7790: Associação Nacional de Apoio às Pessoas com Deficiência (ANAPCD)</td></tr><tr><td>Resultado principal</td><td>Afastadas as expressões “severa ou profunda” (art. 149, II, “b”), “de nível moderado ou grave” (art. 149, II, “c”) e “grau moderado ou grave” (art. 150, §1º)</td></tr></tbody></table></div>
+<span class="nucleus">NÚCLEO</span>
+<p>Fundamento: a Constituição reduziu a zero as alíquotas na aquisição de automóveis por pessoas com deficiência ou TEA <strong>sem graduar os beneficiários</strong> <span class="legal-pill">EC 132/2023, art. 9º, §3º, II, “d”</span>; a lei complementar podia disciplinar requisitos, não excluir, de forma abstrata, pessoas com deficiência leve e autistas de nível de suporte 1.</p>
+<p><span class="seal attention">ATENÇÃO</span> O texto consolidado da LC 214 ainda exibe as expressões afastadas pelo STF. <strong>O texto literal visível não pode ser apresentado isoladamente como direito vigente.</strong></p>
+
+</div></article><article class="screen" data-label="AULA 06 · Exemplos: 60% e 30%" id="exemplos"><div class="content"><div class="eyebrow">Exemplos numéricos</div><h2>A conta inversa evita o erro mais comum</h2>
+<p><span class="seal attention">ATENÇÃO</span> Alíquota-padrão combinada de <strong>25%</strong>, exclusivamente hipotética, usada só para o cálculo.</p>
+<div class="table-wrap"><table><thead><tr><th>Exemplo</th><th>Cálculo</th><th>Resultado</th></tr></thead><tbody><tr><td><strong>A — redução de 60%</strong></td><td>Restam 40% da alíquota: 25% × 40%</td><td><strong>10%</strong>. Em operação de R$ 1.000, débito ilustrativo de R$ 100, antes dos créditos</td></tr><tr><td><strong>B — redução de 30%</strong></td><td>Restam 70% da alíquota: 25% × 70%</td><td><strong>17,5%</strong>. Em R$ 1.000, débito ilustrativo de R$ 175</td></tr></tbody></table></div>
+<p>No exemplo A, a operação <strong>não</strong> terá alíquota de 15%. No B, o profissional <strong>não</strong> paga “alíquota de 30%”.</p>
+</div></article><article class="screen" data-label="AULA 06 · Exemplos: enquadramento" id="exemplos-enquadramento"><div class="content"><div class="eyebrow">Exemplos de enquadramento</div><h2>A classificação é da operação, não do contribuinte</h2>
+<h3>Exemplo C</h3>
+<p>Um serviço de educação do Anexo II recebe redução de 60%. A venda de outro bem pela mesma instituição <strong>não</strong> passa a ter 60% — a lei diz isso expressamente. A classificação é da operação, não um status tributário geral da escola.</p>
+<h3>Exemplo D</h3>
+<p>Um medicamento para hipertensão vendido em farmácia a consumidor, sem enquadramento em nenhuma finalidade do art. 146, tem redução de 60%. O mesmo medicamento vendido a um hospital público tem alíquota zero. <strong>O produto é o mesmo; o adquirente mudou o tratamento.</strong></p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> No exemplo D, “doenças cardiovasculares” do art. 146 pode alcançar anti-hipertensivos conforme o registro sanitário e a lista vigente: o exemplo supõe um produto fora da lista, para isolar o efeito do adquirente.</p>
+</div></article><article class="screen" data-label="AULA 06 · Exemplo: custo sistêmico" id="exemplo-sistemico"><div class="content"><div class="eyebrow">Exemplo sistêmico</div><h2>Por que ampliar exceções pressiona a alíquota-padrão</h2>
+<p><span class="seal attention">ATENÇÃO</span> Valores exclusivamente hipotéticos. Não é previsão de arrecadação.</p>
+<div class="table-wrap"><table><thead><tr><th>Etapa</th><th>Valor ilustrativo</th></tr></thead><tbody><tr><td>Base econômica toda tributada a 25%</td><td>R$ 100 milhões → arrecadação bruta de R$ 25 milhões</td></tr><tr><td>R$ 20 milhões dessa base passam a ter redução de 60%</td><td>Tributação do bloco cai de R$ 5 milhões para R$ 2 milhões</td></tr><tr><td>Diferença</td><td><strong>R$ 3 milhões</strong></td></tr></tbody></table></div>
+<p>Para arrecadar o mesmo, a alíquota-padrão sobre o restante tende a subir. É o mecanismo do art. 9º da EC 132 e do art. 156-A, §9º, visto em números.</p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> O exemplo ignora créditos, elasticidades, inadimplência e mudanças de comportamento. Mostra a direção do efeito, não sua medida.</p>
+</div></article><article class="screen" data-label="AULA 06 · Erros conceituais" id="erros"><div class="content"><div class="eyebrow">Aplicação</div><h2>Onze erros que comprometem a leitura do sistema</h2>
+<ol><li>Tratar diferenciado, específico e favorecido como sinônimos.</li><li>Dizer que “redução de 60%” significa “alíquota de 60%”.</li><li>Transformar 40% e 70% em faixas gerais de regimes diferenciados.</li><li>Equiparar alíquota zero e isenção quanto aos créditos.</li><li>Presumir que todo serviço de educação, saúde ou todo medicamento é automaticamente beneficiado.</li><li>Ignorar NCM, NBS, registros, sujeito, finalidade e listas vigentes.</li><li>Acumular reduções sem previsão legal.</li><li>Tratar todo transporte intermunicipal como isento.</li><li>Afirmar que todos os benefícios de ICMS e ISS desapareceram em 2026.</li><li>Tratar 26,5% como alíquota já definida.</li><li>Dizer “IBS de 0,1%” sem qualificar como alíquota estadual.</li></ol>
+</div></article><article class="screen" data-label="AULA 06 · Conexões com as demais aulas" id="conexoes"><div class="content"><div class="eyebrow">Integração</div><h2>O que esta aula recebe — e o que entrega</h2>
+<div class="table-wrap"><table><thead><tr><th>Aula</th><th>Ponto de contato</th></tr></thead><tbody><tr><td>Abertura</td><td>Arquitetura do IVA dual e regra de uniformidade</td></tr><tr><td>Fato gerador</td><td>Identificação da operação e dos fornecimentos que a compõem</td></tr><tr><td>Base de cálculo</td><td>Arbitramento do art. 13 quando fornecimentos distintos não são especificados (art. 7º, §3º); glosas médicas fora da base (art. 130)</td></tr><tr><td>Alíquotas de referência</td><td>Custo sistêmico das exceções, categorias de receita do art. 351 e gatilho de 26,5%</td></tr><tr><td>Monofasia dos combustíveis</td><td>Regime específico sem alíquota percentual: as reduções dos regimes diferenciados não o alcançam</td></tr><tr><td>Créditos e split payment</td><td>Zero × isenção, créditos presumidos e manutenção de créditos</td></tr><tr><td>Imposto Seletivo</td><td>O IS não incide sobre o rol de redução de 60% (EC 132, art. 9º, §9º)</td></tr></tbody></table></div>
+<p>Para evitar sobreposição, esta aula usa a alíquota de referência apenas para explicar o custo das exceções, e usa créditos apenas para distinguir zero, isenção e crédito presumido.</p>
+</div></article><article class="screen" data-label="AULA 06 · Cinco mensagens finais" id="encerramento"><div class="content"><div class="eyebrow">Síntese</div><h2>O que precisa permanecer depois da aula</h2>
+<div class="closing-box"><ol><li>Uniformidade é a regra; diferenciação precisa de autorização constitucional e disciplina nacional — e tem contrapartida na alíquota de referência.</li><li>Regime diferenciado, regime específico e regime favorecido são categorias distintas; o percentual não classifica.</li><li>Redução de 60% significa aplicar 40% da alíquota-padrão; redução de 30% significa aplicar 70%.</li><li>O enquadramento depende da operação, do adquirente e dos requisitos legais, não do setor do contribuinte.</li><li>Alíquota zero mantém créditos; isenção os anula. Débito zero não é efeito zero.</li></ol>
+</div>
+</div></article></main></div>
+<footer class="footer"><span class="counter" id="counter">1 / 20</span><nav class="course-pagination" aria-label="Aulas do curso"><a href="../aula-05/">← Aula anterior</a><a href="../">Todas as aulas</a><a href="../aula-07/">Próxima aula →</a></nav><div class="spacer"></div><div class="course-buttons"><button aria-label="Anterior" id="prev">←</button><button aria-label="Próximo" id="next">→</button></div></footer>
+</div>
+<script>
+const screens=[...document.querySelectorAll('.screen')];
+const navs=[...document.querySelectorAll('.nav')];
+const counter=document.getElementById('counter'), crumb=document.getElementById('crumb');
+const index=document.getElementById('index'), drawer=document.getElementById('drawer')||{classList:{toggle(){},remove(){},add(){}}};
+let current=0;
+function showById(id){
+  const i=screens.findIndex(s=>s.id===id); if(i<0)return;
+  screens.forEach(s=>s.classList.remove('active')); navs.forEach(n=>n.classList.remove('active'));
+  screens[i].classList.add('active'); current=i;
+  const nav=navs.find(n=>n.dataset.target===id); if(nav){nav.classList.add('active'); nav.scrollIntoView({block:'nearest'});}
+  counter.textContent=(i+1)+' / '+screens.length; crumb.textContent=screens[i].dataset.label||'AULA 06';
+  index.classList.remove('open');
+}
+navs.forEach(n=>n.addEventListener('click',()=>showById(n.dataset.target)));
+document.querySelectorAll('[data-target]').forEach(b=>{ if(!b.classList.contains('nav')) b.addEventListener('click',()=>showById(b.dataset.target));});
+document.getElementById('prev').onclick=()=>showById(screens[Math.max(0,current-1)].id);
+document.getElementById('next').onclick=()=>showById(screens[Math.min(screens.length-1,current+1)].id);
+document.getElementById('mapbtn').onclick=()=>showById('mapa');
+var _sb=document.getElementById('statebtn'); if(_sb) _sb.onclick=()=>drawer.classList.toggle('open');
+document.getElementById('menubtn').onclick=()=>index.classList.toggle('open');
+document.getElementById('search').addEventListener('input',e=>{
+ const q=e.target.value.toLowerCase().trim();
+ navs.forEach(n=>n.style.display=(!q||n.dataset.search.includes(q)||n.innerText.toLowerCase().includes(q))?'block':'none');
+});
+document.addEventListener('keydown',e=>{
+ if(e.key==='ArrowRight') document.getElementById('next').click();
+ if(e.key==='ArrowLeft') document.getElementById('prev').click();
+ if(e.key==='Escape'){drawer.classList.remove('open');index.classList.remove('open');}
+});
+showById('capa');
+</script>
+<script src="../curso.js"></script><style id="v10-sistema">
+/* v10 · sistema único de cores nas páginas próprias dos guias e do curso. Só usa variáveis de /assets/cores.css. */
+main a:not([class]),article a:not([class]),section a:not([class]),.wrap a:not([class]){color:var(--pr-link);text-decoration:underline;text-underline-offset:.15em}
+main a:not([class]):visited,article a:not([class]):visited,section a:not([class]):visited,.wrap a:not([class]):visited{color:var(--pr-link-visitado)}
+main a:not([class]):hover,article a:not([class]):hover,section a:not([class]):hover{color:var(--pr-link-hover)}
+.top a,.top a:visited{color:var(--pr-cab-texto)}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--pr-foco)!important;outline-offset:2px!important}
+.cover .course{color:var(--pr-escuro-destaque)}
+.path-no{color:var(--pr-suave)}
+
+</style>
+</body></html>

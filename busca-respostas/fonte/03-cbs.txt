@@ -1,0 +1,82 @@
+# Categoria: CBS. Fonte: glossário, Reforma News e especiais da CBS do site.
+
+id: cbs-001
+pergunta: O que é a CBS?
+variacoes: O que significa CBS? | O que é a contribuição sobre bens e serviços? | Qual o conceito de CBS? | Explique a CBS | CBS o que é?
+palavras-chave: cbs; contribuição sobre bens e serviços; pis; cofins; ipi; união; receita federal; iva dual
+siglas: CBS
+categoria: cbs
+tema: CBS
+resposta-curta: A CBS é a contribuição federal que substitui PIS, Cofins e parte do IPI na tributação do consumo. É de competência da União, administrada pela Receita Federal, e forma com o IBS o IVA dual brasileiro.
+base-legal: CF, art. 195, V (EC 132/2023); LC 214/2025
+pagina: /glossario
+ancora: cbs-contribuicao-sobre-bens-e-servicos
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2027-02-15
+relacionadas: vig-002; cbs-002; ibs-001
+---
+id: cbs-002
+pergunta: Qual a alíquota da CBS em 2027?
+variacoes: Qual a alíquota da CBS? | Quanto é a CBS em 2027? | Qual o percentual da CBS em 2027? | Quanto vai ser a alíquota da CBS? | Qual a alíquota de referência da CBS em 2027? | Alíquota CBS 2027
+palavras-chave: cbs; alíquota; 2027; referência; tcu; 11,3%; senado; proposta
+siglas: CBS; TCU
+categoria: cbs
+tema: CBS
+resposta-curta: O TCU calculou, em 28 de outubro de 2026, a alíquota de referência da CBS para 2027 em 11,3% (11,3468% antes do arredondamento). Esse percentual é uma proposta: a alíquota definitiva é a que o Senado fixar por resolução.
+resposta-completa: Se a fixação não ocorrer até 22 de dezembro de 2026, vale provisoriamente a alíquota calculada pelo TCU. Em 2026, a alíquota-teste da CBS é de 0,9%.
+base-legal: LC 214/2025, art. 349, § 2º; processo TC 006.529/2026-7
+pagina: /radar-da-reforma
+ancora: radar-056
+estado: proposta
+verificado-em: 2026-11-17
+revisar-em: 2026-12-23
+relacionadas: cbs-003; cbs-004; cbs-005; ibs-006
+---
+id: cbs-003
+pergunta: Como o TCU calculou a alíquota da CBS?
+variacoes: Como foi calculada a alíquota da CBS? | Qual a metodologia da alíquota de referência da CBS? | Como se chegou a 11,3% de CBS? | De onde vem o percentual da CBS? | Como funciona o cálculo da alíquota da CBS?
+palavras-chave: cbs; cálculo; tcu; metodologia; 4,9861%; pib; pis; cofins; ipi; iof; 2012; 2021
+siglas: CBS; TCU
+categoria: cbs
+tema: CBS
+resposta-curta: O TCU buscou preservar a arrecadação de PIS, Cofins, IPI e IOF-Seguros, que somou em média 4,9861% do PIB entre 2012 e 2021. Estimou os débitos e créditos de CBS, ajustou os regimes especiais e considerou as receitas de IS e de IPI residual até atingir essa proporção.
+base-legal: LC 214/2025, art. 14 e arts. 346 a 350
+pagina: /especiais/cbs-2027/
+ancora: t-metodo
+estado: proposta
+verificado-em: 2026-11-17
+revisar-em: 2026-12-23
+relacionadas: cbs-002; cbs-005
+---
+id: cbs-004
+pergunta: O que acontece se o Senado não fixar a alíquota da CBS até 22 de dezembro?
+variacoes: Qual o prazo do Senado para fixar a alíquota da CBS? | E se o Senado não aprovar a alíquota da CBS? | Quando o Senado fixa a alíquota da CBS? | O que vale se o Senado não decidir a alíquota? | Prazo para o Senado fixar a alíquota de referência
+palavras-chave: senado; prazo; 22 de dezembro; alíquota; cbs; resolução; tcu; provisória
+siglas: CBS; TCU
+categoria: prazos
+tema: CBS
+resposta-curta: Se o Senado não fixar a alíquota de referência até 22 de dezembro de 2026, vale provisoriamente a alíquota calculada pelo TCU, que hoje é de 11,3%. Esse valor é proposta do TCU, e a alíquota definitiva é a que o Senado fixar por resolução.
+base-legal: LC 214/2025, art. 349, § 2º
+pagina: /radar-da-reforma
+ancora: radar-057
+estado: proposta
+verificado-em: 2026-11-17
+revisar-em: 2026-12-23
+relacionadas: cbs-002
+---
+id: cbs-005
+pergunta: Qual o redutor das compras públicas na CBS?
+variacoes: Qual o redutor de compras governamentais da CBS? | Quanto é o redutor das compras públicas? | O que é o redutor de 44,16%? | Qual o desconto da CBS nas compras do governo? | Redutor CBS administração pública
+palavras-chave: redutor; compras públicas; compras governamentais; 44,16%; cbs; administração pública; tcu
+siglas: CBS; TCU
+categoria: cbs
+tema: compras governamentais
+resposta-curta: O TCU calculou o redutor das compras públicas em 44,16%, que se aplica à CBS nas aquisições de bens e serviços pela administração pública. Como a alíquota de referência, é proposta ainda sujeita à fixação pelo Senado.
+base-legal: CF, art. 149-C, §§ 1º e 2º (EC 132/2023); LC 214/2025, arts. 472 a 481
+pagina: /radar-da-reforma
+ancora: radar-056
+estado: proposta
+verificado-em: 2026-11-17
+revisar-em: 2026-12-23
+relacionadas: cbs-002; cbs-003

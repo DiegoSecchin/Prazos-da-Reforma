@@ -93,6 +93,14 @@ function marcarHTML(texto,termos,janela){
   if(fim<texto.length)html+='…';
   return html;
 }
+/* Textos do índice que terminam no meio da frase recebem reticências, sem palavra partida. */
+function semCorte(t){
+  t=String(t||'').replace(/\s+$/,'');
+  if(!t||/[.!?:;)\]»"”…]$/.test(t))return t;
+  var k=t.lastIndexOf(' ');
+  if(k>t.length*0.6)t=t.slice(0,k);
+  return t.replace(/[\s,;:.\-\u2013\u2014]+$/,'')+'\u2026';
+}
 function debounce(fn){
   return function(){
     var args=arguments,ctx=this;
@@ -171,10 +179,68 @@ function expandirConsulta(q){
 
 /* ── busca ───────────────────────────────────────────────────────── */
 var cacheBusca={};
+/* Palavra inteira (rodada de 15/10/2026): o Fuse tolera erro de digitação,
+   mas uma palavra curta da busca (até 5 letras) só vale se aparecer inteira
+   no item, no singular ou no plural. Assim "DeRE" não encontra "poderes" e
+   "IS" não encontra "isenção". Palavras de 6 letras ou mais seguem com a
+   tolerância do Fuse. A mesma redução ao singular é usada na busca do topo. */
+var PARADAS_PI={'a':1,'o':1,'as':1,'os':1,'da':1,'de':1,'do':1,'das':1,'dos':1,'e':1,'em':1,'na':1,'no':1,'nas':1,'nos':1,'para':1,'por':1,'com':1,'um':1,'uma':1,'ao':1,'aos':1};
+function singularPI(w){
+  var n=w.length;
+  if(n<=3||/^\d+$/.test(w))return w;
+  if(/[oa]es$/.test(w))return w.slice(0,-3)+'ao';
+  if(n>4&&/ais$/.test(w))return w.slice(0,-2)+'l';
+  if(n>4&&/eis$/.test(w))return w.slice(0,-3)+'el';
+  if(n>4&&/ois$/.test(w))return w.slice(0,-2)+'l';
+  if(/ns$/.test(w))return w.slice(0,-2)+'m';
+  if(/[rz]es$/.test(w))return w.slice(0,-2);
+  if(/s$/.test(w)&&!/(ss|us|is)$/.test(w))return w.slice(0,-1);
+  return w;
+}
+function palavrasPI(t){
+  var out=[];
+  normalizar(t).split(/[^a-z0-9]+/).forEach(function(w){if(w)out.push(w);});
+  (normalizar(t).match(/[a-z0-9]+(?:-[a-z0-9]+)+/g)||[]).forEach(function(h){out.push(h.replace(/-/g,''));});
+  return out;
+}
+function chavesItem(item){
+  if(item._pi)return item._pi;
+  var set={},raw=' ';
+  palavrasPI([item.titulo,item.conteudo,Array.isArray(item.termos)?item.termos.join(' '):(item.termos||''),item.secao].join(' ')).forEach(function(w){set[singularPI(w)]=1;raw+=w+' ';});
+  item._pi={set:set,raw:raw};
+  return item._pi;
+}
+/* Rodada v13 (19/10/2026): consulta curta (até 3 caracteres) ou sigla só vale
+   como palavra inteira no título ou no texto do item; termos e seção não contam. */
+var SIGLAS_PI={is:1,ibs:1,cbs:1,iss:1,cst:1,cib:1,dere:1,icms:1,cgibs:1,cgsn:1,fcbf:1,dps:1,roc:1,psp:1,pis:1,ipi:1,iof:1,itbi:1,itcmd:1,iptu:1,ipva:1,mei:1,ncm:1,cfop:1,nfe:1,nfse:1,cte:1,nfce:1,dte:1,stf:1,stj:1,carf:1,lc:1,ec:1,ato:1};
+function curtaPI(t){return t.length<=3||!!SIGLAS_PI[t];}
+function visiveisItem(item){
+  if(item._vis)return item._vis;
+  var set={};
+  palavrasPI([item.titulo,item.conteudo].join(' ')).forEach(function(w){set[singularPI(w)]=1;});
+  item._vis=set;return set;
+}
+function consultaCurta(q){
+  var toks=palavrasPI(q).filter(function(t){return !PARADAS_PI[t];});
+  return toks.length===1&&curtaPI(toks[0]);
+}
+function passaPalavraInteira(item,consulta){
+  var toks=palavrasPI(consulta).filter(function(t){return !PARADAS_PI[t]&&(t.length>1||/\d/.test(t));});
+  var k=chavesItem(item);
+  for(var i=0;i<toks.length;i++){
+    var t=toks[i];
+    if(curtaPI(t)){if(visiveisItem(item)[singularPI(t)])continue;return false;}
+    if(t.length>=6)continue;
+    if(k.set[singularPI(t)])continue;
+    if(t.length===5&&k.raw.indexOf(' '+t)>=0)continue;
+    return false;
+  }
+  return true;
+}
 function fuseSearch(consulta){
   var k=normalizar(consulta);
   if(k in cacheBusca)return cacheBusca[k];
-  var r=fuse.search(consulta);
+  var r=fuse.search(consulta).filter(function(x){return passaPalavraInteira(x.item,consulta);});
   /* limita o cache para não crescer indefinidamente numa sessão longa */
   var chaves=Object.keys(cacheBusca);
   if(chaves.length>120)delete cacheBusca[chaves[0]];
@@ -198,16 +264,50 @@ function montarLista(mapa,viaSinonimo,rotulos,extras){
   });
   return {resultados:lista,termosDestaque:[extras.original].concat(extras.lista),sinonimosUteis:sinonimosUteis};
 }
+/* Palavras de ligação ignoradas nas consultas com mais de uma palavra. */
+var PARADAS={'a':1,'o':1,'as':1,'os':1,'da':1,'de':1,'do':1,'das':1,'dos':1,'e':1,'em':1,'na':1,'no':1,'nas':1,'nos':1,'para':1,'por':1,'com':1,'um':1,'uma':1,'ao':1,'aos':1};
+function palavrasDe(q){
+  return normalizar(q).split(/\s+/).filter(function(t){return t&&t.length>2&&!PARADAS[t];});
+}
+/* Consulta com duas ou mais palavras: cada palavra é buscada em separado.
+   Itens com todas as palavras entram com nota melhor; sem nenhum assim, valem os que têm a maioria delas. */
+function buscarPorPalavras(q,mapa){
+  var pal=palavrasDe(q);
+  if(pal.length<2)return;
+  var cont={},soma={},itemPor={};
+  pal.forEach(function(t){
+    var vistos={};
+    fuseSearch(t).forEach(function(r){
+      var id=r.item.id;
+      if(vistos[id])return;
+      vistos[id]=1;itemPor[id]=r.item;
+      cont[id]=(cont[id]||0)+1;soma[id]=(soma[id]||0)+r.score;
+    });
+  });
+  var ids=Object.keys(cont),alvo=pal.length;
+  if(!ids.some(function(id){return cont[id]===alvo;}))alvo=Math.ceil(pal.length/2);
+  ids.forEach(function(id){
+    if(cont[id]<alvo)return;
+    var nota=(soma[id]/cont[id])*0.5-(cont[id]===pal.length?0.05:0);
+    if(nota<0)nota=0;
+    if(!(id in mapa)||nota<mapa[id].score)mapa[id]={score:nota,item:itemPor[id]};
+  });
+}
 function buscarLiteral(q){
   var mapa={},viaSinonimo={};
   fuseSearch(q).forEach(function(r){
     mapa[r.item.id]={score:r.score,item:r.item};
   });
+  buscarPorPalavras(q,mapa);
   return {mapa:mapa,viaSinonimo:viaSinonimo};
 }
 function aplicarSinonimos(estado,exp){
+  var soTitulo=consultaCurta(exp.original);
   exp.extras.forEach(function(t){
+    var nt=' '+palavrasPI(t).join(' ')+' ';
     fuseSearch(t).forEach(function(r){
+      /* Sigla: a forma por extenso só traz o item quando aparece no título. */
+      if(soTitulo&&(' '+palavrasPI(r.item.titulo).join(' ')+' ').indexOf(nt)<0)return;
       var id=r.item.id;
       if(!(id in estado.mapa)||r.score<estado.mapa[id].score){estado.mapa[id]={score:r.score,item:r.item};}
       if(!(id in estado.viaSinonimo))estado.viaSinonimo[id]=t;
@@ -235,9 +335,19 @@ function tentar(fn,vezes,intervalo){
 }
 function ativarSecao(rota){
   try{
-    if(typeof window.routeForTarget==='function'&&typeof window.routeOpenSection==='function'){
+    /* Mesma abertura da busca do topo: guia pelo endereço do guia, seção pela rota da seção. */
+    if(typeof window.routeOpenTarget==='function'){
+      var r0=window.routeOpenTarget(rota);
+      if(r0)return r0;
+    }else if(typeof window.routeForTarget==='function'&&typeof window.routeOpenSection==='function'){
       var r=window.routeForTarget(rota);
       if(r){window.routeOpenSection(r,true,false);return r;}
+    }
+    /* Destino fora das seções desta página: navegação normal, como na busca do topo. */
+    var alvo=String(rota||'');
+    if(alvo.charAt(0)==='/'){
+      var atual=(location.pathname+location.search).replace(/\/+$/,'')||'/';
+      if((alvo.split('#')[0].replace(/\/+$/,'')||'/')!==atual)location.href=alvo;
     }
   }catch(_){}
   return null;
@@ -293,6 +403,8 @@ function localizarPorTitulo(titulo,raiz){
 }
 function irPara(item){
   fechar();
+  /* Páginas da área educacional abrem por navegação normal. */
+  if(item.externo&&String(item.rota||'').charAt(0)==='/'&&String(item.rota).charAt(1)!=='/'){location.href=item.rota;return;}
   var a=String(item.ancora||'');
   var rota=ativarSecao(item.rota);
   if(a.indexOf('gloss:')===0){
@@ -548,9 +660,9 @@ function pintarResultados(q,r){
   if(!r.resultados.length){
     elStatus.textContent='Nenhum resultado para \u201c'+q+'\u201d';
     elRes.innerHTML=
-      '<div class="busca-vazio">Nenhum resultado para &ldquo;<b>'+esc(q)+'</b>&rdquo;. Tente: IBS, CBS, split payment, FCBF.'+
+      '<div class="busca-vazio">Nenhum resultado para &ldquo;<b>'+esc(q)+'</b>&rdquo;. Tente uma palavra só, como anterioridade, imunidade ou IBS.'+
       '<div class="busca-vazio-links">'+
-        [['Glossário','/glossario'],['Contador de Prazos','/contador-de-prazos'],['Guias Práticos','/guias-praticos'],['Calculadora Oficial','/calculadoraoficial']].map(function(l){
+        [['Material para Concursos','/material-para-concursos-publicos/'],['Glossário','/glossario'],['Contador de Prazos','/contador-de-prazos'],['Guias Práticos','/guias-praticos']].map(function(l){
           return '<button type="button" class="busca-sug" data-rota="'+l[1]+'">'+l[0]+'</button>';
         }).join('')+
       '</div></div>';
@@ -576,7 +688,7 @@ function pintarResultados(q,r){
     for(var i=0;i<mostrar;i++){
       var it=lst[i].item;
       var tituloHTML=marcarHTML(it.titulo,r.termosDestaque,0);
-      var trechoHTML=marcarHTML(it.conteudo||'',r.termosDestaque,170);
+      var trechoHTML=marcarHTML(semCorte(it.conteudo),r.termosDestaque,170);
       var via=lst[i].sinonimo?'<p class="busca-item-meta">via sinônimo: '+esc(lst[i].sinonimo)+'</p>':'';
       html+='<button type="button" class="busca-item" data-id="'+esc(it.id)+'">'+
         '<p class="busca-item-titulo">'+tituloHTML+'</p>'+

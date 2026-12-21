@@ -1,0 +1,19 @@
+{
+ "consultas": 103,
+ "cobertas": 73,
+ "identicas_a_uma_variacao": 31,
+ "ineditas": 42,
+ "acerto_pos1_ineditas": 0.976,
+ "sem_resposta_ineditas": 0.024,
+ "erradas_ineditas": 0,
+ "acerto_pos1": 0.9863013698630136,
+ "acerto_top3": 1,
+ "errada_nas_cobertas": 0,
+ "sem_resposta_nas_cobertas": 0.0136986301369863,
+ "falso_positivo_sem_cobertura": "0/15",
+ "falso_positivo_fora_do_tema": "0/15",
+ "respostas_erradas_total": 0,
+ "taxa_resposta_errada_sobre_todas": 0,
+ "taxa_errada_sobre_respondidas": 0
+}
+sem resposta | o que é a nota fiscal com CBS | df-001 | ambigua {"id":"df-003","score":0.974,"cobertura":1,"coberturaPergunta":1,"bloqueio":""}

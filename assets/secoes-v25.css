@@ -1,0 +1,67 @@
+/* v25 (11/11/2026): topo compacto das seções, convite de favoritos do Reforma News
+   e ajustes do cartão principal do Contador de Prazos. */
+
+/* ── Topo compacto: só em modo gaveta (seções). Substitui o cabeçalho antigo,
+      o número de visitas, os links de autoria e a busca grande. ── */
+body.prazo-em-gaveta #prazo-volta-bar{display:block!important;margin:0 -24px 20px!important;padding:14px 24px 10px!important;
+  background:var(--pr-cab)!important;border:0!important;border-bottom:5px solid var(--pr-link)!important;gap:0!important}
+#prazo-volta-bar .prazo-topo-titulo{margin:0;color:var(--pr-cab-texto);font-family:var(--pr-fonte-texto);font-size:25px;line-height:1.15;font-weight:700}
+#prazo-volta-bar .prazo-topo-linha{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:8px;min-height:40px}
+body.prazo-em-gaveta #prazo-volta-bar .prazo-volta-btn{display:inline-flex!important;align-items:center!important;gap:6px!important;
+  background:transparent!important;color:var(--pr-cab-texto)!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+  padding:8px 12px 8px 0!important;font-family:var(--pr-fonte-texto)!important;font-size:14px!important;font-weight:700!important;
+  letter-spacing:.02em!important;text-transform:none!important;text-decoration:none!important;min-height:40px}
+body.prazo-em-gaveta #prazo-volta-bar .prazo-volta-btn:hover{text-decoration:underline!important;text-underline-offset:3px!important;background:transparent!important}
+#prazo-volta-bar .prazo-volta-label{position:absolute!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;
+  overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+#prazo-volta-bar .prazo-topo-lupa{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;margin:0;
+  border:1px solid rgba(255,255,255,.4);border-radius:50%;background:transparent;color:var(--pr-cab-texto);cursor:pointer}
+#prazo-volta-bar .prazo-topo-lupa:hover,#prazo-volta-bar .prazo-topo-lupa[aria-expanded="true"]{background:rgba(255,255,255,.12)}
+#prazo-volta-bar .prazo-topo-busca{margin:8px 0 6px}
+#prazo-volta-bar .prazo-topo-busca[hidden]{display:none!important}
+#prazo-volta-bar .prazo-topo-busca .site-search{display:block!important;width:100%!important;max-width:none!important;margin:0!important}
+#prazo-volta-bar .prazo-topo-busca .site-search-results{position:absolute!important;left:0!important;right:0!important;top:100%!important}
+@media(max-width:700px){
+  body.prazo-em-gaveta #prazo-volta-bar{margin:0 -16px 16px!important;padding:13px 16px 9px!important}
+  #prazo-volta-bar .prazo-topo-titulo{font-size:21px}
+}
+
+/* ── Reforma News: convite de favoritos no fim da página ── */
+.rad-favorito{display:flex;gap:16px;align-items:flex-start;margin:28px 0 8px;padding:22px 20px;
+  background:var(--pr-creme,#EFECE6);border:1px solid var(--pr-creme-borda,#DED9CE);border-radius:14px;color:var(--pr-texto)}
+.rad-favorito-ico{flex:0 0 40px;height:40px;border-radius:50%;background:var(--pr-fundo);border:1px solid var(--pr-creme-borda,#DED9CE);
+  display:flex;align-items:center;justify-content:center;color:var(--pr-titulo)}
+.rad-favorito-tit{margin:0 0 6px;font-family:var(--pr-fonte-titulo,Georgia,serif);font-weight:700;font-size:19px;line-height:1.3;color:var(--pr-titulo)}
+.rad-favorito-txt{margin:0 0 12px;font-size:15px;line-height:1.5;color:var(--pr-suave)}
+.rad-favorito a{font-weight:700;font-size:15px;color:var(--pr-link);text-decoration:underline;text-underline-offset:3px}
+
+/* ── Contador de Prazos: abertura com download; cartão principal mais baixo ── */
+#ctr-body .v17-abertura-baixar,.v17-abertura-baixar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin:10px 0 0}
+.v17-abertura-baixar a{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;line-height:1.3;
+  color:var(--pr-link);text-decoration:underline;text-underline-offset:3px}
+.v17-abertura-baixar a.v17-baixar-planilha{font-weight:600;font-size:13.5px}
+#ctr-body .v17-cd-topo{flex-wrap:nowrap}
+#ctr-body .v17-cd-selos{margin-top:8px}
+#ctr-body .v17-cd-linha{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap}
+#ctr-body .v17-cd-linha .v17-cd-data{margin:14px 0 0}
+#ctr-body .v17-cd-hms{display:none}
+#ctr-body .v17-cd-maislinha{margin:10px 0 0}
+@media(max-width:640px){
+  #ctr-body .v17-cd-linha .v17-cd-data{margin-top:8px}
+}
+/* v37 (25/11/2026): cabeçalho das seções em uma linha só no celular (menos de 640 px).
+   Seta SVG de 44 px à esquerda, título ao centro (cabe em uma linha a partir de 360 px), lupa de 44 px à direita.
+   Acima de 640 px nada muda: a seta SVG fica oculta e o texto "← Início" continua visível. */
+#prazo-volta-bar .prazo-volta-seta{display:none}
+@media(max-width:639px){
+  body.prazo-em-gaveta #prazo-volta-bar{display:grid!important;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;column-gap:4px;
+    margin:0 -16px 14px!important;padding:6px 10px!important;min-height:56px;box-sizing:border-box}
+  #prazo-volta-bar .prazo-topo-linha{display:contents}
+  #prazo-volta-bar .prazo-topo-titulo{grid-column:2;grid-row:1;font-size:clamp(13px,calc((100vw - 116px)/14.6),21px);line-height:1.12;text-align:left}
+  body.prazo-em-gaveta #prazo-volta-bar .prazo-volta-btn{grid-column:1;grid-row:1;justify-content:center;width:44px;height:44px;min-height:44px;padding:0!important;gap:0!important;border-radius:10px!important}
+  #prazo-volta-bar .prazo-volta-seta{display:block;width:24px;height:24px}
+  #prazo-volta-bar .prazo-volta-txt{position:absolute!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+  #prazo-volta-bar .prazo-topo-lupa{grid-column:3;grid-row:1;width:44px;height:44px}
+  #prazo-volta-bar .prazo-topo-busca{grid-column:1/-1;grid-row:2;margin:4px 0 6px}
+  body.prazo-em-gaveta #prazo-volta-bar .prazo-volta-btn:focus-visible,#prazo-volta-bar .prazo-topo-lupa:focus-visible{outline:3px solid var(--pr-cab-texto);outline-offset:-3px}
+}

@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inscrição de pessoa física no CNPJ para o IBS e a CBS | Prazos da Reforma Tributária</title>
+<meta name="description" content="Leitura completa do Guia 20: inscrição da pessoa física contribuinte do IBS e da CBS no CNPJ (PFAE), com quem se inscreve, prazos, procedimento, documento fiscal, créditos, penalidades e casos práticos.">
+<link rel="canonical" href="https://prazosdareforma.com.br/guias-praticos/cnpj-pessoa-fisica/leitura-completa/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Prazos da Reforma Tributária">
+<meta property="og:url" content="https://prazosdareforma.com.br/guias-praticos/cnpj-pessoa-fisica/leitura-completa/">
+<meta property="og:title" content="Inscrição de pessoa física no CNPJ para o IBS e a CBS">
+<meta property="og:description" content="Leitura completa do Guia 20: inscrição da pessoa física contribuinte do IBS e da CBS no CNPJ (PFAE), com quem se inscreve, prazos, procedimento, documento fiscal, créditos, penalidades e casos práticos.">
+<meta name="theme-color" content="#142843">
+<link rel="stylesheet" href="/assets/fontes/fontes-topo.css">
+<style>
+:root{
+  --navy:#142843;
+  --azul:#245987;
+  --terra:#C0431A;
+  --creme:#EFECE6;
+  --borda:#DED9CE;
+  --fundo:#FBFAF7;
+  --branco:#FFFFFF;
+  --texto:#1E2733;
+  --suave:#4A5462;
+  --serif:'Playfair Display',"Times New Roman",serif;
+  --sans:Arial,"Helvetica Neue",Helvetica,sans-serif;
+  --raio:16px;
+  --sombra:0 1px 2px rgba(20,40,67,.06),0 4px 14px rgba(20,40,67,.07);
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--fundo);color:var(--texto);font-family:var(--sans);font-size:17px;line-height:1.65;overflow-wrap:break-word}
+img,svg{max-width:100%;height:auto;display:block}
+a{color:var(--azul);text-underline-offset:3px}
+a:hover{color:var(--navy)}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px;border-radius:4px}
+.pular{position:absolute;left:16px;top:-60px;background:var(--navy);color:#fff;padding:10px 16px;border-radius:8px;z-index:10;text-decoration:none;font-size:15px}
+.pular:focus{top:12px;color:#fff}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Cabeçalho */
+.topo{background:var(--navy);color:#fff}
+.topo .faixa{max-width:1120px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.marca{font-family:var(--serif);font-size:20px;font-weight:700;color:#fff;text-decoration:none;letter-spacing:.2px}
+.marca:hover{color:#fff;text-decoration:underline}
+.voltar{color:#fff;font-size:15px;text-decoration:none;border:1px solid rgba(255,255,255,.55);padding:7px 14px;border-radius:999px}
+.voltar:hover{color:#fff;background:rgba(255,255,255,.12)}
+
+/* Abertura */
+.abertura{background:var(--navy);color:#fff;padding:28px 20px 56px}
+.abertura .in{max-width:880px;margin:0 auto}
+.chapeu{display:inline-block;font-size:14px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--navy);background:#F4D9CC;padding:5px 12px;border-radius:999px}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(30px,5.2vw,50px);line-height:1.12;margin:18px 0 16px;letter-spacing:-.3px}
+.lide{font-size:clamp(17px,2.2vw,20px);line-height:1.6;color:#E6EBF2;margin:0 0 22px;max-width:760px}
+.meta-ab{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:15px;color:#E6EBF2;margin:0;padding:0;list-style:none}
+.meta-ab li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#F4D9CC;margin-right:8px;vertical-align:middle}
+
+.credito-topo{max-width:880px;margin:-30px auto 0;padding:0 20px;position:relative}
+.credito-topo .cartao{border-left:6px solid var(--terra)}
+.credito-topo p{margin:0;font-size:16px}
+
+/* Estrutura */
+main{display:block}
+.coluna{max-width:880px;margin:0 auto;padding:0 20px}
+.cartao{background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);box-shadow:var(--sombra);padding:22px 24px}
+.sumario{margin:28px auto 0}
+.sumario h2{font-family:var(--sans);font-size:15px;letter-spacing:1.2px;text-transform:uppercase;color:var(--suave);margin:0 0 12px}
+.sumario ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px 18px;counter-reset:s}
+.sumario li{counter-increment:s}
+.sumario a{display:flex;gap:10px;align-items:baseline;text-decoration:none;color:var(--navy);padding:6px 4px;border-radius:8px;font-size:16px}
+.sumario a::before{content:counter(s);font-family:var(--serif);font-weight:700;color:var(--terra);min-width:16px}
+.sumario a:hover{background:var(--creme)}
+
+section.secao{padding:56px 20px 8px;scroll-margin-top:16px}
+.rotulo{font-size:14px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:var(--terra);margin:0 0 6px}
+h2{font-family:var(--serif);color:var(--navy);font-size:clamp(25px,3.6vw,34px);line-height:1.2;margin:0 0 16px}
+h3{font-family:var(--serif);color:var(--navy);font-size:21px;line-height:1.3;margin:28px 0 10px}
+h4,.h-mini{font-family:var(--sans);color:var(--navy);font-size:17px;line-height:1.35;margin:0 0 6px}
+p{margin:0 0 14px}
+.destaque-txt{font-size:19px;line-height:1.6}
+.nota{font-size:15px;color:var(--suave)}
+
+/* Grades e cartões */
+.grade{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.papel{background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);box-shadow:var(--sombra);padding:20px 22px}
+.papel .quem{font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--azul);margin:0 0 4px}
+.papel p:last-child{margin-bottom:0}
+
+.numero{background:var(--creme);border:1px solid var(--borda);border-radius:var(--raio);padding:20px 22px;display:flex;gap:18px;align-items:center;margin:20px 0}
+.numero .valor{font-family:var(--serif);font-weight:700;color:var(--navy);font-size:clamp(38px,6vw,54px);line-height:1;white-space:nowrap}
+.numero .valor small{font-size:.45em;font-weight:700;margin-left:4px}
+.numero p{margin:0;font-size:16px}
+.numeros{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:20px 0}
+.numeros .numero{margin:0;flex-direction:column;align-items:flex-start;gap:8px}
+
+.formula{background:var(--navy);color:#fff;border-radius:var(--raio);padding:20px 22px;margin:18px 0;font-size:16px}
+.formula p{margin:0 0 10px}
+.formula p:last-child{margin:0}
+.formula .eq{font-family:var(--serif);font-size:18px;line-height:1.55}
+.formula .eq b{color:#F4D9CC}
+.formula .leg{color:#D4DCE7;font-size:15px}
+
+figure{margin:24px 0}
+figure.grafico{background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);box-shadow:var(--sombra);padding:20px}
+figure.grafico svg{margin:0 auto}
+figcaption{font-size:15px;color:var(--suave);margin-top:12px;line-height:1.5}
+figcaption b{color:var(--navy)}
+
+.exemplo{border:1px solid var(--borda);border-left:6px solid var(--azul);background:var(--branco);border-radius:var(--raio);padding:18px 22px;margin:20px 0}
+.exemplo .tag{font-size:14px;font-weight:700;color:var(--azul);text-transform:uppercase;letter-spacing:1px;margin:0 0 6px}
+.exemplo p:last-child{margin-bottom:0}
+
+/* Fluxo em etapas */
+.fluxo{list-style:none;margin:24px 0;padding:0;display:grid;grid-template-columns:1fr;gap:28px;counter-reset:f}
+.fluxo li{position:relative;background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);box-shadow:var(--sombra);padding:18px 20px 18px 74px;counter-increment:f}
+.fluxo li::before{content:counter(f);position:absolute;left:18px;top:18px;width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;font-family:var(--serif);font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center}
+.fluxo li:not(:last-child)::after{content:"";position:absolute;left:36px;bottom:-24px;width:4px;height:20px;background:var(--azul);border-radius:2px}
+.fluxo li.central{border:2px solid var(--navy);background:var(--creme)}
+.fluxo li.final::before{background:var(--terra)}
+.fluxo .h-mini{margin-bottom:4px}
+.fluxo p{margin:0;font-size:16px}
+.fluxo .sinal{display:inline-block;font-size:14px;font-weight:700;color:var(--navy);border:1px solid var(--borda);background:var(--fundo);border-radius:999px;padding:1px 10px;margin:8px 6px 0 0}
+
+/* Dentro e fora */
+.dentro-fora{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin:20px 0}
+.caixa{border-radius:var(--raio);padding:20px 22px;border:1px solid var(--borda);box-shadow:var(--sombra)}
+.caixa.dentro{background:var(--branco);border-top:6px solid var(--azul)}
+.caixa.fora{background:var(--creme);border-top:6px solid var(--terra)}
+.caixa h3{margin:0 0 10px;font-size:20px}
+.caixa ul{margin:0;padding-left:20px}
+.caixa li{margin:0 0 6px;font-size:16px}
+.caixa .marcador{font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin:0 0 4px;color:var(--navy)}
+
+.modulos{list-style:none;padding:0;margin:20px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.modulos li{background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);padding:14px 16px;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:start}
+.modulos .m{grid-row:span 2;font-family:var(--serif);font-weight:700;font-size:17px;color:#fff;background:var(--azul);border-radius:10px;min-width:44px;text-align:center;padding:6px 4px;line-height:1.2}
+.modulos li.redutor .m{background:var(--terra)}
+.modulos .nome{font-weight:700;color:var(--navy);font-size:16px;line-height:1.35}
+.modulos .efeito{font-size:15px;color:var(--suave);line-height:1.45}
+
+/* Barras de percentuais */
+.barras{list-style:none;margin:0;padding:0}
+.barras li{display:grid;grid-template-columns:150px 1fr;gap:6px 16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--borda)}
+.barras li:last-child{border-bottom:0}
+.barras .rot{font-weight:700;color:var(--navy);font-size:16px;line-height:1.3}
+.barras .trilho{background:var(--creme);border:1px solid var(--borda);border-radius:999px;height:22px;overflow:hidden}
+.barras .barra{height:100%;background:var(--azul);border-radius:999px}
+.barras li.zero .barra{background:repeating-linear-gradient(135deg,var(--terra) 0 8px,#9E3614 8px 16px)}
+.barras .ex{grid-column:2;font-size:15px;color:var(--suave);line-height:1.45}
+
+.duas-col{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:16px 0}
+.cash{background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);padding:18px 20px;box-shadow:var(--sombra)}
+.cash .pct{font-family:var(--serif);font-weight:700;font-size:40px;color:var(--navy);line-height:1}
+.cash .pct span{font-size:16px;font-family:var(--sans);color:var(--suave);font-weight:400;margin-left:6px}
+.cash p{margin:8px 0 0;font-size:16px}
+
+/* Etapas do redutor */
+.passos{list-style:none;margin:20px 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;counter-reset:p}
+.passos li{counter-increment:p;background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);box-shadow:var(--sombra);padding:18px 20px}
+.passos li::before{content:"Etapa " counter(p);display:block;font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--terra);margin-bottom:6px}
+.passos p{margin:0;font-size:16px}
+
+/* Calendário */
+.agenda{list-style:none;margin:20px 0;padding:0;border-left:4px solid var(--borda);margin-left:10px}
+.agenda li{position:relative;padding:0 0 22px 26px}
+.agenda li::before{content:"";position:absolute;left:-13px;top:4px;width:22px;height:22px;border-radius:50%;background:var(--branco);border:4px solid var(--azul)}
+.agenda li.forte::before{border-color:var(--terra);background:var(--terra)}
+.agenda .quando{display:block;font-family:var(--serif);font-weight:700;color:var(--navy);font-size:20px;line-height:1.3}
+.agenda p{margin:4px 0 0;font-size:16px}
+
+/* Resumo */
+.minuto{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:20px 0;list-style:none;padding:0;counter-reset:r}
+.minuto li{counter-increment:r;background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);box-shadow:var(--sombra);padding:18px 20px 18px 62px;position:relative;font-size:16px}
+.minuto li::before{content:counter(r);position:absolute;left:18px;top:16px;font-family:var(--serif);font-weight:700;font-size:30px;color:var(--terra);line-height:1}
+
+/* Rodapé */
+.rodape{background:var(--navy);color:#E6EBF2;margin-top:64px;padding:36px 20px}
+.rodape .in{max-width:880px;margin:0 auto}
+.rodape h2{color:#fff;font-size:22px;margin-bottom:10px}
+.rodape p{font-size:15px;margin:0 0 12px}
+.rodape a{color:#fff}
+.rodape a:hover{color:#F4D9CC}
+.rodape .linha{border-top:1px solid rgba(255,255,255,.25);margin-top:20px;padding-top:16px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+
+@media (min-width:900px){
+  .fluxo{grid-template-columns:repeat(5,1fr);gap:14px}
+  .fluxo li{padding:66px 16px 18px}
+  .fluxo li::before{left:16px;top:16px}
+  .fluxo li:not(:last-child)::after{left:auto;right:-14px;top:34px;bottom:auto;width:14px;height:4px}
+}
+@media (max-width:520px){
+  body{font-size:16px}
+  .cartao,.papel{padding:18px}
+  .barras li{grid-template-columns:1fr}
+  .barras .ex{grid-column:1}
+  .numero{flex-direction:column;align-items:flex-start;gap:8px}
+  figure.grafico{padding:12px 6px}
+}
+@media print{
+  .topo,.sumario,.pular{display:none}
+  .abertura,.rodape{background:#fff;color:#000}
+  .cartao,.papel,figure.grafico{box-shadow:none}
+}
+
+/* Leitura completa da versão 2: tabelas e listas */
+.secao table{width:100%;border-collapse:collapse;font-size:15px;margin:14px 0 22px;background:var(--branco);border:1px solid var(--borda);border-radius:12px;overflow:hidden;display:block;overflow-x:auto}
+.secao thead th{background:var(--creme);color:var(--navy);text-align:left;font-weight:700}
+.secao th,.secao td{padding:9px 12px;border-bottom:1px solid var(--borda);vertical-align:top;text-align:left}
+.secao tbody tr:last-child td{border-bottom:0}
+.secao ul{padding-left:22px;margin:0 0 14px}
+.secao li{margin:0 0 6px}
+.secao li>ul{margin:6px 0 4px}
+.secao h3{border-top:1px solid var(--borda);padding-top:22px}
+.secao h2+h3,.secao h2+p+h3{border-top:0;padding-top:0}
+.secao p strong:first-child{color:var(--navy)}
+.frases li{margin-bottom:8px}
+.sumario a::before{min-width:24px}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+<div class="faixa">
+<a class="marca" href="/">Prazos da Reforma Tributária</a>
+<a class="voltar" href="/guias-praticos/cnpj-pessoa-fisica/">Voltar ao guia</a>
+</div>
+</header>
+<div class="abertura">
+<div class="in">
+<span class="chapeu">Guias Práticos · Guia 20 · Leitura completa</span>
+<h1>Inscrição de pessoa física no CNPJ para o IBS e a CBS</h1>
+<p class="lide">A partir de 1º de janeiro de 2027, a pessoa física contribuinte do IBS e da CBS passa a ter inscrição própria no Cadastro Nacional da Pessoa Jurídica (CNPJ). Os regulamentos tratam dessa inscrição como registro em "cadastro com identificação única". No aplicativo da Receita Federal, ela recebe o nome de Pessoa Física com Atividade Econômica (PFAE). A página da Receita Federal sobre o tema também usa a expressão "CNPJ técnico".</p>
+<p class="lide">Este guia reúne o que as normas publicadas estabelecem sobre quem se inscreve, prazos, procedimento, efeitos, documento fiscal, créditos e penalidades.</p>
+<ul class="meta-ab">
+<li><a href="/guias-praticos/cnpj-pessoa-fisica/" style="color:#fff">Ver o guia em 10 passos</a></li>
+</ul>
+</div>
+</div>
+<main id="conteudo">
+<nav class="coluna sumario" aria-labelledby="sumario-titulo">
+<div class="cartao">
+<h2 id="sumario-titulo">Nesta leitura</h2>
+<ol>
+<li><a href="#o-que-e-a-inscricao">O que é a inscrição</a></li><li><a href="#base-legal">Base legal</a></li><li><a href="#quem-deve-se-inscrever">Quem deve se inscrever</a></li><li><a href="#quem-nao-precisa-se-inscrever">Quem não precisa se inscrever</a></li><li><a href="#quadro-quem-se-inscreve-e-quem-nao-se-inscreve">Quadro: quem se inscreve e quem não se inscreve</a></li><li><a href="#prazos">Prazos</a></li><li><a href="#como-a-inscricao-e-feita">Como a inscrição é feita</a></li><li><a href="#o-que-a-inscricao-alcanca">O que a inscrição alcança</a></li><li><a href="#documento-fiscal-e-demais-obrigacoes">Documento fiscal e demais obrigações</a></li><li><a href="#creditos-de-quem-contrata-a-pessoa-fisica">Créditos de quem contrata a pessoa física</a></li><li><a href="#penalidades">Penalidades</a></li><li><a href="#casos-praticos">Casos práticos</a></li>
+</ol>
+</div>
+</nav>
+<section class="secao coluna" id="o-que-e-a-inscricao" aria-labelledby="t-o-que-e-a-inscricao">
+<p class="rotulo">Parte 1</p>
+<h2 id="t-o-que-e-a-inscricao">O que é a inscrição</h2>
+<p><strong>IBS e CBS.</strong> O IBS (Imposto sobre Bens e Serviços) é de competência compartilhada entre estados, Distrito Federal e municípios, que a exercem por meio do Comitê Gestor do IBS (CGIBS). A CBS (Contribuição Social sobre Bens e Serviços) é de competência da União e é administrada pela Receita Federal. Os dois tributos foram instituídos pela Lei Complementar nº 214/2025 (LC 214).</p>
+<p><strong>Contribuinte.</strong> É quem a LC 214 indica como obrigado ao IBS e à CBS sobre as próprias operações (art. 21). O contribuinte apura os tributos no regime regular, salvo quando estiver em regime próprio, como o Simples Nacional (art. 41).</p>
+<p><strong>A inscrição.</strong> A pessoa física contribuinte recebe um número de CNPJ com natureza jurídica 413-8, "Pessoas Físicas Contribuintes da CBS e do IBS", segundo a Receita Federal. O produtor rural pessoa física usa a natureza 412-0, Produtor Rural (Pessoa Física), ou PRPF.</p>
+<p><strong>Natureza cadastral.</strong> Segundo a Receita Federal, a inscrição tem finalidade exclusivamente cadastral e não altera a natureza jurídica da pessoa física. Os dois regulamentos limitam o alcance da obrigatoriedade de inscrição da pessoa física à legislação do IBS e da CBS (art. 105, § 4º, do Decreto nº 12.955/2026 e da Resolução CGIBS nº 6/2026).</p>
+<p><strong>CPF.</strong> Conforme o guia de perguntas e respostas da Receita Federal, o CPF "continua existindo normalmente" e segue como número de identificação da pessoa física.</p>
+</section>
+<section class="secao coluna" id="base-legal" aria-labelledby="t-base-legal">
+<p class="rotulo">Parte 2</p>
+<h2 id="t-base-legal">Base legal</h2>
+<p><strong>Constituição Federal (Emenda Constitucional nº 132/2023)</strong></p>
+<ul>
+<li>Art. 156-A: institui o IBS. O § 3º prevê que "Lei complementar poderá definir como sujeito passivo do imposto a pessoa que concorrer" para a operação.</li>
+<li>Art. 156-B, I: os estados, o Distrito Federal e os municípios exercem, por meio do CGIBS, a competência para "editar regulamento único e uniformizar a interpretação e a aplicação da legislação do imposto".</li>
+<li>Art. 195, V, e § 16: instituem a CBS e estendem a ela parte das regras do art. 156-A, entre elas o § 3º.</li>
+</ul>
+<p><strong>Lei Complementar nº 214/2025, com as alterações da Lei Complementar nº 227/2026</strong></p>
+<ul>
+<li>Art. 21, I: define quem é contribuinte (ver seção 3).</li>
+<li>Art. 21, § 1º: o contribuinte "é obrigado a se inscrever nos cadastros relativos ao IBS e à CBS".</li>
+<li>Art. 26: lista quem não é contribuinte, incluindo o nanoempreendedor (inciso IV), o produtor rural (inciso VI) e o transportador autônomo de carga (inciso VII).</li>
+<li>Art. 59: as pessoas sujeitas ao IBS e à CBS "são obrigadas a se registrar em cadastro com identificação única". O § 1º indica o CPF como cadastro das pessoas físicas (inciso I) e o CNPJ como cadastro das pessoas jurídicas e das entidades sem personalidade jurídica (inciso II).</li>
+<li>Art. 251: trata da pessoa física em operações com bens imóveis.</li>
+<li>Art. 341-G, I (incluído pela LC 227/2026): multa pela falta de inscrição no cadastro do art. 59.</li>
+</ul>
+<p><strong>Regulamento da CBS (Decreto nº 12.955/2026, alterado pelos Decretos nº 13.075/2026, nº 13.140/2026 e nº 13.194/2026)</strong></p>
+<ul>
+<li>Art. 105, caput: exige o registro "antes do início de suas atividades, em relação a cada estabelecimento", "mediante inscrição no CNPJ".</li>
+<li>Art. 105, § 4º-A (incluído pelo Decreto nº 13.075/2026): a obrigatoriedade de inscrição "produz efeitos a partir de 1º de janeiro de 2027" para a pessoa física contribuinte ou responsável tributário (inciso I) e para o produtor rural pessoa física não contribuinte e o produtor rural integrado (inciso II, que remete ao art. 239, I e II).</li>
+<li>Art. 105, § 8º: ato conjunto da Receita Federal e do CGIBS pode dispensar o registro das pessoas listadas no § 3º.</li>
+<li>Art. 115, § 3º (incluído pelo Decreto nº 13.075/2026): a obrigação de emitir documento fiscal eletrônico tem a mesma data inicial.</li>
+<li>Art. 118, § 2º, II (incluído pelo Decreto nº 13.194/2026): admite assinatura eletrônica avançada ou qualificada nos documentos emitidos por pessoa física ou MEI.</li>
+<li>Art. 382, § 1º-A (incluído pelo Decreto nº 13.194/2026): a pessoa física que deixa de preencher os requisitos para ser contribuinte nas operações com imóveis volta à condição de não contribuinte no ano seguinte.</li>
+<li>Decreto nº 13.140/2026: dispensa o nanoempreendedor, no âmbito da União, da inscrição e da emissão de documento fiscal.</li>
+</ul>
+<p><strong>Regulamento do IBS (Resolução CGIBS nº 6/2026, alterada pelas Resoluções CGIBS nº 13/2026 e nº 23/2026)</strong></p>
+<ul>
+<li>Art. 105: mesma estrutura do Regulamento da CBS, inclusive o § 4º e o § 8º.</li>
+<li>Art. 617, IV (redação da Resolução CGIBS nº 13/2026): a inscrição e a emissão de documento fiscal das pessoas físicas, incluídos o nanoempreendedor, o produtor rural e o transportador autônomo de carga, produzem efeitos a partir de 1º de janeiro de 2027.</li>
+<li>Arts. 118, § 2º, II, e 382, § 1º-A (redação da Resolução CGIBS nº 23/2026): mesmas regras do Regulamento da CBS.</li>
+</ul>
+<p><strong>Inscrição no CNPJ da pessoa física: LC e regulamentos.</strong> A LC 214 manda registrar as pessoas sujeitas ao IBS e à CBS em cadastro com identificação única e indica o CPF como cadastro das pessoas físicas (art. 59, § 1º, I). A inscrição da pessoa física no CNPJ é exigida pelos regulamentos (art. 105 do Decreto nº 12.955/2026 e da Resolução CGIBS nº 6/2026).</p>
+<p><strong>Atos conjuntos da Receita Federal e do CGIBS</strong></p>
+<ul>
+<li>Ato Conjunto RFB/CGIBS nº 4/2026, alterado pelo Ato Conjunto nº 7/2026: datas de início da obrigatoriedade de cada documento fiscal eletrônico.</li>
+<li>Ato Conjunto RFB/CGIBS nº 6/2026: dispensa o nanoempreendedor da inscrição e da emissão de documento fiscal até 31 de dezembro de 2028.</li>
+<li>Ato Conjunto RFB/CGIBS nº 8/2026: dispensa da inscrição o produtor rural pessoa física e o transportador autônomo de carga não contribuintes, de 1º de janeiro de 2027 a 31 de dezembro de 2028.</li>
+<li>Ato Conjunto RFB/CGIBS nº 12/2026: regras de emissão dos documentos fiscais eletrônicos.</li>
+<li>Ato Conjunto RFB/CGIBS nº 13/2026: atualização de valores pelo IPCA e sua divulgação mensal.</li>
+<li>Ato Conjunto RFB/CGIBS nº 15/2026: regime transitório de recolhimento para os períodos de apuração de janeiro a outubro de 2027.</li>
+</ul>
+</section>
+<section class="secao coluna" id="quem-deve-se-inscrever" aria-labelledby="t-quem-deve-se-inscrever">
+<p class="rotulo">Parte 3</p>
+<h2 id="t-quem-deve-se-inscrever">Quem deve se inscrever</h2>
+<h3>Regra geral</h3>
+<p>A pessoa física é contribuinte do IBS e da CBS quando fornece bens ou serviços em uma destas situações, que são alternativas (LC 214, art. 21, I):</p>
+<ul>
+<li>"no desenvolvimento de atividade econômica";</li>
+<li>"de modo habitual ou em volume que caracterize atividade econômica";</li>
+<li>"de forma profissional, ainda que a profissão não seja regulamentada".</li>
+</ul>
+<p>Quem se enquadra em alguma delas e não está em uma das hipóteses da seção 4 se inscreve no CNPJ (regulamentos, art. 105). A mesma obrigação vale para a pessoa física que atua como responsável tributário, isto é, aquela a quem a lei atribui o dever de pagar o tributo devido por outra pessoa (Decreto nº 12.955/2026, art. 105, § 4º-A, I).</p>
+<p>O aplicativo da Receita Federal organiza os pedidos em categorias: profissional liberal ou autônomo; pessoa física contribuinte em operações com bens imóveis; titular de serviços notariais e de registro; e demais casos.</p>
+<h3>Profissionais liberais e autônomos</h3>
+<p>O profissional que presta serviços por conta própria, de forma habitual ou profissional, é contribuinte, salvo se puder ser enquadrado como nanoempreendedor (seção 4).</p>
+<h3>Operações com bens imóveis</h3>
+<p><strong>Locação, cessão onerosa e arrendamento.</strong> A pessoa física é contribuinte quando, no ano-calendário anterior, a receita dessas operações excedeu R$ 240.000,00 e envolveu "mais de 3 (três) bens imóveis distintos" (LC 214, art. 251, § 1º, I). Também passa a ser contribuinte no próprio ano quando a receita exceder em 20% o limite, mantida a exigência de mais de três imóveis distintos (LC 214, art. 251, § 2º, II; regulamentos, art. 382, § 1º, III).</p>
+<p>O valor é atualizado mensalmente pelo IPCA e divulgado pela Receita Federal e pelo CGIBS até o último dia útil de cada mês (LC 214, art. 251, § 5º; Ato Conjunto RFB/CGIBS nº 13/2026, art. 4º). Para 2027, o guia da Receita Federal considera as operações de 2026 e indica R$ 260,5 mil, valor atualizado até outubro de 2026, com quatro ou mais imóveis distintos.</p>
+<p><strong>Alienação e cessão de direitos.</strong> É contribuinte quem, no ano anterior, alienou mais de três imóveis distintos ou mais de um imóvel construído por ele mesmo nos cinco anos anteriores à alienação (LC 214, art. 251, § 1º, II e III). Na contagem do inciso II, entram só os imóveis que estejam no patrimônio há menos de cinco anos (art. 251, § 3º). No próprio ano, a pessoa física passa a ser contribuinte a partir da quarta alienação, ou da segunda alienação de imóvel que construiu (regulamentos, art. 382, § 1º, I e II).</p>
+<p><strong>Regras comuns.</strong> Imóvel distinto é cada unidade autônoma, edificada ou não, que permita ocupação ou uso privativo (regulamentos, art. 383). A fração ideal de bem em condomínio conta como imóvel distinto (art. 382, § 9º). Quem deixa de preencher os requisitos volta à condição de não contribuinte no ano seguinte (art. 382, § 1º-A).</p>
+<h3>Produtor rural</h3>
+<p>O produtor rural pessoa física com receita anual igual ou superior a R$ 3.600.000,00 é contribuinte (LC 214, art. 164). O produtor rural integrado não é contribuinte, qualquer que seja a receita (art. 164, caput). O valor do limite é atualizado anualmente pelo IPCA (art. 167). Se o produtor exceder o limite no curso do ano, passa a ser contribuinte a partir do segundo mês seguinte ao excesso; se o excesso não passar de 20%, os efeitos ficam para o ano seguinte (art. 164, §§ 2º e 3º).</p>
+<p>O produtor abaixo do limite pode optar pelo regime regular, e a opção "será irretratável para todo o ano-calendário" (art. 165, § 2º).</p>
+<p>O produtor contribuinte pessoa física, por receita ou por opção, se inscreve como PRPF (natureza 412-0) a partir de 1º de janeiro de 2027 (Decreto nº 12.955/2026, art. 105, § 4º-A, I; Resolução CGIBS nº 6/2026, art. 617, IV). Segundo a Receita Federal, o atendimento ao PRPF foi ampliado para todos os estados em 30 de novembro de 2026.</p>
+<h3>Transporte e entrega por aplicativo</h3>
+<p>Para o motorista de transporte privado de passageiros e o entregador, a LC 214 considera como receita bruta, no enquadramento como nanoempreendedor, "25% (vinte e cinco por cento) do valor bruto mensal recebido", inclusive quando a atividade é intermediada por plataforma (art. 26, § 10). Para esse enquadramento, somam-se todas as atividades e receitas do ano, ainda que em inscrições distintas (Decreto nº 12.955/2026, art. 25, § 3º, II). Quem ultrapassa o limite mesmo com essa redução deixa de ser nanoempreendedor e, atuando de forma habitual, é contribuinte.</p>
+<p>A plataforma digital responde solidariamente quando o fornecedor contribuinte, inscrito ou não, deixa de emitir documento fiscal da operação intermediada (LC 214, art. 22, II, "b"). Com a anuência do fornecedor, a plataforma pode emitir os documentos em nome dele (§ 12) ou atuar como substituta tributária (§ 13).</p>
+<h3>Titulares de cartório</h3>
+<p>O titular de serviços notariais e de registro tem categoria própria no aplicativo da Receita Federal.</p>
+</section>
+<section class="secao coluna" id="quem-nao-precisa-se-inscrever" aria-labelledby="t-quem-nao-precisa-se-inscrever">
+<p class="rotulo">Parte 4</p>
+<h2 id="t-quem-nao-precisa-se-inscrever">Quem não precisa se inscrever</h2>
+<h3>Quem já atua por pessoa jurídica ou como MEI</h3>
+<p>A pessoa jurídica e o microempreendedor individual (MEI) já têm CNPJ próprio. Segundo a Receita Federal, ter empresa ou outro CNPJ não impede, por si só, a inscrição como pessoa física, se a atividade exercida como pessoa física a exigir. No âmbito da União, o Decreto nº 13.140/2026 admite a DASN-SIMEI como documento fiscal do MEI nas vendas e prestações a consumidor final (art. 2º).</p>
+<h3>Nanoempreendedor</h3>
+<p>O nanoempreendedor não é contribuinte do IBS e da CBS. É a pessoa física com receita bruta inferior a 50% do limite do MEI que não aderiu ao MEI (LC 214, art. 26, IV). A norma acrescenta "observado ainda o disposto nos §§ 4º e 4º-B" do art. 18-A da Lei Complementar nº 123/2006. A Receita Federal orienta que a atividade conste da relação de ocupações permitidas ao MEI (Anexo XI da Resolução CGSN nº 140/2018).</p>
+<p>Pontos indicados pela Receita Federal:</p>
+<ul>
+<li>Para 2027, o limite do nanoempreendedor é inferior a R$ 55 mil, metade do limite do MEI de R$ 110 mil fixado pela Lei Complementar nº 238/2026 (art. 2º). A mesma lei condiciona a ampliação do limite do MEI à consideração da renúncia de receita na lei orçamentária anual (art. 3º).</li>
+<li>Atividades fora do Anexo XI não se enquadram como nanoempreendedor, qualquer que seja a receita. A Receita Federal cita a advocacia como exemplo.</li>
+<li>Diaristas, manicures e eletricistas, entre outros, podem ser nanoempreendedores.</li>
+</ul>
+<p>O nanoempreendedor pode optar pelo regime regular (LC 214, art. 26, § 1º, II). Nesse caso, passa a ser contribuinte e se inscreve. A opção produz efeitos a partir da data em que é feita e exige permanência mínima de doze meses no regime regular (Decreto nº 12.955/2026, art. 25, §§ 1º e 2º).</p>
+<p><strong>Dispensa de inscrição do nanoempreendedor.</strong> Os regulamentos incluem o nanoempreendedor entre os obrigados à inscrição (art. 105, § 3º, VI, "b"), e dois atos o dispensam:</p>
+<ul>
+<li>o Ato Conjunto RFB/CGIBS nº 6/2026, para a CBS e o IBS, até 31 de dezembro de 2028;</li>
+<li>o Decreto nº 13.140/2026, no âmbito da União, sem data final. Quanto ao IBS, o decreto prevê efeitos a partir de 1º de janeiro de 2029, condicionados à manifestação favorável do CGIBS.</li>
+</ul>
+<p>Nenhuma das duas dispensas se aplica ao nanoempreendedor que opta pelo regime regular.</p>
+<h3>Produtor rural e transportador autônomo de carga não contribuintes</h3>
+<p>O produtor rural abaixo do limite de receita, o produtor rural integrado e o transportador autônomo de carga (TAC) pessoa física que não optaram pelo regime regular não são contribuintes (LC 214, arts. 26, VI e VII, 164 e 169). Os regulamentos preveem a inscrição desses grupos mesmo sem a condição de contribuinte (art. 105, § 3º, VI, "c" e "d"). O Ato Conjunto RFB/CGIBS nº 8/2026 dispensa a inscrição do produtor rural pessoa física e do TAC não contribuintes de 1º de janeiro de 2027 a 31 de dezembro de 2028. Segundo a Receita Federal, a inscrição do produtor rural não contribuinte passa a ser exigível em 1º de janeiro de 2029.</p>
+<p>O Ato Conjunto nº 8/2026 trata só da inscrição. O Regulamento da CBS prevê que o TAC não contribuinte ou inscrito como MEI emita documento fiscal dos serviços de transporte de carga e, para isso, se inscreva no cadastro (Decreto nº 12.955/2026, art. 251 e parágrafo único). O Ato Conjunto nº 12/2026 torna o CT-e obrigatório para o serviço prestado por TAC ou MEI (art. 44, IV).</p>
+<p>As dispensas até 31 de dezembro de 2028 alcançam três grupos: o nanoempreendedor, o produtor rural não contribuinte e o TAC não contribuinte. Nenhum ato publicado dispensa da inscrição a pessoa física contribuinte.</p>
+<h3>Operações fora das hipóteses do art. 21</h3>
+<p>Pela redação do art. 21, I, a pessoa física que realiza uma operação isolada, sem atividade econômica, habitualidade, volume ou caráter profissional, não é contribuinte. Um exemplo é a venda de um bem de uso próprio.</p>
+</section>
+<section class="secao coluna" id="quadro-quem-se-inscreve-e-quem-nao-se-inscreve" aria-labelledby="t-quadro-quem-se-inscreve-e-quem-nao-se-inscreve">
+<p class="rotulo">Parte 5</p>
+<h2 id="t-quadro-quem-se-inscreve-e-quem-nao-se-inscreve">Quadro: quem se inscreve e quem não se inscreve</h2>
+<table>
+<thead>
+<tr>
+<th>Situação</th>
+<th>Inscreve-se no CNPJ?</th>
+<th>Fundamento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Profissional liberal ou autônomo contribuinte</td>
+<td>Sim, a partir de 1º/01/2027</td>
+<td>LC 214, art. 21, I; Decreto nº 12.955/2026, art. 105, § 4º-A, I; Resolução CGIBS nº 6/2026, art. 617, IV</td>
+</tr>
+<tr>
+<td>Profissional cuja ocupação não consta do Anexo XI (por exemplo, advocacia e medicina)</td>
+<td>Sim, se atuar de forma habitual ou profissional. Não pode ser nanoempreendedor</td>
+<td>LC 214, arts. 21, I, e 26, IV; Resolução CGSN nº 140/2018, Anexo XI</td>
+</tr>
+<tr>
+<td>Nanoempreendedor (receita abaixo de 50% do limite do MEI e ocupação do Anexo XI)</td>
+<td>Não, por dispensa</td>
+<td>LC 214, art. 26, IV; Ato Conjunto nº 6/2026; Decreto nº 13.140/2026</td>
+</tr>
+<tr>
+<td>Nanoempreendedor que optou pelo regime regular</td>
+<td>Sim</td>
+<td>LC 214, art. 26, § 1º, II</td>
+</tr>
+<tr>
+<td>Motorista ou entregador com 25% da receita bruta acima do limite do nanoempreendedor</td>
+<td>Sim</td>
+<td>LC 214, art. 26, § 10</td>
+</tr>
+<tr>
+<td>Locador com mais de 3 imóveis distintos e receita acima do limite no ano anterior</td>
+<td>Sim</td>
+<td>LC 214, art. 251, § 1º, I</td>
+</tr>
+<tr>
+<td>Locador com até 3 imóveis distintos, qualquer que seja a receita</td>
+<td>Não</td>
+<td>LC 214, art. 251; regulamentos, art. 382, § 1º, III</td>
+</tr>
+<tr>
+<td>Locador com mais de 3 imóveis e receita até o limite</td>
+<td>Não</td>
+<td>LC 214, art. 251, § 1º, I</td>
+</tr>
+<tr>
+<td>Quem alienou mais de 3 imóveis distintos, mantidos há menos de 5 anos, no ano anterior</td>
+<td>Sim</td>
+<td>LC 214, art. 251, § 1º, II, e § 3º</td>
+</tr>
+<tr>
+<td>Produtor rural com receita igual ou superior a R$ 3,6 milhões, ou optante</td>
+<td>Sim, como PRPF</td>
+<td>LC 214, arts. 164 e 165; Decreto nº 12.955/2026, art. 105, § 4º-A, I; Resolução CGIBS nº 6/2026, art. 617, IV</td>
+</tr>
+<tr>
+<td>Produtor rural não contribuinte ou integrado</td>
+<td>Não, de 2027 a 2028, por dispensa. A inscrição passa a ser exigível em 1º/01/2029</td>
+<td>Ato Conjunto nº 8/2026</td>
+</tr>
+<tr>
+<td>Transportador autônomo de carga não contribuinte</td>
+<td>Não, de 2027 a 2028, por dispensa</td>
+<td>Ato Conjunto nº 8/2026</td>
+</tr>
+<tr>
+<td>Titular de cartório</td>
+<td>Sim, em categoria própria</td>
+<td>Decreto nº 12.955/2026, art. 105; aplicativo PFAE</td>
+</tr>
+<tr>
+<td>Pessoa física responsável tributário</td>
+<td>Sim</td>
+<td>Decreto nº 12.955/2026, art. 105, § 4º-A, I</td>
+</tr>
+<tr>
+<td>Quem atua só por pessoa jurídica ou como MEI</td>
+<td>Não como pessoa física; já tem CNPJ</td>
+<td>LC 214, art. 21, I</td>
+</tr>
+<tr>
+<td>Operação isolada, sem habitualidade nem caráter profissional</td>
+<td>Não</td>
+<td>LC 214, art. 21, I</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section class="secao coluna" id="prazos" aria-labelledby="t-prazos">
+<p class="rotulo">Parte 6</p>
+<h2 id="t-prazos">Prazos</h2>
+<table>
+<thead>
+<tr>
+<th>Marco</th>
+<th>Data</th>
+<th>Ato que fixa</th>
+<th>Data do ato</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Início da obrigação de inscrição e de emissão de documento fiscal, para a CBS</td>
+<td>1º/01/2027</td>
+<td>Decreto nº 13.075/2026 (art. 105, § 4º-A, e art. 115, § 3º, do Decreto nº 12.955/2026)</td>
+<td>21/07/2026</td>
+</tr>
+<tr>
+<td>Início da mesma obrigação, para o IBS</td>
+<td>1º/01/2027</td>
+<td>Resolução CGIBS nº 13/2026 (art. 617, IV, do Regulamento do IBS)</td>
+<td>22/07/2026</td>
+</tr>
+<tr>
+<td>Abertura do aplicativo PFAE e ampliação do PRPF a todos os estados</td>
+<td>30/11/2026</td>
+<td>Página CNPJ da Pessoa Física e comunicado da Receita Federal</td>
+<td>01/12/2026 (comunicado)</td>
+</tr>
+<tr>
+<td>NFS-e obrigatória para locação de imóveis e outros serviços</td>
+<td>1º/01/2027</td>
+<td>Ato Conjunto RFB/CGIBS nº 4/2026 (art. 1º, III), com redação do Ato Conjunto nº 7/2026</td>
+<td>30/07/2026 e 11/11/2026</td>
+</tr>
+<tr>
+<td>NF-e ABI obrigatória na alienação de imóveis</td>
+<td>1º/03/2027</td>
+<td>Ato Conjunto RFB/CGIBS nº 4/2026 (art. 1º, XVIII), com redação do Ato Conjunto nº 7/2026</td>
+<td>30/07/2026 e 11/11/2026</td>
+</tr>
+<tr>
+<td>Regime transitório de recolhimento</td>
+<td>Períodos de apuração de janeiro a outubro de 2027</td>
+<td>Ato Conjunto RFB/CGIBS nº 15/2026</td>
+<td>14/12/2026</td>
+</tr>
+<tr>
+<td>Fim da dispensa do nanoempreendedor (CBS e IBS)</td>
+<td>31/12/2028</td>
+<td>Ato Conjunto RFB/CGIBS nº 6/2026</td>
+<td>28/08/2026</td>
+</tr>
+<tr>
+<td>Dispensa do nanoempreendedor no âmbito da União</td>
+<td>Sem data final; efeitos sobre o IBS a partir de 1º/01/2029, condicionados ao CGIBS</td>
+<td>Decreto nº 13.140/2026</td>
+<td>21/10/2026</td>
+</tr>
+<tr>
+<td>Dispensa do produtor rural e do TAC não contribuintes</td>
+<td>1º/01/2027 a 31/12/2028</td>
+<td>Ato Conjunto RFB/CGIBS nº 8/2026</td>
+<td>13/11/2026</td>
+</tr>
+<tr>
+<td>Segunda versão do aplicativo (baixa, consultas, comprovantes e categoria TAC)</td>
+<td>Previsão para o 1º trimestre de 2027</td>
+<td>Página CNPJ da Pessoa Física da Receita Federal</td>
+<td>Não informada</td>
+</tr>
+<tr>
+<td>Atualização do domicílio principal no CNPJ</td>
+<td>Até o último dia útil do mês seguinte ao da alteração</td>
+<td>Decreto nº 12.955/2026, art. 108, I</td>
+<td>29/04/2026</td>
+</tr>
+<tr>
+<td>Comunicação de venda ou transferência de estabelecimento, encerramento ou paralisação de atividades</td>
+<td>Até o último dia útil do mês seguinte ao do evento</td>
+<td>Decreto nº 12.955/2026, art. 108, II</td>
+<td>29/04/2026</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Quem já exerce a atividade.</strong> O regulamento exige o registro antes do início das atividades, e a obrigação da pessoa física produz efeitos a partir de 1º de janeiro de 2027. Os regulamentos não estabelecem prazo adicional para quem já exercia a atividade antes dessa data.</p>
+</section>
+<section class="secao coluna" id="como-a-inscricao-e-feita" aria-labelledby="t-como-a-inscricao-e-feita">
+<p class="rotulo">Parte 7</p>
+<h2 id="t-como-a-inscricao-e-feita">Como a inscrição é feita</h2>
+<p><strong>Canal.</strong> O pedido é feito pela internet, no serviço "Inscrever ou atualizar CNPJ de Pessoa Física com Atividade Econômica", no portal gov.br. O acesso exige conta gov.br de nível prata ou ouro.</p>
+<p><strong>Custo.</strong> O serviço é gratuito.</p>
+<p><strong>Etapas.</strong> Conforme a página do serviço no gov.br:</p>
+<ol>
+<li>acesso ao canal indicado, com a conta gov.br;</li>
+<li>preenchimento do formulário de inscrição ou de alteração;</li>
+<li>conferência das declarações;</li>
+<li>conclusão e envio.</li>
+</ol>
+<p><strong>Prazo de análise.</strong> A página do serviço informa que o tempo de resposta ainda não foi estimado.</p>
+<p><strong>Resultado.</strong> A pessoa recebe um número de CNPJ próprio. A emissão de comprovantes específicos do CNPJ da pessoa física está prevista para a segunda versão do aplicativo.</p>
+<p><strong>Alterações.</strong> A primeira versão do aplicativo permite inscrição e alteração. A mudança de ocupação exige baixa e nova inscrição. Uma pessoa pode ter mais de uma inscrição, mas não duas ativas com a mesma ocupação e o mesmo endereço.</p>
+<p><strong>Baixa.</strong> A baixa da inscrição não está disponível na primeira versão. Ela está prevista para a segunda versão, no primeiro trimestre de 2027.</p>
+<p><strong>Emissão de NFS-e.</strong> No Emissor Nacional da NFS-e, o acesso é feito pela conta gov.br de nível prata ou ouro. O cadastro municipal no Cadastro Nacional de Contribuintes (CNC) é exigido na emissão pelo CPF, conforme as perguntas frequentes da NFS-e.</p>
+</section>
+<section class="secao coluna" id="o-que-a-inscricao-alcanca" aria-labelledby="t-o-que-a-inscricao-alcanca">
+<p class="rotulo">Parte 8</p>
+<h2 id="t-o-que-a-inscricao-alcanca">O que a inscrição alcança</h2>
+<ul>
+<li><strong>Tributos alcançados.</strong> A obrigatoriedade de inscrição da pessoa física produz efeitos apenas na legislação do IBS e da CBS (art. 105, § 4º, dos dois regulamentos).</li>
+<li><strong>Natureza jurídica.</strong> A pessoa continua sendo pessoa física. A Receita Federal informa que a inscrição tem finalidade exclusivamente cadastral e não altera a natureza jurídica da pessoa física.</li>
+<li><strong>CPF.</strong> O CPF continua existindo e segue como identificação da pessoa física.</li>
+<li><strong>Imposto de renda e contribuição previdenciária.</strong> Esses tributos seguem as próprias legislações. A norma limita os efeitos da inscrição ao IBS e à CBS.</li>
+</ul>
+</section>
+<section class="secao coluna" id="documento-fiscal-e-demais-obrigacoes" aria-labelledby="t-documento-fiscal-e-demais-obrigacoes">
+<p class="rotulo">Parte 9</p>
+<h2 id="t-documento-fiscal-e-demais-obrigacoes">Documento fiscal e demais obrigações</h2>
+<p><strong>Documento fiscal eletrônico.</strong> O sujeito passivo emite documento fiscal eletrônico nas operações que realiza (LC 214, art. 60). As informações do documento têm caráter declaratório e constituem confissão do valor devido (art. 60, § 1º). Para a pessoa física contribuinte, a obrigação começa em 1º de janeiro de 2027 (Decreto nº 12.955/2026, art. 115, § 3º; Resolução CGIBS nº 6/2026, art. 617, IV).</p>
+<p><strong>Qual documento.</strong> O documento depende da operação. Os regulamentos listam, entre outros, a NF-e (bens), a NFC-e (venda a consumidor final), a NFS-e (serviços), o CT-e (transporte de carga) e a NF-e ABI (alienação de bens imóveis) (Decreto nº 12.955/2026, arts. 113 e 114). A data de início de cada documento consta do Ato Conjunto RFB/CGIBS nº 4/2026, com redação do Ato Conjunto nº 7/2026.</p>
+<p><strong>Locação de imóvel.</strong> A locação, a cessão onerosa e o arrendamento de imóveis são documentados na NFS-e, com envio da Declaração de Prestação de Serviços (DPS) em cada data de pagamento (Ato Conjunto RFB/CGIBS nº 12/2026, arts. 23, III, e 27, I). Havendo coproprietários, cada um envia a DPS da sua parte (art. 30).</p>
+<p><strong>Alienação de imóvel.</strong> A NF-e ABI é obrigatória a partir de 1º de março de 2027 (Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, XVIII, com redação do Ato Conjunto nº 7/2026).</p>
+<p><strong>Assinatura.</strong> Os documentos fiscais emitidos por pessoa física admitem assinatura eletrônica avançada ou qualificada (art. 118, § 2º, II, dos dois regulamentos).</p>
+<p><strong>Documentação técnica.</strong> A documentação técnica dos documentos fiscais eletrônicos é aprovada por Atos Técnicos Conjuntos da Receita Federal e do CGIBS. Em dezembro de 2026, os Atos Técnicos Conjuntos nº 13, 14, 15 e 16 aprovaram novas versões da NF-e, da NFC-e, da NFS-e e de outros documentos.</p>
+<p><strong>Apuração e pagamento.</strong> Com a condição de contribuinte, a pessoa física fica sujeita às regras de apuração e pagamento do IBS e da CBS. Para os períodos de apuração de janeiro a outubro de 2027, os prazos de recolhimento seguem o regime transitório do Ato Conjunto RFB/CGIBS nº 15/2026.</p>
+</section>
+<section class="secao coluna" id="creditos-de-quem-contrata-a-pessoa-fisica" aria-labelledby="t-creditos-de-quem-contrata-a-pessoa-fisica">
+<p class="rotulo">Parte 10</p>
+<h2 id="t-creditos-de-quem-contrata-a-pessoa-fisica">Créditos de quem contrata a pessoa física</h2>
+<p>O contribuinte do regime regular "poderá apropriar créditos" de IBS e CBS sobre suas aquisições (LC 214, art. 47). O crédito depende da extinção do débito na operação e da comprovação da operação por documento fiscal eletrônico idôneo (art. 47, caput e § 1º, II).</p>
+<p>Daí decorrem três situações:</p>
+<ul>
+<li><strong>Pessoa física inscrita e contribuinte.</strong> A operação tem débito de IBS e CBS e documento fiscal. O adquirente segue a regra geral de crédito.</li>
+<li><strong>Pessoa física não contribuinte.</strong> Nanoempreendedor ou pessoa que faz operação isolada. Não há débito de IBS e CBS na operação, e a regra geral de crédito não se aplica. A LC 214 prevê crédito presumido em duas aquisições: de produtor rural ou produtor rural integrado não contribuintes (art. 168) e de serviço de transporte de carga de transportador autônomo pessoa física não contribuinte ou inscrito como MEI (art. 169).</li>
+<li><strong>Opção do nanoempreendedor.</strong> O nanoempreendedor pode optar pelo regime regular (art. 26, § 1º, II). Com a opção, suas vendas passam a ter débito, e o adquirente segue a regra geral de crédito.</li>
+</ul>
+</section>
+<section class="secao coluna" id="penalidades" aria-labelledby="t-penalidades">
+<p class="rotulo">Parte 11</p>
+<h2 id="t-penalidades">Penalidades</h2>
+<ul>
+<li><strong>Falta de inscrição.</strong> "deixar de fazer inscrição no cadastro com identificação única de que trata o art. 59", no prazo do regulamento, sujeita a pessoa a multa de 10 UPF (LC 214, art. 341-G, I, incluído pela LC 227/2026). O art. 59 indica o CPF como cadastro das pessoas físicas (§ 1º, I); a inscrição no CNPJ decorre dos regulamentos (seção 2).</li>
+<li><strong>Falta de atualização do domicílio.</strong> Não atualizar o domicílio principal no cadastro gera multa de 10 UPF por infração (art. 341-G, II).</li>
+<li><strong>Falta de comunicação de encerramento.</strong> Não comunicar a venda ou transferência de estabelecimento, o encerramento ou a paralisação de atividades gera multa de 10 UPF por infração (art. 341-G, III).</li>
+<li><strong>Operação sem documento fiscal.</strong> Fornecer bem ou prestar serviço sem documento fiscal sujeita à multa de 100% do valor do tributo de referência (art. 341-G, XI). A partir de 2027, o tributo de referência da CBS é a alíquota de referência multiplicada pelo valor da operação; o do IBS, de 2027 a 2032, é o dobro da alíquota de referência da CBS multiplicado pelo valor da operação (art. 341-G, § 5º, I e II).</li>
+<li><strong>Valor da UPF.</strong> A Unidade Padrão Fiscal (UPF) vale R$ 200,00, com atualização anual pelo IPCA (art. 341-C). O valor atualizado é divulgado mensalmente pela Receita Federal e pelo CGIBS (Ato Conjunto RFB/CGIBS nº 13/2026, art. 4º).</li>
+<li><strong>Reincidência.</strong> Na reincidência específica, a multa aumenta 50%. Reincidência específica é a repetição de infração do mesmo inciso, pela mesma pessoa, em até três anos contados do lançamento anterior (art. 341-G, §§ 1º e 2º).</li>
+<li><strong>Reduções.</strong> A multa tem reduções de 50% a 20%, conforme o momento do pagamento ou do parcelamento (art. 341-H). Para participantes do Programa Nacional de Conformidade Tributária (PNCT) ou com bons antecedentes fiscais, as reduções vão de 60% a 30% (art. 341-H, § 1º).</li>
+<li><strong>Atos de ofício.</strong> As administrações tributárias podem praticar atos cadastrais de ofício no CNPJ, com base em documentos comprobatórios (regulamentos, art. 105, § 5º).</li>
+</ul>
+</section>
+<section class="secao coluna" id="casos-praticos" aria-labelledby="t-casos-praticos">
+<p class="rotulo">Parte 12</p>
+<h2 id="t-casos-praticos">Casos práticos</h2>
+<p><strong>Médica que atende em consultório como pessoa física.</strong> Presta serviços de forma profissional e habitual, o que a torna contribuinte (LC 214, art. 21, I, "b" e "c"). A medicina não consta do Anexo XI da Resolução CGSN nº 140/2018, e por isso a profissional não pode ser nanoempreendedora, qualquer que seja a receita (art. 26, IV). Inscreve-se como profissional liberal a partir de 1º de janeiro de 2027.</p>
+<p><strong>Profissional da advocacia que atua de forma autônoma.</strong> A atuação profissional o torna contribuinte (art. 21, I, "c"). A Receita Federal informa que a advocacia não consta da lista de ocupações do MEI, o que afasta o enquadramento como nanoempreendedor. Inscreve-se como profissional liberal.</p>
+<p><strong>Motorista de aplicativo.</strong> "Motorista (por aplicativo ou não)" consta do Anexo XI. Para 2027, ele considera 25% do que recebe por mês (art. 26, § 10). Com R$ 10.000,00 brutos por mês e nenhuma outra receita, a receita considerada é de R$ 2.500,00 por mês, ou R$ 30.000,00 no ano, abaixo de R$ 55 mil. Ele é nanoempreendedor e está dispensado da inscrição, salvo se optar pelo regime regular. Se tiver outras atividades, as receitas se somam (Decreto nº 12.955/2026, art. 25, § 3º, II). Se a receita considerada superar o limite, ele passa a ser contribuinte e se inscreve. A mesma lógica vale para o entregador.</p>
+<p><strong>Locadora de imóveis.</strong> Uma pessoa física aluga cinco imóveis e recebeu R$ 300.000,00 em aluguéis em 2026. Ela supera os dois critérios do art. 251, § 1º, I: mais de três imóveis e receita acima do valor atualizado indicado pela Receita Federal. É contribuinte em 2027, se inscreve na categoria de operações com imóveis e documenta os aluguéis na NFS-e. Se alugasse apenas dois imóveis, não seria contribuinte, qualquer que fosse a receita, porque os regulamentos mantêm a exigência de mais de três imóveis também na regra do próprio ano (art. 382, § 1º, III).</p>
+<p><strong>Produtor rural.</strong> Com receita anual de R$ 1,2 milhão e sem opção pelo regime regular, o produtor não é contribuinte (arts. 164 e 26, VI) e está dispensado do CNPJ de 2027 a 2028 (Ato Conjunto nº 8/2026). Com receita igual ou superior a R$ 3,6 milhões, ou com opção pelo regime regular, é contribuinte e se inscreve como PRPF a partir de 1º de janeiro de 2027 (Decreto nº 12.955/2026, art. 105, § 4º-A, I).</p>
+<p><strong>Prestação eventual de serviço.</strong> Uma pessoa sem atividade regular presta um único serviço no ano. Sem habitualidade nem volume, a operação fica fora das alíneas "a" e "b" do art. 21, I. A alínea "c" considera contribuinte quem atua "de forma profissional", e nenhuma norma define se um serviço profissional isolado basta para isso.</p>
+<p class="nota"><strong>Tema ainda não regulamentado.</strong> Os atos publicados não definem quando um serviço profissional prestado uma única vez torna a pessoa física contribuinte.</p>
+</section>
+</main>
+<footer class="rodape">
+<div class="in">
+<h2>Fontes oficiais</h2>
+<h3>Legislação</h3>
+<ul>
+<li>Constituição Federal: <a href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Lei Complementar nº 214/2025 (texto compilado, com as alterações da LC nº 227/2026): <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Lei Complementar nº 238/2026: <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Decreto nº 12.955/2026 (Regulamento da CBS): <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Decreto nº 13.075/2026: <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13075.htm" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Decreto nº 13.140/2026: <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13140.htm" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Decreto nº 13.194/2026: <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm" target="_blank" rel="noopener noreferrer">link</a></li>
+</ul>
+<h3>Comitê Gestor do IBS</h3>
+<ul>
+<li>Resoluções CGIBS (Regulamento do IBS e alterações): <a href="https://cgibs.gov.br/resolucoes" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Resolução CGIBS nº 13/2026: <a href="https://cgibs.gov.br/upload/arquivos/202607/22121010-resolucao-cgibs-n-13-de-22-de-julho-de-2026.pdf" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Resolução CGIBS nº 23/2026: <a href="https://cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Atos Conjuntos RFB/CGIBS: <a href="https://cgibs.gov.br/atos-conjuntos" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Ato Conjunto RFB/CGIBS nº 4/2026: <a href="https://cgibs.gov.br/upload/arquivos/202607/31091735-20260730-16h30-ato-conjunto-rfb-cgibs-na-c2-ba-4-260731-090909.pdf" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Ato Conjunto RFB/CGIBS nº 6/2026: <a href="https://cgibs.gov.br/upload/arquivos/202608/28193542-ade-rfb-cgibs-n-6-28-8-2026-com-paragrafo-unico-assinado.pdf" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Ato Conjunto RFB/CGIBS nº 7/2026: <a href="https://cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Ato Conjunto RFB/CGIBS nº 8/2026: <a href="https://cgibs.gov.br/upload/arquivos/202611/18223257-ato-conjunto-n-8-2026-dispensa-cnpj-pf-2028-e-tac-assinado-1.pdf" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Ato Conjunto RFB/CGIBS nº 12/2026: <a href="https://cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Ato Conjunto RFB/CGIBS nº 13/2026: <a href="https://cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Ato Conjunto RFB/CGIBS nº 15/2026: <a href="https://cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Atos Técnicos Conjuntos: <a href="https://cgibs.gov.br/atos-tecnicos-conjuntos" target="_blank" rel="noopener noreferrer">link</a></li>
+</ul>
+<h3>Receita Federal</h3>
+<ul>
+<li>CNPJ da Pessoa Física: <a href="https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-da-pessoa-fisica/cnpj-da-pessoa-fisica" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>CNPJ para Pessoas Físicas, Guia em Perguntas e Respostas, versão 1.2: <a href="https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-da-pessoa-fisica/cnpj_para_pessoas_fisicas_guia_perguntas_respostas_1.2.pdf" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Comunicado sobre a PFAE e o PRPF (01/12/2026): <a href="https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Cartilha Locação de imóveis: <a href="https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/cartilhas/cartilha_receita_federal_locacao_imoveis.pdf" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Serviço "Inscrever ou atualizar CNPJ de Pessoa Física com Atividade Econômica": <a href="https://www.gov.br/pt-br/servicos/inscrever-ou-atualizar-cnpj-de-pessoa-fisica-com-atividade-economica" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Anexo XI da Resolução CGSN nº 140/2018 (ocupações permitidas ao MEI): <a href="https://www8.receita.fazenda.gov.br/simplesnacional/arquivos/manual/anexo_xi.pdf" target="_blank" rel="noopener noreferrer">link</a></li>
+</ul>
+<h3>Nota Fiscal de Serviço eletrônica</h3>
+<ul>
+<li>Perguntas frequentes da NFS-e, versão 1.5: <a href="https://www.gov.br/nfse/pt-br/perguntas-frequentes/perguntas-frequentes-nfs-e-v1-5-20261123.pdf" target="_blank" rel="noopener noreferrer">link</a></li>
+</ul>
+<div class="linha">
+<a href="/guias-praticos/cnpj-pessoa-fisica/">Guia em 10 passos</a>
+<a href="/contador-de-prazos/">Contador de Prazos</a>
+<a href="/">Prazos da Reforma Tributária</a>
+</div>
+</div>
+</footer>
+</body>
+</html>

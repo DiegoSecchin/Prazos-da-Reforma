@@ -1,0 +1,1251 @@
+{
+  "secao": "Lacunas Normativas",
+  "atualizado_em": null,
+  "situacoes": [
+    {
+      "id": "cumprida",
+      "rotulo": "Cumpridas",
+      "rotulo_item": "Cumprida",
+      "criterio": "A cadeia normativa está completa (norma constitucional, lei complementar e regulamentação). Quando muito, resta um ato operacional de detalhe que não impede o funcionamento da regra."
+    },
+    {
+      "id": "parcial",
+      "rotulo": "Parcialmente cumpridas",
+      "rotulo_curto": "Parciais",
+      "rotulo_item": "Parcial",
+      "criterio": "A estrutura legal e os princípios estão definidos, mas falta o elo substantivo que dá eficácia plena (alíquota efetiva, ato conjunto RFB/CGIBS ou resolução operacional do CGIBS). Sem esse elo, a regra existe mas não produz efeito integral."
+    },
+    {
+      "id": "pendente",
+      "rotulo": "Pendentes",
+      "rotulo_item": "Pendente",
+      "criterio": "Nenhum ato substantivo de regulamentação foi publicado, ou a competência depende de lei ou ato (federal, estadual ou municipal) ainda não editado. Inclui prazos legais já vencidos e competências remetidas a entes subnacionais.",
+      "aviso": "O objeto ainda depende de norma não editada."
+    }
+  ],
+  "normas": [
+    {
+      "id": "ec-132",
+      "rotulo": "EC 132/2023"
+    },
+    {
+      "id": "lc-214",
+      "rotulo": "LC 214/2025"
+    },
+    {
+      "id": "lc-227",
+      "rotulo": "LC 227/2026"
+    },
+    {
+      "id": "decreto-12955",
+      "rotulo": "Decreto 12.955/2026"
+    },
+    {
+      "id": "res-cgibs",
+      "rotulo": "Resoluções do CGIBS"
+    },
+    {
+      "id": "outros",
+      "rotulo": "Atos conjuntos e outros atos"
+    }
+  ],
+  "itens": [
+    {
+      "id": "cashback-ibs-cbs-devolucao-personalizada",
+      "ordem": 1,
+      "situacao": "cumprida",
+      "titulo": "Cashback IBS/CBS: devolução personalizada",
+      "dispositivo": "EC 132/2023, art. 156-A, § 5º, VIII; art. 195, § 18 · LC 214/2025, arts. 112–124 · Res. CGIBS 6/2026, Livro II · Decreto 12.955/2026, Livro II",
+      "dispositivos": [
+        "EC 132/2023, art. 156-A, § 5º, VIII; art. 195, § 18",
+        "LC 214/2025, arts. 112–124",
+        "Res. CGIBS 6/2026, Livro II",
+        "Decreto 12.955/2026, Livro II"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214",
+        "decreto-12955",
+        "res-cgibs"
+      ],
+      "descricao": "A estrutura legal do cashback está nos arts. 112–124 da LC 214/2025, com fundamento constitucional na EC 132/2023. A disciplina regulamentar operacional está feita; falta apenas o ato conjunto operacional de cálculo e prazo; detalhamento que preserva a base legal do instituto.",
+      "proximo_passo": null
+    },
+    {
+      "id": "biocombustiveis-e-hidrogenio-regime-fiscal-favorecido",
+      "ordem": 2,
+      "situacao": "cumprida",
+      "titulo": "Biocombustíveis e hidrogênio: regime fiscal favorecido",
+      "dispositivo": "EC 132/2023, art. 225, § 1º, VIII · LC 214/2025, arts. 183–210; art. 296 · Decreto 12.955/2026, arts. 259 a 268 e 471 a 479",
+      "dispositivos": [
+        "EC 132/2023, art. 225, § 1º, VIII",
+        "LC 214/2025, arts. 183–210; art. 296",
+        "Decreto 12.955/2026, arts. 259 a 268 e 471 a 479"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214",
+        "decreto-12955"
+      ],
+      "descricao": "LC 214, arts. 183–210 e 296, garantem tratamento favorecido e alíquota zero de IS para biocombustíveis. A diferenciação frente aos fósseis está assegurada estruturalmente.",
+      "proximo_passo": null
+    },
+    {
+      "id": "instituicao-do-ibs-cbs-e-is-e-regra-matriz",
+      "ordem": 3,
+      "situacao": "cumprida",
+      "titulo": "Instituição do IBS, CBS e IS e regra-matriz",
+      "dispositivo": "EC 132/2023, art. 156-A, caput; art. 195, V; art. 153, VIII; art. 149-B · LC 214/2025, art. 1º, I e II; arts. 4º, 12, 14 e 21; arts. 409–438; Anexo XVII · Res. CGIBS 6/2026, art. 1º · Decreto 12.955/2026, art. 1º · Portaria Conjunta MF/CGIBS 7/2026, art. 1º",
+      "dispositivos": [
+        "EC 132/2023, art. 156-A, caput; art. 195, V; art. 153, VIII; art. 149-B",
+        "LC 214/2025, art. 1º, I e II; arts. 4º, 12, 14 e 21; arts. 409–438; Anexo XVII",
+        "Res. CGIBS 6/2026, art. 1º",
+        "Decreto 12.955/2026, art. 1º",
+        "Portaria Conjunta MF/CGIBS 7/2026, art. 1º"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214",
+        "decreto-12955",
+        "res-cgibs",
+        "outros"
+      ],
+      "descricao": "Os três tributos foram instituídos integralmente pela LC 214/2025 (fato gerador, base de cálculo, sujeição passiva, créditos, imunidades). A regra-matriz está completa; o que falta são alíquotas, que são elo distinto.",
+      "proximo_passo": null
+    },
+    {
+      "id": "cooperativas-regime-especial-optativo",
+      "ordem": 4,
+      "situacao": "cumprida",
+      "titulo": "Cooperativas: regime especial optativo",
+      "dispositivo": "EC 132/2023, art. 146, III, 'c' · LC 214/2025, arts. 265–290 · Decreto 12.955/2026, arts. 391 a 395 · Res. CGIBS 6/2026 (artigos equivalentes)",
+      "dispositivos": [
+        "EC 132/2023, art. 146, III, 'c'",
+        "LC 214/2025, arts. 265–290",
+        "Decreto 12.955/2026, arts. 391 a 395",
+        "Res. CGIBS 6/2026 (artigos equivalentes)"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214",
+        "decreto-12955",
+        "res-cgibs"
+      ],
+      "descricao": "LC 214, arts. 265–290, e Decreto 12.955/2026 disciplinam integralmente o regime das cooperativas, incluindo procedimentos de opção. Matéria fechada.",
+      "proximo_passo": null
+    },
+    {
+      "id": "itcmd-normas-gerais-nao-incidencia-a-entidades-sem-fins-lucr",
+      "ordem": 5,
+      "situacao": "cumprida",
+      "titulo": "ITCMD: normas gerais (não incidência a entidades sem fins lucrativos)",
+      "dispositivo": "EC 132/2023, art. 155, § 1º, VII · LC 227/2026, arts. 134–162",
+      "dispositivos": [
+        "EC 132/2023, art. 155, § 1º, VII",
+        "LC 227/2026, arts. 134–162"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-227"
+      ],
+      "descricao": "LC 227/2026, arts. 134–162, estabelece integralmente as normas gerais do ITCMD. A adaptação das leis estaduais é etapa distinta a cargo dos Estados, não delegação federal pendente.",
+      "proximo_passo": null
+    },
+    {
+      "id": "regimes-aduaneiros-especiais-e-zpe",
+      "ordem": 6,
+      "situacao": "cumprida",
+      "titulo": "Regimes aduaneiros especiais e ZPE",
+      "dispositivo": "LC 214/2025, arts. 97–103 · Decreto 12.955/2026, arts. 152 a 170 e 179 a 184 · Res. CGIBS 6/2026 (artigos equivalentes)",
+      "dispositivos": [
+        "LC 214/2025, arts. 97–103",
+        "Decreto 12.955/2026, arts. 152 a 170 e 179 a 184",
+        "Res. CGIBS 6/2026 (artigos equivalentes)"
+      ],
+      "normas": [
+        "lc-214",
+        "decreto-12955",
+        "res-cgibs"
+      ],
+      "descricao": "Decreto 12.955/2026, arts. 152 a 170 e 179 a 184, e Res. CGIBS 6/2026 disciplinam suspensão e diferimento nos regimes aduaneiros. Matéria regulamentada.",
+      "proximo_passo": null
+    },
+    {
+      "id": "importacao-simplificada-remessas-internacionais-e-commerce",
+      "ordem": 7,
+      "situacao": "cumprida",
+      "titulo": "Importação simplificada: remessas internacionais (e-commerce)",
+      "dispositivo": "LC 214/2025, art. 95 · Decreto 12.955/2026, arts. 171 a 178 · Res. CGIBS 6/2026 (artigos equivalentes)",
+      "dispositivos": [
+        "LC 214/2025, art. 95",
+        "Decreto 12.955/2026, arts. 171 a 178",
+        "Res. CGIBS 6/2026 (artigos equivalentes)"
+      ],
+      "normas": [
+        "lc-214",
+        "decreto-12955",
+        "res-cgibs"
+      ],
+      "descricao": "Decreto 12.955/2026, arts. 171 a 178, disciplina integralmente a tributação simplificada de remessas internacionais de pequeno valor.",
+      "proximo_passo": null
+    },
+    {
+      "id": "prazo-de-cobranca-administrativa-do-ibs",
+      "ordem": 8,
+      "situacao": "cumprida",
+      "titulo": "Prazo de cobrança administrativa do IBS",
+      "dispositivo": "LC 227/2026, art. 2º, § 4º · Res. CGIBS 6/2026 (artigo equivalente)",
+      "dispositivos": [
+        "LC 227/2026, art. 2º, § 4º",
+        "Res. CGIBS 6/2026 (artigo equivalente)"
+      ],
+      "normas": [
+        "lc-227",
+        "res-cgibs"
+      ],
+      "descricao": "Res. CGIBS 6/2026 fixa o prazo máximo de cobrança administrativa (até 12 meses), cumprindo o art. 2º, § 4º, da LC 227/2026.",
+      "proximo_passo": null
+    },
+    {
+      "id": "periodo-de-apuracao-e-prazo-de-recolhimento",
+      "ordem": 9,
+      "situacao": "cumprida",
+      "titulo": "Período de apuração e prazo de recolhimento",
+      "dispositivo": "LC 214/2025, art. 44 · Decreto 12.955/2026, arts. 43 a 45 · Res. CGIBS 6/2026 (artigos equivalentes)",
+      "dispositivos": [
+        "LC 214/2025, art. 44",
+        "Decreto 12.955/2026, arts. 43 a 45",
+        "Res. CGIBS 6/2026 (artigos equivalentes)"
+      ],
+      "normas": [
+        "lc-214",
+        "decreto-12955",
+        "res-cgibs"
+      ],
+      "descricao": "Decreto 12.955/2026, arts. 43 a 45, e Res. CGIBS 6/2026 definem período de apuração e prazos de recolhimento. Matéria fechada.",
+      "proximo_passo": null
+    },
+    {
+      "id": "autorregularizacao-no-contencioso-prazo-de-60-dias",
+      "ordem": 10,
+      "situacao": "cumprida",
+      "titulo": "Autorregularização no contencioso: prazo de 60 dias",
+      "dispositivo": "LC 214/2025, art. 348, § 3º · Decreto 12.955/2026, arts. 564–580 · Res. CGIBS 6/2026 (artigos equivalentes)",
+      "dispositivos": [
+        "LC 214/2025, art. 348, § 3º",
+        "Decreto 12.955/2026, arts. 564–580",
+        "Res. CGIBS 6/2026 (artigos equivalentes)"
+      ],
+      "normas": [
+        "lc-214",
+        "decreto-12955",
+        "res-cgibs"
+      ],
+      "descricao": "Decreto 12.955/2026, arts. 564–580, e Res. CGIBS 6/2026 disciplinam o procedimento de autorregularização. Matéria regulamentada.",
+      "proximo_passo": null
+    },
+    {
+      "id": "is-isencoes-em-operacoes-com-missoes-diplomaticas",
+      "ordem": 11,
+      "situacao": "cumprida",
+      "titulo": "IS: isenções em operações com missões diplomáticas",
+      "dispositivo": "LC 214/2025, art. 310 · Decreto 12.955/2026, arts. 454–500",
+      "dispositivos": [
+        "LC 214/2025, art. 310",
+        "Decreto 12.955/2026, arts. 454–500"
+      ],
+      "normas": [
+        "lc-214",
+        "decreto-12955"
+      ],
+      "descricao": "Decreto 12.955/2026, arts. 454–500, disciplina as isenções do IS. Matéria fechada.",
+      "proximo_passo": null
+    },
+    {
+      "id": "ipi-zfm-criterios-para-produtos-com-aliquota-positiva-pos-20",
+      "ordem": 12,
+      "situacao": "cumprida",
+      "titulo": "IPI/ZFM: critérios para produtos com alíquota positiva pós-2027",
+      "dispositivo": "EC 132/2023, ADCT, art. 126, III, 'a' · LC 214/2025, art. 453, § 3º; arts. 454–455",
+      "dispositivos": [
+        "EC 132/2023, ADCT, art. 126, III, 'a'",
+        "LC 214/2025, art. 453, § 3º; arts. 454–455"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214"
+      ],
+      "descricao": "LC 214, arts. 454 e 455, estabelecem integralmente os critérios para os produtos da ZFM que mantêm IPI acima de zero após 2027, cumprindo o ADCT, art. 126, III, 'a'.",
+      "proximo_passo": null
+    },
+    {
+      "id": "conceito-de-operacoes-com-servicos-lc",
+      "ordem": 13,
+      "situacao": "cumprida",
+      "titulo": "Conceito de operações com serviços (LC)",
+      "dispositivo": "EC 132/2023, art. 156-A, § 8º · LC 214/2025, art. 3º, I, 'b'",
+      "dispositivos": [
+        "EC 132/2023, art. 156-A, § 8º",
+        "LC 214/2025, art. 3º, I, 'b'"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214"
+      ],
+      "descricao": "LC 214, art. 3º, I, 'b', define serviços como critério residual, cumprindo a delegação do art. 156-A, § 8º, da CF.",
+      "proximo_passo": null
+    },
+    {
+      "id": "manutencao-de-creditos-em-situacoes-de-imunidade",
+      "ordem": 14,
+      "situacao": "cumprida",
+      "titulo": "Manutenção de créditos em situações de imunidade",
+      "dispositivo": "EC 132/2023, art. 156-A, § 7º, II · LC 214/2025, arts. 50–56",
+      "dispositivos": [
+        "EC 132/2023, art. 156-A, § 7º, II",
+        "LC 214/2025, arts. 50–56"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214"
+      ],
+      "descricao": "LC 214, arts. 50–56, disciplinam as hipóteses de manutenção e estorno de créditos nas imunidades e isenções.",
+      "proximo_passo": null
+    },
+    {
+      "id": "dispensa-de-recolhimento-em-2026-periodo-de-teste",
+      "ordem": 15,
+      "situacao": "cumprida",
+      "titulo": "Dispensa de recolhimento em 2026 (período de teste)",
+      "dispositivo": "EC 132/2023, ADCT, art. 125, § 4º · LC 214/2025, art. 544, §§ 5º e 6º · Ato Conjunto RFB/CGIBS 1/2025, art. 2º, parágrafo único",
+      "dispositivos": [
+        "EC 132/2023, ADCT, art. 125, § 4º",
+        "LC 214/2025, art. 544, §§ 5º e 6º",
+        "Ato Conjunto RFB/CGIBS 1/2025, art. 2º, parágrafo único"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214",
+        "outros"
+      ],
+      "descricao": "LC 214, art. 544, e Ato Conjunto RFB/CGIBS 1/2025 disciplinam a apuração informativa de 2026 com dispensa de recolhimento para quem cumprir obrigações acessórias.",
+      "proximo_passo": null
+    },
+    {
+      "id": "sujeicao-passiva-de-nao-residentes-e-plataformas-digitais",
+      "ordem": 16,
+      "situacao": "cumprida",
+      "titulo": "Sujeição passiva de não residentes e plataformas digitais",
+      "dispositivo": "EC 132/2023, art. 156-A, § 3º · LC 214/2025, art. 21, §§ 2º a 4º; arts. 22–24",
+      "dispositivos": [
+        "EC 132/2023, art. 156-A, § 3º",
+        "LC 214/2025, art. 21, §§ 2º a 4º; arts. 22–24"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214"
+      ],
+      "descricao": "LC 214, arts. 21–24, definem a responsabilidade de não residentes e plataformas digitais, cumprindo o art. 156-A, § 3º, da CF.",
+      "proximo_passo": null
+    },
+    {
+      "id": "exclusoes-do-direito-a-credito-uso-pessoal",
+      "ordem": 17,
+      "situacao": "cumprida",
+      "titulo": "Exclusões do direito a crédito (uso pessoal)",
+      "dispositivo": "EC 132/2023, art. 156-A, § 1º, VIII · LC 214/2025, arts. 57–63",
+      "dispositivos": [
+        "EC 132/2023, art. 156-A, § 1º, VIII",
+        "LC 214/2025, arts. 57–63"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214"
+      ],
+      "descricao": "LC 214, arts. 57–63, definem as vedações ao creditamento, incluindo bens de uso pessoal.",
+      "proximo_passo": null
+    },
+    {
+      "id": "split-payment-arranjos-obrigados-e-penalidades",
+      "ordem": 18,
+      "situacao": "parcial",
+      "titulo": "Split payment: arranjos obrigados e penalidades",
+      "dispositivo": "EC 132/2023, art. 156-A, § 5º, II, 'a' e 'b' · LC 214/2025, arts. 31–35 (art. 31, § 3º; art. 33, § 6º); art. 341-F, § 3º (red. LC 227/2026) · LC 227/2026, arts. 471-D a 471-F · Res. CGIBS 6/2026, Livro II · Decreto 12.955/2026, Livro I",
+      "dispositivos": [
+        "EC 132/2023, art. 156-A, § 5º, II, 'a' e 'b'",
+        "LC 214/2025, arts. 31–35 (art. 31, § 3º; art. 33, § 6º); art. 341-F, § 3º (red. LC 227/2026)",
+        "LC 227/2026, arts. 471-D a 471-F",
+        "Res. CGIBS 6/2026, Livro II",
+        "Decreto 12.955/2026, Livro I"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214",
+        "lc-227",
+        "decreto-12955",
+        "res-cgibs"
+      ],
+      "descricao": "A estrutura legal (LC 214, arts. 31–35) e regulamentar (Res. CGIBS 6/2026, Livro II, com split simplificado B2C) está feita. Falta o elo operacional substantivo: o ato conjunto RFB/CGIBS que lista os arranjos obrigados; sem ele o mecanismo não é exigível. Prazo crítico 03/08/2026.",
+      "proximo_passo": null
+    },
+    {
+      "id": "aliquotas-de-referencia-do-ibs-e-da-cbs",
+      "ordem": 19,
+      "situacao": "parcial",
+      "titulo": "Alíquotas de referência do IBS e da CBS",
+      "dispositivo": "EC 132/2023, art. 156-A, § 1º, XII; ADCT, art. 130 · LC 214/2025, arts. 18 e 353–369; arts. 19–20; art. 14, II e III · LC 227/2026, arts. 87–133 · Resolução do Senado Federal nº 61/2026, art. 1º",
+      "dispositivos": [
+        "EC 132/2023, art. 156-A, § 1º, XII; ADCT, art. 130",
+        "LC 214/2025, arts. 18 e 353–369; arts. 19–20; art. 14, II e III",
+        "LC 227/2026, arts. 87–133",
+        "Resolução do Senado Federal nº 61/2026, art. 1º"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214",
+        "lc-227",
+        "outros"
+      ],
+      "descricao": "A metodologia de cálculo está integralmente definida (LC 214, arts. 353–369; LC 227, arts. 87–133). A Resolução do Senado Federal nº 61/2026, publicada em 11/12/2026, fixou em 10,5% a alíquota de referência da CBS para 2027. As alíquotas de referência do IBS, aplicáveis a partir de 2029, ainda dependem de resolução do Senado.",
+      "proximo_passo": null
+    },
+    {
+      "id": "documento-fiscal-eletronico-definitivo-e-escrituracao-digita",
+      "ordem": 20,
+      "situacao": "parcial",
+      "titulo": "Documento fiscal eletrônico definitivo e escrituração digital",
+      "dispositivo": "LC 214/2025, art. 60, §§ 2º e 3º; art. 67 · Ato Conjunto RFB/CGIBS 1/2025 · NT NF-e/NFC-e 2026.004 v.1.01 · NT SE/CGNFS-e 009/2026 · Res. CGIBS 16/2026, art. 1º · RIBS, art. 112",
+      "dispositivos": [
+        "LC 214/2025, art. 60, §§ 2º e 3º; art. 67",
+        "Ato Conjunto RFB/CGIBS 1/2025",
+        "NT NF-e/NFC-e 2026.004 v.1.01",
+        "NT SE/CGNFS-e 009/2026",
+        "Res. CGIBS 16/2026, art. 1º",
+        "RIBS, art. 112"
+      ],
+      "normas": [
+        "lc-214",
+        "res-cgibs",
+        "outros"
+      ],
+      "descricao": "Ato Conjunto RFB/CGIBS 1/2025 recepcionou transitoriamente os documentos para 2026. NF-e/NFC-e e NFS-e/DPS avançam por notas técnicas próprias; a NF-e/NFC-e teve novo marco de homologação em 15/06/2026 e a NFS-e/DPS recebeu a NT 009/2026, ainda sem cronograma de implantação divulgado. Em 29/07/2026 foi publicada uma nova regra: a Resolução CGIBS 16 atribuiu provisoriamente ao Presidente do Conselho Superior competência para editar, em nome do CGIBS, o ato conjunto com a Receita Federal sobre a obrigatoriedade de emissão de documentos fiscais eletrônicos. É esse ato que definirá quais documentos, quais contribuintes e em que prazos; e ele não pode ultrapassar os limites do Regulamento do IBS. A delegação foi editada um dia útil antes de 1º/08/2026, data em que o art. 112 do Regulamento produz efeitos pela regra do art. 617, I.",
+      "proximo_passo": null
+    },
+    {
+      "id": "aliquotas-dos-regimes-especificos-combustiveis-financeiro-sa",
+      "ordem": 21,
+      "situacao": "parcial",
+      "titulo": "Alíquotas dos regimes específicos (combustíveis, financeiro, saúde, turismo)",
+      "dispositivo": "EC 132/2023, art. 156-A, § 6º, I a VI · LC 214/2025, arts. 183–210 (art. 196, §§ 2º e 3º); arts. 211–241 (arts. 220–221); arts. 242–264; arts. 225–241; arts. 265–290 · Res. CGIBS 6/2026 e Decreto 12.955/2026 (livros equivalentes)",
+      "dispositivos": [
+        "EC 132/2023, art. 156-A, § 6º, I a VI",
+        "LC 214/2025, arts. 183–210 (art. 196, §§ 2º e 3º); arts. 211–241 (arts. 220–221); arts. 242–264; arts. 225–241; arts. 265–290",
+        "Res. CGIBS 6/2026 e Decreto 12.955/2026 (livros equivalentes)"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214",
+        "decreto-12955",
+        "res-cgibs"
+      ],
+      "descricao": "Para os combustíveis, a Portaria Conjunta MF/CGIBS nº 14/2026 já aprovou a metodologia da carga tributária, os tetos e os critérios de reajuste. As alíquotas anuais por produto e unidade de medida serão fixadas conforme essa metodologia (arts. 1º, 3º, 7º e 17). A definição metodológica deve ser distinguida da fixação anual dos valores e da disciplina própria dos demais regimes específicos.",
+      "proximo_passo": null
+    },
+    {
+      "id": "fcbf-habilitacao-e-distribuicao",
+      "ordem": 22,
+      "situacao": "parcial",
+      "titulo": "FCBF: habilitação e distribuição",
+      "dispositivo": "EC 132/2023, ADCT, art. 125, § 3º, II; ADCT, art. 136 · LC 214/2025, arts. 400–437 (art. 414, § 1º; art. 416) · Res. CGIBS 6/2026 (artigos equivalentes)",
+      "dispositivos": [
+        "EC 132/2023, ADCT, art. 125, § 3º, II; ADCT, art. 136",
+        "LC 214/2025, arts. 400–437 (art. 414, § 1º; art. 416)",
+        "Res. CGIBS 6/2026 (artigos equivalentes)"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214",
+        "res-cgibs"
+      ],
+      "descricao": "O fundo está instituído (LC 214, arts. 400–437) e disciplinado em nível regulamentar. Ainda dependem de edição as resoluções do CGIBS sobre habilitação dos benefícios (art. 414, § 1º) e distribuição mensal (art. 416). Urgente: distribuições já deveriam ocorrer.",
+      "proximo_passo": null
+    },
+    {
+      "id": "zfm-diferencial-competitivo-e-fundos-de-sustentabilidade",
+      "ordem": 23,
+      "situacao": "parcial",
+      "titulo": "ZFM: diferencial competitivo e fundos de sustentabilidade",
+      "dispositivo": "EC 132/2023, ADCT, art. 92-B, caput e §§ 2º e 6º · LC 214/2025, arts. 374–399; arts. 440–449; arts. 454–455 · Res. CGIBS 6/2026 (artigos equivalentes)",
+      "dispositivos": [
+        "EC 132/2023, ADCT, art. 92-B, caput e §§ 2º e 6º",
+        "LC 214/2025, arts. 374–399; arts. 440–449; arts. 454–455",
+        "Res. CGIBS 6/2026 (artigos equivalentes)"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214",
+        "res-cgibs"
+      ],
+      "descricao": "A alíquota zero de IBS/CBS para a ZFM está na LC 214 (arts. 374–399) e os critérios de IPI nos arts. 454–455. Falta elo estrutural relevante: os Fundos de Sustentabilidade (ADCT, art. 92-B, §§ 2º e 6º) nunca foram criados por LC, deixando o mecanismo compensatório incompleto a partir de 2027.",
+      "proximo_passo": null
+    },
+    {
+      "id": "regimento-interno-estrutural-definitivo-do-cgibs",
+      "ordem": 24,
+      "situacao": "parcial",
+      "titulo": "Regimento interno estrutural definitivo do CGIBS",
+      "dispositivo": "EC 132/2023, art. 156-B, § 2º, VII · LC 227/2026, arts. 1º–55 (art. 11, III); arts. 56–86 · Res. CGIBS 4/2026 (RPI-CGIBS) · Res. CGIBS 6/2026 (artigos sobre o contencioso)",
+      "dispositivos": [
+        "EC 132/2023, art. 156-B, § 2º, VII",
+        "LC 227/2026, arts. 1º–55 (art. 11, III); arts. 56–86",
+        "Res. CGIBS 4/2026 (RPI-CGIBS)",
+        "Res. CGIBS 6/2026 (artigos sobre o contencioso)"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-227",
+        "res-cgibs"
+      ],
+      "descricao": "O Regimento Interno Procedimental (Res. CGIBS 4/2026) cobre a fase inicial. Falta o elo estrutural: o regimento definitivo com organização permanente, composição dos órgãos julgadores do contencioso, mandatos e plano de cargos. Em elaboração pela CT-REG.",
+      "proximo_passo": null
+    },
+    {
+      "id": "simples-nacional-e-mei-integracao-ao-ibs-cbs",
+      "ordem": 25,
+      "situacao": "parcial",
+      "titulo": "Simples Nacional e MEI: integração ao IBS/CBS",
+      "dispositivo": "EC 132/2023, art. 146, III, 'd' e §§ 1º a 3º · LC 214/2025, art. 41; arts. 341–352 (art. 341, §§ 4º e 5º) · LC 227/2026, arts. 163–167 · Res. CGSN 190/2026",
+      "dispositivos": [
+        "EC 132/2023, art. 146, III, 'd' e §§ 1º a 3º",
+        "LC 214/2025, art. 41; arts. 341–352 (art. 341, §§ 4º e 5º)",
+        "LC 227/2026, arts. 163–167",
+        "Res. CGSN 190/2026"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214",
+        "lc-227",
+        "outros"
+      ],
+      "descricao": "A opção pelo regime regular já está disciplinada; para o primeiro semestre de 2027, o calendário excepcional foi atualizado pela Res. CGSN 194/2026 (opção até 30/10/2026). Falta o elo substantivo: as tabelas de alíquotas do Simples e do MEI com IBS/CBS substituindo ISS e ICMS, necessárias antes de 2027.",
+      "proximo_passo": null
+    },
+    {
+      "id": "conta-unica-do-cgibs-e-fluxos-de-distribuicao",
+      "ordem": 26,
+      "situacao": "parcial",
+      "titulo": "Conta única do CGIBS e fluxos de distribuição",
+      "dispositivo": "EC 132/2023, art. 156-A, § 4º, I e II · LC 214/2025, arts. 61–70 · LC 227/2026, arts. 87–133 · Res. CGIBS 6/2026 (artigos equivalentes)",
+      "dispositivos": [
+        "EC 132/2023, art. 156-A, § 4º, I e II",
+        "LC 214/2025, arts. 61–70",
+        "LC 227/2026, arts. 87–133",
+        "Res. CGIBS 6/2026 (artigos equivalentes)"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214",
+        "lc-227",
+        "res-cgibs"
+      ],
+      "descricao": "Os princípios constitucionais (EC 132, art. 156-A, § 4º) e legais (LC 214, arts. 61–70; LC 227, arts. 87–133) estão definidos. Falta a resolução operacional do CGIBS sobre os fluxos financeiros diários da conta única. Necessária antes de 03/08/2026.",
+      "proximo_passo": null
+    },
+    {
+      "id": "ressarcimento-de-creditos-procedimento-eletronico",
+      "ordem": 27,
+      "situacao": "parcial",
+      "titulo": "Ressarcimento de créditos: procedimento eletrônico",
+      "dispositivo": "LC 214/2025, arts. 81–96; art. 68 · Decreto 12.955/2026, arts. 39 e 40; arts. 489 e 490 · Res. CGIBS 6/2026 (artigos equivalentes)",
+      "dispositivos": [
+        "LC 214/2025, arts. 81–96; art. 68",
+        "Decreto 12.955/2026, arts. 39 e 40; arts. 489 e 490",
+        "Res. CGIBS 6/2026 (artigos equivalentes)"
+      ],
+      "normas": [
+        "lc-214",
+        "decreto-12955",
+        "res-cgibs"
+      ],
+      "descricao": "Os princípios (LC 214, arts. 68 e 81–96) e o regulamento (Decreto 12.955/2026) estão feitos. Falta o ato conjunto com os procedimentos eletrônicos específicos de solicitação e processamento do ressarcimento.",
+      "proximo_passo": null
+    },
+    {
+      "id": "imposto-seletivo-aliquotas-efetivas",
+      "ordem": 28,
+      "situacao": "parcial",
+      "titulo": "Imposto Seletivo: alíquotas efetivas",
+      "dispositivo": "EC 132/2023, art. 153, VIII; art. 153, § 6º, VI e VII · LC 214/2025, arts. 409–438 (art. 409; arts. 419 e 420); Anexo XVII · Decreto 12.955/2026, arts. 454–500 e Anexos",
+      "dispositivos": [
+        "EC 132/2023, art. 153, VIII; art. 153, § 6º, VI e VII",
+        "LC 214/2025, arts. 409–438 (art. 409; arts. 419 e 420); Anexo XVII",
+        "Decreto 12.955/2026, arts. 454–500 e Anexos"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214",
+        "decreto-12955"
+      ],
+      "descricao": "O IS está instituído com fatos geradores, base de cálculo e lista NCM (LC 214, arts. 409–438; Decreto 12.955/2026). Falta o elo substantivo: a lei ordinária federal fixando as alíquotas, sem a qual o tributo não é cobrado.",
+      "proximo_passo": null
+    },
+    {
+      "id": "instalacao-permanente-do-cgibs-pessoal-e-remuneracao",
+      "ordem": 29,
+      "situacao": "parcial",
+      "titulo": "Instalação permanente do CGIBS: pessoal e remuneração",
+      "dispositivo": "LC 227/2026, art. 2º, § 1º, XVII; art. 11, VII e VIII; arts. 168–172 (art. 170, caput)",
+      "dispositivos": [
+        "LC 227/2026, art. 2º, § 1º, XVII; art. 11, VII e VIII; arts. 168–172 (art. 170, caput)"
+      ],
+      "normas": [
+        "lc-227"
+      ],
+      "descricao": "O CGIBS está instalado e operando com cessões provisórias (LC 227, art. 170, prazo 30/06/2026). Falta o elo estrutural permanente: plano de cargos e remuneração (art. 11, VII e VIII) e concurso público (art. 2º, § 1º, XVII), ainda não iniciado.",
+      "proximo_passo": null
+    },
+    {
+      "id": "redutor-nas-aquisicoes-publicas",
+      "ordem": 30,
+      "situacao": "cumprida",
+      "titulo": "Redutor nas aquisições públicas",
+      "dispositivo": "EC 132/2023, art. 149-C, §§ 1º e 2º · LC 214/2025, arts. 473–481; art. 349, § 3º, III · Resolução do Senado Federal nº 61/2026, art. 2º",
+      "dispositivos": [
+        "EC 132/2023, art. 149-C, §§ 1º e 2º",
+        "LC 214/2025, arts. 473–481; art. 349, § 3º, III",
+        "Resolução do Senado Federal nº 61/2026, art. 2º"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214",
+        "outros"
+      ],
+      "descricao": "A estrutura do regime das contratações públicas está na LC 214 (arts. 473–481) e as exceções definidas. A Resolução do Senado Federal nº 61/2026, publicada em 11/12/2026, fixou em 39,7% o redutor aplicado sobre as alíquotas da CBS nas operações contratadas pela administração pública direta, por autarquias e por fundações públicas, inclusive importações, para 2027.",
+      "proximo_passo": null
+    },
+    {
+      "id": "reposicao-de-receita-na-transicao-2029-2032",
+      "ordem": 31,
+      "situacao": "parcial",
+      "titulo": "Reposição de receita na transição 2029-2032",
+      "dispositivo": "EC 132/2023, ADCT, art. 130, §§ 2º a 6º · LC 214/2025, arts. 353–369 · LC 227/2026, arts. 87–133",
+      "dispositivos": [
+        "EC 132/2023, ADCT, art. 130, §§ 2º a 6º",
+        "LC 214/2025, arts. 353–369",
+        "LC 227/2026, arts. 87–133"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214",
+        "lc-227"
+      ],
+      "descricao": "A metodologia está definida (LC 214, arts. 353–369; LC 227, arts. 87–133). Falta a Resolução do Senado para 2029, dependente de cálculo do TCU, a ser publicada em 2028.",
+      "proximo_passo": null
+    },
+    {
+      "id": "ajuste-compensatorio-das-aliquotas-por-alteracao-legislativa",
+      "ordem": 32,
+      "situacao": "parcial",
+      "titulo": "Ajuste compensatório das alíquotas por alteração legislativa",
+      "dispositivo": "EC 132/2023, art. 156-A, § 9º, I e II · LC 214/2025, arts. 19 e 20",
+      "dispositivos": [
+        "EC 132/2023, art. 156-A, § 9º, I e II",
+        "LC 214/2025, arts. 19 e 20"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214"
+      ],
+      "descricao": "O mecanismo e o rito processual estão definidos (LC 214, arts. 19–20). O dispositivo é estruturalmente completo, mas nunca foi ativado; depende de alteração legislativa federal futura para a primeira aplicação.",
+      "proximo_passo": null
+    },
+    {
+      "id": "projeto-piloto-da-apuracao-assistida-do-ibs-inclusao-de-nfs",
+      "ordem": 33,
+      "situacao": "parcial",
+      "titulo": "Projeto piloto da apuração assistida do IBS: inclusão de NFS-e",
+      "dispositivo": "Portaria CGIBS nº 013/2026 · Edital de Chamamento Público nº 1/2025 · publicação CGIBS de 08/06/2026",
+      "dispositivos": [
+        "Portaria CGIBS nº 013/2026",
+        "Edital de Chamamento Público nº 1/2025",
+        "publicação CGIBS de 08/06/2026"
+      ],
+      "normas": [
+        "outros"
+      ],
+      "descricao": "O piloto já avança com NF-e modelo 55 e passou a incluir NFS-e. A delegação operacional está em execução, mas ainda se trata de ambiente de teste, sem obrigação geral nova para todos os contribuintes.",
+      "proximo_passo": null
+    },
+    {
+      "id": "manual-de-orientacao-definitivo-ao-contribuinte",
+      "ordem": 34,
+      "situacao": "parcial",
+      "titulo": "Manual de orientação definitivo ao contribuinte",
+      "dispositivo": "LC 214/2025, art. 69 · Ato Conjunto RFB/CGIBS 1/2025, Comunicado de 02/12/2025",
+      "dispositivos": [
+        "LC 214/2025, art. 69",
+        "Ato Conjunto RFB/CGIBS 1/2025, Comunicado de 02/12/2025"
+      ],
+      "normas": [
+        "lc-214",
+        "outros"
+      ],
+      "descricao": "RFB e CGIBS publicaram materiais introdutórios e perguntas e respostas. Falta o manual definitivo cobrindo as principais operações, relevante para a operação plena a partir de 03/08/2026.",
+      "proximo_passo": null
+    },
+    {
+      "id": "missoes-diplomaticas-ressarcimento",
+      "ordem": 35,
+      "situacao": "parcial",
+      "titulo": "Missões diplomáticas: ressarcimento",
+      "dispositivo": "LC 214/2025, arts. 104–110 · Decreto 12.955/2026, arts. 430 e 431 · Res. CGIBS 6/2026 (artigos equivalentes)",
+      "dispositivos": [
+        "LC 214/2025, arts. 104–110",
+        "Decreto 12.955/2026, arts. 430 e 431",
+        "Res. CGIBS 6/2026 (artigos equivalentes)"
+      ],
+      "normas": [
+        "lc-214",
+        "decreto-12955",
+        "res-cgibs"
+      ],
+      "descricao": "O regime geral está no Decreto 12.955/2026 (arts. 430 e 431). Falta o ato conjunto com o procedimento específico de solicitação de ressarcimento pelas missões.",
+      "proximo_passo": null
+    },
+    {
+      "id": "programa-nacional-de-conformidade-tributaria-disciplina-gera",
+      "ordem": 36,
+      "situacao": "parcial",
+      "titulo": "Programa Nacional de Conformidade Tributária: disciplina geral pós-2026",
+      "dispositivo": "LC 227/2026, art. 2º, § 12 · LC 214/2025 (red. LC 227/2026), arts. 471-A a 471-C · Ato Conjunto RFB/CGIBS 5/2026 · Res. CGIBS 6/2026, arts. 512 e 590, § 1º",
+      "dispositivos": [
+        "LC 227/2026, art. 2º, § 12",
+        "LC 214/2025 (red. LC 227/2026), arts. 471-A a 471-C",
+        "Ato Conjunto RFB/CGIBS 5/2026",
+        "Res. CGIBS 6/2026, arts. 512 e 590, § 1º"
+      ],
+      "normas": [
+        "lc-214",
+        "lc-227",
+        "res-cgibs",
+        "outros"
+      ],
+      "descricao": "A lacuna deixou de ser total: o Ato Conjunto RFB/CGIBS nº 5/2026 regulamentou o PNCT especificamente para a adaptação assistida às obrigações de emissão de documentos fiscais no ano de 2026, com critérios de permanência e autorregularização. Permanece em acompanhamento eventual disciplina geral do programa para além desse recorte temporal e documental.",
+      "proximo_passo": null
+    },
+    {
+      "id": "devedores-contumazes-criterios-e-regime",
+      "ordem": 37,
+      "situacao": "parcial",
+      "titulo": "Devedores contumazes: critérios e regime",
+      "dispositivo": "LC 214/2025 (red. LC 227/2026), art. 341-B · Res. CGIBS 6/2026 (artigos equivalentes)",
+      "dispositivos": [
+        "LC 214/2025 (red. LC 227/2026), art. 341-B",
+        "Res. CGIBS 6/2026 (artigos equivalentes)"
+      ],
+      "normas": [
+        "lc-214",
+        "lc-227",
+        "res-cgibs"
+      ],
+      "descricao": "O art. 341-B da LC 214 institui o regime. Falta a resolução do CGIBS com os critérios de identificação e o regime de cobrança aplicável; detalhamento de uma estrutura já existente.",
+      "proximo_passo": null
+    },
+    {
+      "id": "uso-temporario-de-bens-por-pessoas-vinculadas",
+      "ordem": 38,
+      "situacao": "parcial",
+      "titulo": "Uso temporário de bens por pessoas vinculadas",
+      "dispositivo": "LC 214/2025 (red. LC 227/2026), art. 5º, § 10 · Decreto 12.955/2026, arts. 5º e 6º",
+      "dispositivos": [
+        "LC 214/2025 (red. LC 227/2026), art. 5º, § 10",
+        "Decreto 12.955/2026, arts. 5º e 6º"
+      ],
+      "normas": [
+        "lc-214",
+        "lc-227",
+        "decreto-12955"
+      ],
+      "descricao": "A delegação está confirmada (LC 214, art. 5º, § 10). Os regulamentos de 30/04/2026 tratam das operações do art. 5º. Falta confirmar/publicar o critério simplificado específico.",
+      "proximo_passo": null
+    },
+    {
+      "id": "compensacao-de-saldos-de-icms-via-ibs",
+      "ordem": 39,
+      "situacao": "parcial",
+      "titulo": "Compensação de saldos de ICMS via IBS",
+      "dispositivo": "LC 227/2026, art. 137 · Res. CGIBS 6/2026 (artigos equivalentes)",
+      "dispositivos": [
+        "LC 227/2026, art. 137",
+        "Res. CGIBS 6/2026 (artigos equivalentes)"
+      ],
+      "normas": [
+        "lc-227",
+        "res-cgibs"
+      ],
+      "descricao": "O mecanismo está criado (LC 227, art. 137). Falta a resolução operacional do CGIBS com os procedimentos de verificação e dedução; necessária antes de 2029, prazo previsto para essa implementação.",
+      "proximo_passo": null
+    },
+    {
+      "id": "avaliacao-quinquenal-dos-regimes-diferenciados",
+      "ordem": 40,
+      "situacao": "parcial",
+      "titulo": "Avaliação quinquenal dos regimes diferenciados",
+      "dispositivo": "LC 214/2025, art. 475",
+      "dispositivos": [
+        "LC 214/2025, art. 475"
+      ],
+      "normas": [
+        "lc-214"
+      ],
+      "descricao": "A LC 214 (art. 475) prevê a avaliação. A metodologia específica do ato conjunto é elo de detalhe, com prazo distante (cinco anos após a vigência).",
+      "proximo_passo": null
+    },
+    {
+      "id": "substituicao-de-documento-fiscal-emitido-com-erro",
+      "ordem": 41,
+      "situacao": "parcial",
+      "titulo": "Substituição de documento fiscal emitido com erro",
+      "dispositivo": "Decreto 12.955/2026, art. 61-A (red. Decreto 13.194/2026) · Res. CGIBS 6/2026, art. 61-A (red. Res. CGIBS 23/2026)",
+      "dispositivos": [
+        "Decreto 12.955/2026, art. 61-A (red. Decreto 13.194/2026)",
+        "Res. CGIBS 6/2026, art. 61-A (red. Res. CGIBS 23/2026)"
+      ],
+      "normas": [
+        "decreto-12955",
+        "res-cgibs"
+      ],
+      "descricao": "Os regulamentos autorizam ato conjunto da RFB e do CGIBS a prever hipóteses de substituição do documento fiscal após o fornecimento, por erro no preenchimento ou na emissão, e já definem os efeitos para fornecedor e adquirente. O ato conjunto ainda não foi publicado; enquanto isso, seguem aplicáveis o cancelamento e a correção do valor do débito (arts. 57 a 61).",
+      "proximo_passo": null
+    },
+    {
+      "id": "recalculo-do-redutor-de-ajuste-com-valores-estimados",
+      "ordem": 42,
+      "situacao": "parcial",
+      "titulo": "Recálculo do redutor de ajuste com valores estimados",
+      "dispositivo": "LC 214/2025, art. 258, § 6º, II, e §§ 7º a 9º · Decreto 12.955/2026, art. 375, § 11, e art. 375-A (red. Decreto 13.194/2026) · Res. CGIBS 6/2026 (artigos equivalentes)",
+      "dispositivos": [
+        "LC 214/2025, art. 258, § 6º, II, e §§ 7º a 9º",
+        "Decreto 12.955/2026, art. 375, § 11, e art. 375-A (red. Decreto 13.194/2026)",
+        "Res. CGIBS 6/2026 (artigos equivalentes)"
+      ],
+      "normas": [
+        "lc-214",
+        "decreto-12955",
+        "res-cgibs"
+      ],
+      "descricao": "O regulamento fixa quando recalcular a CBS nas incorporações e nos parcelamentos do solo com contrapartidas ou terreno estimados, os prazos de recolhimento da diferença e a apropriação do valor pago a maior. A forma do recálculo depende de ato conjunto da RFB e do CGIBS, ainda não publicado.",
+      "proximo_passo": null
+    },
+    {
+      "id": "falha-tecnica-na-recepcao-dos-eventos-da-dere-de-arranjos-de",
+      "ordem": 43,
+      "situacao": "parcial",
+      "titulo": "Falha técnica na recepção dos eventos da DeRE de arranjos de pagamento",
+      "dispositivo": "LC 214/2025, art. 218-A · Decreto 12.955/2026, art. 310, §§ 7º e 8º (red. Decreto 13.194/2026)",
+      "dispositivos": [
+        "LC 214/2025, art. 218-A",
+        "Decreto 12.955/2026, art. 310, §§ 7º e 8º (red. Decreto 13.194/2026)"
+      ],
+      "normas": [
+        "lc-214",
+        "decreto-12955"
+      ],
+      "descricao": "O regulamento fixa prazos escalonados para o envio dos eventos periódicos transacionais dos arranjos de pagamento. Os procedimentos para a impossibilidade técnica de recepção e processamento dos eventos dependem de ato conjunto da RFB e do CGIBS, ainda não publicado.",
+      "proximo_passo": null
+    },
+    {
+      "id": "registro-de-ativos-garantidores-de-provisoes-tecnicas",
+      "ordem": 44,
+      "situacao": "parcial",
+      "titulo": "Registro de ativos garantidores de provisões técnicas",
+      "dispositivo": "Decreto 12.955/2026, art. 319, § 5º, I (red. Decreto 13.194/2026)",
+      "dispositivos": [
+        "Decreto 12.955/2026, art. 319, § 5º, I (red. Decreto 13.194/2026)"
+      ],
+      "normas": [
+        "decreto-12955"
+      ],
+      "descricao": "As receitas financeiras dos períodos em que os ativos ficaram registrados como garantidores de provisões técnicas são tributadas na liquidação ou no resgate, nos termos definidos em ato conjunto da RFB e do CGIBS. O ato ainda não foi publicado.",
+      "proximo_passo": null
+    },
+    {
+      "id": "adequacao-dos-projetos-aprovados-na-zfm-e-nas-alc",
+      "ordem": 45,
+      "situacao": "parcial",
+      "titulo": "Adequação dos projetos aprovados na ZFM e nas ALC",
+      "dispositivo": "LC 214/2025, art. 442 · Decreto 12.955/2026, arts. 435, § 6º, II, e 438, § 7º, II (red. Decreto 13.194/2026)",
+      "dispositivos": [
+        "LC 214/2025, art. 442",
+        "Decreto 12.955/2026, arts. 435, § 6º, II, e 438, § 7º, II (red. Decreto 13.194/2026)"
+      ],
+      "normas": [
+        "lc-214",
+        "decreto-12955"
+      ],
+      "descricao": "Os projetos técnico-econômicos aprovados e não cancelados pelo Conselho de Administração da Suframa devem ser adequados à legislação vigente nos prazos e termos de ato conjunto da RFB, da Suframa e do CGIBS. O ato ainda não foi publicado.",
+      "proximo_passo": null
+    },
+    {
+      "id": "opcao-de-fii-e-fiagro-pelo-regime-regular",
+      "ordem": 46,
+      "situacao": "parcial",
+      "titulo": "Opção de FII e Fiagro pelo regime regular",
+      "dispositivo": "Decreto 12.955/2026, art. 25, § 10 (red. Decreto 13.194/2026) · Res. CGIBS 6/2026 (artigo equivalente)",
+      "dispositivos": [
+        "Decreto 12.955/2026, art. 25, § 10 (red. Decreto 13.194/2026)",
+        "Res. CGIBS 6/2026 (artigo equivalente)"
+      ],
+      "normas": [
+        "decreto-12955",
+        "res-cgibs"
+      ],
+      "descricao": "Os FII e os Fiagro podem optar a qualquer momento, de forma irretratável, pelo regime regular, nos termos de ato conjunto da RFB e do CGIBS. O ato ainda não foi publicado.",
+      "proximo_passo": null
+    },
+    {
+      "id": "eleicao-dos-representantes-municipais-no-cgibs",
+      "ordem": 47,
+      "situacao": "pendente",
+      "titulo": "Eleição dos representantes municipais no CGIBS",
+      "dispositivo": "LC 227/2026, art. 8º, §§ 2º a 10; art. 8º, § 3º, IV; art. 169",
+      "dispositivos": [
+        "LC 227/2026, art. 8º, §§ 2º a 10; art. 8º, § 3º, IV; art. 169"
+      ],
+      "normas": [
+        "lc-227"
+      ],
+      "descricao": "Nenhum ato substantivo publicado. O regulamento eleitoral conjunto CNM/FNP não foi editado e a eleição não foi realizada. Prazo legal: 13/07/2026 (180 dias da publicação da LC 227).",
+      "proximo_passo": null
+    },
+    {
+      "id": "revisao-periodica-das-listas-de-produtos-com-reducao-de-aliq",
+      "ordem": 48,
+      "situacao": "pendente",
+      "titulo": "Revisão periódica das listas de produtos com redução de alíquotas",
+      "dispositivo": "LC 214/2025, art. 131, § 2º; art. 132, § 2º; art. 134, caput; art. 138, § 10; art. 544, VI",
+      "dispositivos": [
+        "LC 214/2025, art. 131, § 2º; art. 132, § 2º; art. 134, caput; art. 138, § 10; art. 544, VI"
+      ],
+      "normas": [
+        "lc-214"
+      ],
+      "descricao": "Nenhum dos atos conjuntos de revisão (Anexos IV, V, VI e IX, a cada 120 dias) foi publicado. Prazo da primeira revisão venceu em 1º/05/2026 para todos.",
+      "proximo_passo": null
+    },
+    {
+      "id": "aliquota-padrao-da-cbs-lei-da-uniao",
+      "ordem": 49,
+      "situacao": "pendente",
+      "titulo": "Alíquota padrão da CBS: lei da União",
+      "dispositivo": "EC 132/2023, art. 195, § 15 · LC 214/2025, art. 14, I",
+      "dispositivos": [
+        "EC 132/2023, art. 195, § 15",
+        "LC 214/2025, art. 14, I"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214"
+      ],
+      "descricao": "Nenhuma lei federal fixou a alíquota da CBS. Necessária em 2026 para vigência em 2027 (anterioridade anual).",
+      "proximo_passo": null
+    },
+    {
+      "id": "fundos-de-sustentabilidade-da-zfm-amazonas-e-amazonia-ociden",
+      "ordem": 50,
+      "situacao": "pendente",
+      "titulo": "Fundos de Sustentabilidade da ZFM (Amazonas e Amazônia Ocidental/Amapá)",
+      "dispositivo": "EC 132/2023, ADCT, art. 92-B, § 2º; ADCT, art. 92-B, § 6º",
+      "dispositivos": [
+        "EC 132/2023, ADCT, art. 92-B, § 2º; ADCT, art. 92-B, § 6º"
+      ],
+      "normas": [
+        "ec-132"
+      ],
+      "descricao": "Nenhuma lei complementar criou os fundos exigidos pelo ADCT, art. 92-B, §§ 2º e 6º. Lacuna estrutural com impacto a partir de 2027.",
+      "proximo_passo": null
+    },
+    {
+      "id": "fndr-coeficientes-e-operacionalizacao",
+      "ordem": 51,
+      "situacao": "pendente",
+      "titulo": "FNDR: coeficientes e operacionalização",
+      "dispositivo": "EC 132/2023, art. 159-A, § 5º · LC 214/2025, arts. 438–445",
+      "dispositivos": [
+        "EC 132/2023, art. 159-A, § 5º",
+        "LC 214/2025, arts. 438–445"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-214"
+      ],
+      "descricao": "O TCU não publicou ato regulamentando os coeficientes do FNDR. Aportes começam em 2029.",
+      "proximo_passo": null
+    },
+    {
+      "id": "itcmd-adaptacao-das-legislacoes-estaduais",
+      "ordem": 52,
+      "situacao": "pendente",
+      "titulo": "ITCMD: adaptação das legislações estaduais",
+      "dispositivo": "LC 227/2026, arts. 134–162; arts. 155–162",
+      "dispositivos": [
+        "LC 227/2026, arts. 134–162; arts. 155–162"
+      ],
+      "normas": [
+        "lc-227"
+      ],
+      "descricao": "Cabe aos 26 Estados e ao DF editar legislação própria em conformidade com as normas gerais da LC 227. Nenhuma referência consolidada de cumprimento.",
+      "proximo_passo": null
+    },
+    {
+      "id": "itbi-adaptacao-das-legislacoes-municipais",
+      "ordem": 53,
+      "situacao": "pendente",
+      "titulo": "ITBI: adaptação das legislações municipais",
+      "dispositivo": "LC 227/2026, art. 173 (altera os arts. 35–42 do CTN)",
+      "dispositivos": [
+        "LC 227/2026, art. 173 (altera os arts. 35–42 do CTN)"
+      ],
+      "normas": [
+        "lc-227"
+      ],
+      "descricao": "Cabe aos municípios adaptar suas legislações às novas normas gerais do CTN alteradas pela LC 227.",
+      "proximo_passo": null
+    },
+    {
+      "id": "escola-nacional-de-tributacao-do-cgibs",
+      "ordem": 54,
+      "situacao": "pendente",
+      "titulo": "Escola Nacional de Tributação do CGIBS",
+      "dispositivo": "LC 227/2026, art. 2º, § 1º, XX",
+      "dispositivos": [
+        "LC 227/2026, art. 2º, § 1º, XX"
+      ],
+      "normas": [
+        "lc-227"
+      ],
+      "descricao": "Não instituída. Depende da estabilização estrutural do CGIBS. Sem prazo expresso.",
+      "proximo_passo": null
+    },
+    {
+      "id": "rateio-de-custos-em-fiscalizacoes-conjuntas",
+      "ordem": 55,
+      "situacao": "pendente",
+      "titulo": "Rateio de custos em fiscalizações conjuntas",
+      "dispositivo": "LC 227/2026, art. 4º, § 2º",
+      "dispositivos": [
+        "LC 227/2026, art. 4º, § 2º"
+      ],
+      "normas": [
+        "lc-227"
+      ],
+      "descricao": "Nenhuma resolução do CGIBS sobre o rateio de custos e a distribuição das multas em fiscalizações conjuntas (LC 227, art. 4º, § 2º).",
+      "proximo_passo": null
+    },
+    {
+      "id": "cide-combustiveis-destinacao-ao-transporte-publico",
+      "ordem": 56,
+      "situacao": "pendente",
+      "titulo": "CIDE combustíveis: destinação ao transporte público",
+      "dispositivo": "EC 132/2023, art. 177, § 4º, II, 'd'",
+      "dispositivos": [
+        "EC 132/2023, art. 177, § 4º, II, 'd'"
+      ],
+      "normas": [
+        "ec-132"
+      ],
+      "descricao": "Nenhuma lei federal efetivou a nova destinação da CIDE-Combustíveis a subsídios do transporte público (EC 132, art. 177, § 4º, II, 'd').",
+      "proximo_passo": null
+    },
+    {
+      "id": "distribuicao-do-ibs-aos-municipios-criterios-de-educacao-e-a",
+      "ordem": 57,
+      "situacao": "pendente",
+      "titulo": "Distribuição do IBS aos municípios: critérios de educação e ambiente",
+      "dispositivo": "EC 132/2023, art. 158, § 2º, II e III · LC 227/2026, arts. 94–100",
+      "dispositivos": [
+        "EC 132/2023, art. 158, § 2º, II e III",
+        "LC 227/2026, arts. 94–100"
+      ],
+      "normas": [
+        "ec-132",
+        "lc-227"
+      ],
+      "descricao": "Cada Estado deve editar lei própria definindo os indicadores de aprendizagem e meio ambiente para a distribuição do IBS aos municípios (EC 132, art. 158, § 2º). Necessário antes de 2029.",
+      "proximo_passo": null
+    },
+    {
+      "id": "ipva-ampliado-veiculos-aquaticos-e-aereos",
+      "ordem": 58,
+      "situacao": "pendente",
+      "titulo": "IPVA ampliado: veículos aquáticos e aéreos",
+      "dispositivo": "EC 132/2023, art. 155, § 6º, III",
+      "dispositivos": [
+        "EC 132/2023, art. 155, § 6º, III"
+      ],
+      "normas": [
+        "ec-132"
+      ],
+      "descricao": "Depende de legislação estadual de cada ente. Sem prazo federal.",
+      "proximo_passo": null
+    },
+    {
+      "id": "comite-de-harmonizacao-e-solucoes-de-consultas-cgibs-mf",
+      "ordem": 59,
+      "situacao": "pendente",
+      "titulo": "Comitê de Harmonização e soluções de consultas CGIBS/MF",
+      "dispositivo": "LC 214/2025 (red. LC 227/2026), art. 323-M",
+      "dispositivos": [
+        "LC 214/2025 (red. LC 227/2026), art. 323-M"
+      ],
+      "normas": [
+        "lc-214",
+        "lc-227"
+      ],
+      "descricao": "Nenhum ato conjunto sobre o Comitê de Harmonização das Administrações Tributárias e os procedimentos de solução de consultas conjuntas (LC 214, art. 323-M).",
+      "proximo_passo": null
+    },
+    {
+      "id": "programa-de-conformidade-fiscal-para-grandes-contribuintes",
+      "ordem": 60,
+      "situacao": "pendente",
+      "titulo": "Programa de conformidade fiscal para grandes contribuintes",
+      "dispositivo": "LC 214/2025 (red. LC 227/2026), art. 471-A · Res. CGIBS 6/2026, art. 590, § 1º",
+      "dispositivos": [
+        "LC 214/2025 (red. LC 227/2026), art. 471-A",
+        "Res. CGIBS 6/2026, art. 590, § 1º"
+      ],
+      "normas": [
+        "lc-214",
+        "lc-227",
+        "res-cgibs"
+      ],
+      "descricao": "O Ato Conjunto RFB/CGIBS nº 5/2026 regulamentou o PNCT de 2026 para adaptação documental em caráter geral, mas não criou disciplina autônoma específica para grandes contribuintes; permanece em acompanhamento eventual regulamentação diferenciada desse recorte.",
+      "proximo_passo": null
+    },
+    {
+      "id": "operadores-logisticos-criterios-de-responsabilidade",
+      "ordem": 61,
+      "situacao": "pendente",
+      "titulo": "Operadores logísticos: critérios de responsabilidade",
+      "dispositivo": "LC 214/2025, art. 25, § 3º",
+      "dispositivos": [
+        "LC 214/2025, art. 25, § 3º"
+      ],
+      "normas": [
+        "lc-214"
+      ],
+      "descricao": "Nenhum ato conjunto definiu os critérios de responsabilidade dos operadores logísticos (LC 214, art. 25, § 3º).",
+      "proximo_passo": null
+    },
+    {
+      "id": "obrigacoes-acessorias-simplificadas-para-pequenos-contribuin",
+      "ordem": 62,
+      "situacao": "pendente",
+      "titulo": "Obrigações acessórias simplificadas para pequenos contribuintes",
+      "dispositivo": "LC 214/2025, art. 66, §§ 1º e 2º",
+      "dispositivos": [
+        "LC 214/2025, art. 66, §§ 1º e 2º"
+      ],
+      "normas": [
+        "lc-214"
+      ],
+      "descricao": "Nenhum ato conjunto disciplinou as obrigações acessórias simplificadas previstas no art. 66, §§ 1º e 2º, da LC 214.",
+      "proximo_passo": null
+    },
+    {
+      "id": "plano-de-contas-e-escrituracao-interna-do-cgibs",
+      "ordem": 63,
+      "situacao": "pendente",
+      "titulo": "Plano de contas e escrituração interna do CGIBS",
+      "dispositivo": "LC 214/2025, art. 487 · LC 227/2026, art. 44",
+      "dispositivos": [
+        "LC 214/2025, art. 487",
+        "LC 227/2026, art. 44"
+      ],
+      "normas": [
+        "lc-214",
+        "lc-227"
+      ],
+      "descricao": "Nenhum ato do CGIBS sobre seu plano de contas e a escrituração dos recursos do IBS antes da distribuição (LC 214, art. 487; LC 227, art. 44).",
+      "proximo_passo": null
+    },
+    {
+      "id": "partes-relacionadas-criterios-simplificados-em-conformidade",
+      "ordem": 64,
+      "situacao": "pendente",
+      "titulo": "Partes relacionadas: critérios simplificados em conformidade",
+      "dispositivo": "LC 214/2025, art. 5º, § 7º",
+      "dispositivos": [
+        "LC 214/2025, art. 5º, § 7º"
+      ],
+      "normas": [
+        "lc-214"
+      ],
+      "descricao": "Nenhuma resolução do CGIBS sobre os critérios simplificados de verificação do valor de mercado em programas de conformidade (LC 214, art. 5º, § 7º).",
+      "proximo_passo": null
+    },
+    {
+      "id": "cadastro-unico-ibs-cbs",
+      "ordem": 65,
+      "situacao": "pendente",
+      "titulo": "Cadastro único IBS/CBS",
+      "dispositivo": "LC 214/2025, art. 59",
+      "dispositivos": [
+        "LC 214/2025, art. 59"
+      ],
+      "normas": [
+        "lc-214"
+      ],
+      "descricao": "Nenhum ato conjunto específico sobre o cadastro único com identificação dos contribuintes (LC 214, art. 59). Necessário antes de 03/08/2026.",
+      "proximo_passo": null
+    },
+    {
+      "id": "amostra-gratis-requisitos",
+      "ordem": 66,
+      "situacao": "pendente",
+      "titulo": "Amostra grátis: requisitos",
+      "dispositivo": "LC 214/2025, art. 6º, § 4º · Res. CGIBS 6/2026, art. 6º, § 4º (equiv.)",
+      "dispositivos": [
+        "LC 214/2025, art. 6º, § 4º",
+        "Res. CGIBS 6/2026, art. 6º, § 4º (equiv.)"
+      ],
+      "normas": [
+        "lc-214",
+        "res-cgibs"
+      ],
+      "descricao": "Nenhum ato conjunto definiu os requisitos da amostra grátis para não incidência (LC 214, art. 6º, § 4º).",
+      "proximo_passo": null
+    },
+    {
+      "id": "contencioso-administrativo-ibs-cbs-integracao",
+      "ordem": 67,
+      "situacao": "pendente",
+      "titulo": "Contencioso administrativo IBS/CBS: integração",
+      "dispositivo": "EC 132/2023, art. 156-B, § 8º",
+      "dispositivos": [
+        "EC 132/2023, art. 156-B, § 8º"
+      ],
+      "normas": [
+        "ec-132"
+      ],
+      "descricao": "A integração dos contenciosos do IBS e da CBS depende de lei complementar facultativa (EC 132, art. 156-B, § 8º) ainda não editada. Os contenciosos operam em paralelo.",
+      "proximo_passo": null
+    },
+    {
+      "id": "reducao-gradativa-do-percentual-do-cgibs-2078-2097",
+      "ordem": 68,
+      "situacao": "pendente",
+      "titulo": "Redução gradativa do percentual do CGIBS (2078-2097)",
+      "dispositivo": "EC 132/2023, ADCT, art. 132, § 3º",
+      "dispositivos": [
+        "EC 132/2023, ADCT, art. 132, § 3º"
+      ],
+      "normas": [
+        "ec-132"
+      ],
+      "descricao": "Lei complementar futura sobre critérios de redução do percentual de 5% retido pelo CGIBS (ADCT, art. 132, § 3º). Prazo remoto (inicia em 2078).",
+      "proximo_passo": null
+    }
+  ]
+}

@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como se calcula a alíquota de referência da CBS | Prazos da Reforma Tributária</title>
+<meta name="description" content="Especial visual: a metodologia de cálculo da alíquota de referência da CBS para 2027 e do redutor das compras públicas, em análise no TCU, explicada em etapas.">
+<link rel="canonical" href="https://prazosdareforma.com.br/especiais/aliquota-cbs-2027/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Prazos da Reforma Tributária">
+<meta property="og:url" content="https://prazosdareforma.com.br/especiais/aliquota-cbs-2027/">
+<meta property="og:title" content="Como se calcula a alíquota de referência da CBS">
+<meta property="og:description" content="A regra de equilíbrio, o Módulo Central, os módulos de ajuste, o redutor das compras públicas e o calendário, com base no documento técnico do TCU.">
+<meta name="theme-color" content="#142843">
+<link rel="stylesheet" href="/assets/fontes/fontes-topo.css">
+<style>
+:root{
+  --navy:#142843;
+  --azul:#245987;
+  --terra:#C0431A;
+  --creme:#EFECE6;
+  --borda:#DED9CE;
+  --fundo:#FBFAF7;
+  --branco:#FFFFFF;
+  --texto:#1E2733;
+  --suave:#4A5462;
+  --serif:'Playfair Display',"Times New Roman",serif;
+  --sans:Arial,"Helvetica Neue",Helvetica,sans-serif;
+  --raio:16px;
+  --sombra:0 1px 2px rgba(20,40,67,.06),0 4px 14px rgba(20,40,67,.07);
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--fundo);color:var(--texto);font-family:var(--sans);font-size:17px;line-height:1.65;overflow-wrap:break-word}
+img,svg{max-width:100%;height:auto;display:block}
+a{color:var(--azul);text-underline-offset:3px}
+a:hover{color:var(--navy)}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px;border-radius:4px}
+.pular{position:absolute;left:16px;top:-60px;background:var(--navy);color:#fff;padding:10px 16px;border-radius:8px;z-index:10;text-decoration:none;font-size:15px}
+.pular:focus{top:12px;color:#fff}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Cabeçalho */
+.topo{background:var(--navy);color:#fff}
+.topo .faixa{max-width:1120px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.marca{font-family:var(--serif);font-size:20px;font-weight:700;color:#fff;text-decoration:none;letter-spacing:.2px}
+.marca:hover{color:#fff;text-decoration:underline}
+.voltar{color:#fff;font-size:15px;text-decoration:none;border:1px solid rgba(255,255,255,.55);padding:7px 14px;border-radius:999px}
+.voltar:hover{color:#fff;background:rgba(255,255,255,.12)}
+
+/* Abertura */
+.abertura{background:var(--navy);color:#fff;padding:28px 20px 56px}
+.abertura .in{max-width:880px;margin:0 auto}
+.chapeu{display:inline-block;font-size:14px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--navy);background:#F4D9CC;padding:5px 12px;border-radius:999px}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(30px,5.2vw,50px);line-height:1.12;margin:18px 0 16px;letter-spacing:-.3px}
+.lide{font-size:clamp(17px,2.2vw,20px);line-height:1.6;color:#E6EBF2;margin:0 0 22px;max-width:760px}
+.meta-ab{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:15px;color:#E6EBF2;margin:0;padding:0;list-style:none}
+.meta-ab li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#F4D9CC;margin-right:8px;vertical-align:middle}
+
+.credito-topo{max-width:880px;margin:-30px auto 0;padding:0 20px;position:relative}
+.credito-topo .cartao{border-left:6px solid var(--terra)}
+.credito-topo p{margin:0;font-size:16px}
+
+/* Estrutura */
+main{display:block}
+.coluna{max-width:880px;margin:0 auto;padding:0 20px}
+.cartao{background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);box-shadow:var(--sombra);padding:22px 24px}
+.sumario{margin:28px auto 0}
+.sumario h2{font-family:var(--sans);font-size:15px;letter-spacing:1.2px;text-transform:uppercase;color:var(--suave);margin:0 0 12px}
+.sumario ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px 18px;counter-reset:s}
+.sumario li{counter-increment:s}
+.sumario a{display:flex;gap:10px;align-items:baseline;text-decoration:none;color:var(--navy);padding:6px 4px;border-radius:8px;font-size:16px}
+.sumario a::before{content:counter(s);font-family:var(--serif);font-weight:700;color:var(--terra);min-width:16px}
+.sumario a:hover{background:var(--creme)}
+
+section.secao{padding:56px 20px 8px;scroll-margin-top:16px}
+.rotulo{font-size:14px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:var(--terra);margin:0 0 6px}
+h2{font-family:var(--serif);color:var(--navy);font-size:clamp(25px,3.6vw,34px);line-height:1.2;margin:0 0 16px}
+h3{font-family:var(--serif);color:var(--navy);font-size:21px;line-height:1.3;margin:28px 0 10px}
+h4,.h-mini{font-family:var(--sans);color:var(--navy);font-size:17px;line-height:1.35;margin:0 0 6px}
+p{margin:0 0 14px}
+.destaque-txt{font-size:19px;line-height:1.6}
+.nota{font-size:15px;color:var(--suave)}
+
+/* Grades e cartões */
+.grade{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.papel{background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);box-shadow:var(--sombra);padding:20px 22px}
+.papel .quem{font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--azul);margin:0 0 4px}
+.papel p:last-child{margin-bottom:0}
+
+.numero{background:var(--creme);border:1px solid var(--borda);border-radius:var(--raio);padding:20px 22px;display:flex;gap:18px;align-items:center;margin:20px 0}
+.numero .valor{font-family:var(--serif);font-weight:700;color:var(--navy);font-size:clamp(38px,6vw,54px);line-height:1;white-space:nowrap}
+.numero .valor small{font-size:.45em;font-weight:700;margin-left:4px}
+.numero p{margin:0;font-size:16px}
+.numeros{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:20px 0}
+.numeros .numero{margin:0;flex-direction:column;align-items:flex-start;gap:8px}
+
+.formula{background:var(--navy);color:#fff;border-radius:var(--raio);padding:20px 22px;margin:18px 0;font-size:16px}
+.formula p{margin:0 0 10px}
+.formula p:last-child{margin:0}
+.formula .eq{font-family:var(--serif);font-size:18px;line-height:1.55}
+.formula .eq b{color:#F4D9CC}
+.formula .leg{color:#D4DCE7;font-size:15px}
+
+figure{margin:24px 0}
+figure.grafico{background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);box-shadow:var(--sombra);padding:20px}
+figure.grafico svg{margin:0 auto}
+figcaption{font-size:15px;color:var(--suave);margin-top:12px;line-height:1.5}
+figcaption b{color:var(--navy)}
+
+.exemplo{border:1px solid var(--borda);border-left:6px solid var(--azul);background:var(--branco);border-radius:var(--raio);padding:18px 22px;margin:20px 0}
+.exemplo .tag{font-size:14px;font-weight:700;color:var(--azul);text-transform:uppercase;letter-spacing:1px;margin:0 0 6px}
+.exemplo p:last-child{margin-bottom:0}
+
+/* Fluxo em etapas */
+.fluxo{list-style:none;margin:24px 0;padding:0;display:grid;grid-template-columns:1fr;gap:28px;counter-reset:f}
+.fluxo li{position:relative;background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);box-shadow:var(--sombra);padding:18px 20px 18px 74px;counter-increment:f}
+.fluxo li::before{content:counter(f);position:absolute;left:18px;top:18px;width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;font-family:var(--serif);font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center}
+.fluxo li:not(:last-child)::after{content:"";position:absolute;left:36px;bottom:-24px;width:4px;height:20px;background:var(--azul);border-radius:2px}
+.fluxo li.central{border:2px solid var(--navy);background:var(--creme)}
+.fluxo li.final::before{background:var(--terra)}
+.fluxo .h-mini{margin-bottom:4px}
+.fluxo p{margin:0;font-size:16px}
+.fluxo .sinal{display:inline-block;font-size:14px;font-weight:700;color:var(--navy);border:1px solid var(--borda);background:var(--fundo);border-radius:999px;padding:1px 10px;margin:8px 6px 0 0}
+
+/* Dentro e fora */
+.dentro-fora{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin:20px 0}
+.caixa{border-radius:var(--raio);padding:20px 22px;border:1px solid var(--borda);box-shadow:var(--sombra)}
+.caixa.dentro{background:var(--branco);border-top:6px solid var(--azul)}
+.caixa.fora{background:var(--creme);border-top:6px solid var(--terra)}
+.caixa h3{margin:0 0 10px;font-size:20px}
+.caixa ul{margin:0;padding-left:20px}
+.caixa li{margin:0 0 6px;font-size:16px}
+.caixa .marcador{font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin:0 0 4px;color:var(--navy)}
+
+.modulos{list-style:none;padding:0;margin:20px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.modulos li{background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);padding:14px 16px;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:start}
+.modulos .m{grid-row:span 2;font-family:var(--serif);font-weight:700;font-size:17px;color:#fff;background:var(--azul);border-radius:10px;min-width:44px;text-align:center;padding:6px 4px;line-height:1.2}
+.modulos li.redutor .m{background:var(--terra)}
+.modulos .nome{font-weight:700;color:var(--navy);font-size:16px;line-height:1.35}
+.modulos .efeito{font-size:15px;color:var(--suave);line-height:1.45}
+
+/* Barras de percentuais */
+.barras{list-style:none;margin:0;padding:0}
+.barras li{display:grid;grid-template-columns:150px 1fr;gap:6px 16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--borda)}
+.barras li:last-child{border-bottom:0}
+.barras .rot{font-weight:700;color:var(--navy);font-size:16px;line-height:1.3}
+.barras .trilho{background:var(--creme);border:1px solid var(--borda);border-radius:999px;height:22px;overflow:hidden}
+.barras .barra{height:100%;background:var(--azul);border-radius:999px}
+.barras li.zero .barra{background:repeating-linear-gradient(135deg,var(--terra) 0 8px,#9E3614 8px 16px)}
+.barras .ex{grid-column:2;font-size:15px;color:var(--suave);line-height:1.45}
+
+.duas-col{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:16px 0}
+.cash{background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);padding:18px 20px;box-shadow:var(--sombra)}
+.cash .pct{font-family:var(--serif);font-weight:700;font-size:40px;color:var(--navy);line-height:1}
+.cash .pct span{font-size:16px;font-family:var(--sans);color:var(--suave);font-weight:400;margin-left:6px}
+.cash p{margin:8px 0 0;font-size:16px}
+
+/* Etapas do redutor */
+.passos{list-style:none;margin:20px 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;counter-reset:p}
+.passos li{counter-increment:p;background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);box-shadow:var(--sombra);padding:18px 20px}
+.passos li::before{content:"Etapa " counter(p);display:block;font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--terra);margin-bottom:6px}
+.passos p{margin:0;font-size:16px}
+
+/* Calendário */
+.agenda{list-style:none;margin:20px 0;padding:0;border-left:4px solid var(--borda);margin-left:10px}
+.agenda li{position:relative;padding:0 0 22px 26px}
+.agenda li::before{content:"";position:absolute;left:-13px;top:4px;width:22px;height:22px;border-radius:50%;background:var(--branco);border:4px solid var(--azul)}
+.agenda li.forte::before{border-color:var(--terra);background:var(--terra)}
+.agenda .quando{display:block;font-family:var(--serif);font-weight:700;color:var(--navy);font-size:20px;line-height:1.3}
+.agenda p{margin:4px 0 0;font-size:16px}
+
+/* Resumo */
+.minuto{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:20px 0;list-style:none;padding:0;counter-reset:r}
+.minuto li{counter-increment:r;background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);box-shadow:var(--sombra);padding:18px 20px 18px 62px;position:relative;font-size:16px}
+.minuto li::before{content:counter(r);position:absolute;left:18px;top:16px;font-family:var(--serif);font-weight:700;font-size:30px;color:var(--terra);line-height:1}
+
+/* Rodapé */
+.rodape{background:var(--navy);color:#E6EBF2;margin-top:64px;padding:36px 20px}
+.rodape .in{max-width:880px;margin:0 auto}
+.rodape h2{color:#fff;font-size:22px;margin-bottom:10px}
+.rodape p{font-size:15px;margin:0 0 12px}
+.rodape a{color:#fff}
+.rodape a:hover{color:#F4D9CC}
+.rodape .linha{border-top:1px solid rgba(255,255,255,.25);margin-top:20px;padding-top:16px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+
+@media (min-width:900px){
+  .fluxo{grid-template-columns:repeat(5,1fr);gap:14px}
+  .fluxo li{padding:66px 16px 18px}
+  .fluxo li::before{left:16px;top:16px}
+  .fluxo li:not(:last-child)::after{left:auto;right:-14px;top:34px;bottom:auto;width:14px;height:4px}
+}
+@media (max-width:520px){
+  body{font-size:16px}
+  .cartao,.papel{padding:18px}
+  .barras li{grid-template-columns:1fr}
+  .barras .ex{grid-column:1}
+  .numero{flex-direction:column;align-items:flex-start;gap:8px}
+  figure.grafico{padding:12px 6px}
+}
+@media print{
+  .topo,.sumario,.pular{display:none}
+  .abertura,.rodape{background:#fff;color:#000}
+  .cartao,.papel,figure.grafico{box-shadow:none}
+}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="faixa">
+    <a class="marca" href="/">Prazos da Reforma Tributária</a>
+    <a class="voltar" href="/">Voltar ao início</a>
+  </div>
+</header>
+
+<div class="abertura">
+  <div class="in">
+    <span class="chapeu">Especial · CBS 2027</span>
+    <h1>Como se calcula a alíquota de referência da CBS</h1>
+    <p class="lide">A metodologia que o Poder Executivo Federal encaminhou ao Tribunal de Contas da União para homologação, explicada em etapas: a regra de equilíbrio, o Módulo Central, os módulos de ajuste e o redutor das compras públicas.</p>
+    <ul class="meta-ab">
+      <li><a href="#em-1-minuto" style="color:#fff">Prefere o resumo? Leia em 1 minuto</a></li>
+    </ul>
+  </div>
+</div>
+
+<div class="credito-topo">
+  <div class="cartao">
+    <p><strong>Fonte:</strong> Tribunal de Contas da União (Secretaria Geral de Controle Externo e Secretaria de Controle Externo de Contas Públicas), documento técnico <cite>Metodologia de Cálculo: Alíquota de Referência da CBS</cite>. Texto e gráficos são uma explicação própria deste site. <a href="#fonte">Ver crédito completo e link para o original</a>.</p>
+  </div>
+</div>
+
+<main id="conteudo">
+  <nav class="coluna sumario" aria-labelledby="sumario-titulo">
+    <div class="cartao">
+      <h2 id="sumario-titulo">Neste especial</h2>
+      <ol>
+        <li><a href="#o-que-e">O que é e quem faz o quê</a></li>
+        <li><a href="#regra-de-equilibrio">A regra de equilíbrio</a></li>
+        <li><a href="#etapas">O cálculo em etapas</a></li>
+        <li><a href="#dentro-e-fora">O que entra e o que fica de fora</a></li>
+        <li><a href="#redutor-compras-publicas">O redutor das compras públicas</a></li>
+        <li><a href="#calendario">Calendário</a></li>
+        <li><a href="#em-1-minuto">Em 1 minuto</a></li>
+      </ol>
+    </div>
+  </nav>
+
+  <!-- 1 -->
+  <section class="secao coluna" id="o-que-e" aria-labelledby="t-o-que-e">
+    <p class="rotulo">Seção 1</p>
+    <h2 id="t-o-que-e">O que é a alíquota de referência e quem faz o quê</h2>
+    <p class="destaque-txt">A Contribuição sobre Bens e Serviços (CBS) substitui tributos federais sobre bens e serviços. A alíquota de referência existe para que, na transição, a nova contribuição mantenha a carga tributária do modelo anterior, formado por PIS, Cofins, IOF-Seguros e IPI.</p>
+    <p>Para 2027, a Lei Complementar nº 214/2025 (art. 353) manda fixar a alíquota com base em quanto a CBS teria arrecadado nos anos-base de 2024 e 2025 se as suas regras já estivessem em vigor. A intenção é que a CBS não eleve nem reduza a carga tributária global.</p>
+
+    <div class="grade g2">
+      <div class="papel">
+        <p class="quem">Poder Executivo Federal e Receita Federal</p>
+        <h3 style="margin-top:0">Elabora a metodologia</h3>
+        <p>O Poder Executivo Federal elabora a metodologia e a encaminha ao TCU (art. 349, §§ 7º e 9º). Por meio da Receita Federal do Brasil, escolheu calcular a base com os dados que os contribuintes já informaram no processo de arrecadação (art. 352, § 3º, inciso I).</p>
+      </div>
+      <div class="papel">
+        <p class="quem">Tribunal de Contas da União</p>
+        <h3 style="margin-top:0">Homologa a metodologia</h3>
+        <p>O TCU verifica se a metodologia está conforme a Lei Complementar e a Constituição e a homologa. Na análise, o Tribunal adotou escutas qualificadas com especialistas.</p>
+      </div>
+    </div>
+
+    <div class="numero" role="group" aria-label="Prazo de homologação">
+      <div class="valor">180<small>dias</small></div>
+      <p>é o prazo máximo para o TCU homologar a metodologia, contado do recebimento (art. 349, § 7º, inciso II). O mesmo prazo vale para a metodologia do redutor das compras públicas.</p>
+    </div>
+    <p class="nota">O documento do TCU trata apenas da metodologia: não aplica valores nem estima a alíquota, etapa prevista no texto para 2026, e não trata do IBS.</p>
+  </section>
+
+  <!-- 2 -->
+  <section class="secao coluna" id="regra-de-equilibrio" aria-labelledby="t-regra">
+    <p class="rotulo">Seção 2</p>
+    <h2 id="t-regra">A regra de equilíbrio: Média I igual a Média II</h2>
+    <p>O núcleo da metodologia é uma equação que traduz a regra de equivalência do art. 353, § 1º, da LC nº 214/2025: de um lado, a receita estimada no modelo novo; do outro, a receita histórica dos tributos substituídos, ambas em proporção do PIB.</p>
+
+    <figure class="grafico">
+      <svg viewBox="0 0 360 260" width="560" role="img" aria-labelledby="bal-t bal-d" focusable="false">
+        <title id="bal-t">Balança da regra de equilíbrio</title>
+        <desc id="bal-d">Balança em equilíbrio. No prato esquerdo, Média I: receita estimada de CBS, Imposto Seletivo e IPI residual nos anos-base de 2024 e 2025. No prato direito, Média II: arrecadação observada de PIS, Cofins, IPI e IOF-Seguros de 2012 a 2021. Um sinal de igual no topo indica que as duas médias devem coincidir, ambas como proporção do PIB.</desc>
+        <rect x="176" y="30" width="8" height="182" rx="3" fill="#142843"/>
+        <path d="M140 226 L220 226 L196 208 L164 208 Z" fill="#142843"/>
+        <rect x="30" y="38" width="300" height="7" rx="3" fill="#142843"/>
+        <line x1="90" y1="45" x2="90" y2="70" stroke="#142843" stroke-width="2"/>
+        <line x1="270" y1="45" x2="270" y2="70" stroke="#142843" stroke-width="2"/>
+        <circle cx="180" cy="30" r="20" fill="#C0431A"/>
+        <text x="180" y="38" text-anchor="middle" font-family="'Playfair Display',serif" font-size="26" font-weight="700" fill="#FFFFFF">=</text>
+        <rect x="8" y="70" width="164" height="118" rx="14" fill="#EFECE6" stroke="#DED9CE" stroke-width="2"/>
+        <text x="90" y="96" text-anchor="middle" font-family="'Playfair Display',serif" font-size="19" font-weight="700" fill="#142843">Média I</text>
+        <text x="90" y="120" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" fill="#1E2733">CBS + IS +</text>
+        <text x="90" y="139" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" fill="#1E2733">IPI residual</text>
+        <text x="90" y="164" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" font-weight="700" fill="#245987">2024 e 2025</text>
+        <text x="90" y="181" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" fill="#1E2733">(estimada)</text>
+        <rect x="188" y="70" width="164" height="118" rx="14" fill="#EFECE6" stroke="#DED9CE" stroke-width="2"/>
+        <text x="270" y="96" text-anchor="middle" font-family="'Playfair Display',serif" font-size="19" font-weight="700" fill="#142843">Média II</text>
+        <text x="270" y="120" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" fill="#1E2733">PIS + Cofins +</text>
+        <text x="270" y="139" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" fill="#1E2733">IPI + IOF-Seguros</text>
+        <text x="270" y="164" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" font-weight="700" fill="#245987">2012 a 2021</text>
+        <text x="270" y="181" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" fill="#1E2733">(observada)</text>
+        <text x="180" y="252" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" fill="#4A5462">Os dois lados medidos em proporção do PIB</text>
+      </svg>
+      <figcaption><b>Gráfico 1.</b> A alíquota de referência é o valor que faz a receita estimada da CBS (Média I) igualar a receita de referência da União (Média II).</figcaption>
+    </figure>
+
+    <div class="formula" role="group" aria-label="Equação de equilíbrio por extenso">
+      <p class="eq"><b>Média I</b> = soma, de 2024 a 2025, de (CBS + IS + IPI residual) ÷ PIB do ano, dividida por 2</p>
+      <p class="eq"><b>Média II</b> = soma, de 2012 a 2021, de (Cofins + PIS + IOF-Seguros + IPI) ÷ PIB do ano, dividida por 10</p>
+      <p class="leg">A Média II usa dados da Secretaria do Tesouro Nacional e da Receita Federal e já está apurada: é a meta de arrecadação do modelo.</p>
+    </div>
+
+    <h3>Uma só incógnita</h3>
+    <p>O Imposto Seletivo, o IPI residual e o PIB entram como dados conhecidos. A única grandeza a determinar é a receita da CBS, e resolver a equação significa encontrar a alíquota que produz essa receita.</p>
+
+    <div class="grade g2">
+      <div class="papel">
+        <h4>Premissa 1: dados já líquidos de evasão</h4>
+        <p>A base são valores já declarados e recolhidos, por isso não se estimam perdas por inadimplência ou sonegação (<i lang="en">tax gap</i>).</p>
+      </div>
+      <div class="papel">
+        <h4>Premissa 2: tudo o mais constante</h4>
+        <p>Para 2027, supõe-se que os agentes manterão os padrões de consumo e de declaração (<i lang="la">ceteris paribus</i>).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section class="secao coluna" id="etapas" aria-labelledby="t-etapas">
+    <p class="rotulo">Seção 3</p>
+    <h2 id="t-etapas">Como o cálculo funciona, em etapas</h2>
+    <p>A arrecadação de um IVA conceitual (plurifásico, com alíquota uniforme e não cumulatividade plena) pode ser medida por três óticas equivalentes: a soma do valor agregado em cada etapa, a venda na etapa final ou os débitos menos os créditos. O centro do modelo usa a última, e o restante se organiza em módulos.</p>
+
+    <figure aria-labelledby="fluxo-cap">
+      <ol class="fluxo">
+        <li>
+          <h3 class="h-mini">Dados declarados</h3>
+          <p>Escrituração Contábil Fiscal (ECF) de 2024 e 2025, complementada por Contas Nacionais do IBGE e dados da ANP.</p>
+        </li>
+        <li class="central">
+          <h3 class="h-mini">Módulo Central</h3>
+          <p>Aplica a regra geral da CBS a empresas do Lucro Real e do Lucro Presumido: débitos sobre receitas menos créditos sobre custos e despesas.</p>
+        </li>
+        <li>
+          <h3 class="h-mini">Módulos satélites</h3>
+          <p>Calculam ajustes para os tratamentos diferenciados e para quem ficou fora do Módulo Central.</p>
+          <span class="sinal">+ positivo</span><span class="sinal">− negativo</span><span class="sinal">= neutro</span>
+        </li>
+        <li>
+          <h3 class="h-mini">Consolidação</h3>
+          <p>Resultado central somado aos ajustes forma a arrecadação potencial da CBS.</p>
+        </li>
+        <li class="final">
+          <h3 class="h-mini">Calibragem</h3>
+          <p>A alíquota é ajustada, de forma iterativa, até a Média I igualar a Média II.</p>
+        </li>
+      </ol>
+      <figcaption id="fluxo-cap"><b>Gráfico 2.</b> Fluxo das etapas do cálculo, da coleta dos dados à alíquota que satisfaz a regra de equilíbrio.</figcaption>
+    </figure>
+
+    <h3>O que o Módulo Central faz</h3>
+    <p>É um cálculo único e estático que aplica a regra geral a todas as empresas do seu escopo, a quase totalidade da economia, inclusive às que terão alíquotas reduzidas ou créditos presumidos.</p>
+    <div class="grade g2">
+      <div class="papel">
+        <h4>Base dos débitos</h4>
+        <p>Receitas da ECF (registros L300-A, P150 ou P200), menos deduções, exportações e receitas financeiras ou alheias à atividade principal.</p>
+      </div>
+      <div class="papel">
+        <h4>Base dos créditos</h4>
+        <p>Custos e despesas operacionais, sem as despesas financeiras. Os tributos registrados como custo (PIS/Cofins, IPI, ICMS e ISS) são expurgados.</p>
+      </div>
+    </div>
+
+    <h3>Por que os ajustes miram o consumidor final</h3>
+    <p>Nas etapas intermediárias, o débito calculado a maior em uma venda com alíquota reduzida é anulado pelo crédito igualmente maior do comprador. Na venda ao consumidor final, que não gera crédito, isso não ocorre, e é ali que os módulos satélites corrigem.</p>
+
+    <div class="exemplo">
+      <p class="tag">Exemplo do próprio documento</p>
+      <p>Um medicamento com alíquota zero entra no Módulo Central pela alíquota de referência. O Módulo 3 estima a parcela vendida ao consumidor final e gera um ajuste negativo nos débitos, reproduzindo a carga zero prevista em lei.</p>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section class="secao coluna" id="dentro-e-fora" aria-labelledby="t-dentro">
+    <p class="rotulo">Seção 4</p>
+    <h2 id="t-dentro">O que entra e o que fica de fora</h2>
+    <p>Alguns grupos ficam fora do Módulo Central, por exclusão ou por ausência na base usada, e são tratados em módulos próprios.</p>
+
+    <div class="dentro-fora">
+      <div class="caixa dentro">
+        <p class="marcador">Dentro</p>
+        <h3>No Módulo Central</h3>
+        <ul>
+          <li>Pessoas jurídicas do Lucro Real</li>
+          <li>Pessoas jurídicas do Lucro Presumido</li>
+        </ul>
+      </div>
+      <div class="caixa fora">
+        <p class="marcador">Fora</p>
+        <h3>Tratados em outros módulos</h3>
+        <ul>
+          <li>Excluídas por atividade (CNAE): transporte público, comércio de combustíveis, distribuição de gás, planos de saúde e seguros-saúde</li>
+          <li>Outras excluídas: SAF, operadores de apostas (bets) e incorporações imobiliárias no RET</li>
+          <li>Ausentes da base: sistema financeiro, seguradoras, imunes e isentas, Simples Nacional e MEI, profissionais liberais, transportadores autônomos e produtores rurais</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Os módulos de ajuste</h3>
+    <p>Cada módulo é calculado em relação ao resultado do Módulo Central.</p>
+    <ul class="modulos">
+      <li><span class="m">M2</span><span class="nome">Redução proporcional da alíquota</span><span class="efeito">Ajusta os débitos nas vendas ao consumidor final</span></li>
+      <li><span class="m">M3</span><span class="nome">Alíquota zero</span><span class="efeito">Ajuste negativo; prevalece sobre o M2</span></li>
+      <li><span class="m">M4</span><span class="nome">Isenção (transporte público coletivo)</span><span class="efeito">Exclusão prévia das empresas, sem valor de ajuste</span></li>
+      <li><span class="m">M5</span><span class="nome">Suspensão</span><span class="efeito">Reduz créditos de importações suspensas</span></li>
+      <li><span class="m">M6</span><span class="nome">Combustíveis</span><span class="efeito">Incidência monofásica; acréscimo ou decréscimo</span></li>
+      <li class="redutor"><span class="m">M7</span><span class="nome">Redutor das compras governamentais</span><span class="efeito">Calibrado junto com a alíquota (seção 5)</span></li>
+      <li><span class="m">M8</span><span class="nome">Simples Nacional</span><span class="efeito">Inclui a parcela da CBS no DAS e ajusta créditos</span></li>
+      <li><span class="m">M9</span><span class="nome">Operações financeiras</span><span class="efeito">Inclui a receita do setor e créditos de clientes</span></li>
+      <li><span class="m">M10</span><span class="nome">Pessoa física</span><span class="efeito">Soma a arrecadação própria e ajusta créditos</span></li>
+      <li><span class="m">M11</span><span class="nome">Cashback</span><span class="efeito">Ajuste negativo pela devolução</span></li>
+      <li><span class="m">M12</span><span class="nome">Regimes aduaneiros</span><span class="efeito">Reduz créditos de importações suspensas</span></li>
+      <li><span class="m">M13</span><span class="nome">Importação em geral</span><span class="efeito">Soma a receita na importação e ajusta créditos</span></li>
+      <li><span class="m">M14</span><span class="nome">Créditos presumidos</span><span class="efeito">Reduz ou acresce créditos, conforme a operação</span></li>
+      <li><span class="m">M15</span><span class="nome">Zona Franca de Manaus</span><span class="efeito">Retira e inclui créditos</span></li>
+      <li><span class="m">M16</span><span class="nome">Atividades imobiliárias</span><span class="efeito">Reduções de 50% e 70%, redutor social e RET</span></li>
+      <li><span class="m">M17</span><span class="nome">Residual</span><span class="efeito">SAF, apostas, Imposto Seletivo, planos de saúde, Prouni e outros</span></li>
+    </ul>
+
+    <h3>As reduções de alíquota consideradas</h3>
+    <p>Faixas de redução sobre a alíquota de referência, com exemplos citados no documento.</p>
+    <figure class="grafico" aria-labelledby="barras-cap">
+      <ul class="barras">
+        <li><span class="rot">Redução de 30%</span><span class="trilho" aria-hidden="true"><span class="barra" style="width:30%;display:block"></span></span><span class="ex">Profissionais liberais (art. 127)</span></li>
+        <li><span class="rot">Redução de 40%</span><span class="trilho" aria-hidden="true"><span class="barra" style="width:40%;display:block"></span></span><span class="ex">Bares e restaurantes, hotelaria e parques, transporte aéreo regional, agências de turismo</span></li>
+        <li><span class="rot">Redução de 50%</span><span class="trilho" aria-hidden="true"><span class="barra" style="width:50%;display:block"></span></span><span class="ex">Venda de imóveis, construção civil, corretagem e administração imobiliária</span></li>
+        <li><span class="rot">Redução de 60%</span><span class="trilho" aria-hidden="true"><span class="barra" style="width:60%;display:block"></span></span><span class="ex">Educação, saúde, medicamentos, alimentos, higiene, insumos agropecuários</span></li>
+        <li><span class="rot">Redução de 70%</span><span class="trilho" aria-hidden="true"><span class="barra" style="width:70%;display:block"></span></span><span class="ex">Locação, cessão onerosa e arrendamento de imóveis</span></li>
+        <li><span class="rot">Redução de 80%</span><span class="trilho" aria-hidden="true"><span class="barra" style="width:80%;display:block"></span></span><span class="ex">Zonas históricas (art. 158, que também aparece na faixa de 60%)</span></li>
+        <li class="zero"><span class="rot">Alíquota zero</span><span class="trilho" aria-hidden="true"><span class="barra" style="width:100%;display:block"></span></span><span class="ex">Cesta básica, medicamentos, dispositivos médicos, produtos hortícolas</span></li>
+      </ul>
+      <figcaption id="barras-cap"><b>Gráfico 3.</b> Quanto maior a barra, maior a redução sobre a alíquota de referência. A faixa listrada indica alíquota zero. Fontes no documento: Módulos 2, 3 e 16.</figcaption>
+    </figure>
+
+    <h3>Cashback: dois percentuais de devolução</h3>
+    <p>O Módulo 11 desconta da arrecadação a devolução da CBS a famílias do CadÚnico com renda mensal por pessoa de até meio salário-mínimo.</p>
+    <div class="duas-col">
+      <div class="cash">
+        <div class="pct">100%<span>da CBS devolvida</span></div>
+        <p>Energia elétrica, água e esgoto, telecomunicações e botijão de gás de 13 kg.</p>
+      </div>
+      <div class="cash">
+        <div class="pct">20%<span>da CBS devolvida</span></div>
+        <p>Demais bens e serviços, inclusive os de alíquota zero ou com reduções de 30%, 40% e 60%.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section class="secao coluna" id="redutor-compras-publicas" aria-labelledby="t-redutor">
+    <p class="rotulo">Seção 5</p>
+    <h2 id="t-redutor">O redutor das compras públicas</h2>
+    <p class="destaque-txt">Em 2027, a CBS sobre as compras da administração pública direta, das autarquias e das fundações públicas, inclusive importações, terá alíquotas reduzidas de modo uniforme por um redutor (art. 472, com a regra de cálculo no art. 370).</p>
+    <p>A finalidade é manter a carga atual sobre essas compras: a média da arrecadação de PIS/Cofins, IPI e IOF-Seguros em 2024 e 2025. Ficam de fora as aquisições presenciais dispensadas de licitação. Só a CBS é tratada, porque o IBS, segundo o documento, entra em vigor em 2029.</p>
+
+    <ol class="passos">
+      <li>
+        <h3 class="h-mini">Carga tributária atual</h3>
+        <p>Tributos lidos da NF-e (bens) e da Declaração de Importação; serviços estimados pela ECF e pelas Tabelas de Recursos e Usos de 2021 do IBGE. O resultado, em reais, é o limite.</p>
+      </li>
+      <li>
+        <h3 class="h-mini">Receita da CBS antes do redutor</h3>
+        <p>Sobre as mesmas bases, aplicam-se as alíquotas da CBS (padrão, reduzidas, zero e regimes específicos), por NCM e por CNAE.</p>
+      </li>
+      <li>
+        <h3 class="h-mini">Cálculo do redutor</h3>
+        <p>Compara-se a média dos dois anos de cada lado. O redutor é o percentual que leva a receita da CBS ao nível da carga atual.</p>
+      </li>
+    </ol>
+
+    <div class="formula" role="group" aria-label="Fórmulas do redutor por extenso">
+      <p class="eq"><b>Redutor (%)</b> = [1 − (carga atual média ÷ receita média da CBS antes do redutor)] × 100</p>
+      <p class="eq"><b>Alíquota com redutor</b> = alíquota antes do redutor × (1 − redutor ÷ 100)</p>
+      <p class="leg">Com as alíquotas reduzidas, a receita média da CBS sobre compras públicas passa a ser igual à carga tributária atual.</p>
+    </div>
+
+    <figure class="grafico">
+      <svg viewBox="0 0 360 360" width="540" role="img" aria-labelledby="ciclo-t ciclo-d" focusable="false">
+        <title id="ciclo-t">Ciclo iterativo entre a alíquota de referência e o redutor</title>
+        <desc id="ciclo-d">Quatro etapas em ciclo. Um: a alíquota de referência sai do Módulo Central. Dois: calcula-se a receita da CBS nas compras públicas. Três: calcula-se o redutor comparando essa receita com a carga atual. Quatro: o ajuste volta ao Módulo Central para 2024 e 2025, o que gera nova alíquota de referência e reinicia o ciclo, até que as duas regras de equivalência sejam atendidas ao mesmo tempo. Se a receita da CBS nas compras públicas já ficar abaixo da carga atual, o ciclo não é acionado.</desc>
+        <defs>
+          <marker id="seta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0 0 L10 5 L0 10 Z" fill="#245987"/>
+          </marker>
+        </defs>
+        <rect x="6" y="14" width="150" height="92" rx="14" fill="#142843"/>
+        <text x="81" y="46" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" font-weight="700" fill="#FFFFFF">1. Alíquota de</text>
+        <text x="81" y="66" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" font-weight="700" fill="#FFFFFF">referência</text>
+        <text x="81" y="86" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" fill="#FFFFFF">(Módulo Central)</text>
+        <rect x="204" y="14" width="150" height="92" rx="14" fill="#EFECE6" stroke="#DED9CE" stroke-width="2"/>
+        <text x="279" y="46" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" font-weight="700" fill="#142843">2. Receita da CBS</text>
+        <text x="279" y="66" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" fill="#1E2733">nas compras</text>
+        <text x="279" y="86" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" fill="#1E2733">públicas</text>
+        <rect x="204" y="190" width="150" height="92" rx="14" fill="#C0431A"/>
+        <text x="279" y="222" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" font-weight="700" fill="#FFFFFF">3. Cálculo do</text>
+        <text x="279" y="242" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" font-weight="700" fill="#FFFFFF">redutor, contra</text>
+        <text x="279" y="262" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" fill="#FFFFFF">a carga atual</text>
+        <rect x="6" y="190" width="150" height="92" rx="14" fill="#EFECE6" stroke="#DED9CE" stroke-width="2"/>
+        <text x="81" y="222" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" font-weight="700" fill="#142843">4. Ajuste no</text>
+        <text x="81" y="242" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" fill="#1E2733">Módulo Central</text>
+        <text x="81" y="262" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" fill="#1E2733">em 2024 e 2025</text>
+        <line x1="160" y1="60" x2="198" y2="60" stroke="#245987" stroke-width="4" marker-end="url(#seta)"/>
+        <line x1="279" y1="110" x2="279" y2="184" stroke="#245987" stroke-width="4" marker-end="url(#seta)"/>
+        <line x1="200" y1="236" x2="162" y2="236" stroke="#245987" stroke-width="4" marker-end="url(#seta)"/>
+        <line x1="81" y1="186" x2="81" y2="112" stroke="#245987" stroke-width="4" marker-end="url(#seta)"/>
+        <text x="180" y="134" text-anchor="middle" font-family="'Playfair Display',serif" font-size="15.2" font-weight="700" fill="#142843">Repete até</text>
+        <text x="180" y="152" text-anchor="middle" font-family="'Playfair Display',serif" font-size="15.2" font-weight="700" fill="#142843">as duas regras</text>
+        <text x="180" y="170" text-anchor="middle" font-family="'Playfair Display',serif" font-size="15.2" font-weight="700" fill="#142843">fecharem</text>
+        <text x="180" y="318" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" fill="#4A5462">Se a receita da CBS nas compras</text>
+        <text x="180" y="337" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" fill="#4A5462">públicas já ficar abaixo da carga</text>
+        <text x="180" y="356" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" fill="#4A5462">atual, o ciclo não é acionado.</text>
+      </svg>
+      <figcaption><b>Gráfico 4.</b> O redutor e a alíquota de referência são calculados juntos, em equações simultâneas.</figcaption>
+    </figure>
+
+    <h3>Por que o cálculo é simultâneo</h3>
+    <p>O ajuste do redutor altera o Módulo Central e gera nova alíquota de referência, que por sua vez muda o redutor. O processo se repete até a regra geral e a das compras públicas serem atendidas ao mesmo tempo.</p>
+    <p>A carga atual funciona como teto: o redutor só diminui a receita da CBS sobre compras públicas, nunca a aumenta.</p>
+  </section>
+
+  <!-- 6 -->
+  <section class="secao coluna" id="calendario" aria-labelledby="t-cal">
+    <p class="rotulo">Seção 6</p>
+    <h2 id="t-cal">Calendário: os períodos e prazos citados no documento</h2>
+    <p>Três janelas de tempo: o período histórico, os anos-base e o ano de vigência.</p>
+
+    <figure class="grafico">
+      <svg viewBox="0 0 360 330" width="620" role="img" aria-labelledby="tempo-t tempo-d" focusable="false">
+        <title id="tempo-t">Linha do tempo de 2012 a 2033</title>
+        <desc id="tempo-d">Régua de anos de 2012 a 2033 com cinco faixas. Período da Média II: de 2012 a 2021. Anos-base: 2024 e 2025. Estimativa da alíquota: 2026. Vigência e transição, com alíquota de referência calculada a cada ano: de 2027 a 2033. Início do IBS, segundo o documento: 2029.</desc>
+        <g stroke="#DED9CE" stroke-width="1">
+          <line x1="30" y1="14" x2="30" y2="296"/>
+          <line x1="193.6" y1="14" x2="193.6" y2="296"/>
+          <line x1="234.5" y1="14" x2="234.5" y2="296"/>
+          <line x1="330" y1="14" x2="330" y2="296"/>
+        </g>
+        <text x="30" y="30" font-family="Arial,sans-serif" font-size="15.2" font-weight="700" fill="#142843">Média II: 2012 a 2021</text>
+        <rect x="30" y="38" width="300" height="16" rx="8" fill="#EFECE6"/>
+        <rect x="30" y="38" width="136.4" height="16" rx="8" fill="#245987"/>
+        <text x="30" y="84" font-family="Arial,sans-serif" font-size="15.2" font-weight="700" fill="#142843">Anos-base: 2024 e 2025</text>
+        <rect x="30" y="92" width="300" height="16" rx="8" fill="#EFECE6"/>
+        <rect x="193.6" y="92" width="27.3" height="16" rx="6" fill="#142843"/>
+        <text x="30" y="138" font-family="Arial,sans-serif" font-size="15.2" font-weight="700" fill="#142843">Estimativa da alíquota: 2026</text>
+        <rect x="30" y="146" width="300" height="16" rx="8" fill="#EFECE6"/>
+        <rect x="220.9" y="146" width="13.6" height="16" rx="5" fill="#C0431A"/>
+        <text x="30" y="192" font-family="Arial,sans-serif" font-size="15.2" font-weight="700" fill="#142843">Vigência e transição: 2027 a 2033</text>
+        <rect x="30" y="200" width="300" height="16" rx="8" fill="#EFECE6"/>
+        <rect x="234.5" y="200" width="95.5" height="16" rx="8" fill="#245987"/>
+        <text x="30" y="246" font-family="Arial,sans-serif" font-size="15.2" font-weight="700" fill="#142843">IBS em vigor, segundo o texto: 2029</text>
+        <rect x="30" y="254" width="300" height="16" rx="8" fill="#EFECE6"/>
+        <circle cx="268.6" cy="262" r="9" fill="#142843"/>
+        <text x="30" y="318" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" fill="#4A5462">2012</text>
+        <text x="193.6" y="318" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.2" fill="#4A5462">2024</text>
+        <text x="236" y="318" text-anchor="start" font-family="Arial,sans-serif" font-size="15.2" fill="#4A5462">2027</text>
+        <text x="330" y="318" text-anchor="end" font-family="Arial,sans-serif" font-size="15.2" fill="#4A5462">2033</text>
+      </svg>
+      <figcaption><b>Gráfico 5.</b> Escala proporcional em anos. As linhas verticais marcam 2012, 2024, 2027 e o fim de 2033.</figcaption>
+    </figure>
+
+    <ol class="agenda">
+      <li><span class="quando">2012 a 2021</span><p>Período de dez anos cuja arrecadação de PIS, Cofins, IPI e IOF-Seguros, em proporção do PIB, forma a Média II.</p></li>
+      <li><span class="quando">2024 e 2025</span><p>Anos-base. Neles se estima quanto a CBS teria arrecadado com as novas regras (Média I) e se mede a carga atual sobre as compras públicas.</p></li>
+      <li><span class="quando">Até 180 dias após o recebimento</span><p>Prazo para o TCU homologar a metodologia da alíquota de referência e a do redutor.</p></li>
+      <li><span class="quando">2026</span><p>Etapa de aplicação dos valores e estimativa da alíquota, segundo o documento.</p></li>
+      <li class="forte"><span class="quando">2027</span><p>Ano de vigência para o qual se fixam a alíquota de referência da CBS e o redutor das compras governamentais.</p></li>
+      <li><span class="quando">2027 a 2033</span><p>A alíquota de referência, sobre a qual incide o redutor, é calculada para cada ano de vigência do período (art. 352).</p></li>
+    </ol>
+  </section>
+
+  <!-- 7 -->
+  <section class="secao coluna" id="em-1-minuto" aria-labelledby="t-min">
+    <p class="rotulo">Seção 7</p>
+    <h2 id="t-min">Em 1 minuto</h2>
+    <ol class="minuto">
+      <li>A alíquota de referência da CBS busca manter, na transição, a carga de PIS, Cofins, IOF-Seguros e IPI.</li>
+      <li>O Poder Executivo elabora a metodologia e o TCU a homologa em até 180 dias do recebimento.</li>
+      <li>A regra central: a receita estimada para 2024 e 2025 (Média I) deve igualar a receita histórica de 2012 a 2021 (Média II), ambas em proporção do PIB.</li>
+      <li>O Módulo Central calcula débitos menos créditos das empresas do Lucro Real e do Lucro Presumido, com dados da ECF.</li>
+      <li>Módulos satélites ajustam o resultado para alíquotas reduzidas, alíquota zero, regimes específicos, Simples, cashback e outros casos.</li>
+      <li>Nas compras públicas, um redutor limita a receita da CBS à carga atual, calculado junto com a alíquota até as duas regras fecharem.</li>
+    </ol>
+  </section>
+</main>
+
+<footer class="rodape" id="fonte">
+  <div class="in">
+    <h2>Fonte e crédito</h2>
+    <p>Este especial explica, com texto e gráficos próprios, o documento técnico <cite>Metodologia de Cálculo: Alíquota de Referência da CBS</cite>, do Tribunal de Contas da União (Secretaria Geral de Controle Externo e Secretaria de Controle Externo de Contas Públicas). Os dados, as etapas e os dispositivos legais citados vêm desse documento. Nenhum trecho ou figura do original foi reproduzido.</p>
+    <p><a href="https://sites.tcu.gov.br/recursos/reforma-tributaria/Metodologia%20CBS%20Aliquota%20de%20Referencia%20e%20Redutor.pdf" rel="noopener">Abrir o documento original no site do TCU (PDF)</a></p>
+    <div class="linha">
+      <a href="/">Prazos da Reforma Tributária · Voltar ao início</a>
+      <a href="#conteudo">Voltar ao topo</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

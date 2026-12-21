@@ -1,0 +1,119 @@
+# Categoria: vigência e cronograma da transição. Fonte: glossário, calendário de prazos e especiais do site.
+
+id: vig-001
+pergunta: Quando o IBS entra em vigor?
+variacoes: Quando começa o IBS? | Quando o IBS passa a valer? | Desde quando o IBS é cobrado? | Qual a data de início do IBS? | Quando o IBS começa a substituir o ICMS?
+palavras-chave: ibs; vigência; início; transição; cronograma; 2026; 2029; 2033; imposto sobre bens e serviços
+siglas: IBS
+categoria: vigencia-e-cronograma
+tema: IBS
+resposta-curta: O IBS tem fase de teste em 2026, com alíquota de 0,1%. De 2029 a 2032, o ICMS e o ISS caem gradualmente enquanto o IBS sobe na mesma proporção, e a extinção plena dos tributos antigos ocorre em 2033.
+resposta-completa: O ano-teste de 2026 usa alíquotas simbólicas de 0,1% de IBS e 0,9% de CBS. Em 2027 e 2028, o IBS fica em 0,05% estadual e 0,05% municipal; pelo acordo homologado pelo STF em 21 de dezembro de 2026, em referendo no Plenário até 22 de dezembro, essas alíquotas passam a valer em 1º de março de 2027. De 2029 a 2032, o ICMS e o ISS ficam em 90%, 80%, 70% e 60% das alíquotas atuais e o IBS ocupa o restante. Em 2033, o regime permanente passa a vigorar.
+base-legal: EC 132/2023, ADCT, arts. 128 e 129; LC 214/2025, art. 348
+pagina: /glossario
+ancora: periodo-de-transicao
+estado: confirmado
+verificado-em: 2026-12-21
+revisar-em: 2027-02-15
+relacionadas: vig-003; vig-005; vig-006; ibs-003
+linha-do-tempo: 2026: ano-teste, IBS a 0,1% e CBS a 0,9% | 2027 e 2028: o IBS segue em 0,1% | 2029 a 2032: ICMS e ISS caem e o IBS sobe | 2033: regime permanente
+---
+id: vig-002
+pergunta: Quando começa a CBS?
+variacoes: Quando entra em vigor a CBS? | Quando a CBS passa a ser cobrada? | Desde quando a CBS é cobrada? | Qual a data de início da CBS? | Quando a CBS passa a valer de verdade?
+palavras-chave: cbs; início; vigência; 2026; 2027; cobrança; pis; cofins; alíquota-teste
+siglas: CBS
+categoria: vigencia-e-cronograma
+tema: CBS
+resposta-curta: A CBS tem fase de teste em 2026, com alíquota de 0,9% e dispensa de recolhimento para quem cumpre as obrigações acessórias. O recolhimento efetivo começa em 1º de março de 2027, pelo acordo homologado pelo STF em 21 de dezembro de 2026, em referendo no Plenário até 22 de dezembro. Em janeiro e fevereiro de 2027, o PIS e a Cofins seguem em vigor.
+base-legal: ADCT, art. 126, I; LC 214/2025, arts. 6º e 7º e art. 348; acordo homologado nas ADIs 8053 e 8071
+pagina: /radar-da-reforma
+ancora: radar-075
+estado: confirmado
+verificado-em: 2026-12-21
+revisar-em: 2027-02-15
+relacionadas: cbs-001; cbs-002; vig-006; vig-007
+linha-do-tempo: 2026: alíquota-teste de 0,9%, sem recolhimento para quem cumpre as obrigações acessórias | janeiro e fevereiro de 2027: testes, com PIS e Cofins em vigor | 1º de março de 2027: recolhimento efetivo da CBS e fim de PIS e Cofins
+---
+id: vig-003
+pergunta: Quando acaba o ICMS?
+variacoes: Quando o ICMS deixa de existir? | Até quando existe o ICMS? | Quando termina o ICMS? | Em que ano o ICMS é extinto? | Quando o ICMS é extinto?
+palavras-chave: icms; extinção; fim; 2033; transição; 2029; 2032; adct
+siglas: ICMS
+categoria: vigencia-e-cronograma
+tema: ICMS
+resposta-curta: O ICMS é extinto em 2033. De 2029 a 2032 ele é reduzido gradualmente, a 90% em 2029, 80% em 2030, 70% em 2031 e 60% em 2032, enquanto o IBS cresce na mesma proporção.
+base-legal: EC 132/2023, ADCT, arts. 128 e 129
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2027-02-15
+relacionadas: vig-001; vig-004; vig-005
+linha-do-tempo: 2029: ICMS a 90% e IBS a 10% | 2030: ICMS a 80% e IBS a 20% | 2031: ICMS a 70% e IBS a 30% | 2032: ICMS a 60% e IBS a 40% | 2033: extinção total do ICMS
+---
+id: vig-004
+pergunta: Quando acaba o ISS?
+variacoes: Quando o ISS deixa de existir? | Até quando existe o ISS? | Quando termina o ISS? | Em que ano o ISS é extinto? | Quando o ISS é extinto?
+palavras-chave: iss; extinção; fim; 2033; transição; 2029; 2032; adct; lc 116
+siglas: ISS
+categoria: vigencia-e-cronograma
+tema: ISS
+resposta-curta: O ISS é extinto em 2033, junto com o ICMS, pelo mesmo dispositivo do ADCT. De 2029 a 2032 ele é reduzido gradualmente, na mesma proporção em que o IBS aumenta.
+base-legal: EC 132/2023, ADCT, arts. 128 e 129
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2027-02-15
+relacionadas: vig-001; vig-003; vig-005
+linha-do-tempo: 2029 a 2032: ISS reduzido de 90% a 60% | 2033: extinção total do ISS
+---
+id: vig-005
+pergunta: Quando termina a transição da reforma tributária?
+variacoes: Até quando vai a transição? | Quando termina o período de transição? | Quando acaba a transição do IBS e da CBS? | Quando o novo sistema fica completo? | Quando começa o regime permanente?
+palavras-chave: transição; fim; regime permanente; 2033; 2026; 2032; cronograma
+siglas: IBS; CBS
+categoria: vigencia-e-cronograma
+tema: transição
+resposta-curta: A transição vai de 2026 a 2032, e o regime permanente vigora a partir de 2033, quando IBS e CBS substituem por completo ICMS, ISS, IPI, PIS e Cofins.
+base-legal: EC 132/2023, ADCT, art. 129; LC 214/2025
+pagina: /glossario
+ancora: regime-permanente
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2027-02-15
+relacionadas: vig-001; vig-003; vig-004
+linha-do-tempo: 2026: ano-teste | 2027: CBS plena e fim de PIS e Cofins | 2029 a 2032: ICMS e ISS caem e o IBS sobe | 2033: regime permanente
+---
+id: vig-006
+pergunta: O que muda em 2026 com a reforma tributária?
+variacoes: O que é a alíquota-teste? | Como funciona o ano-teste de 2026? | Em 2026 tem que recolher IBS e CBS? | O que é o ano informativo da reforma? | Qual a alíquota de teste do IBS e da CBS?
+palavras-chave: 2026; alíquota-teste; ano-teste; informativo; 0,1%; 0,9%; recolhimento; obrigações acessórias; compensação
+siglas: IBS; CBS
+categoria: vigencia-e-cronograma
+tema: alíquota-teste
+resposta-curta: Em 2026 vigoram alíquotas-teste de 0,1% para o IBS e 0,9% para a CBS, que podem ser compensadas com PIS e Cofins. Quem cumpre as obrigações acessórias fica, em regra, dispensado do recolhimento, e por isso 2026 é tratado como ano informativo.
+base-legal: EC 132/2023, ADCT; LC 214/2025, art. 348; Ato Conjunto RFB/CGIBS nº 1/2025
+pagina: /glossario
+ancora: aliquota-teste
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2027-02-15
+relacionadas: vig-001; vig-002
+---
+id: vig-007
+pergunta: Quando acabam o PIS e a Cofins?
+variacoes: Quando o PIS e a Cofins deixam de existir? | Quando são extintos o PIS e a Cofins? | Até quando existe a Cofins? | Em que ano acaba o PIS? | Quando o PIS e a Cofins terminam?
+palavras-chave: pis; cofins; extinção; fim; 2027; cbs; efd-contribuições
+siglas: PIS; COFINS; CBS
+categoria: vigencia-e-cronograma
+tema: PIS e Cofins
+resposta-curta: O PIS e a Cofins são extintos em 1º de março de 2027, pelo acordo homologado pelo STF em 21 de dezembro de 2026, em referendo no Plenário até 22 de dezembro. A CBS assume a função dessas contribuições.
+base-legal: ADCT, art. 126, II; LC 214/2025, arts. 6º e 7º; EC 132/2023, art. 3º; acordo homologado nas ADIs 8053 e 8071
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-21
+revisar-em: 2027-02-15
+relacionadas: vig-002; cbs-001

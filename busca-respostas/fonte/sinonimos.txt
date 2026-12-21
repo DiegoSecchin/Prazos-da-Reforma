@@ -1,0 +1,39 @@
+# Sinônimos e siglas da busca de respostas.
+# Cada linha é um grupo de expressões equivalentes. A primeira é a forma principal.
+# Escreva sem se preocupar com acento ou maiúscula. Use " = " entre as expressões.
+# Depois de editar, rode ferramentas/validar.py e ferramentas/gerar_indice.py.
+
+ibs = imposto sobre bens e servicos
+cbs = contribuicao sobre bens e servicos
+is = imposto seletivo
+cgibs = comite gestor | comite gestor do ibs
+icms = imposto sobre circulacao de mercadorias
+iss = imposto sobre servicos
+lc = lei complementar
+ec = emenda constitucional
+mp = medida provisoria
+adct = ato das disposicoes constitucionais transitorias
+tcu = tribunal de contas da uniao
+rfb = receita federal
+fcbf = fundo de compensacao de beneficios fiscais
+cib = cadastro imobiliario brasileiro
+psp = prestador de servico de pagamento | prestadores de servicos de pagamento
+nfe = nota fiscal eletronica | nota fiscal
+nfse = nota fiscal de servico eletronica | nota de servico
+dere = declaracao de regimes especificos
+cst = codigo de situacao tributaria
+cclasstrib = codigo de classificacao tributaria | classificacao tributaria
+cashback = devolucao personalizada | devolucao do imposto
+split payment = pagamento fracionado | fracionamento do pagamento | divisao do pagamento
+inicio = comeca | comecar | comecam | comeco | iniciar | inicia | iniciam | entra em vigor | entrar em vigor | entrada em vigor | vigor | vigencia | passa a valer | passar a valer | passa a vigorar | vale a partir | valer | vigorar | vale
+fim = acaba | acabar | acabam | acabou | acabaram | termina | terminou | deixam de existir | deixou de existir | deixara de existir | extinguem | e extinto | sao extintos | terminar | terminam | extingue | extinguir | extincao | extinto | extinta | extintos | deixa de existir | deixar de existir | encerra | encerrar | encerramento | desaparece
+obrigatorio = obrigatoria | obrigatorios | obrigatorias | obrigatoriedade | exigido | exigida | compulsorio
+ser = vira | virar | passa a ser | passar a ser | torna | tornar | fica | ficar
+aliquota = percentual | taxa
+transicao = periodo de transicao | cronograma | calendario
+nota = documento fiscal | documentos fiscais
+cobranca = cobrada | cobrado | cobrar | cobra | cobram | cobrancas | cobrar
+distribuicao = distribuida | distribuido | distribuir | dividido | dividida | dividir | repartida | repartido | repartir | reparticao | rateio | partilha
+quando = data | datas | em que ano | em que data | a partir de quando | desde quando | que dia
+
+entidades: ibs, cbs, is, icms, iss, pis, cofins, ipi, iof, cgibs, tcu, senado, split, cashback, simples, cib, fcbf, nfe, nfse, cst, cclasstrib, mp, dere

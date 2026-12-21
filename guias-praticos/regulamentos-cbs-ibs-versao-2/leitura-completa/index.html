@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regulamentos da CBS e do IBS: o que muda na versão 2 | Prazos da Reforma Tributária</title>
+<meta name="description" content="Leitura completa da versão 2 dos regulamentos da CBS e do IBS: todas as novidades do Decreto nº 13.194/2026 e da Resolução CGIBS nº 23/2026, com o que mudou, a explicação técnica, os artigos e as datas.">
+<link rel="canonical" href="https://prazosdareforma.com.br/guias-praticos/regulamentos-cbs-ibs-versao-2/leitura-completa/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Prazos da Reforma Tributária">
+<meta property="og:url" content="https://prazosdareforma.com.br/guias-praticos/regulamentos-cbs-ibs-versao-2/leitura-completa/">
+<meta property="og:title" content="Regulamentos da CBS e do IBS: o que muda na versão 2">
+<meta property="og:description" content="Todas as novidades do Decreto nº 13.194/2026 e da Resolução CGIBS nº 23/2026, explicadas por tema.">
+<meta name="theme-color" content="#142843">
+<link rel="stylesheet" href="/assets/fontes/fontes-topo.css">
+<style>
+:root{
+  --navy:#142843;
+  --azul:#245987;
+  --terra:#C0431A;
+  --creme:#EFECE6;
+  --borda:#DED9CE;
+  --fundo:#FBFAF7;
+  --branco:#FFFFFF;
+  --texto:#1E2733;
+  --suave:#4A5462;
+  --serif:'Playfair Display',"Times New Roman",serif;
+  --sans:Arial,"Helvetica Neue",Helvetica,sans-serif;
+  --raio:16px;
+  --sombra:0 1px 2px rgba(20,40,67,.06),0 4px 14px rgba(20,40,67,.07);
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--fundo);color:var(--texto);font-family:var(--sans);font-size:17px;line-height:1.65;overflow-wrap:break-word}
+img,svg{max-width:100%;height:auto;display:block}
+a{color:var(--azul);text-underline-offset:3px}
+a:hover{color:var(--navy)}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px;border-radius:4px}
+.pular{position:absolute;left:16px;top:-60px;background:var(--navy);color:#fff;padding:10px 16px;border-radius:8px;z-index:10;text-decoration:none;font-size:15px}
+.pular:focus{top:12px;color:#fff}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Cabeçalho */
+.topo{background:var(--navy);color:#fff}
+.topo .faixa{max-width:1120px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.marca{font-family:var(--serif);font-size:20px;font-weight:700;color:#fff;text-decoration:none;letter-spacing:.2px}
+.marca:hover{color:#fff;text-decoration:underline}
+.voltar{color:#fff;font-size:15px;text-decoration:none;border:1px solid rgba(255,255,255,.55);padding:7px 14px;border-radius:999px}
+.voltar:hover{color:#fff;background:rgba(255,255,255,.12)}
+
+/* Abertura */
+.abertura{background:var(--navy);color:#fff;padding:28px 20px 56px}
+.abertura .in{max-width:880px;margin:0 auto}
+.chapeu{display:inline-block;font-size:14px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--navy);background:#F4D9CC;padding:5px 12px;border-radius:999px}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(30px,5.2vw,50px);line-height:1.12;margin:18px 0 16px;letter-spacing:-.3px}
+.lide{font-size:clamp(17px,2.2vw,20px);line-height:1.6;color:#E6EBF2;margin:0 0 22px;max-width:760px}
+.meta-ab{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:15px;color:#E6EBF2;margin:0;padding:0;list-style:none}
+.meta-ab li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#F4D9CC;margin-right:8px;vertical-align:middle}
+
+.credito-topo{max-width:880px;margin:-30px auto 0;padding:0 20px;position:relative}
+.credito-topo .cartao{border-left:6px solid var(--terra)}
+.credito-topo p{margin:0;font-size:16px}
+
+/* Estrutura */
+main{display:block}
+.coluna{max-width:880px;margin:0 auto;padding:0 20px}
+.cartao{background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);box-shadow:var(--sombra);padding:22px 24px}
+.sumario{margin:28px auto 0}
+.sumario h2{font-family:var(--sans);font-size:15px;letter-spacing:1.2px;text-transform:uppercase;color:var(--suave);margin:0 0 12px}
+.sumario ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px 18px;counter-reset:s}
+.sumario li{counter-increment:s}
+.sumario a{display:flex;gap:10px;align-items:baseline;text-decoration:none;color:var(--navy);padding:6px 4px;border-radius:8px;font-size:16px}
+.sumario a::before{content:counter(s);font-family:var(--serif);font-weight:700;color:var(--terra);min-width:16px}
+.sumario a:hover{background:var(--creme)}
+
+section.secao{padding:56px 20px 8px;scroll-margin-top:16px}
+.rotulo{font-size:14px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:var(--terra);margin:0 0 6px}
+h2{font-family:var(--serif);color:var(--navy);font-size:clamp(25px,3.6vw,34px);line-height:1.2;margin:0 0 16px}
+h3{font-family:var(--serif);color:var(--navy);font-size:21px;line-height:1.3;margin:28px 0 10px}
+h4,.h-mini{font-family:var(--sans);color:var(--navy);font-size:17px;line-height:1.35;margin:0 0 6px}
+p{margin:0 0 14px}
+.destaque-txt{font-size:19px;line-height:1.6}
+.nota{font-size:15px;color:var(--suave)}
+
+/* Grades e cartões */
+.grade{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.papel{background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);box-shadow:var(--sombra);padding:20px 22px}
+.papel .quem{font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--azul);margin:0 0 4px}
+.papel p:last-child{margin-bottom:0}
+
+.numero{background:var(--creme);border:1px solid var(--borda);border-radius:var(--raio);padding:20px 22px;display:flex;gap:18px;align-items:center;margin:20px 0}
+.numero .valor{font-family:var(--serif);font-weight:700;color:var(--navy);font-size:clamp(38px,6vw,54px);line-height:1;white-space:nowrap}
+.numero .valor small{font-size:.45em;font-weight:700;margin-left:4px}
+.numero p{margin:0;font-size:16px}
+.numeros{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:20px 0}
+.numeros .numero{margin:0;flex-direction:column;align-items:flex-start;gap:8px}
+
+.formula{background:var(--navy);color:#fff;border-radius:var(--raio);padding:20px 22px;margin:18px 0;font-size:16px}
+.formula p{margin:0 0 10px}
+.formula p:last-child{margin:0}
+.formula .eq{font-family:var(--serif);font-size:18px;line-height:1.55}
+.formula .eq b{color:#F4D9CC}
+.formula .leg{color:#D4DCE7;font-size:15px}
+
+figure{margin:24px 0}
+figure.grafico{background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);box-shadow:var(--sombra);padding:20px}
+figure.grafico svg{margin:0 auto}
+figcaption{font-size:15px;color:var(--suave);margin-top:12px;line-height:1.5}
+figcaption b{color:var(--navy)}
+
+.exemplo{border:1px solid var(--borda);border-left:6px solid var(--azul);background:var(--branco);border-radius:var(--raio);padding:18px 22px;margin:20px 0}
+.exemplo .tag{font-size:14px;font-weight:700;color:var(--azul);text-transform:uppercase;letter-spacing:1px;margin:0 0 6px}
+.exemplo p:last-child{margin-bottom:0}
+
+/* Fluxo em etapas */
+.fluxo{list-style:none;margin:24px 0;padding:0;display:grid;grid-template-columns:1fr;gap:28px;counter-reset:f}
+.fluxo li{position:relative;background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);box-shadow:var(--sombra);padding:18px 20px 18px 74px;counter-increment:f}
+.fluxo li::before{content:counter(f);position:absolute;left:18px;top:18px;width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;font-family:var(--serif);font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center}
+.fluxo li:not(:last-child)::after{content:"";position:absolute;left:36px;bottom:-24px;width:4px;height:20px;background:var(--azul);border-radius:2px}
+.fluxo li.central{border:2px solid var(--navy);background:var(--creme)}
+.fluxo li.final::before{background:var(--terra)}
+.fluxo .h-mini{margin-bottom:4px}
+.fluxo p{margin:0;font-size:16px}
+.fluxo .sinal{display:inline-block;font-size:14px;font-weight:700;color:var(--navy);border:1px solid var(--borda);background:var(--fundo);border-radius:999px;padding:1px 10px;margin:8px 6px 0 0}
+
+/* Dentro e fora */
+.dentro-fora{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin:20px 0}
+.caixa{border-radius:var(--raio);padding:20px 22px;border:1px solid var(--borda);box-shadow:var(--sombra)}
+.caixa.dentro{background:var(--branco);border-top:6px solid var(--azul)}
+.caixa.fora{background:var(--creme);border-top:6px solid var(--terra)}
+.caixa h3{margin:0 0 10px;font-size:20px}
+.caixa ul{margin:0;padding-left:20px}
+.caixa li{margin:0 0 6px;font-size:16px}
+.caixa .marcador{font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin:0 0 4px;color:var(--navy)}
+
+.modulos{list-style:none;padding:0;margin:20px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.modulos li{background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);padding:14px 16px;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:start}
+.modulos .m{grid-row:span 2;font-family:var(--serif);font-weight:700;font-size:17px;color:#fff;background:var(--azul);border-radius:10px;min-width:44px;text-align:center;padding:6px 4px;line-height:1.2}
+.modulos li.redutor .m{background:var(--terra)}
+.modulos .nome{font-weight:700;color:var(--navy);font-size:16px;line-height:1.35}
+.modulos .efeito{font-size:15px;color:var(--suave);line-height:1.45}
+
+/* Barras de percentuais */
+.barras{list-style:none;margin:0;padding:0}
+.barras li{display:grid;grid-template-columns:150px 1fr;gap:6px 16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--borda)}
+.barras li:last-child{border-bottom:0}
+.barras .rot{font-weight:700;color:var(--navy);font-size:16px;line-height:1.3}
+.barras .trilho{background:var(--creme);border:1px solid var(--borda);border-radius:999px;height:22px;overflow:hidden}
+.barras .barra{height:100%;background:var(--azul);border-radius:999px}
+.barras li.zero .barra{background:repeating-linear-gradient(135deg,var(--terra) 0 8px,#9E3614 8px 16px)}
+.barras .ex{grid-column:2;font-size:15px;color:var(--suave);line-height:1.45}
+
+.duas-col{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:16px 0}
+.cash{background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);padding:18px 20px;box-shadow:var(--sombra)}
+.cash .pct{font-family:var(--serif);font-weight:700;font-size:40px;color:var(--navy);line-height:1}
+.cash .pct span{font-size:16px;font-family:var(--sans);color:var(--suave);font-weight:400;margin-left:6px}
+.cash p{margin:8px 0 0;font-size:16px}
+
+/* Etapas do redutor */
+.passos{list-style:none;margin:20px 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;counter-reset:p}
+.passos li{counter-increment:p;background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);box-shadow:var(--sombra);padding:18px 20px}
+.passos li::before{content:"Etapa " counter(p);display:block;font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--terra);margin-bottom:6px}
+.passos p{margin:0;font-size:16px}
+
+/* Calendário */
+.agenda{list-style:none;margin:20px 0;padding:0;border-left:4px solid var(--borda);margin-left:10px}
+.agenda li{position:relative;padding:0 0 22px 26px}
+.agenda li::before{content:"";position:absolute;left:-13px;top:4px;width:22px;height:22px;border-radius:50%;background:var(--branco);border:4px solid var(--azul)}
+.agenda li.forte::before{border-color:var(--terra);background:var(--terra)}
+.agenda .quando{display:block;font-family:var(--serif);font-weight:700;color:var(--navy);font-size:20px;line-height:1.3}
+.agenda p{margin:4px 0 0;font-size:16px}
+
+/* Resumo */
+.minuto{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:20px 0;list-style:none;padding:0;counter-reset:r}
+.minuto li{counter-increment:r;background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);box-shadow:var(--sombra);padding:18px 20px 18px 62px;position:relative;font-size:16px}
+.minuto li::before{content:counter(r);position:absolute;left:18px;top:16px;font-family:var(--serif);font-weight:700;font-size:30px;color:var(--terra);line-height:1}
+
+/* Rodapé */
+.rodape{background:var(--navy);color:#E6EBF2;margin-top:64px;padding:36px 20px}
+.rodape .in{max-width:880px;margin:0 auto}
+.rodape h2{color:#fff;font-size:22px;margin-bottom:10px}
+.rodape p{font-size:15px;margin:0 0 12px}
+.rodape a{color:#fff}
+.rodape a:hover{color:#F4D9CC}
+.rodape .linha{border-top:1px solid rgba(255,255,255,.25);margin-top:20px;padding-top:16px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+
+@media (min-width:900px){
+  .fluxo{grid-template-columns:repeat(5,1fr);gap:14px}
+  .fluxo li{padding:66px 16px 18px}
+  .fluxo li::before{left:16px;top:16px}
+  .fluxo li:not(:last-child)::after{left:auto;right:-14px;top:34px;bottom:auto;width:14px;height:4px}
+}
+@media (max-width:520px){
+  body{font-size:16px}
+  .cartao,.papel{padding:18px}
+  .barras li{grid-template-columns:1fr}
+  .barras .ex{grid-column:1}
+  .numero{flex-direction:column;align-items:flex-start;gap:8px}
+  figure.grafico{padding:12px 6px}
+}
+@media print{
+  .topo,.sumario,.pular{display:none}
+  .abertura,.rodape{background:#fff;color:#000}
+  .cartao,.papel,figure.grafico{box-shadow:none}
+}
+
+/* Leitura completa da versão 2: tabelas e listas */
+.secao table{width:100%;border-collapse:collapse;font-size:15px;margin:14px 0 22px;background:var(--branco);border:1px solid var(--borda);border-radius:12px;overflow:hidden;display:block;overflow-x:auto}
+.secao thead th{background:var(--creme);color:var(--navy);text-align:left;font-weight:700}
+.secao th,.secao td{padding:9px 12px;border-bottom:1px solid var(--borda);vertical-align:top;text-align:left}
+.secao tbody tr:last-child td{border-bottom:0}
+.secao ul{padding-left:22px;margin:0 0 14px}
+.secao li{margin:0 0 6px}
+.secao li>ul{margin:6px 0 4px}
+.secao h3{border-top:1px solid var(--borda);padding-top:22px}
+.secao h2+h3,.secao h2+p+h3{border-top:0;padding-top:0}
+.secao p strong:first-child{color:var(--navy)}
+.frases li{margin-bottom:8px}
+.sumario a::before{min-width:24px}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+<div class="faixa">
+<a class="marca" href="/">Prazos da Reforma Tributária</a>
+<a class="voltar" href="/guias-praticos/regulamentos-cbs-ibs-versao-2/">Voltar ao guia</a>
+</div>
+</header>
+<div class="abertura">
+<div class="in">
+<span class="chapeu">Guias Práticos · Leitura completa</span>
+<h1>Regulamentos da CBS e do IBS: o que muda na versão 2</h1>
+<p class="lide">Todas as novidades do Decreto nº 13.194/2026 e da Resolução CGIBS nº 23/2026, por tema: o que mudou, a explicação técnica, os artigos e as datas.</p>
+<ul class="meta-ab">
+<li><a href="#em-1-minuto" style="color:#fff">Prefere o resumo? Leia em 1 minuto</a></li>
+<li><a href="/guias-praticos/regulamentos-cbs-ibs-versao-2/" style="color:#fff">Ver o guia em 15 passos</a></li>
+</ul>
+</div>
+</div>
+<main id="conteudo">
+<nav class="coluna sumario" aria-labelledby="sumario-titulo">
+<div class="cartao">
+<h2 id="sumario-titulo">Nesta leitura</h2>
+<ol>
+<li><a href="#visao-geral">Visão geral</a></li><li><a href="#pagamento-antecipado-e-documento-fiscal">Pagamento antecipado e documento fiscal</a></li><li><a href="#momento-do-fornecimento-data-prevista-de-entrega">Momento do fornecimento: data prevista de entrega</a></li><li><a href="#extincao-de-debitos-ressarcimento-e-prazos">Extinção de débitos, ressarcimento e prazos</a></li><li><a href="#correcao-de-documentos-assinatura-e-operacao-desacobertada">Correção de documentos, assinatura e operação desacobertada</a></li><li><a href="#incidencia-e-creditos-brindes-doacoes-empregados-energia">Incidência e créditos: brindes, doações, empregados, energia</a></li><li><a href="#fundos-de-investimento-e-cadastro">Fundos de investimento e cadastro</a></li><li><a href="#dere-por-eventos">DeRE por eventos</a></li><li><a href="#servicos-financeiros-alcance-e-base-de-calculo">Serviços financeiros: alcance e base de cálculo</a></li><li><a href="#credito-de-quem-toma-servicos-financeiros">Crédito de quem toma serviços financeiros</a></li><li><a href="#arranjos-de-pagamento">Arranjos de pagamento</a></li><li><a href="#programas-de-fidelizacao">Programas de fidelização</a></li><li><a href="#seguros-previdencia-capitalizacao-planos-de-saude-e-protecao-mutualista">Seguros, previdência, capitalização, planos de saúde e proteção mutualista</a></li><li><a href="#bens-imoveis-e-construcao-civil">Bens imóveis e construção civil</a></li><li><a href="#produtor-rural-combustiveis-exportacao-e-cooperativas">Produtor rural, combustíveis, exportação e cooperativas</a></li><li><a href="#zona-franca-de-manaus-e-areas-de-livre-comercio">Zona Franca de Manaus e Áreas de Livre Comércio</a></li><li><a href="#regime-automotivo">Regime automotivo</a></li><li><a href="#estoque-de-abertura">Estoque de abertura</a></li><li><a href="#ajustes-de-redacao-e-remissao">Ajustes de redação e remissão</a></li><li><a href="#datas-e-prazos">Datas e prazos</a></li><li><a href="#o-que-depende-de-ato-conjunto">O que depende de ato conjunto</a></li><li><a href="#em-1-minuto">Em 1 minuto</a></li>
+</ol>
+</div>
+</nav>
+<section class="secao coluna" id="visao-geral" aria-labelledby="t-visao-geral">
+<p class="rotulo">Parte 1</p>
+<h2 id="t-visao-geral">Visão geral</h2>
+<p><strong>Em uma frase:</strong> o Decreto nº 13.194/2026 e a Resolução CGIBS nº 23/2026, ambos de 2 de dezembro de 2026, revisam os regulamentos da CBS e do IBS. As mudanças tratam de documento fiscal, pagamento antecipado, DeRE, serviços financeiros, imóveis, Zona Franca de Manaus e regime automotivo.</p>
+<p><strong>Os atos</strong></p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Regulamento da CBS</th>
+<th>Regulamento do IBS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Norma alterada</td>
+<td>Decreto nº 12.955/2026</td>
+<td>Resolução CGIBS nº 6/2026</td>
+</tr>
+<tr>
+<td>Ato que altera</td>
+<td>Decreto nº 13.194, de 2/12/2026 (DOU, edição extra)</td>
+<td>Resolução CGIBS nº 23, de 2/12/2026</td>
+</tr>
+<tr>
+<td>Vigência geral</td>
+<td>Data da publicação</td>
+<td>Data da publicação</td>
+</tr>
+<tr>
+<td>Exceções</td>
+<td>Arts. 528 e 536: a partir de 1º/1/2027</td>
+<td>Arts. 515, 525 e 526: a partir de 1º/1/2027. Arts. 517, 518, 528, 529, 535, 536-A, 555 e 562: a partir de 1º/1/2029</td>
+</tr>
+<tr>
+<td>Retificação</td>
+<td>O Decreto nº 12.955/2026 foi retificado no DOU de 2/12/2026, em 21 pontos</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Os números do Regulamento da CBS</strong></p>
+<ul>
+<li>68 artigos alterados e 13 artigos incluídos.</li>
+<li>3 seções novas: substituição de documento fiscal, eventos da DeRE e proteção patrimonial mutualista.</li>
+<li>15 dispositivos revogados.</li>
+<li>O regulamento passa a ter 633 artigos numerados. Nenhum artigo existente foi renumerado; os novos usam letras (61-A, 145-A, 312-A, 312-B, 315-A a 315-D, 327-A a 327-D e 375-A).</li>
+</ul>
+<p><strong>As mudanças, por tema</strong></p>
+<p>As normas comuns aos dois tributos receberam a mesma alteração nos dois regulamentos. As explicações abaixo citam o Regulamento da CBS; no Regulamento do IBS, a regra está nos dispositivos equivalentes da Resolução CGIBS nº 6/2026, com a redação da Resolução CGIBS nº 23/2026.</p>
+<p>Três movimentos aparecem no conjunto:</p>
+<ul>
+<li><strong>Alinhamento à lei:</strong> vários dispositivos passam a seguir a LC nº 214/2025 na redação das LCs nº 227/2026 e nº 235/2026.</li>
+<li><strong>Operação dos sistemas:</strong> a DeRE passa a funcionar por eventos, e o pagamento antecipado ganha prazos de documento.</li>
+<li><strong>Ajustes de redação e remissão:</strong> correções pontuais de texto e de referências.</li>
+</ul>
+</section>
+<section class="secao coluna" id="pagamento-antecipado-e-documento-fiscal" aria-labelledby="t-pagamento-antecipado-e-documento-fiscal">
+<p class="rotulo">Parte 2</p>
+<h2 id="t-pagamento-antecipado-e-documento-fiscal">Pagamento antecipado e documento fiscal</h2>
+<p><strong>Resumo do tema:</strong> quem recebe antes de entregar passa a ter prazo para emitir o documento da antecipação, com dispensa quando a entrega ocorre em até cinco dias.</p>
+<h3>2.1 Documento do pagamento antecipado</h3>
+<p><strong>Resumo:</strong> o débito do pagamento antecipado vai em documento fiscal emitido em até cinco dias do pagamento.</p>
+<p><strong>O que mudou</strong></p>
+<ul>
+<li><strong>Antes:</strong> o regulamento tratava o pagamento antecipado como débito do período do pagamento, sem prazo para o documento fiscal e sem hipótese de dispensa.</li>
+<li><strong>Agora:</strong><ul>
+<li>o documento deve ser emitido em até cinco dias da data do pagamento, limitado ao terceiro dia do período de apuração seguinte ao do pagamento;</li>
+<li>se todos os fornecimentos ocorrerem em até cinco dias do pagamento e tiverem documento próprio, o documento da antecipação fica dispensado, e o débito é lançado no período do fornecimento;</li>
+<li>se parte dos fornecimentos ficar fora dos cinco dias, emite-se o documento da parte correspondente, com débito no período do pagamento;</li>
+<li>o documento da antecipação pode ser emitido antes do pagamento.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Explicação técnica:</strong></p>
+<ul>
+<li>A LC nº 214/2025, art. 10, § 7º, incluído pela LC nº 227/2026, manda o regulamento prever hipóteses em que, com intervalo máximo de cinco dias entre pagamento e fornecimento, a antecipação conste como débito no período do fornecimento. O § 5º-C cumpre esse comando.</li>
+<li>Os demais parágrafos organizam a rotina: prazo de emissão, tratamento parcial e emissão prévia.</li>
+<li>Na prática, o recebimento e o faturamento precisam ser conciliados, para saber em qual período cada débito entra.</li>
+</ul>
+<p><strong>Dispositivos:</strong> Decreto nº 12.955/2026, art. 11, §§ 5º-B a 5º-E; LC nº 214/2025, art. 10, § 7º.</p>
+<h3>2.2 Base de cálculo da antecipação</h3>
+<p><strong>Resumo:</strong> a base do pagamento antecipado exclui os tributos do art. 13, § 2º, alguns por estimativa.</p>
+<p><strong>O que mudou</strong></p>
+<ul>
+<li><strong>Antes:</strong> a base era o valor de cada parcela paga.</li>
+<li><strong>Agora:</strong><ul>
+<li>continua sendo o valor de cada parcela, mas excluídos os valores do art. 13, § 2º;</li>
+<li>quando esses tributos não incidem no momento do pagamento, a exclusão pode usar valores estimados (art. 13, § 2º, incisos I, II, V e VI).</li>
+</ul>
+</li>
+</ul>
+<p><strong>Explicação técnica:</strong> a regra evita que a base da antecipação contenha tributos que só serão conhecidos no fornecimento, como a CBS, o IBS e o IPI.</p>
+<p><strong>Dispositivos:</strong> art. 11, § 5º, I, a, 1, e § 5º-A.</p>
+<h3>2.3 Obrigação e dispensa de documento</h3>
+<p><strong>Resumo:</strong> a obrigação de emitir documento fiscal passa a abranger expressamente o pagamento antecipado.</p>
+<p><strong>O que mudou</strong></p>
+<ul>
+<li><strong>Obrigação:</strong> a obrigação de emitir documento nos casos dos incisos I, III, VII e VIII do art. 115 abrange o pagamento antecipado.</li>
+<li><strong>Dispensa:</strong> o documento da antecipação fica dispensado quando houver documento do fornecimento e todos os bens e serviços forem imunes ou isentos.</li>
+<li><strong>Dispensa por ato:</strong> ato conjunto da RFB e do CGIBS pode dispensar o documento para não contribuintes e para casos de pagamento antecipado.</li>
+</ul>
+<p><strong>Dispositivos:</strong> art. 115, §§ 2º, 4º e 5º.</p>
+<h3>2.4 Arras, sinal e caução em imóveis</h3>
+<p><strong>Resumo:</strong> arras e sinal seguem a regra do pagamento antecipado; a caução só é tributada quando revertida.</p>
+<p><strong>O que mudou</strong></p>
+<ul>
+<li><strong>Arras e sinal:</strong> o pagamento anterior ao fornecimento, integral ou parcial, inclusive arras ou sinal, segue o art. 11, § 5º, ainda que vigente condição suspensiva.</li>
+<li><strong>Caução:</strong> o simples recebimento de valores em caução não sofre incidência. O fato gerador ocorre só no momento e na proporção em que a caução é revertida em favor do caucionado.</li>
+</ul>
+<p><strong>Dispositivos:</strong> art. 363, §§ 5º a 7º.</p>
+</section>
+<section class="secao coluna" id="momento-do-fornecimento-data-prevista-de-entrega" aria-labelledby="t-momento-do-fornecimento-data-prevista-de-entrega">
+<p class="rotulo">Parte 3</p>
+<h2 id="t-momento-do-fornecimento-data-prevista-de-entrega">Momento do fornecimento: data prevista de entrega</h2>
+<p><strong>Resumo:</strong> a data de entrega informada no documento fiscal pode estar no máximo 90 dias à frente da emissão.</p>
+<p><strong>O que mudou</strong></p>
+<ul>
+<li><strong>Antes:</strong><ul>
+<li>a data de previsão de entrega informada no documento valia como data do fornecimento;</li>
+<li>sem ela, valia a data de emissão do documento.</li>
+</ul>
+</li>
+<li><strong>Agora:</strong><ul>
+<li>a data informada continua valendo para o fornecimento de bem material, salvo prova em contrário;</li>
+<li>ela fica limitada a 90 dias da emissão e só pode ser prorrogada até a data antes prevista, dentro do mesmo limite;</li>
+<li>sem data informada, o fornecimento ocorre na saída do estabelecimento e, se não houver saída, na emissão do documento.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Explicação técnica:</strong></p>
+<ul>
+<li>A data do fornecimento define o período de apuração do débito.</li>
+<li>O limite de 90 dias impede que a data informada pelo próprio emitente desloque o fato gerador por prazo indefinido.</li>
+<li>Vendas com entrega mais longa exigem prorrogação dentro do prazo ou outra solução documental.</li>
+</ul>
+<p><strong>Dispositivos:</strong> art. 11, §§ 8º a 10.</p>
+</section>
+<section class="secao coluna" id="extincao-de-debitos-ressarcimento-e-prazos" aria-labelledby="t-extincao-de-debitos-ressarcimento-e-prazos">
+<p class="rotulo">Parte 4</p>
+<h2 id="t-extincao-de-debitos-ressarcimento-e-prazos">Extinção de débitos, ressarcimento e prazos</h2>
+<h3>4.1 Ordem de extinção dos débitos</h3>
+<p><strong>Resumo:</strong> a ordem de extinção passa a seguir o momento em que o documento fiscal chega ao sistema de apuração.</p>
+<p><strong>O que mudou</strong></p>
+<ul>
+<li><strong>Antes:</strong> a ordem cronológica seguia o momento de autorização do documento fiscal.</li>
+<li><strong>Agora:</strong><ul>
+<li>a ordem segue o momento da recepção do documento pelos sistemas de apuração da CBS (RFB) e do IBS (CGIBS), no horário de Brasília;</li>
+<li>no mesmo período, os débitos com vencimento anterior são extintos antes dos de vencimento posterior;</li>
+<li>na extinção parcial de débito vencido, o valor se divide proporcionalmente entre principal e acréscimos legais;</li>
+<li>no split payment e no recolhimento pelo adquirente, o crédito do adquirente corresponde ao valor integral recolhido, sem essa proporcionalidade;</li>
+<li>no pagamento antecipado dos arranjos de pagamento (art. 312-B), a extinção fica vinculada à operação.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Explicação técnica:</strong></p>
+<ul>
+<li>A extinção dos débitos é o que libera o crédito do adquirente. Por isso, a ordem de imputação define quais operações do fornecedor geram crédito primeiro para seus clientes.</li>
+<li>O critério passa a usar o momento que o próprio sistema registra.</li>
+</ul>
+<p><strong>Dispositivos:</strong> art. 26, § 1º, I, § 1º-A, § 2º, III e V, e § 4º.</p>
+<h3>4.2 Ressarcimento, Simples Nacional e último dia útil</h3>
+<p><strong>Simples Nacional</strong></p>
+<ul>
+<li><strong>Resumo:</strong> quem recebeu ressarcimento de CBS ou de IBS no ano corrente ou anterior não pode deixar o regime regular.</li>
+<li><strong>O que mudou:</strong> a vedação, que o regulamento ligava só à CBS, passa a alcançar o regime regular da CBS e do IBS e o ressarcimento de qualquer dos dois, como já previa a LC nº 214/2025.</li>
+<li><strong>Dispositivo:</strong> art. 41, § 5º.</li>
+</ul>
+<p><strong>Cancelamento do pedido de ressarcimento</strong></p>
+<ul>
+<li><strong>O que mudou:</strong> o saldo que pode ser usado em compensação passa a ser o "valor nominal remanescente".</li>
+<li><strong>Dispositivo:</strong> art. 39, § 2º.</li>
+</ul>
+<p><strong>Último dia útil</strong></p>
+<ul>
+<li><strong>O que mudou:</strong> na contagem do vencimento, consideram-se também os dias sem expediente bancário e, no Regulamento da CBS, os feriados distritais.</li>
+<li><strong>Dispositivo:</strong> art. 45, parágrafo único.</li>
+</ul>
+</section>
+<section class="secao coluna" id="correcao-de-documentos-assinatura-e-operacao-desacobertada" aria-labelledby="t-correcao-de-documentos-assinatura-e-operacao-desacobertada">
+<p class="rotulo">Parte 5</p>
+<h2 id="t-correcao-de-documentos-assinatura-e-operacao-desacobertada">Correção de documentos, assinatura e operação desacobertada</h2>
+<h3>5.1 Substituição de documento fiscal</h3>
+<p><strong>Resumo:</strong> um documento emitido com erro poderá ser substituído depois do fornecimento, nas hipóteses que ato conjunto definir.</p>
+<p><strong>O que mudou</strong></p>
+<ul>
+<li><strong>Antes:</strong> para corrigir um documento, havia só o cancelamento e a correção do valor do débito (arts. 57 a 61).</li>
+<li><strong>Agora:</strong> o art. 61-A abre a via da substituição e define seus efeitos:<ul>
+<li><strong>troca de adquirente:</strong> os efeitos do documento substituído são desfeitos pelas regras do cancelamento;</li>
+<li><strong>mesmo adquirente:</strong></li>
+<li>o valor já extinto no documento original é aproveitado no substituto, até o limite deste, com a data e a modalidade originais;</li>
+<li>o crédito do adquirente se mantém, vinculado ao novo documento, com a data original;</li>
+<li><strong>redução do débito:</strong> se a operação gerou crédito, depende do aceite do adquirente; se não gerou, depende da prova do art. 38, II;</li>
+<li><strong>documento usado como instrumento de pagamento da fatura:</strong> as exigências de aceite e de prova consideram-se atendidas.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Explicação técnica:</strong></p>
+<ul>
+<li>A substituição corrige o documento sem desfazer a operação e sem perder a extinção já feita, o que preserva o crédito do cliente.</li>
+<li>As hipóteses dependem de ato conjunto da RFB e do CGIBS. Até lá, valem o cancelamento e a correção do valor do débito.</li>
+</ul>
+<p><strong>Dispositivos:</strong> art. 61-A (Seção XIV-A).</p>
+<h3>5.2 Assinatura do documento fiscal</h3>
+<p><strong>Resumo:</strong> a regra geral passa a ser a assinatura eletrônica qualificada.</p>
+<p><strong>O que mudou</strong></p>
+<ul>
+<li><strong>Regra geral:</strong> o documento é assinado com assinatura eletrônica qualificada do emitente ou do ente federativo.</li>
+<li><strong>Assinatura avançada:</strong> fica admitida nas interações com as administrações tributárias (como a Declaração de Prestação de Serviços da NFS-e e a Nota Fiscal Fácil) e nos documentos emitidos por pessoa física ou MEI.</li>
+</ul>
+<p><strong>Dispositivos:</strong> art. 118, I e § 2º.</p>
+<h3>5.3 Operação desacobertada</h3>
+<p><strong>Resumo:</strong> as duas hipóteses de operação desacobertada passam a ser alternativas.</p>
+<p><strong>O que mudou:</strong> a operação é desacobertada quando não for emitido o documento exigido <strong>ou</strong> quando houver emissão em contingência sem posterior transmissão. O texto anterior ligava as hipóteses com "e".</p>
+<p><strong>Dispositivos:</strong> art. 123, I e II.</p>
+</section>
+<section class="secao coluna" id="incidencia-e-creditos-brindes-doacoes-empregados-energia" aria-labelledby="t-incidencia-e-creditos-brindes-doacoes-empregados-energia">
+<p class="rotulo">Parte 6</p>
+<h2 id="t-incidencia-e-creditos-brindes-doacoes-empregados-energia">Incidência e créditos: brindes, doações, empregados, energia</h2>
+<h3>6.1 Brinde</h3>
+<p><strong>Resumo:</strong> brinde passa a exigir finalidade promocional, publicitária ou de outra estratégia comercial.</p>
+<p><strong>O que mudou:</strong> o conceito passa a ser o bem ou serviço que, sem ser objeto da atividade do fornecedor, é dado gratuitamente a consumidor final com essa finalidade. A LC nº 214/2025 tributa brindes sem defini-los; o regulamento acrescenta o critério da finalidade.</p>
+<p><strong>Dispositivos:</strong> art. 5º, § 1º, I.</p>
+<h3>6.2 Doação</h3>
+<p><strong>Resumo:</strong> na doação tributada com destaque, o doador continua consumidor final e o donatário não tem crédito.</p>
+<p><strong>O que mudou:</strong> na hipótese do art. 6º, § 2º, I, o destaque da CBS no documento da doação:</p>
+<ul>
+<li>não descaracteriza a condição de consumidor final do doador;</li>
+<li>não gera crédito na apuração do donatário.</li>
+</ul>
+<p><strong>Dispositivos:</strong> art. 6º, § 6º.</p>
+<h3>6.3 Bens e serviços fornecidos a empregados</h3>
+<p><strong>Resumo:</strong> sai a palavra "estritamente" do vínculo com as funções do empregado.</p>
+<p><strong>O que mudou:</strong></p>
+<ul>
+<li>Veículo, equipamento de informática, aparelho de comunicação e serviços de transporte, telefonia e dados fornecidos a empregados deixam de ser uso e consumo pessoal quando usados em atividades "vinculadas" às funções. Antes, o texto dizia "estritamente vinculadas".</li>
+<li>Os demais requisitos do dispositivo continuam.</li>
+</ul>
+<p><strong>Dispositivos:</strong> art. 63, § 2º, II e III.</p>
+<h3>6.4 Energia elétrica</h3>
+<p><strong>Resumo:</strong> nas etapas da cadeia de energia anteriores ao fornecimento tributado, os créditos ficam mantidos.</p>
+<p><strong>O que mudou:</strong></p>
+<ul>
+<li>Na energia elétrica, a CBS é recolhida só no fornecimento para consumo ou para quem não está no regime regular.</li>
+<li>O novo § 3º do art. 22 garante a manutenção dos créditos nas etapas anteriores a esses fornecimentos, salvo previsão expressa em contrário.</li>
+</ul>
+<p><strong>Dispositivos:</strong> art. 22, § 3º.</p>
+</section>
+<section class="secao coluna" id="fundos-de-investimento-e-cadastro" aria-labelledby="t-fundos-de-investimento-e-cadastro">
+<p class="rotulo">Parte 7</p>
+<h2 id="t-fundos-de-investimento-e-cadastro">Fundos de investimento e cadastro</h2>
+<h3>7.1 Opção de FII e Fiagro pelo regime regular</h3>
+<p><strong>O que mudou:</strong> a opção irretratável pelo regime regular, que pode ser feita a qualquer momento, passa a seguir os termos de ato conjunto da RFB e do CGIBS.</p>
+<p><strong>Dispositivo:</strong> art. 25, § 10.</p>
+<h3>7.2 Classes de cotas</h3>
+<p><strong>O que mudou:</strong> quando o regulamento do fundo prevê classes de cotas com direitos, obrigações e patrimônio segregados, nos termos do Código Civil e da regulamentação da CVM, cada classe conta como um fundo para fins de tributação.</p>
+<p><strong>Dispositivo:</strong> art. 25, § 15.</p>
+<h3>7.3 Cadastro</h3>
+<p><strong>O que mudou:</strong> todos os fundos de investimento do art. 25, caput, V, contribuintes ou não, passam a ter obrigação de registro no cadastro.</p>
+<p><strong>Dispositivo:</strong> art. 105, § 3º, IV.</p>
+<h3>7.4 Fundo exclusivo</h3>
+<p><strong>O que mudou:</strong> para a sistemática do art. 289, § 2º, fundo exclusivo é o que cumpre as regras da regulamentação da CVM.</p>
+<p><strong>Dispositivo:</strong> art. 289, § 3º.</p>
+</section>
+<section class="secao coluna" id="dere-por-eventos" aria-labelledby="t-dere-por-eventos">
+<p class="rotulo">Parte 8</p>
+<h2 id="t-dere-por-eventos">DeRE por eventos</h2>
+<p><strong>Resumo do tema:</strong> a DeRE, declaração dos regimes específicos, passa a ser enviada por eventos, e o momento em que o débito declarado vale como confissão depende do tipo de evento.</p>
+<h3>8.1 Os três tipos de evento</h3>
+<p><strong>O que mudou</strong></p>
+<ul>
+<li><strong>Antes:</strong> o regulamento tratava a DeRE como uma "entrega", sem descrever eventos.</li>
+<li><strong>Agora:</strong> a DeRE é emitida por três tipos de evento, conforme a documentação técnica:<ul>
+<li>eventos de tabela do contribuinte;</li>
+<li>eventos periódicos mensais;</li>
+<li>eventos periódicos transacionais.</li>
+</ul>
+</li>
+<li><strong>Confissão do débito:</strong> os débitos registrados produzem os efeitos do art. 112, § 2º, com uma de duas regras, conforme o segmento:<ul>
+<li>na transmissão de cada evento transacional;</li>
+<li>na transmissão do evento de fechamento mensal.</li>
+</ul>
+</li>
+<li><strong>Segmentos:</strong> 21 artigos dos regimes específicos indicam qual das duas regras se aplica. Entre eles estão:<ul>
+<li>operações de crédito;</li>
+<li>securitização;</li>
+<li>consórcios;</li>
+<li>gestão de recursos;</li>
+<li>arranjos de pagamento;</li>
+<li>fidelização;</li>
+<li>mercados organizados;</li>
+<li>seguros;</li>
+<li>capitalização;</li>
+<li>proteção mutualista;</li>
+<li>planos de saúde;</li>
+<li>prognósticos.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Explicação técnica:</strong></p>
+<ul>
+<li><strong>Evento transacional:</strong> registra operação a operação. É o que permite ao cliente do regime regular apropriar crédito vinculado à operação.</li>
+<li><strong>Fechamento mensal:</strong> consolida o período, sem crédito operação a operação.</li>
+<li><strong>Datas de entrega:</strong> o calendário da DeRE consta de ato conjunto da RFB e do CGIBS (Ato Conjunto nº 4/2026, com a redação do Ato Conjunto nº 7/2026). A primeira entrega mensal, referente a novembro de 2026, vence em 15/12/2026.</li>
+</ul>
+<p><strong>Dispositivos:</strong> art. 145-A (Seção VII-A).</p>
+<h3>8.2 Créditos e registros ligados à DeRE</h3>
+<p><strong>Créditos do adquirente de serviços financeiros</strong></p>
+<ul>
+<li>Passam a ser apropriados com base nos eventos periódicos transacionais (art. 285).</li>
+</ul>
+<p><strong>Documentos com dedução de base</strong></p>
+<ul>
+<li>Nos serviços financeiros, nos planos de saúde e nos concursos de prognósticos, os documentos de aquisição que permitem dedução de base devem ser registrados em evento mensal da DeRE, no período da emissão do documento.</li>
+<li>A apuração no regime específico não implica estorno de créditos, salvo nas hipóteses de dedução de base.</li>
+<li>O creditamento indevido sofre os acréscimos legais (arts. 279, 334 e 351).</li>
+</ul>
+<p><strong>Seguradoras, previdência e capitalização</strong></p>
+<ul>
+<li>Informam por eventos periódicos transacionais (art. 324).</li>
+<li>Ato conjunto pode dispensar essas informações (art. 324, § 3º).</li>
+</ul>
+</section>
+<section class="secao coluna" id="servicos-financeiros-alcance-e-base-de-calculo" aria-labelledby="t-servicos-financeiros-alcance-e-base-de-calculo">
+<p class="rotulo">Parte 9</p>
+<h2 id="t-servicos-financeiros-alcance-e-base-de-calculo">Serviços financeiros: alcance e base de cálculo</h2>
+<h3>9.1 Alcance do regime específico</h3>
+<ul>
+<li><strong>Títulos e valores mobiliários:</strong> a lista passa a incluir a escrituração e as atividades de assessor de investimento e de consultor de valores mobiliários (art. 269, III).</li>
+<li><strong>Só a atividade financeira:</strong> o regime específico vale apenas para as atividades que correspondem aos serviços financeiros do art. 269. As demais operações da entidade seguem as regras gerais, salvo quando caracterizarem intermediação financeira ou serviço a terceiros (art. 270, § 2º-A).</li>
+<li><strong>Mercados organizados:</strong><ul>
+<li>o regime alcança as "atividades próprias" das administradoras de mercados organizados, infraestruturas de mercado e depositárias centrais;</li>
+<li>outras atividades financeiras dessas entidades seguem a seção correspondente do capítulo (art. 316).</li>
+</ul>
+</li>
+</ul>
+<h3>9.2 Mensuração individualizada</h3>
+<p><strong>Resumo:</strong> a CBS da operação, para fins de crédito e de outras políticas, passa a ser medida conforme o tipo de evento da DeRE.</p>
+<p><strong>O que mudou</strong></p>
+<ul>
+<li><strong>Critério:</strong> a mensuração individualizada deixa de depender de o serviço ser "remunerado por margem" e passa a se aplicar quando o segmento usa o fechamento mensal (art. 145-A, parágrafo único, II).</li>
+<li><strong>Novos usos:</strong> compras governamentais e aquisições por fundos garantidores e executores de políticas públicas, exceto o FGTS.</li>
+<li><strong>Fora da mensuração:</strong> arrendamento mercantil, seguros e previdência complementar seguem as regras de distribuição do art. 113, II, da LC nº 227/2026.</li>
+</ul>
+<p><strong>Dispositivos:</strong> art. 275.</p>
+<h3>9.3 Bancos, cooperativas de crédito e securitização</h3>
+<p><strong>Cooperativas de crédito</strong></p>
+<ul>
+<li>A exclusão de receitas de operações de crédito com associados fica restrita à cooperativa que optou pelo regime do art. 391 (art. 286, § 8º).</li>
+</ul>
+<p><strong>Serviços remunerados por tarifa ou comissão</strong></p>
+<ul>
+<li>A dedução de base exige documento fiscal do assessor de investimento, do consultor ou do correspondente.</li>
+<li>Quando o cliente está no regime regular, a dedução exige individualização da operação nos eventos transacionais (art. 286, § 11).</li>
+</ul>
+<p><strong>Securitização com regime fiduciário</strong></p>
+<ul>
+<li>Descontos, despesas de captação, despesas de securitização e perdas entram na base só quando transferidos ao patrimônio próprio da securitizadora (art. 287, § 7º).</li>
+</ul>
+<p><strong>Tarifas da securitização</strong></p>
+<ul>
+<li>A base é a remuneração sem dedução.</li>
+<li>O cedente pode apropriar crédito da CBS paga pela securitizadora (art. 287, § 8º).</li>
+</ul>
+<h3>9.4 Fundos garantidores e contas de pagamento</h3>
+<p><strong>Fundos garantidores e executores de políticas públicas</strong></p>
+<ul>
+<li>As operações abrangem também as operações de crédito destinadas à finalidade do fundo (art. 309, § 1º).</li>
+</ul>
+<p><strong>Contas de pagamento</strong></p>
+<ul>
+<li>A CBS incide sobre os rendimentos da aplicação de recursos disponíveis, deduzidos os rendimentos pagos aos titulares.</li>
+<li>A regra passou do art. 310, § 5º, para o art. 312, § 1º.</li>
+</ul>
+</section>
+<section class="secao coluna" id="credito-de-quem-toma-servicos-financeiros" aria-labelledby="t-credito-de-quem-toma-servicos-financeiros">
+<p class="rotulo">Parte 10</p>
+<h2 id="t-credito-de-quem-toma-servicos-financeiros">Crédito de quem toma serviços financeiros</h2>
+<p><strong>Resumo do tema:</strong> quem está no regime regular e toma crédito, antecipa recebíveis ou usa securitização passa a calcular o crédito sem a CBS e o IBS inclusos, com fórmula própria.</p>
+<p><strong>O que mudou</strong></p>
+<ul>
+<li><strong>Operações de crédito (art. 288):</strong><ul>
+<li>as deduções sobre a parcela (principal e juros Selic) são calculadas sem CBS e IBS inclusos;</li>
+<li>quando a parcela é contratada com os tributos inclusos, o crédito é: [(Parcela − Principal − Juros Selic) / (1 + alíquota CBS + alíquota IBS)] × alíquota CBS.</li>
+</ul>
+</li>
+<li><strong>Cessão, antecipação, desconto, securitização e factoring (art. 290):</strong><ul>
+<li>o crédito incide sobre o deságio sem tributos inclusos que exceder a curva de DI futuro, com fórmula equivalente;</li>
+<li>a taxa de DI futuro é a de fechamento do dia útil anterior à liquidação;</li>
+<li>na securitização com regime fiduciário, o cedente pode apropriar crédito com base nos tributos pagos pela securitizadora.</li>
+</ul>
+</li>
+<li><strong>Liquidação antecipada de recebíveis de arranjos (art. 314):</strong><ul>
+<li>mesma lógica sobre o desconto;</li>
+<li>usa o contrato de DI futuro de vencimento mais próximo e, havendo dois equidistantes, a maior taxa.</li>
+</ul>
+</li>
+<li><strong>Momento do crédito (art. 291):</strong><ul>
+<li>o crédito é apropriado à medida que o débito declarado pelo fornecedor em evento transacional é extinto;</li>
+<li>se os créditos dos clientes superarem o débito registrado, a apropriação é proporcional ao débito extinto;</li>
+<li>se o fornecedor não tiver débito, por base zero ou negativa, o crédito é apropriado por inteiro no vencimento do art. 45;</li>
+<li>sai a regra que impedia o crédito em caso de inadimplemento total.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Explicação técnica:</strong></p>
+<ul>
+<li>Calcular o crédito sobre uma base que já contém o próprio tributo inflaria o crédito.</li>
+<li>A fórmula retira a CBS e o IBS da base antes de aplicar a alíquota.</li>
+<li>O crédito acompanha a extinção do débito do fornecedor, que é a lógica geral do sistema.</li>
+</ul>
+<p><strong>Dispositivos:</strong> arts. 288, 290, 291 e 314; LC nº 214/2025, arts. 194 e 196.</p>
+</section>
+<section class="secao coluna" id="arranjos-de-pagamento" aria-labelledby="t-arranjos-de-pagamento">
+<p class="rotulo">Parte 11</p>
+<h2 id="t-arranjos-de-pagamento">Arranjos de pagamento</h2>
+<p><strong>Resumo do tema:</strong> instituidor, emissor e credenciadora passam a ter vencimentos próprios, prazos de envio dos eventos a cada cinco dias e a possibilidade de pagar antes, com vínculo à operação.</p>
+<h3>11.1 Envio dos eventos transacionais</h3>
+<table>
+<thead>
+<tr>
+<th>Fornecimentos ocorridos</th>
+<th>Envio até</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dias 1 a 5</td>
+<td>dia 10 do mesmo mês</td>
+</tr>
+<tr>
+<td>Dias 6 a 10</td>
+<td>dia 15</td>
+</tr>
+<tr>
+<td>Dias 11 a 15</td>
+<td>dia 20</td>
+</tr>
+<tr>
+<td>Dias 16 a 20</td>
+<td>dia 25</td>
+</tr>
+<tr>
+<td>Dias 21 a 25</td>
+<td>quinto dia contado do dia 25</td>
+</tr>
+<tr>
+<td>Dia 26 ao fim do mês</td>
+<td>dia 5 do mês seguinte</td>
+</tr>
+</tbody>
+</table>
+<p>Ato conjunto disciplinará os casos de impossibilidade técnica de recepção dos eventos nesses prazos.</p>
+<p><strong>Dispositivos:</strong> art. 310, §§ 7º e 8º.</p>
+<h3>11.2 Vencimentos por papel no arranjo</h3>
+<table>
+<thead>
+<tr>
+<th>Papel</th>
+<th>Fornecimentos</th>
+<th>Vencimento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Instituidor do arranjo</td>
+<td>Dias 1 a 10</td>
+<td>1º dia útil após o dia 20 do mesmo mês</td>
+</tr>
+<tr>
+<td>Instituidor do arranjo</td>
+<td>A partir do dia 11</td>
+<td>1º dia útil após o dia 20 do mês seguinte</td>
+</tr>
+<tr>
+<td>Emissor do instrumento</td>
+<td>Dias 1 a 15</td>
+<td>2º dia útil após o dia 20 do mesmo mês</td>
+</tr>
+<tr>
+<td>Emissor do instrumento</td>
+<td>A partir do dia 16</td>
+<td>2º dia útil após o dia 20 do mês seguinte</td>
+</tr>
+<tr>
+<td>Credenciadora sem relação direta com o credenciado</td>
+<td>Dias 1 a 15</td>
+<td>3º dia útil após o dia 20 do mesmo mês</td>
+</tr>
+<tr>
+<td>Credenciadora sem relação direta com o credenciado</td>
+<td>A partir do dia 16</td>
+<td>3º dia útil após o dia 20 do mês seguinte</td>
+</tr>
+<tr>
+<td>Credenciadora ou subcredenciadora com relação direta</td>
+<td>Todos</td>
+<td>Prazo geral do art. 45</td>
+</tr>
+</tbody>
+</table>
+<p>O dia útil é aferido no domicílio da matriz, com feriados nacionais, estaduais, distritais e municipais e dias sem expediente bancário.</p>
+<p><strong>Dispositivos:</strong> art. 312-A.</p>
+<h3>11.3 Pagamento antecipado de débitos próprios</h3>
+<p>O instituidor e os participantes que iniciam o fluxo financeiro podem pagar seus débitos da operação antes do vencimento. O pagamento fica vinculado à operação indicada. O vínculo não se aplica ao pagamento feito no vencimento ou depois.</p>
+<p><strong>Dispositivos:</strong> art. 312-B; art. 26, § 1º-A.</p>
+<p><strong>Explicação técnica:</strong> a LC nº 214/2025, art. 218-A, incluído pela LC nº 227/2026, manda o regulamento prever prazos específicos para o instituidor e os participantes, inclusive mais curtos, e a extinção antecipada por quem inicia o fluxo financeiro. Os arts. 312-A e 312-B cumprem esse comando.</p>
+</section>
+<section class="secao coluna" id="programas-de-fidelizacao" aria-labelledby="t-programas-de-fidelizacao">
+<p class="rotulo">Parte 12</p>
+<h2 id="t-programas-de-fidelizacao">Programas de fidelização</h2>
+<p><strong>Resumo:</strong> o regime específico passa a valer só para programas com emissão onerosa de pontos.</p>
+<p><strong>O que mudou</strong></p>
+<ul>
+<li><strong>Alcance:</strong> o regime vale para programas próprios ou de coalizão com emissão onerosa de pontos. Pontos dados de graça pelo próprio fornecedor seguem a regra do desconto incondicional do art. 13, § 3º.</li>
+<li><strong>Definições:</strong> o art. 315-A define ponto, programa próprio, programa de coalizão, parceiro de acúmulo, parceiro de resgate, participante, pontos onerosos e pontos não onerosos.</li>
+<li><strong>Base (art. 315-B):</strong> é o valor dos pontos emitidos de modo oneroso, em regime de caixa, deduzidos:<ul>
+<li>o que se paga aos parceiros de resgate pelos pontos usados;</li>
+<li>o que se ressarce por pontos não usados já computados como receita.</li>
+</ul>
+</li>
+<li><strong>Transferência entre programas:</strong> é resgate para quem transfere e emissão para quem recebe.</li>
+<li><strong>Crédito:</strong> quem adquire pontos não tem crédito.</li>
+<li><strong>Controles:</strong><ul>
+<li>programas de coalizão mantêm, pelo prazo decadencial, controles por parceiro e por participante, com nove categorias de informação (art. 315-C);</li>
+<li>programas próprios mantêm controle por cliente dos pontos emitidos, resgatados e expirados (art. 315-D).</li>
+</ul>
+</li>
+</ul>
+<p><strong>Dispositivos:</strong> arts. 315 a 315-D; LC nº 214/2025, art. 219-A.</p>
+</section>
+<section class="secao coluna" id="seguros-previdencia-capitalizacao-planos-de-saude-e-protecao-mutualista" aria-labelledby="t-seguros-previdencia-capitalizacao-planos-de-saude-e-protecao-mutualista">
+<p class="rotulo">Parte 13</p>
+<h2 id="t-seguros-previdencia-capitalizacao-planos-de-saude-e-protecao-mutualista">Seguros, previdência, capitalização, planos de saúde e proteção mutualista</h2>
+<h3>13.1 Seguros</h3>
+<p><strong>Ativos garantidores de provisões técnicas</strong></p>
+<ul>
+<li>As receitas financeiras dos períodos em que os ativos ficaram registrados como garantidores são tributadas na liquidação ou no resgate, nos termos de ato conjunto.</li>
+<li>Consideram-se as receitas "auferidas" a partir de 1º/1/2027. Antes, o texto dizia "recebidas" (art. 319, § 5º, I e III).</li>
+</ul>
+<p><strong>Indenizações dedutíveis</strong></p>
+<ul>
+<li>Passam a ser dedutíveis as indenizações de seguros de uso ou consumo pessoal ou que, por razão identificável no contrato, não permitem crédito (art. 319, § 6º, IV).</li>
+</ul>
+<p><strong>Dedução de intermediação</strong></p>
+<ul>
+<li>Só depende da individualização do segurado na DeRE quando ele está no regime regular e tem direito a crédito.</li>
+<li>Sem essa individualização, a seguradora pode apropriar crédito proporcional (art. 319, §§ 7º e 8º).</li>
+</ul>
+<p><strong>Estipulante</strong></p>
+<ul>
+<li>O serviço de estipulante segue as normas gerais de incidência (art. 325, § 5º).</li>
+</ul>
+<p><strong>Sem crédito na intermediação</strong></p>
+<ul>
+<li>Seguros de pessoas com cobertura por sobrevivência.</li>
+<li>Previdência complementar.</li>
+<li>Seguros de ramos elementares, de pessoas sem sobrevivência e capitalização quando de uso pessoal (art. 325, § 4º).</li>
+</ul>
+<h3>13.2 Capitalização</h3>
+<p>Saem as regras de individualização do destinatário e de crédito proporcional da sociedade de capitalização (art. 323, §§ 5º e 6º, revogados).</p>
+<h3>13.3 Exportação de serviços financeiros</h3>
+<ul>
+<li>O crédito das deduções revertidas é apropriado no período seguinte ao da utilização como dedução. Antes, era no período seguinte ao da aquisição.</li>
+<li>Nos seguros, a receita total exclui os segurados do regime regular com direito a crédito.</li>
+</ul>
+<p><strong>Dispositivos:</strong> art. 329, §§ 2º e 7º; revogado o § 1º, II.</p>
+<h3>13.4 Planos de saúde</h3>
+<ul>
+<li><strong>Evento da DeRE:</strong><ul>
+<li>as administradoras de benefícios usam o evento transacional;</li>
+<li>os demais contribuintes usam o fechamento mensal (art. 330).</li>
+</ul>
+</li>
+<li><strong>Créditos e deduções:</strong> não há estorno de créditos, salvo nas deduções de base, e as aquisições com dedução vão para evento mensal (art. 334).</li>
+</ul>
+<h3>13.5 Proteção patrimonial mutualista</h3>
+<p><strong>Resumo:</strong> as operações de proteção patrimonial mutualista ganham regime específico próprio.</p>
+<p><strong>O que mudou</strong></p>
+<ul>
+<li><strong>Regime:</strong> as operações do art. 269, XVII, ficam sujeitas a regime específico. A intermediação segue as normas gerais.</li>
+<li><strong>Base:</strong> é a totalidade das receitas das operações e quaisquer valores que, em substância, sejam contraprestação pela operação, qualquer que seja o nome, a forma de cobrança ou o destinatário formal.</li>
+<li><strong>O que não é receita:</strong><ul>
+<li>contribuições para o custo do rateio do período;</li>
+<li>contribuições de estabilização do rateio;</li>
+<li>rendimentos das reservas técnicas;</li>
+<li>alienação de salvados atribuída ao grupo.</li>
+</ul>
+</li>
+<li><strong>Contribuinte:</strong> é a administradora. Quando valores são recebidos em substância como contraprestação, é quem os auferir em nome próprio, inclusive a associação.</li>
+<li><strong>DeRE:</strong> evento transacional.</li>
+</ul>
+<p><strong>Dispositivos:</strong> arts. 327-A a 327-D (Seção XIII-A); LC nº 214/2025, arts. 182, XVII, e 185.</p>
+</section>
+<section class="secao coluna" id="bens-imoveis-e-construcao-civil" aria-labelledby="t-bens-imoveis-e-construcao-civil">
+<p class="rotulo">Parte 14</p>
+<h2 id="t-bens-imoveis-e-construcao-civil">Bens imóveis e construção civil</h2>
+<h3>14.1 Construção civil</h3>
+<p><strong>Resumo:</strong> o serviço de construção civil ganha definição detalhada, e o fornecimento isolado de materiais fica fora dele.</p>
+<p><strong>O que mudou</strong></p>
+<ul>
+<li><strong>O que é construção civil:</strong> execução, por administração, empreitada ou subempreitada, de:<ul>
+<li>obras de edificação, infraestrutura e engenharia civil, hidráulica ou elétrica, com as atividades fisicamente vinculadas, como preparação do terreno, fundação, terraplanagem, pavimentação e instalação de bens que se incorporam ao imóvel de forma permanente;</li>
+<li>ampliação, demolição, reparação e reforma.</li>
+</ul>
+</li>
+<li><strong>O que não é:</strong><ul>
+<li>o fornecimento isolado de materiais, ainda que entregues na obra;</li>
+<li>materiais fornecidos com o serviço que não se incorporam definitivamente ao imóvel.</li>
+</ul>
+</li>
+<li><strong>Incorporado definitivamente:</strong> o material consumido na obra ou que não pode ser separado sem prejuízo à construção.</li>
+<li><strong>Fato gerador com a administração pública:</strong> no fornecimento para a administração pública direta, autarquias e fundações, o fato gerador ocorre no momento do art. 11, § 2º. Nos demais casos, no do art. 11, § 3º.</li>
+</ul>
+<p><strong>Dispositivos:</strong> art. 360, §§ 13 a 15; art. 363, § 4º.</p>
+<h3>14.2 Permuta com torna e administração de imóveis</h3>
+<p><strong>Torna recebida</strong></p>
+<ul>
+<li>Em dinheiro ou em bens e serviços, exceto imóveis, a torna recebida segue o regime de imóveis.</li>
+</ul>
+<p><strong>Torna paga</strong></p>
+<ul>
+<li>Em bens ou serviços, exceto imóveis, é operação autônoma, com as regras do fornecimento correspondente.</li>
+</ul>
+<p><strong>Administração de imóvel</strong></p>
+<ul>
+<li>Passa a abranger:<ul>
+<li>gestão predial;</li>
+<li>gestão de condomínio, pelo próprio condomínio ou por terceiro;</li>
+<li>gestão de locações e de outras cessões de uso.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Dispositivos:</strong> art. 360, §§ 3º, I, 4º e 12-A.</p>
+<h3>14.3 Redutor de ajuste em incorporação e parcelamento do solo</h3>
+<p><strong>Resumo:</strong> com terreno pago em percentual das vendas ou contrapartidas futuras, o redutor usa estimativa e a CBS é recalculada depois, com prazos definidos.</p>
+<p><strong>O que mudou</strong></p>
+<ul>
+<li><strong>Alocação por área:</strong> na incorporação e no parcelamento do solo, o redutor pode ser alocado por área, mesmo havendo valor de mercado de cada unidade (art. 373, parágrafo único).</li>
+<li><strong>Parcelamento em obras:</strong> o parcelamento do solo em execução de obras em 31/12/2026 entra na regra dos imóveis em construção (art. 375, § 4º-A).</li>
+<li><strong>Estimativa obrigatória:</strong> o redutor usa valor estimado quando, no início das vendas, houver contrapartidas urbanísticas ou ambientais a entregar ou a pagar, ou quando o terreno for pago em percentual do valor de venda das unidades (art. 375, § 11).</li>
+<li><strong>Redutor definitivo:</strong> a composição do redutor se torna definitiva na primeira alienação de unidade a partir de 1º/1/2027, admitida a correção pelo IPCA (art. 375, § 12).</li>
+<li><strong>Recálculo (art. 375-A):</strong><ul>
+<li>até o último dia útil do mês seguinte ao da conclusão da obra (habite-se, termo de verificação ou documento equivalente);</li>
+<li>para o terreno pago em percentual, recálculo anual até o último dia útil de dezembro, a partir do ano seguinte;</li>
+<li>a diferença a recolher vence no último dia útil do mês seguinte ao recálculo e, no recálculo anual, no último dia útil de janeiro do ano seguinte;</li>
+<li>o valor recolhido a maior pode ser apropriado como crédito ou restituído, condicionado ao requisito do art. 38, II;</li>
+<li>os valores são atualizados pelo IPCA;</li>
+<li>o recálculo não altera o redutor das unidades;</li>
+<li>a forma do recálculo depende de ato conjunto.</li>
+</ul>
+</li>
+</ul>
+<h3>14.4 Alíquota e pessoa física</h3>
+<p><strong>Alíquota em cada pagamento</strong></p>
+<ul>
+<li>Na incorporação e no parcelamento do solo, a CBS de cada pagamento usa a alíquota vigente na data do ato de alienação (art. 380, § 7º).</li>
+</ul>
+<p><strong>Pessoa física</strong></p>
+<ul>
+<li>Quem deixa de preencher os requisitos de contribuinte volta a ser não contribuinte no ano-calendário seguinte (art. 382, § 1º-A).</li>
+</ul>
+</section>
+<section class="secao coluna" id="produtor-rural-combustiveis-exportacao-e-cooperativas" aria-labelledby="t-produtor-rural-combustiveis-exportacao-e-cooperativas">
+<p class="rotulo">Parte 15</p>
+<h2 id="t-produtor-rural-combustiveis-exportacao-e-cooperativas">Produtor rural, combustíveis, exportação e cooperativas</h2>
+<p><strong>Produtor rural</strong></p>
+<ul>
+<li>O conceito passa a incluir a pessoa física ou jurídica que faz aquicultura ou pesca (art. 238, III).</li>
+</ul>
+<p><strong>Combustíveis</strong></p>
+<ul>
+<li>O pedido de ressarcimento da distribuidora que mistura etanol anidro abaixo do percentual obrigatório passa a ser decidido pela RFB (art. 266, § 2º).</li>
+</ul>
+<p><strong>Exportação de produto agropecuário in natura</strong></p>
+<ul>
+<li>A suspensão no fornecimento a quem industrializa para exportação exige receita de exportação acima de 30% da receita bruta nos três anos-calendário anteriores. Antes, eram 50%.</li>
+<li>O regulamento segue a LC nº 214/2025, art. 82, § 11, I, com a redação da LC nº 235/2026 (art. 99, I).</li>
+</ul>
+<p><strong>Cooperativas</strong></p>
+<ul>
+<li><strong>Janela de opção:</strong> a opção pelo regime específico passa a ir de 1º de setembro ao último dia de novembro do ano anterior. Antes, ia até outubro (art. 393, § 1º).</li>
+<li><strong>Opção com efeitos em 2027:</strong> a Receita Federal e o CGIBS informaram, em nota conjunta de 3/12/2026, o prazo de 15/12/2026, em razão de decisão judicial. No mesmo prazo, a cooperativa envia a relação de associados pelo Portal de Serviços da Receita Federal.</li>
+<li><strong>Alíquota zero:</strong> quando a alíquota zero vem de outro dispositivo, não se aplica a anulação de crédito do art. 391, § 2º, II (art. 391, § 4º).</li>
+</ul>
+</section>
+<section class="secao coluna" id="zona-franca-de-manaus-e-areas-de-livre-comercio" aria-labelledby="t-zona-franca-de-manaus-e-areas-de-livre-comercio">
+<p class="rotulo">Parte 16</p>
+<h2 id="t-zona-franca-de-manaus-e-areas-de-livre-comercio">Zona Franca de Manaus e Áreas de Livre Comércio</h2>
+<p><strong>Resumo:</strong> desde 2/12/2026, a inscrição na Suframa precisa estar ativa. A partir de 1º/1/2027, cai o prazo de 48 meses para consumo ou incorporação de bens importados com suspensão.</p>
+<p><strong>Desde 2/12/2026 (arts. 435 e 438)</strong></p>
+<ul>
+<li>A habilitação exige inscrição específica "ativa" na Suframa.</li>
+<li>Os projetos técnico-econômicos aprovados e não cancelados devem ser adequados à legislação, nos prazos de ato conjunto da RFB, da Suframa e do CGIBS.</li>
+<li>Descumprido o processo produtivo básico ou outro compromisso do projeto, as autoridades fiscais devem exigir o tributo do período.</li>
+<li>A Suframa passa a enviar os pareceres de acompanhamento às administrações tributárias anualmente. Antes, o envio era semestral.</li>
+</ul>
+<p><strong>A partir de 1º/1/2027 (arts. 528 e 536)</strong></p>
+<ul>
+<li><strong>Conversão em isenção:</strong> a suspensão na importação se converte em isenção quando os bens são consumidos ou incorporados no processo produtivo, conforme o projeto aprovado. Sai o prazo de 48 meses para esse caso. O prazo de 48 meses no ativo imobilizado continua.</li>
+<li><strong>Declaração da CBS suspensa:</strong> o importador deve declarar a CBS suspensa, com acréscimos, quando:<ul>
+<li>remeter os bens para fora da área antes da conversão, inclusive por revenda, transferência, locação, comodato, doação ou arrendamento;</li>
+<li>a suspensão não se converter;</li>
+<li>os bens forem usados para uso ou consumo pessoal.</li>
+</ul>
+</li>
+<li><strong>Crédito:</strong> o contribuinte do regime regular pode apropriar crédito sobre o valor pago, exceto acréscimos e bens de uso pessoal.</li>
+<li><strong>Saídas temporárias admitidas:</strong><ul>
+<li>feiras;</li>
+<li>industrialização por encomenda;</li>
+<li>calibração, certificação e ensaio em laboratório credenciado;</li>
+<li>treinamento de pessoal.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Base legal:</strong> LC nº 214/2025, art. 443, § 2º, que não fixa prazo para a conversão no caso de consumo ou incorporação.</p>
+</section>
+<section class="secao coluna" id="regime-automotivo" aria-labelledby="t-regime-automotivo">
+<p class="rotulo">Parte 17</p>
+<h2 id="t-regime-automotivo">Regime automotivo</h2>
+<p><strong>Resumo:</strong> quem tem projeto de veículos a biocombustível ou de suas peças deve iniciar, até 1º/1/2028, a produção de veículos elétricos ou das peças correspondentes.</p>
+<p><strong>O que mudou</strong></p>
+<ul>
+<li><strong>Produtos incentivados:</strong> o § 2º do art. 518 passa a listar:<ul>
+<li>veículos elétricos (com ou sem motor a combustão associado);</li>
+<li>veículos a combustão que usem biocombustível;</li>
+<li>peças dos veículos elétricos;</li>
+<li>peças dos veículos a biocombustível.</li>
+</ul>
+</li>
+<li><strong>Prazo de 2028:</strong> os titulares de projeto de veículos a biocombustível devem iniciar, no estabelecimento incentivado, a produção de veículos elétricos até 1º/1/2028. Os titulares de projeto de peças desses veículos devem iniciar, no mesmo prazo, a produção de peças para veículos elétricos (§ 2º-A).</li>
+<li><strong>Antes:</strong> a exigência estava no § 3º, I, dirigida a toda pessoa habilitada, e falava só em veículos.</li>
+<li><strong>Fração dos débitos próprios:</strong> a fração que define os débitos do estabelecimento incentivado passa a considerar as vendas de todos os produtos incentivados, inclusive peças (art. 523, §§ 2º e 3º).</li>
+<li><strong>Auditorias:</strong> o MDIC envia à RFB, anualmente, os resultados das auditorias (art. 519).</li>
+</ul>
+<p><strong>Base legal:</strong> LC nº 214/2025, art. 309.</p>
+</section>
+<section class="secao coluna" id="estoque-de-abertura" aria-labelledby="t-estoque-de-abertura">
+<p class="rotulo">Parte 18</p>
+<h2 id="t-estoque-de-abertura">Estoque de abertura</h2>
+<p><strong>Resumo:</strong> o crédito presumido sobre o estoque de abertura exige memória de cálculo por item, guardada por cinco anos.</p>
+<p><strong>O que mudou</strong></p>
+<ul>
+<li><strong>Memória de cálculo:</strong> o contribuinte deve manter memória de cálculo individualizada por item do estoque, com a documentação.</li>
+<li><strong>Guarda:</strong> a guarda mínima é de cinco anos, contados do primeiro período de utilização do crédito presumido. Antes, o prazo contava do inventário.</li>
+</ul>
+<p><strong>Dispositivos:</strong> art. 606, §§ 3º e 4º.</p>
+</section>
+<section class="secao coluna" id="ajustes-de-redacao-e-remissao" aria-labelledby="t-ajustes-de-redacao-e-remissao">
+<p class="rotulo">Parte 19</p>
+<h2 id="t-ajustes-de-redacao-e-remissao">Ajustes de redação e remissão</h2>
+<ul>
+<li><strong>Bens de capital com alíquota zero:</strong> a remissão passa às Tabelas I e II do Anexo V (art. 197, parágrafo único).</li>
+<li><strong>Créditos com alíquota zero:</strong> a redação passa a "salvo previsão expressa em contrário" (art. 47, § 7º).</li>
+<li><strong>Produtor rural:</strong> o artigo é reescrito como "considera-se produtor rural" (art. 238).</li>
+<li><strong>Consórcio:</strong> a dedução refere-se a "despesas incorridas com" intermediação (art. 299, § 1º).</li>
+</ul>
+<p><strong>Retificação do Decreto nº 12.955/2026 (DOU de 2/12/2026, Edição Extra A, p. 6):</strong> 21 correções em 19 artigos. Entre elas:</p>
+<ul>
+<li>o art. 25, § 2º, I, perde a ressalva ao art. 241, § 1º;</li>
+<li>o art. 200, § 3º, passa a falar em dois centésimos de ponto percentual;</li>
+<li>o art. 292, § 2º, passa a remeter aos arts. 288 a 290;</li>
+<li>o § 1º do art. 526 passa a parágrafo único, com ajuste das remissões do art. 527.</li>
+</ul>
+<p>As demais correções são de redação ou de remissão.</p>
+</section>
+<section class="secao coluna" id="datas-e-prazos" aria-labelledby="t-datas-e-prazos">
+<p class="rotulo">Parte 20</p>
+<h2 id="t-datas-e-prazos">Datas e prazos</h2>
+<table>
+<thead>
+<tr>
+<th>Data ou regra</th>
+<th>O que acontece</th>
+<th>Dispositivo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>02/12/2026</td>
+<td>Vigência da versão 2 dos dois regulamentos (regra geral)</td>
+<td>Decreto nº 13.194/2026, art. 3º, II; Res. CGIBS nº 23/2026, art. 3º</td>
+</tr>
+<tr>
+<td>15/12/2026</td>
+<td>Opção das cooperativas com efeitos em 2027 e envio da relação de associados</td>
+<td>Nota conjunta RFB e CGIBS de 3/12/2026</td>
+</tr>
+<tr>
+<td>15/12/2026</td>
+<td>DeRE: primeira entrega mensal, referente a novembro de 2026</td>
+<td>Ato Conjunto RFB/CGIBS nº 4/2026, com a redação do nº 7/2026</td>
+</tr>
+<tr>
+<td>31/12/2026</td>
+<td>Parcelamento do solo em obras nesta data entra na regra dos imóveis em construção</td>
+<td>Art. 375, § 4º-A</td>
+</tr>
+<tr>
+<td>31/12/2026</td>
+<td>Estoque inventariado para o crédito presumido</td>
+<td>Art. 606</td>
+</tr>
+<tr>
+<td>01/01/2027</td>
+<td>Efeitos dos arts. 528 e 536 (ZFM e ALC) na CBS; arts. 515, 525 e 526 no IBS</td>
+<td>Decreto nº 13.194/2026, art. 3º, I; Res. CGIBS nº 23/2026, art. 3º</td>
+</tr>
+<tr>
+<td>01/01/2027</td>
+<td>Receitas de ativos garantidores consideradas a partir desta data</td>
+<td>Art. 319, § 5º, III</td>
+</tr>
+<tr>
+<td>A partir de 01/01/2027</td>
+<td>Primeira alienação de unidade torna definitivo o redutor do empreendimento</td>
+<td>Art. 375, § 12</td>
+</tr>
+<tr>
+<td>01/01/2028</td>
+<td>Regime automotivo: início da produção de elétricos ou das peças correspondentes</td>
+<td>Art. 518, § 2º-A</td>
+</tr>
+<tr>
+<td>01/01/2029</td>
+<td>Efeitos de oito artigos do Livro II do Regulamento do IBS</td>
+<td>Res. CGIBS nº 23/2026, art. 3º</td>
+</tr>
+<tr>
+<td>Recorrente</td>
+<td>Documento do pagamento antecipado: 5 dias do pagamento, até o 3º dia do período seguinte</td>
+<td>Art. 11, § 5º-B</td>
+</tr>
+<tr>
+<td>Recorrente</td>
+<td>Data prevista de entrega: até 90 dias da emissão</td>
+<td>Art. 11, § 10</td>
+</tr>
+<tr>
+<td>Recorrente</td>
+<td>Eventos transacionais de arranjos: a cada faixa de 5 dias</td>
+<td>Art. 310, § 7º</td>
+</tr>
+<tr>
+<td>Recorrente</td>
+<td>Vencimento da CBS de arranjos: 1º, 2º ou 3º dia útil após o dia 20</td>
+<td>Art. 312-A</td>
+</tr>
+<tr>
+<td>Anual</td>
+<td>Opção das cooperativas: 1º/9 a 30/11 do ano anterior</td>
+<td>Art. 393, § 1º</td>
+</tr>
+<tr>
+<td>Por empreendimento</td>
+<td>Recálculo do redutor: último dia útil do mês seguinte à conclusão da obra</td>
+<td>Art. 375-A, I</td>
+</tr>
+<tr>
+<td>Anual</td>
+<td>Recálculo do terreno pago em percentual: último dia útil de dezembro</td>
+<td>Art. 375-A, II</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section class="secao coluna" id="o-que-depende-de-ato-conjunto" aria-labelledby="t-o-que-depende-de-ato-conjunto">
+<p class="rotulo">Parte 21</p>
+<h2 id="t-o-que-depende-de-ato-conjunto">O que depende de ato conjunto</h2>
+<table>
+<thead>
+<tr>
+<th>Tema</th>
+<th>Dispositivo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Opção de FII e Fiagro pelo regime regular</td>
+<td>Art. 25, § 10</td>
+</tr>
+<tr>
+<td>Hipóteses de substituição de documento fiscal</td>
+<td>Art. 61-A</td>
+</tr>
+<tr>
+<td>Dispensa de documento fiscal para não contribuintes e pagamento antecipado</td>
+<td>Art. 115, § 2º</td>
+</tr>
+<tr>
+<td>Falha técnica na recepção dos eventos da DeRE de arranjos</td>
+<td>Art. 310, § 8º</td>
+</tr>
+<tr>
+<td>Registro de ativos garantidores de provisões técnicas</td>
+<td>Art. 319, § 5º, I</td>
+</tr>
+<tr>
+<td>Dispensa de informações de seguradoras e entidades de previdência</td>
+<td>Art. 324, § 3º</td>
+</tr>
+<tr>
+<td>Forma do recálculo do redutor de ajuste</td>
+<td>Art. 375-A</td>
+</tr>
+<tr>
+<td>Prazos de adequação dos projetos na ZFM e nas ALC (ato da RFB, da Suframa e do CGIBS)</td>
+<td>Arts. 435, § 6º, II, e 438, § 7º, II</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section class="secao coluna" id="em-1-minuto" aria-labelledby="t-em-1-minuto">
+<p class="rotulo">Resumo</p>
+<h2 id="t-em-1-minuto">Em 1 minuto</h2>
+<ol class="minuto"><li>Desde 2/12/2026, os regulamentos da CBS e do IBS estão na versão 2: Decreto nº 13.194/2026 e Resolução CGIBS nº 23/2026.</li><li>Pagamento antecipado agora tem prazo: documento fiscal em até cinco dias, dispensado se a entrega ocorrer nesse prazo.</li><li>A DeRE passa a funcionar por eventos, e o crédito do cliente de serviços financeiros acompanha a extinção do débito do fornecedor.</li><li>Incorporadoras e loteadoras ganham regras de estimativa e recálculo do redutor de ajuste, com prazos.</li><li>Na ZFM e nas ALC, cai em 1º/1/2027 o prazo de 48 meses para consumo ou incorporação de bens importados com suspensão.</li></ol>
+<h3>Cada novidade em uma frase</h3>
+<ul class="frases">
+<li><strong>Pagamento antecipado:</strong> documento fiscal em até cinco dias do pagamento, limitado ao terceiro dia do período seguinte.</li>
+<li><strong>Entrega rápida:</strong> se o fornecimento ocorrer em até cinco dias do pagamento, basta o documento do fornecimento.</li>
+<li><strong>Data de entrega:</strong> a data prevista no documento fiscal pode estar no máximo 90 dias à frente da emissão.</li>
+<li><strong>Sem data de entrega:</strong> o fornecimento ocorre na saída do estabelecimento.</li>
+<li><strong>Ordem de extinção:</strong> segue o momento em que o documento chega ao sistema de apuração.</li>
+<li><strong>Débitos vencidos:</strong> são extintos antes dos que vencem depois, no mesmo período.</li>
+<li><strong>Substituição de documento:</strong> o documento com erro poderá ser substituído sem perder a extinção nem o crédito do cliente.</li>
+<li><strong>Assinatura:</strong> a assinatura eletrônica qualificada vira regra; a avançada fica para PF, MEI e interações com o Fisco.</li>
+<li><strong>Brinde:</strong> só é brinde o que tem finalidade promocional, publicitária ou comercial.</li>
+<li><strong>Doação:</strong> na doação com destaque do tributo, o donatário não tem crédito.</li>
+<li><strong>Empregados:</strong> bens e serviços dados a empregados para atividades vinculadas às funções deixam de exigir vínculo "estrito".</li>
+<li><strong>Simples Nacional:</strong> quem recebeu ressarcimento de CBS ou de IBS não pode deixar o regime regular naquele ano nem no seguinte.</li>
+<li><strong>Fundos:</strong> cada classe de cotas com patrimônio segregado conta como um fundo.</li>
+<li><strong>DeRE:</strong> passa a ter eventos de tabela, mensais e transacionais.</li>
+<li><strong>Crédito financeiro:</strong> o crédito de quem toma empréstimo é calculado sem a CBS e o IBS embutidos.</li>
+<li><strong>Arranjos de pagamento:</strong> cada papel no arranjo tem vencimento próprio, após o dia 20.</li>
+<li><strong>Fidelização:</strong> o regime específico fica só para pontos emitidos de forma onerosa.</li>
+<li><strong>Proteção mutualista:</strong> as associações de proteção patrimonial mutualista ganham regime específico próprio.</li>
+<li><strong>Construção civil:</strong> fornecer só material não é serviço de construção civil.</li>
+<li><strong>Caução:</strong> a caução só é tributada quando revertida em favor de quem a recebeu.</li>
+<li><strong>Redutor de ajuste:</strong> terreno pago em percentual das vendas exige estimativa e recálculo anual.</li>
+<li><strong>Alíquota no imóvel:</strong> na incorporação, a alíquota de cada parcela é a da data da venda.</li>
+<li><strong>Exportação:</strong> a suspensão para quem industrializa e exporta exige 30% de receita de exportação.</li>
+<li><strong>Cooperativas:</strong> a opção passa a ir até o fim de novembro; para 2027, até 15/12/2026.</li>
+<li><strong>ZFM:</strong> inscrição na Suframa precisa estar ativa.</li>
+<li><strong>Automotivo:</strong> projetos a biocombustível precisam iniciar a produção de elétricos até 1º/1/2028.</li>
+<li><strong>Estoque de abertura:</strong> memória de cálculo por item, guardada por cinco anos.</li>
+</ul>
+</section>
+</main>
+<footer class="rodape">
+<div class="in">
+<h2>Fontes oficiais</h2>
+<ul>
+<li>Decreto nº 13.194/2026: <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Decreto nº 12.955/2026, compilado: <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Resolução CGIBS nº 23/2026: <a href="https://cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Retificação do Decreto nº 12.955/2026: <a href="https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-retificacao-182310-pe.html" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Nota da Receita Federal de 2/12/2026: <a href="https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>Nota conjunta RFB e CGIBS de 3/12/2026 (cooperativas): <a href="https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs" target="_blank" rel="noopener noreferrer">link</a></li>
+<li>LC nº 214/2025, compilada: <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm" target="_blank" rel="noopener noreferrer">link</a></li>
+</ul>
+<div class="linha">
+<a href="/guias-praticos/regulamentos-cbs-ibs-versao-2/">Guia em 15 passos</a>
+<a href="/contador-de-prazos/">Contador de Prazos</a>
+<a href="/">Prazos da Reforma Tributária</a>
+</div>
+</div>
+</footer>
+</body>
+</html>

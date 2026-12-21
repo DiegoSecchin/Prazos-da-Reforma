@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><link rel="stylesheet" href="/assets/cores.css"/>
+<title>Aula 01 - O novo sistema em mapa | Prazos da Reforma</title><style>
+:root{
+  --blue:var(--pr-titulo);
+  --coral:var(--pr-alerta);
+  --bg:var(--pr-fundo);
+  --title:var(--pr-texto);
+  --surface:var(--pr-superficie);
+}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;background:var(--pr-fundo);color:var(--pr-texto);font-family:var(--pr-fonte-texto)}
+body{overflow:hidden}
+button,input{font:inherit}
+.app{height:100vh;display:grid;grid-template-rows:58px 1fr 48px;background:var(--pr-fundo)}
+.topbar{display:flex;align-items:center;gap:18px;padding:0 22px;border-top:6px solid var(--pr-cab);border-bottom:1px solid color-mix(in srgb,var(--pr-cab) 18%,transparent);background:var(--pr-fundo)}
+.brand{font-size:20px;font-weight:700;color:var(--pr-titulo);letter-spacing:.02em;white-space:nowrap}
+.crumb{font-size:12px;color:var(--pr-titulo);font-weight:700;letter-spacing:.04em;text-transform:uppercase;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.topbar .spacer{flex:1}
+.topbar button{border:0;background:transparent;color:var(--pr-titulo);font-weight:700;cursor:pointer;padding:8px 7px}
+.topbar button:hover{background:var(--pr-superficie)}
+.pill{display:inline-flex;align-items:center;padding:6px 12px;border-radius:999px;background:var(--pr-cab);color:var(--pr-cab-texto);font-size:13px;font-weight:700;white-space:nowrap}
+.workspace{display:grid;grid-template-columns:278px 1fr;min-height:0}
+.index{border-right:1px solid color-mix(in srgb,var(--pr-cab) 18%,transparent);background:var(--pr-superficie);overflow:auto;padding:18px 14px;position:relative}
+.index-title{font-size:12px;font-weight:700;color:var(--pr-titulo);letter-spacing:.08em;text-transform:uppercase;margin:0 8px 12px}
+.index input{width:100%;border:1px solid color-mix(in srgb,var(--pr-cab) 28%,transparent);background:var(--pr-fundo);padding:9px 10px;color:var(--pr-texto);font-size:14px;margin-bottom:10px}
+.index .group{font-size:12px;color:var(--pr-titulo);font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:15px 8px 6px}
+.index button.nav{width:100%;border:0;border-left:3px solid transparent;background:transparent;text-align:left;padding:9px 10px;color:var(--pr-titulo);cursor:pointer;font-size:14px}
+.index button.nav:hover{background:color-mix(in srgb,var(--pr-fundo) 65%,transparent)}
+.index button.nav.active{background:var(--pr-fundo);border-left-color:var(--pr-destaque);font-weight:700}
+.viewport{position:relative;overflow:hidden;background:var(--pr-fundo)}
+.screen{position:absolute;inset:0;display:none;overflow:auto;padding:26px 34px 42px;background:var(--pr-fundo)}
+.screen.active{display:block}
+.screen.dense .content{max-width:1180px}
+.content{max-width:1120px;margin:0 auto}
+
+
+
+.eyebrow{font-size:12px;color:var(--pr-titulo);font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px}
+h1,h2,h3{margin-top:0;color:var(--pr-texto)}
+h1{font-size:42px;line-height:1.08;margin-bottom:14px}
+h2{font-size:32px;line-height:1.12;margin-bottom:18px}
+h3{font-size:21px;color:var(--pr-titulo);margin:22px 0 9px}
+p,li{font-size:16px;line-height:1.48}
+p{margin:10px 0}
+ul{padding-left:22px}
+li{margin:5px 0}
+strong{font-weight:700}
+.legal-pill{display:inline-flex;align-items:center;vertical-align:baseline;padding:4px 8px;margin:1px 3px;border-radius:999px;background:var(--pr-superficie);color:var(--pr-titulo);font: 700 12px/1.2 var(--pr-fonte-mono);border:1px solid color-mix(in srgb,var(--pr-cab) 16%,transparent);white-space:nowrap}
+.seal{display:inline-flex;align-items:center;font-size:12px;font-weight:700;line-height:1;padding:5px 9px;border-radius:999px;margin:0 8px 4px 0}
+.seal.attention{background:var(--pr-fundo);color:var(--pr-titulo);border:0;border-left:5px solid var(--pr-destaque);border-radius:0;padding-left:9px}
+.seal.interpretation{background:transparent;color:var(--pr-titulo);border:1px solid var(--pr-cab)}
+.seal.unconfirmed{background:var(--pr-cab);color:var(--pr-cab-texto);border:1px solid var(--pr-cab)}
+.nucleus{display:inline-flex;align-items:center;padding:5px 9px;margin:0 8px 7px 0;background:var(--pr-superficie);color:var(--pr-titulo);font-size:12px;font-weight:700;border-bottom:3px solid var(--pr-destaque);letter-spacing:.04em}
+.table-wrap{width:100%;overflow-x:auto;margin:15px 0}
+table{width:100%;border-collapse:collapse;min-width:680px;background:var(--pr-fundo)}
+th,td{border:1px solid color-mix(in srgb,var(--pr-cab) 18%,transparent);padding:10px 11px;text-align:left;vertical-align:top;font-size:14px;line-height:1.38}
+th{background:var(--pr-superficie);color:var(--pr-titulo);font-weight:700}
+.map-intro{font-size:16px;max-width:900px}
+.map-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.map-card{border:1px solid color-mix(in srgb,var(--pr-cab) 18%,transparent);border-top:4px solid var(--pr-cab);background:var(--pr-fundo);padding:15px}
+.map-card h3{font-size:18px;margin:0 0 9px}
+.map-card button{display:block;width:100%;background:transparent;border:0;border-top:1px solid color-mix(in srgb,var(--pr-cab) 12%,transparent);color:var(--pr-titulo);text-align:left;padding:8px 2px;cursor:pointer;font-size:14px}
+.map-card button:hover{color:var(--pr-destaque)}
+.cover{min-height:calc(100vh - 148px);display:grid;grid-template-columns:1.15fr .85fr;align-items:stretch;border:1px solid color-mix(in srgb,var(--pr-cab) 15%,transparent)}
+.cover-left{padding:42px;background:var(--pr-fundo);display:flex;flex-direction:column;justify-content:center}
+.cover-right{background:var(--pr-cab);color:var(--pr-cab-texto);padding:42px;display:flex;flex-direction:column;justify-content:center;border-left:12px solid var(--pr-destaque)}
+.cover .course{color:var(--pr-destaque);font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:16px}
+.cover h1{font-size:46px;line-height:1.08;color:var(--pr-cab-texto);margin:0 0 20px}
+.cover .subtitle{font-size:19px;line-height:1.4;color:var(--pr-cab-texto);margin-bottom:28px}
+.cover-left .big06{font-size:108px;font-weight:700;color:var(--pr-titulo);line-height:.85}
+.cover-left .label{font-size:16px;color:var(--pr-titulo);font-weight:700;margin-top:12px}
+.cover-left .line{width:92px;height:7px;background:var(--pr-destaque);margin:20px 0}
+.cover-left .mini{font-size:15px;line-height:1.45;color:var(--pr-titulo);max-width:330px}
+.closing-box{padding:22px;border:1px solid color-mix(in srgb,var(--pr-cab) 20%,transparent);border-left:6px solid var(--pr-destaque);background:var(--pr-superficie);margin-top:18px}
+.footer{display:flex;align-items:center;padding:0 18px;background:var(--pr-cab);border-top:5px solid var(--pr-destaque);color:var(--pr-cab-texto)}
+.footer .spacer{flex:1}
+.footer button{background:transparent;color:var(--pr-cab-texto);border:1px solid color-mix(in srgb,var(--pr-fundo) 50%,transparent);padding:5px 10px;cursor:pointer;margin-left:7px}
+.footer .counter{font-size:12px;font-weight:700}
+.drawer{position:absolute;top:58px;right:0;bottom:48px;width:430px;background:var(--pr-fundo);border-left:2px solid var(--pr-cab);transform:translateX(100%);transition:transform .16s ease;z-index:50;overflow:auto;padding:22px}
+.drawer.open{transform:translateX(0)}
+.drawer h2{font-size:27px;margin-bottom:8px}
+.drawer .intro{font-size:14px;color:var(--pr-titulo);margin-bottom:15px}
+.norm-entry{padding:13px 0;border-bottom:1px solid color-mix(in srgb,var(--pr-cab) 15%,transparent)}
+.norm-entry h3{font-size:16px;margin:7px 0;color:var(--pr-titulo)}
+.norm-entry p{font-size:14px;line-height:1.42}
+.menu-btn{display:none}
+@media(max-width:860px){
+ body{overflow:hidden}.topbar{gap:9px;padding:0 12px}.brand{font-size:16px}.crumb{display:none}.pill{font-size:12px;padding:5px 9px}.menu-btn{display:inline-block!important}
+ .workspace{grid-template-columns:1fr}.index{position:absolute;left:0;top:58px;bottom:48px;width:min(82vw,320px);z-index:60;transform:translateX(-102%);transition:transform .16s ease;box-shadow:4px 0 0 rgba(0,45,100,.15)}
+ .index.open{transform:translateX(0)}.screen{padding:20px 16px 34px}.map-grid{grid-template-columns:1fr}.cover{grid-template-columns:1fr;min-height:auto}.cover-left{padding:28px}.cover-right{padding:30px;border-left:0;border-top:10px solid var(--pr-destaque)}
+ .cover h1{font-size:34px}h1{font-size:34px}h2{font-size:27px}.drawer{width:min(92vw,430px)}table{min-width:720px}
+}
+
+/* ajustes de 16/09/2026 */
+.cover .credits{font-size:16px;line-height:1.45;color:var(--pr-cab-texto);opacity:.95;margin-top:18px;border-top:1px solid color-mix(in srgb,var(--pr-fundo) 35%,transparent);padding-top:16px}
+p,li{font-size:19px}
+th,td{font-size:17px}
+.map-intro{font-size:19px}
+.map-card button{font-size:16px}
+.map-card h3{font-size:20px}
+h3{font-size:23px}
+.content{max-width:1180px}
+.screen.dense .content{max-width:1220px}
+@media (max-width:860px){p,li{font-size:17px}th,td{font-size:15px}.cover .credits{font-size:14px}}
+</style><meta name="description" content="O novo sistema em mapa. Material de apoio do curso em vídeo sobre a Reforma Tributária."><link rel="canonical" href="https://prazosdareforma.com.br/area-educacional/curso-em-video-reforma-tributaria/aula-01/"><link rel="stylesheet" href="../curso.css"></head>
+<body class="course-lesson" data-lesson="01"><div class="app">
+<header class="topbar"><button aria-label="Abrir índice" class="menu-btn" id="menubtn">☰</button>
+<a class="course-home" href="../">← Aulas</a><a class="brand" href="/">Prazos da Reforma</a><div class="crumb" id="crumb">AULA 01 · CAPA</div><div class="spacer"></div>
+<button id="mapbtn">Mapa</button><div class="pill">Diego Secchin</div></header>
+<div class="workspace"><nav class="index" id="index"><div class="index-title">Aula 01</div><input id="search" placeholder="Buscar na aula…" type="search"/><button class="nav" data-search="capa abertura regimes diferenciados" data-target="capa"><strong>Capa</strong></button>
+<button class="nav" data-search="mapa da aula percurso" data-target="mapa"><strong>Mapa da aula</strong></button>
+<div class="group">Ponto de partida</div>
+<button class="nav" data-search="os princípios do sistema ponto de partida a reforma começa pelos princípios núcleo antes de criar qualquer tributo, a ec 132/2023 escreveu na constituição os princípios que o sistema tributário nacional deve observar: simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente . cf, art. 145, §3º no parágrafo seguinte, determinou" data-target="principios"><strong>Os princípios do sistema</strong></button>
+<button class="nav" data-search="o problema do modelo anterior ponto de partida o que a reforma foi resolver o sistema anterior é fragmentado: tributos federais, estaduais e municipais com bases, legislações e técnicas de não cumulatividade diferentes. a fronteira entre mercadoria e serviço sempre foi fonte de conflito. icms de um lado, iss de outro, e décadas de" data-target="problema"><strong>O problema do modelo anterior</strong></button>
+<div class="group">Os três tributos</div>
+<button class="nav" data-search="iva dual: por que dois os três tributos uma operação, duas incidências e uma gramática comum núcleo a expressão “iva dual” não aparece na constituição . ela descreve, do ponto de vista econômico e institucional, o conjunto formado por ibs e cbs, e é usada nos materiais oficiais do ministério da fazenda, da receita federal e" data-target="iva-dual"><strong>IVA dual: por que dois</strong></button>
+<button class="nav" data-search="o que é substituído os três tributos a fórmula dos cinco tributos que viram três precisa de ajuste tributo o que acontece dispositivo pis e cofins extintos a partir de 2027, desde que instituída a cbs adct, art. 126, ii icms e iss extintos só em 2033. até 2032 convivem com o ibs adct, arts. 128 e 129" data-target="substituicao"><strong>O que é substituído</strong></button>
+<button class="nav" data-search="ibs os três tributos ibs: imposto de competência compartilhada o ibs é um imposto , de competência compartilhada entre estados, distrito federal e municípios. cf, art. 156-a a legislação é única e uniforme em todo o território nacional, e cada estado e cada município fixa a própria alíquota por" data-target="ibs"><strong>IBS</strong></button>
+<button class="nav" data-search="cbs os três tributos cbs: contribuição social federal a cbs é contribuição social federal sobre bens e serviços, prevista no cf, art. 195, v e instituída pela lc 214/2025 . a competência é da união. o cf, art. 195, §16 manda aplicar à cbs grande parte do regime" data-target="cbs"><strong>CBS</strong></button>
+<button class="nav" data-search="o núcleo normativo comum os três tributos as matérias em que os dois tributos seguem a mesma regra núcleo inciso matéria i fatos geradores, bases de cálculo, hipóteses de não incidência e sujeitos passivos ii imunidades iii regimes específicos, diferenciados ou favorecidos de tributação iv regras de não cumulatividade e de creditamento o parágrafo único trata de outra" data-target="nucleo"><strong>O núcleo normativo comum</strong></button>
+<div class="group">Os traços estruturais</div>
+<button class="nav" data-search="base ampla os traços estruturais a pergunta mudou a constituição fala em operações com bens materiais ou imateriais, inclusive direitos, ou com serviços . no sistema anterior, a primeira pergunta era se aquilo era mercadoria ou serviço. no novo sistema basta saber se houve uma operação onerosa com" data-target="base-ampla"><strong>Base ampla</strong></button>
+<button class="nav" data-search="não cumulatividade os traços estruturais não cumulatividade como traço do próprio tributo a tributação acontece em cadeia, com mecanismo de compensação, para que o tributo pago na etapa anterior não vire custo na etapa seguinte. a não cumulatividade está na constituição. ela faz parte do tributo, e o contribuinte não escolhe se" data-target="nao-cumulatividade"><strong>Não cumulatividade</strong></button>
+<button class="nav" data-search="destino os traços estruturais a receita vai para onde ocorre o consumo o ibs é cobrado pela soma das alíquotas do estado e do município de destino da operação. a apropriação da receita se desloca para o lugar do consumo. um exemplo simples, sem cálculo: empresa de um estado vende para consumidor" data-target="destino"><strong>Destino</strong></button>
+<button class="nav" data-search="cálculo por fora os traços estruturais o tributo sai de dentro da própria base núcleo o ibs e a cbs não integram a própria base de cálculo , nem a base do imposto seletivo e das contribuições federais. o icms está dentro do preço e dentro da própria base. o ibs e a cbs" data-target="por-fora"><strong>Cálculo por fora</strong></button>
+<button class="nav" data-search="vedação a benefícios os traços estruturais fim da concessão isolada de benefício fiscal o ibs não pode ser objeto de concessão de incentivos e benefícios financeiros ou fiscais , nem de regimes específicos, diferenciados ou favorecidos, fora das hipóteses previstas na constituição . cf, art. 156-a, §1º, x atenção a vedação é a" data-target="vedacao"><strong>Vedação a benefícios</strong></button>
+<div class="group">Os três tributos</div>
+<button class="nav" data-search="imposto seletivo os três tributos criado, instituído e ainda sem alíquotas imposto federal autônomo, de competência da união, que pode incidir sobre produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente . cf, art. 153, viii núcleo o imposto seletivo é instituído por lei" data-target="seletivo"><strong>Imposto Seletivo</strong></button>
+<div class="group">Tempo e instituições</div>
+<button class="nav" data-search="linha do tempo tempo e instituições as etapas da transição quando o que acontece 2026 adaptação com efeitos jurídicos . ibs pela alíquota estadual de 0,1% e cbs a 0,9%. adct, art. 125, caput lc 214/2025, arts. 343 e 346 2027 e 2028 pis e cofins extintos. cbs na etapa" data-target="linha-tempo"><strong>Linha do tempo</strong></button>
+<button class="nav" data-search="o que muda na administração tempo e instituições competência, execução e coordenação camada quem faz permanece subnacional fiscalização, lançamento, cobrança e representação administrativas do ibs são realizadas pelas administrações tributárias dos estados, do df e dos municípios. a cobrança e a representação administrativas são exercidas exclusivamente por servidores efetivos dessas carreiras passa" data-target="administracao"><strong>O que muda na administração</strong></button>
+<button class="nav" data-search="2026 na prática tempo e instituições 2026 é ano de teste dentro de um regime já vigente atenção em 2026 há incidência. há fatos geradores, obrigações acessórias e incidência disciplinada em lei. o que existe é dispensa condicionada de recolhimento . a base da dispensa é constitucional : quem cumprir as obrigações acessórias poderá ser dispensado do" data-target="ano-teste"><strong>2026 na prática</strong></button>
+<button class="nav" data-search="documentos fiscais e regulamentos tempo e instituições a obrigatoriedade já começou o ato conjunto rfb/cgibs nº 4, de 30/07/2026 , fixou o início da obrigatoriedade de emissão dos documentos fiscais eletrônicos com os campos de ibs e cbs: data documentos 03/08/2026 nf-e, nfc-e, ct-e, mdf-e e nf3e 01/10/2026 nfcom e a" data-target="documentos"><strong>Documentos fiscais e regulamentos</strong></button>
+<button class="nav" data-search="âncoras numéricas tempo e instituições os números que valem guardar número o que é 0,1% + 0,9% alíquotas de 2026: ibs estadual e cbs 26,5% gatilho legislativo da avaliação quinquenal: se a soma estimada superar esse parâmetro, exige-se projeto de lei complementar com medidas de redução lc 214/2025, art. 475," data-target="ancoras"><strong>Âncoras numéricas</strong></button>
+<div class="group">Fechamento</div>
+<button class="nav" data-search="o que não dizer fechamento frases que criam erro novo “o brasil criou um imposto único chamado iva.” foram criados ibs, cbs e is. “ibs é imposto do comitê gestor.” a competência é dos estados, do df e dos municípios. “cbs e ibs são iguais.” há grande identidade normativa entre" data-target="erros"><strong>O que não dizer</strong></button>
+<button class="nav" data-search="mapa do curso fechamento onde cada assunto adiado será tratado aula tema o que esta aula adiou 1 o novo sistema em mapa não se aplica 2 fato gerador operação, momento, local, sujeito passivo, imunidades, importação e exportação 3 base de cálculo valor da operação, exclusões, arbitramento e partes relacionadas" data-target="mapa-curso"><strong>Mapa do curso</strong></button>
+<button class="nav" data-search="síntese fechamento o que fica desta aula a reforma escreveu na constituição os princípios que o sistema deve observar, e o restante do desenho parte deles. são três tributos novos: ibs e cbs formam o iva dual, e o imposto seletivo fica fora dele. ibs e cbs" data-target="encerramento"><strong>Síntese</strong></button>
+</nav>
+<main class="viewport"><article class="screen active" data-label="AULA 01 · CAPA" id="capa"><div class="content">
+<div class="cover">
+<div class="cover-left"><div class="big06">01</div><div class="line"></div>
+<div class="label">Prazos da Reforma · REFORMA TRIBUTÁRIA</div>
+<div class="mini">Nivelamento: quais são os novos tributos, de quem é a competência, como se relacionam e o que muda no trabalho da administração tributária.</div></div>
+<div class="cover-right"><div class="course">Aula 01</div>
+<h1>O novo sistema em mapa</h1><div class="subtitle">Arquitetura do IVA dual, IBS, CBS e Imposto Seletivo</div><div class="credits">Diego Manoel Ribeiro Secchin<br/>Auditor Fiscal da Receita<br/>MBA em Direito Tributário<br/>Integrante do Grupo de Trabalho 75, Normas Gerais IBS/CBS</div>
+<div><span class="pill">Diego Secchin</span></div></div>
+</div></div></article><article class="screen" data-label="AULA 01 · MAPA" id="mapa"><div class="content"><div class="eyebrow">Mapa da aula</div><h2>O caminho da aula</h2>
+<p class="map-intro">A aula começa pelos princípios e pelo problema que a reforma foi resolver. Depois vêm os tributos novos e o núcleo normativo que os aproxima, os traços estruturais do sistema, a transição, as instituições e o mapa do curso.</p>
+<div class="map-grid">
+<div class="map-card"><h3>Ponto de partida</h3><button data-target="principios">Os princípios do sistema</button><button data-target="problema">O problema do modelo anterior</button></div>
+<div class="map-card"><h3>Os três tributos</h3><button data-target="iva-dual">IVA dual: por que dois</button><button data-target="substituicao">O que é substituído</button><button data-target="ibs">IBS</button><button data-target="cbs">CBS</button><button data-target="nucleo">O núcleo normativo comum</button><button data-target="seletivo">Imposto Seletivo</button></div>
+<div class="map-card"><h3>Os traços estruturais</h3><button data-target="base-ampla">Base ampla</button><button data-target="nao-cumulatividade">Não cumulatividade</button><button data-target="destino">Destino</button><button data-target="por-fora">Cálculo por fora</button><button data-target="vedacao">Vedação a benefícios</button></div>
+<div class="map-card"><h3>Tempo e instituições</h3><button data-target="linha-tempo">Linha do tempo</button><button data-target="administracao">O que muda na administração</button><button data-target="ano-teste">2026 na prática</button><button data-target="documentos">Documentos fiscais e regulamentos</button><button data-target="ancoras">Âncoras numéricas</button></div>
+<div class="map-card"><h3>Fechamento</h3><button data-target="erros">O que não dizer</button><button data-target="mapa-curso">Mapa do curso</button><button data-target="encerramento">Síntese</button></div>
+</div></div></article><article class="screen" data-label="AULA 01 · Os princípios do sistema" id="principios"><div class="content"><div class="eyebrow">Fundamento</div><h2>A reforma começa pelos princípios</h2>
+<span class="nucleus">NÚCLEO</span>
+<p>Antes de criar qualquer tributo, a EC 132/2023 escreveu na Constituição os princípios que o Sistema Tributário Nacional deve observar: <strong>simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente</strong>. <span class="legal-pill">CF, art. 145, §3º</span></p>
+<p>No parágrafo seguinte, determinou que as alterações na legislação tributária <strong>buscarão atenuar efeitos regressivos</strong>. <span class="legal-pill">CF, art. 145, §4º</span></p>
+<div class="table-wrap"><table><thead><tr><th>Princípio</th><th>Onde ele reaparece</th></tr></thead><tbody><tr><td>Simplicidade</td><td>Legislação única e uniforme do IBS; base ampla</td></tr><tr><td>Transparência</td><td>Cálculo por fora e destaque do tributo no documento fiscal</td></tr><tr><td>Justiça tributária</td><td>Cesta básica, cashback e regimes diferenciados</td></tr><tr><td>Cooperação</td><td>CGIBS e fiscalização coordenada</td></tr><tr><td>Defesa do meio ambiente</td><td>Imposto Seletivo</td></tr></tbody></table></div>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> As escolhas do novo modelo se justificam por referência a esses princípios, e eles vão aparecer na interpretação das controvérsias que a reforma ainda vai gerar.</p>
+</div></article><article class="screen" data-label="AULA 01 · O problema do modelo anterior" id="problema"><div class="content"><div class="eyebrow">Diagnóstico</div><h2>O que a reforma foi resolver</h2>
+<p>O sistema anterior é fragmentado: tributos federais, estaduais e municipais com bases, legislações e técnicas de não cumulatividade diferentes.</p>
+<p>A fronteira entre mercadoria e serviço sempre foi fonte de conflito. ICMS de um lado, ISS de outro, e décadas de contencioso sobre qual dos dois incide em casos como software, locação com operador e industrialização por encomenda. Soma-se a isso a <strong>multiplicidade legislativa</strong>: União, 26 Estados, Distrito Federal e milhares de Municípios, cada um com a sua legislação.</p>
+<p>Há ainda a não cumulatividade desigual, com regimes de crédito muito diferentes entre si, e a apropriação da receita majoritariamente na origem, enquanto o consumo acontece em outro lugar.</p>
+<p><span class="seal attention">ATENÇÃO</span> <strong>A origem nunca foi absoluta no ICMS.</strong> A EC 87/2015 já havia deslocado parte relevante da arrecadação interestadual para o destino, pelo DIFAL. A reforma aprofunda um movimento que já estava em curso.</p>
+</div></article><article class="screen" data-label="AULA 01 · IVA dual: por que dois" id="iva-dual"><div class="content"><div class="eyebrow">Arquitetura</div><h2>Uma operação, duas incidências e uma gramática comum</h2>
+<span class="nucleus">NÚCLEO</span>
+<p>A expressão <strong>“IVA dual” não aparece na Constituição</strong>. Ela descreve, do ponto de vista econômico e institucional, o conjunto formado por IBS e CBS, e é usada nos materiais oficiais do Ministério da Fazenda, da Receita Federal e do TCU.</p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> IVA designa um modelo de tributação plurifásica do consumo: o tributo alcança sucessivas etapas da cadeia, e um mecanismo de não cumulatividade impede que a tributação de uma etapa se some à das anteriores.</p>
+<p>O modelo brasileiro é <strong>dual</strong> porque tem duas incidências juridicamente distintas, uma federal e outra subnacional, sobre um núcleo normativo comum.</p>
+<p>O Imposto Seletivo fica em outro eixo. <strong>Ele não integra o IVA dual</strong>, que é formado apenas por IBS e CBS.</p>
+</div></article><article class="screen" data-label="AULA 01 · O que é substituído" id="substituicao"><div class="content"><div class="eyebrow">Precisão</div><h2>A fórmula dos cinco tributos que viram três precisa de ajuste</h2>
+<div class="table-wrap"><table><thead><tr><th>Tributo</th><th>O que acontece</th><th>Dispositivo</th></tr></thead><tbody><tr><td>PIS e Cofins</td><td><strong>Extintos</strong> a partir de 2027, desde que instituída a CBS</td><td><span class="legal-pill">ADCT, art. 126, II</span></td></tr><tr><td>ICMS e ISS</td><td><strong>Extintos só em 2033.</strong> Até 2032 convivem com o IBS</td><td><span class="legal-pill">ADCT, arts. 128 e 129</span></td></tr><tr><td>IPI</td><td><strong>Permanece na Constituição</strong>, com alíquotas reduzidas a zero a partir de 2027, ressalvada a industrialização incentivada na Zona Franca de Manaus</td><td><span class="legal-pill">ADCT, art. 126, III, “a”</span></td></tr><tr><td>IOF-Seguros</td><td>As operações de seguro saem do IOF em 2027 e passam a ser alcançadas por IBS e CBS</td><td><span class="legal-pill">EC 132/2023, arts. 3º e 23, I</span></td></tr></tbody></table></div>
+<p><span class="seal attention">ATENÇÃO</span> Dizer que “PIS, Cofins, IPI, ICMS e ISS acabam em 2027” é erro. Só PIS e Cofins acabam em 2027.</p>
+</div></article><article class="screen" data-label="AULA 01 · IBS" id="ibs"><div class="content"><div class="eyebrow">Imposto sobre Bens e Serviços</div><h2>IBS: imposto de competência compartilhada</h2>
+<p>O IBS é um <strong>imposto</strong>, de competência <strong>compartilhada</strong> entre Estados, Distrito Federal e Municípios. <span class="legal-pill">CF, art. 156-A</span></p>
+<p>A legislação é <strong>única e uniforme</strong> em todo o território nacional, e <strong>cada Estado e cada Município fixa a própria alíquota por lei específica</strong>. Na operação, o IBS corresponde à <strong>soma da alíquota do Estado e do Município de destino</strong>. O Distrito Federal exerce as duas competências.</p>
+<p>Por isso ele não deve ser descrito como imposto federal repartido com Estados e Municípios, nem como imposto do Comitê Gestor. Os titulares da competência são os entes subnacionais, e o CGIBS exerce competências administrativas de forma integrada.</p>
+<p>O critério jurídico para identificar o <strong>destino</strong> da operação é assunto da aula de fato gerador.</p>
+</div></article><article class="screen" data-label="AULA 01 · CBS" id="cbs"><div class="content"><div class="eyebrow">Contribuição sobre Bens e Serviços</div><h2>CBS: contribuição social federal</h2>
+<p>A CBS é <strong>contribuição social federal</strong> sobre bens e serviços, prevista no <span class="legal-pill">CF, art. 195, V</span> e instituída pela <span class="legal-pill">LC 214/2025</span>. A competência é da União.</p>
+<p>O <span class="legal-pill">CF, art. 195, §16</span> manda aplicar à CBS grande parte do regime do art. 156-A. É esse dispositivo que faz de IBS e CBS um sistema harmonizado, embora continuem sendo tributos juridicamente distintos.</p>
+<p><span class="seal attention">ATENÇÃO</span> A administração da CBS é <strong>federal</strong>, e o CGIBS não a administra. Entre os órgãos há harmonização por atos conjuntos, compartilhamento de informações e soluções integradas entre CGIBS, Receita Federal e PGFN, e <strong>cada um mantém sua estrutura institucional</strong>.</p>
+<p>Na transição, a CBS ocupa principalmente o espaço de PIS e Cofins. A calibração da arrecadação federal considera também IPI e IOF-Seguros, mas seria errado dizer que “o IPI vira CBS”.</p>
+</div></article><article class="screen" data-label="AULA 01 · O núcleo normativo comum" id="nucleo"><div class="content"><div class="eyebrow">Art. 149-B</div><h2>As matérias em que os dois tributos seguem a mesma regra</h2>
+<span class="nucleus">NÚCLEO</span>
+<div class="table-wrap"><table><thead><tr><th>Inciso</th><th>Matéria</th></tr></thead><tbody><tr><td>I</td><td>Fatos geradores, bases de cálculo, hipóteses de não incidência e sujeitos passivos</td></tr><tr><td>II</td><td>Imunidades</td></tr><tr><td>III</td><td>Regimes específicos, diferenciados ou favorecidos de tributação</td></tr><tr><td>IV</td><td><strong>Regras de não cumulatividade e de creditamento</strong></td></tr></tbody></table></div>
+<p>O <strong>parágrafo único</strong> trata de outra matéria: os dois tributos observam as imunidades do art. 150, VI, sem aplicação do art. 195, §7º. <span class="legal-pill">CF, art. 149-B</span></p>
+<p>A expressão “regimes específicos, diferenciados ou favorecidos” vai aparecer o tempo todo no curso. Ela reúne as <strong>exceções ao regime geral</strong>: setores com regras próprias de apuração, hipóteses de redução de alíquota e tratamentos favorecidos.</p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> IBS e CBS têm o mesmo desenho material. São <strong>distintos</strong> quanto a espécie, competência, titularidade da receita, administração e formação das alíquotas, e <strong>harmonizados</strong> quanto à materialidade e ao funcionamento do regime geral.</p>
+</div></article><article class="screen" data-label="AULA 01 · Base ampla" id="base-ampla"><div class="content"><div class="eyebrow">Traço estrutural</div><h2>A pergunta mudou</h2>
+<p>A Constituição fala em operações com <strong>bens materiais ou imateriais, inclusive direitos, ou com serviços</strong>.</p>
+<p>No sistema anterior, a primeira pergunta era se aquilo era mercadoria ou serviço. No novo sistema basta saber se <strong>houve uma operação onerosa com bem ou serviço</strong>.</p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> Desaparece a fronteira que produziu décadas de contencioso entre ICMS e ISS. A definição técnica de bem e de serviço fica para a aula de fato gerador.</p>
+</div></article><article class="screen" data-label="AULA 01 · Não cumulatividade" id="nao-cumulatividade"><div class="content"><div class="eyebrow">Traço estrutural</div><h2>Não cumulatividade como traço do próprio tributo</h2>
+<p>A tributação acontece em cadeia, com mecanismo de compensação, para que o tributo pago na etapa anterior <strong>não vire custo</strong> na etapa seguinte.</p>
+<p>A não cumulatividade está na Constituição. Ela faz parte do tributo, e o contribuinte não escolhe se vai ou não aplicá-la.</p>
+<p><span class="seal attention">ATENÇÃO</span> Apropriação, condicionamento, vedações e estornos ficam para a aula de créditos. <strong>O adiamento é deliberado</strong>, e fica registrado aqui para que o assunto não pareça esquecido.</p>
+</div></article><article class="screen" data-label="AULA 01 · Destino" id="destino"><div class="content"><div class="eyebrow">Traço estrutural</div><h2>A receita vai para onde ocorre o consumo</h2>
+<p>O IBS é cobrado pela <strong>soma das alíquotas do Estado e do Município de destino</strong> da operação. A apropriação da receita se desloca para o lugar do consumo.</p>
+<p>Um exemplo simples, sem cálculo: empresa de um Estado vende para consumidor de outro. A tributação subnacional foi estruturada para a jurisdição de destino.</p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> No IBS, o destino tem consequência federativa expressa: identifica as alíquotas aplicáveis e a apropriação da receita. A CBS é federal e não tem repartição entre origem e destino. O sistema todo é orientado ao consumo no destino, e a dimensão federativa desse princípio aparece no IBS.</p>
+</div></article><article class="screen" data-label="AULA 01 · Cálculo por fora" id="por-fora"><div class="content"><div class="eyebrow">Traço estrutural</div><h2>O tributo sai de dentro da própria base</h2>
+<span class="nucleus">NÚCLEO</span>
+<p>O IBS e a CBS <strong>não integram a própria base de cálculo</strong>, nem a base do Imposto Seletivo e das contribuições federais.</p>
+<p>O ICMS está dentro do preço e dentro da própria base. O IBS e a CBS ficam <strong>do lado de fora</strong>: o valor que aparece na nota é o que se paga de tributo, sem cálculo circular.</p>
+<p>É a forma operacional do princípio da <strong>transparência</strong>.</p>
+</div></article><article class="screen" data-label="AULA 01 · Vedação a benefícios" id="vedacao"><div class="content"><div class="eyebrow">Traço estrutural</div><h2>Fim da concessão isolada de benefício fiscal</h2>
+<p>O IBS <strong>não pode ser objeto de concessão de incentivos e benefícios financeiros ou fiscais</strong>, nem de regimes específicos, diferenciados ou favorecidos, <strong>fora das hipóteses previstas na Constituição</strong>. <span class="legal-pill">CF, art. 156-A, §1º, X</span></p>
+<p><span class="seal attention">ATENÇÃO</span> A vedação é a <strong>regra</strong>, e tem exceções. A própria Constituição ressalva os regimes específicos e diferenciados que ela prevê, a Zona Franca de Manaus e o Simples Nacional. A formulação correta é <strong>“vedação como regra, com exceções constitucionalmente taxativas”</strong>. Dizer que “acabaram todos os benefícios” está errado.</p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> Para os Estados, é a mudança institucional mais sentida: acaba o benefício fiscal como instrumento autônomo de política econômica estadual, e com ele a guerra fiscal na forma conhecida.</p>
+</div></article><article class="screen dense" data-label="AULA 01 · Imposto Seletivo" id="seletivo"><div class="content"><div class="eyebrow">Fora do IVA</div><h2>Criado, instituído e ainda sem alíquotas</h2>
+<p>Imposto federal autônomo, de competência da União, que pode incidir sobre produção, extração, comercialização ou importação de <strong>bens e serviços prejudiciais à saúde ou ao meio ambiente</strong>. <span class="legal-pill">CF, art. 153, VIII</span></p>
+<span class="nucleus">NÚCLEO</span>
+<p>O Imposto Seletivo é <strong>instituído por lei complementar</strong>, e suas <strong>alíquotas são fixadas por lei ordinária</strong>. <span class="legal-pill">CF, art. 153, §6º, VI</span> Essa divisão explica por que o imposto já existe e ainda não pode ser cobrado.</p>
+<p>O rol dos bens alcançados e o teto de 0,25% para bens minerais extraídos estão na lei complementar. <span class="legal-pill">LC 214/2025, art. 409 e Anexo XVII</span></p>
+<p><span class="seal attention">ATENÇÃO</span> Até a data de corte desta aula, <strong>não existe lei fixando as alíquotas do Imposto Seletivo</strong>. Para valerem em 2027, elas precisam ser publicadas em 2026 e, pela noventena, até <strong>3 de outubro de 2026</strong>.</p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> “Extrafiscal” é qualificação jurídico-econômica, e a Constituição não usa essa palavra. O regime geral é de IBS e CBS; o IS tem incidência seletiva sobre um universo específico e fica fora do IVA.</p>
+</div></article><article class="screen dense" data-label="AULA 01 · Linha do tempo" id="linha-tempo"><div class="content"><div class="eyebrow">Transição</div><h2>As etapas da transição</h2>
+<div class="table-wrap"><table><thead><tr><th>Quando</th><th>O que acontece</th></tr></thead><tbody><tr><td><strong>2026</strong></td><td>Adaptação <strong>com efeitos jurídicos</strong>. IBS pela <strong>alíquota estadual de 0,1%</strong> e CBS a 0,9%. <span class="legal-pill">ADCT, art. 125, caput</span><span class="legal-pill">LC 214/2025, arts. 343 e 346</span></td></tr><tr><td><strong>2027 e 2028</strong></td><td>PIS e Cofins extintos. CBS na etapa principal, <strong>reduzida em 0,1 ponto percentual</strong>, exceto combustíveis. IBS segue em 0,1%, agora <strong>0,05% estadual e 0,05% municipal</strong>. IPI a zero, salvo ZFM. IOF deixa de alcançar seguros. <span class="legal-pill">ADCT, art. 127</span><span class="legal-pill">LC 214/2025, arts. 344 e 347</span></td></tr><tr><td><strong>2029 a 2032</strong></td><td>Substituição gradual de ICMS e ISS: alíquotas a 90%, 80%, 70% e 60%, com os <strong>benefícios reduzidos na mesma proporção</strong>. <span class="legal-pill">ADCT, art. 128</span></td></tr><tr><td><strong>2033</strong></td><td>ICMS e ISS extintos. <span class="legal-pill">ADCT, art. 129</span></td></tr></tbody></table></div>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> A redução de 0,1 ponto na CBS de 2027 e 2028 compensa o IBS de 0,1% que continua sendo cobrado nesses anos.</p>
+<p><span class="seal attention">ATENÇÃO</span> <strong>Em 2033 termina a substituição dos tributos, e a transição continua.</strong> A repartição do IBS só fica integralmente pelo destino em <strong>2078</strong>, e o mecanismo de seguro-receita vai até <strong>2097</strong>. <span class="legal-pill">ADCT, arts. 131 e 132</span></p>
+</div></article><article class="screen dense" data-label="AULA 01 · O que muda na administração" id="administracao"><div class="content"><div class="eyebrow">Administração Tributária</div><h2>Competência, execução e coordenação</h2>
+<div class="table-wrap"><table><thead><tr><th>Camada</th><th>Quem faz</th></tr></thead><tbody><tr><td><strong>Permanece subnacional</strong></td><td>Fiscalização, lançamento, cobrança e representação administrativas do IBS são realizadas pelas administrações tributárias dos Estados, do DF e dos Municípios. A cobrança e a representação administrativas são exercidas <strong>exclusivamente por servidores efetivos</strong> dessas carreiras</td></tr><tr><td><strong>Passa a ser coordenado</strong></td><td>O CGIBS <strong>coordena</strong> a fiscalização, <strong>vedada a segregação</strong> entre esferas por atividade econômica, porte do sujeito passivo ou qualquer outro critério. A <strong>multa punitiva</strong> e os juros sobre ela pertencem ao ente que promoveu a fiscalização. Havendo dois entes interessados no mesmo contribuinte, período e fatos geradores, o procedimento é <strong>conjunto e integrado</strong>, com rateio disciplinado pelo Comitê</td></tr><tr><td><strong>Exclusivo do CGIBS</strong></td><td>Criar obrigações acessórias do IBS; controle centralizado das inscrições em dívida ativa por sistema único; editar o regulamento único e uniformizar a interpretação</td></tr><tr><td><strong>União</strong></td><td>A Receita Federal administra a CBS. CGIBS, RFB e PGFN podem implementar soluções integradas, cada órgão com suas competências</td></tr></tbody></table></div>
+<p><strong>A competência pertence aos entes, a execução cabe às administrações tributárias e a coordenação fica com o Comitê Gestor.</strong></p>
+</div></article><article class="screen dense" data-label="AULA 01 · 2026 na prática" id="ano-teste"><div class="content"><div class="eyebrow">O ano em curso</div><h2>2026 é ano de teste dentro de um regime já vigente</h2>
+<p><span class="seal attention">ATENÇÃO</span> <strong>Em 2026 há incidência.</strong> Há fatos geradores, obrigações acessórias e incidência disciplinada em lei. O que existe é <strong>dispensa condicionada de recolhimento</strong>.</p>
+<p>A base da dispensa é <strong>constitucional</strong>: quem cumprir as obrigações acessórias poderá ser dispensado do recolhimento, nos termos de lei complementar <span class="legal-pill">ADCT, art. 125, §4º</span>. A lei complementar operacionaliza a regra <span class="legal-pill">LC 214/2025, art. 348, §1º</span>, e <strong>PIS e Cofins continuam integralmente devidos</strong> <span class="legal-pill">art. 348, §2º</span>.</p>
+<h3>O regime sancionatório do ano-teste</h3>
+<p>A LC 227/2026 incluiu o rol de infrações das obrigações acessórias do período <span class="legal-pill">LC 214/2025, art. 341-G</span> e mudou a lógica de risco. Lavrado o auto, o sujeito passivo é <strong>intimado a suprir a omissão em 60 dias</strong>, e o <strong>atendimento extingue a penalidade</strong>. <span class="legal-pill">art. 348, §§3º e 4º</span></p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> Diante de uma intimação, a primeira pergunta do contribuinte passa a ser se dá para sanear no prazo, antes de pensar em impugnar.</p>
+</div></article><article class="screen dense" data-label="AULA 01 · Documentos fiscais e regulamentos" id="documentos"><div class="content"><div class="eyebrow">Cronograma</div><h2>A obrigatoriedade já começou</h2>
+<p>O <strong>Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026</strong>, fixou o início da obrigatoriedade de emissão dos documentos fiscais eletrônicos com os campos de IBS e CBS:</p>
+<div class="table-wrap"><table><thead><tr><th>Data</th><th>Documentos</th></tr></thead><tbody><tr><td>03/08/2026</td><td>NF-e, NFC-e, CT-e, MDF-e e NF3e</td></tr><tr><td>01/10/2026</td><td>NFCom e a maior parte da NFS-e</td></tr><tr><td>15/11/2026</td><td>Eventos periódicos mensais da DeRE</td></tr><tr><td>01/12/2026</td><td>Serviços por plataformas digitais, locações e NFGas</td></tr><tr><td>01/01/2027</td><td>Simples Nacional, operações monofásicas e Duimp</td></tr></tbody></table></div>
+<p>Regulamentos vigentes: <strong>Decreto nº 12.955, de 29/04/2026</strong>, da CBS, e <strong>Resolução CGIBS nº 6, de 30/04/2026</strong>, do IBS. São dois regulamentos espelhados, e é assim que o art. 149-B se materializa nas instituições.</p>
+</div></article><article class="screen dense" data-label="AULA 01 · Âncoras numéricas" id="ancoras"><div class="content"><div class="eyebrow">Números de referência</div><h2>Os números que valem guardar</h2>
+<div class="table-wrap"><table><thead><tr><th>Número</th><th>O que é</th></tr></thead><tbody><tr><td><strong>0,1% + 0,9%</strong></td><td>Alíquotas de 2026: IBS estadual e CBS</td></tr><tr><td><strong>26,5%</strong></td><td><strong>Gatilho legislativo</strong> da avaliação quinquenal: se a soma estimada superar esse parâmetro, exige-se projeto de lei complementar com medidas de redução <span class="legal-pill">LC 214/2025, art. 475, §§9º e 11</span></td></tr><tr><td><strong>27,91%</strong></td><td>Estimativa prospectiva que consta do anexo da <strong>Resolução CGIBS nº 14, de 29/07/2026</strong>, para fins orçamentários do Comitê. Esse número <strong>não corresponde à alíquota de referência</strong></td></tr><tr><td><strong>03/08/2026</strong></td><td>Início da obrigatoriedade dos campos de IBS e CBS na primeira onda de documentos fiscais</td></tr></tbody></table></div>
+<p><span class="seal attention">ATENÇÃO</span> <strong>Os 26,5% funcionam como gatilho de um dever de propor medidas.</strong> Não há corte automático de alíquota, o número não é trava nem teto automático e não corresponde a nenhuma alíquota fixada.</p>
+<p>Quem <strong>fixa</strong> a alíquota de referência é o <strong>Senado Federal</strong>, com base em cálculos do <strong>TCU</strong>, a partir de propostas do Poder Executivo da União e do CGIBS. Em 2026 os prazos foram prorrogados em 45 dias, e o envio ao Senado vai até <strong>30 de outubro</strong>. <span class="legal-pill">LC 214/2025, arts. 349 e 353, §2º</span></p>
+<p><span class="seal interpretation">INTERPRETAÇÃO</span> A decomposição dos 27,91% em parcelas de IBS e de CBS é cálculo derivado do anexo, e não está no texto do ato.</p>
+</div></article><article class="screen" data-label="AULA 01 · O que não dizer" id="erros"><div class="content"><div class="eyebrow">Aplicação</div><h2>Frases que criam erro novo</h2>
+<ol><li>“O Brasil criou um imposto único chamado IVA.” Foram criados IBS, CBS e IS.</li><li>“IBS é imposto do Comitê Gestor.” A competência é dos Estados, do DF e dos Municípios.</li><li>“CBS e IBS são iguais.” Há grande identidade normativa entre tributos distintos.</li><li>“O IS é a terceira parcela do IVA.” É imposto federal autônomo e seletivo.</li><li>“PIS, Cofins, IPI, ICMS e ISS acabam em 2027.” Só PIS e Cofins.</li><li>“2026 é só teste de sistema, sem incidência.” Há regime jurídico vigente, com dispensa condicionada.</li><li>“Toda a transição termina em 2033.” Há ainda 2078 e 2097.</li><li>“O IBS de 2026 é 0,1%, metade Estado, metade Município.” Em 2026 só há a parcela estadual.</li><li>“Acabaram todos os benefícios fiscais.” Vedação como regra, com exceções constitucionais taxativas.</li><li>“Desde 03/08/2026 a nota sem os campos é rejeitada.” Afirmar apenas a obrigatoriedade de emissão.</li></ol>
+</div></article><article class="screen dense" data-label="AULA 01 · Mapa do curso" id="mapa-curso"><div class="content"><div class="eyebrow">Integração</div><h2>Onde cada assunto adiado será tratado</h2>
+<div class="table-wrap"><table><thead><tr><th>Aula</th><th>Tema</th><th>O que esta aula adiou</th></tr></thead><tbody><tr><td>1</td><td>O novo sistema em mapa</td><td>Não se aplica</td></tr><tr><td>2</td><td>Fato gerador</td><td>Operação, momento, local, sujeito passivo, imunidades, importação e exportação</td></tr><tr><td>3</td><td>Base de cálculo</td><td>Valor da operação, exclusões, arbitramento e partes relacionadas</td></tr><tr><td>4</td><td>Alíquotas de referência</td><td>Fixação pelo Senado, cálculo do TCU, calibragem e transição federativa</td></tr><tr><td>5</td><td>Regimes diferenciados: arquitetura e técnicas</td><td>Reduções de 30% e 60%, alíquota zero, isenção e créditos presumidos</td></tr><tr><td>6</td><td>Regimes diferenciados: enquadramento e aplicação</td><td>Critérios de enquadramento e custo das exceções</td></tr><tr><td>7</td><td>Monofasia dos combustíveis</td><td>Regime específico com incidência única e base por quantidade</td></tr><tr><td>8</td><td>Créditos e split payment</td><td>Apropriação, estorno, condicionamento e recolhimento na liquidação</td></tr><tr><td>9</td><td>Imposto Seletivo</td><td>Rol de bens, bases, alíquotas e disciplina material</td></tr></tbody></table></div>
+</div></article><article class="screen" data-label="AULA 01 · Síntese" id="encerramento"><div class="content"><div class="eyebrow">Síntese</div><h2>O que fica desta aula</h2>
+<div class="closing-box"><ol><li>A reforma escreveu na Constituição os princípios que o sistema deve observar, e o restante do desenho parte deles.</li><li>São três tributos novos: IBS e CBS formam o IVA dual, e o Imposto Seletivo fica fora dele.</li><li>IBS e CBS são juridicamente distintos e materialmente harmonizados pelo art. 149-B.</li><li>Base ampla, não cumulatividade, destino, cálculo por fora e vedação a benefícios organizam o novo sistema.</li><li>A transição passa por 2026, 2027, 2029 e 2033, e 2026 já é regime jurídico vigente.</li></ol>
+</div>
+</div></article></main></div>
+<footer class="footer"><span class="counter" id="counter">1 / 23</span><nav class="course-pagination" aria-label="Aulas do curso"><span></span><a href="../">Todas as aulas</a><a href="../aula-02/">Próxima aula →</a></nav><div class="spacer"></div><div class="course-buttons"><button aria-label="Anterior" id="prev">←</button><button aria-label="Próximo" id="next">→</button></div></footer>
+
+</div>
+<script>
+const screens=[...document.querySelectorAll('.screen')];
+const navs=[...document.querySelectorAll('.nav')];
+const counter=document.getElementById('counter'), crumb=document.getElementById('crumb');
+const index=document.getElementById('index'), drawer=document.getElementById('drawer')||{classList:{toggle(){},remove(){},add(){}}};
+let current=0;
+function showById(id){
+  const i=screens.findIndex(s=>s.id===id); if(i<0)return;
+  screens.forEach(s=>s.classList.remove('active')); navs.forEach(n=>n.classList.remove('active'));
+  screens[i].classList.add('active'); current=i;
+  const nav=navs.find(n=>n.dataset.target===id); if(nav){nav.classList.add('active'); nav.scrollIntoView({block:'nearest'});}
+  counter.textContent=(i+1)+' / '+screens.length; crumb.textContent=screens[i].dataset.label||'AULA 06';
+  index.classList.remove('open');
+}
+navs.forEach(n=>n.addEventListener('click',()=>showById(n.dataset.target)));
+document.querySelectorAll('[data-target]').forEach(b=>{ if(!b.classList.contains('nav')) b.addEventListener('click',()=>showById(b.dataset.target));});
+document.getElementById('prev').onclick=()=>showById(screens[Math.max(0,current-1)].id);
+document.getElementById('next').onclick=()=>showById(screens[Math.min(screens.length-1,current+1)].id);
+document.getElementById('mapbtn').onclick=()=>showById('mapa');
+var _sb=document.getElementById('statebtn'); if(_sb) _sb.onclick=()=>drawer.classList.toggle('open');
+document.getElementById('menubtn').onclick=()=>index.classList.toggle('open');
+document.getElementById('search').addEventListener('input',e=>{
+ const q=e.target.value.toLowerCase().trim();
+ navs.forEach(n=>n.style.display=(!q||n.dataset.search.includes(q)||n.innerText.toLowerCase().includes(q))?'block':'none');
+});
+document.addEventListener('keydown',e=>{
+ if(e.key==='ArrowRight') document.getElementById('next').click();
+ if(e.key==='ArrowLeft') document.getElementById('prev').click();
+ if(e.key==='Escape'){drawer.classList.remove('open');index.classList.remove('open');}
+});
+showById('capa');
+</script>
+<script src="../curso.js"></script><style id="v10-sistema">
+/* v10 · sistema único de cores nas páginas próprias dos guias e do curso. Só usa variáveis de /assets/cores.css. */
+main a:not([class]),article a:not([class]),section a:not([class]),.wrap a:not([class]){color:var(--pr-link);text-decoration:underline;text-underline-offset:.15em}
+main a:not([class]):visited,article a:not([class]):visited,section a:not([class]):visited,.wrap a:not([class]):visited{color:var(--pr-link-visitado)}
+main a:not([class]):hover,article a:not([class]):hover,section a:not([class]):hover{color:var(--pr-link-hover)}
+.top a,.top a:visited{color:var(--pr-cab-texto)}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--pr-foco)!important;outline-offset:2px!important}
+.cover .course{color:var(--pr-escuro-destaque)}
+.path-no{color:var(--pr-suave)}
+
+</style>
+</body></html>

@@ -1,0 +1,21 @@
+{
+ "consultas": 30,
+ "cobertas": 20,
+ "identicas_a_uma_variacao": 3,
+ "ineditas": 17,
+ "acerto_pos1_ineditas": 0.824,
+ "sem_resposta_ineditas": 0.176,
+ "erradas_ineditas": 0,
+ "acerto_pos1": 0.85,
+ "acerto_top3": 1,
+ "errada_nas_cobertas": 0,
+ "sem_resposta_nas_cobertas": 0.15,
+ "falso_positivo_sem_cobertura": "0/5",
+ "falso_positivo_fora_do_tema": "0/5",
+ "respostas_erradas_total": 0,
+ "taxa_resposta_errada_sobre_todas": 0,
+ "taxa_errada_sobre_respondidas": 0
+}
+sem resposta | desde quando se paga o ibs | vig-001 | tipo:quando {"id":"ibs-002","score":0.955,"cobertura":1,"coberturaPergunta":1,"bloqueio":"tipo:quando"}
+sem resposta | o que acontece em 2026 com ibs e cbs | vig-006 | entidade:ibs {"id":"cbs-004","score":0.566,"cobertura":0.752,"coberturaPergunta":0.752,"bloqueio":"entidade:ibs"}
+sem resposta | quais alíquotas do is estão na mp 1.399 | is-003 | cobertura-baixa {"id":"is-003","score":0.843,"cobertura":0.764,"coberturaPergunta":0.764,"bloqueio":""}

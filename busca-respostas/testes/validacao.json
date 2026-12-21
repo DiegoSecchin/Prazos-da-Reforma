@@ -1,0 +1,24 @@
+{
+ "cobertas": [
+  ["a partir de quando a cbs é cobrada de verdade","vig-002"],["quando o ibs começa a valer","vig-001"],["em que ano termina o icms","vig-003"],
+  ["data de fim do iss","vig-004"],["qual o ano em que a reforma tributária termina","vig-005"],["alíquota de teste do ibs em 2026","vig-006"],
+  ["quando o pis deixa de existir","vig-007"],["que imposto é o ibs","ibs-001"],["quem é o contribuinte do ibs","ibs-002"],
+  ["quanto é o ibs","ibs-003"],["devolução de imposto para baixa renda cadúnico","ibs-004"],["como a arrecadação do ibs é repartida","ibs-005"],
+  ["quem fixa a alíquota de referência","ibs-006"],["o que é a contribuição sobre bens e serviços","cbs-001"],["quanto vai ser a cbs em 2027","cbs-002"],
+  ["como foi o cálculo da alíquota da cbs","cbs-003"],["e se o senado não decidir a alíquota da cbs","cbs-004"],["qual o redutor da cbs nas compras do governo","cbs-005"],
+  ["o que é o is","is-001"],["quando o is passa a ser cobrado","is-002"],["quanto é o imposto seletivo da cerveja","is-003"],["o que diz a medida provisória 1.399","is-004"],
+  ["sobre quais produtos incide o is","is-005"],["como funciona o split","sp-001"],["o split payment já é obrigatório","sp-002"],["datas dos testes do split payment","sp-003"],
+  ["os bancos fazem o split","sp-004"],["diferença entre split padrão e simplificado","sp-005"],["quais campos novos tem a nota fiscal","df-001"],
+  ["cronograma de obrigatoriedade dos documentos fiscais eletrônicos","df-002"],["para que serve o cst","df-003"],["para que serve o cclasstrib","df-004"],
+  ["como o fisco pré-calcula o ibs e a cbs","df-005"],["o que faz o cgibs","cg-001"],["em que lei está o comitê gestor","cg-002"],["onde está o regulamento da cbs","cg-003"],
+  ["prazo para cancelar o simples","pz-001"],["quando termina a tolerância da nfs-e","pz-002"],["prazo do cadastro imobiliário brasileiro","pz-003"],["prazo para habilitação no fcbf","pz-004"]
+ ],
+ "sem_cobertura": [
+  "o que é o ipva","qual a alíquota do iss","quando começa o itbi","o que é o saldo credor de icms","quem paga o iptu","o que é a nfe",
+  "como funciona o simples nacional híbrido","qual a alíquota da cbs em 2030","quando começa a trava de referência","o que é substituição tributária"
+ ],
+ "fora_do_tema": [
+  "como fazer café","qual o resultado do jogo de ontem","preço da gasolina","onde fica a praia mais próxima","como aprender inglês",
+  "o que é inteligência artificial","qual a distância da terra à lua","quando começa o carnaval","como trocar uma lâmpada","quem escreveu dom casmurro"
+ ]
+}

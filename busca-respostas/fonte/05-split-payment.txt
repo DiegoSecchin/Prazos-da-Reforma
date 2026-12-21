@@ -1,0 +1,83 @@
+# Categoria: split payment. Fonte: guia prático "Split Payment", glossário e calendário de prazos do site.
+
+id: sp-001
+pergunta: O que é split payment?
+variacoes: O que significa split payment? | Como funciona o split payment? | O que é o pagamento fracionado do IBS e da CBS? | Explique o split payment | Split payment o que é?
+palavras-chave: split payment; split; pagamento; segregação; liquidação financeira; ibs; cbs; fisco; fornecedor
+siglas: IBS; CBS
+categoria: split-payment
+tema: split payment
+resposta-curta: O split payment é o mecanismo que separa, no momento do pagamento, a parcela de IBS e CBS e a envia diretamente ao Fisco, de modo que o fornecedor recebe apenas o valor líquido. A segregação é feita pelos prestadores de serviços de pagamento e pelos operadores dos arranjos.
+base-legal: LC 214/2025, arts. 27, III, e 31 a 35
+pagina: /guias-praticos/split-payment/
+ancora: essencial
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2027-02-15
+relacionadas: sp-002; sp-004; sp-005
+---
+id: sp-002
+pergunta: Quando o split payment passa a ser obrigatório?
+variacoes: Quando começa o split payment? | Quando o split payment vira obrigatório? | Qual a data do split payment? | O split payment já é obrigatório? | Quando entra em vigor o split payment? | Split payment 2028
+palavras-chave: split payment; obrigatório; obrigatoriedade; data; 2028; b2b; ato conjunto; gradual
+siglas: CGIBS; RFB
+categoria: split-payment
+tema: split payment
+resposta-curta: Ainda não há data normativa definitiva. A implantação é gradual e depende de ato conjunto do CGIBS e da Receita Federal. O ano de 2028 aparece como cenário anunciado para o uso obrigatório entre empresas, sem valor de prazo normativo, e em 2026 os campos técnicos do split não são exigidos em produção.
+base-legal: LC 214/2025, arts. 31 a 35
+pagina: /guias-praticos/split-payment/
+ancora: confirmado
+estado: pendente
+verificado-em: 2026-11-17
+revisar-em: 2026-12-23
+relacionadas: sp-001; sp-003
+---
+id: sp-003
+pergunta: Quando começam os testes do split payment?
+variacoes: Quando são os testes de integração do split payment? | Qual a data dos testes do split payment? | Quando os PSPs podem participar dos testes? | Testes do split payment em outubro | O que é a plataforma pública do split payment?
+palavras-chave: split payment; testes; integração; psp; 15 de outubro; 13 de novembro; 16 de novembro; receita federal
+siglas: PSP; RFB; CGIBS
+categoria: split-payment
+tema: split payment
+resposta-curta: Os testes de integração da Plataforma Pública do Split Payment começaram em 15 de outubro de 2026, em ambiente controlado e sem efeito sobre transações reais. Os formulários ficaram disponíveis em 13 de novembro, e os demais prestadores de serviços de pagamento podem pedir participação diretamente a partir de 16 de novembro de 2026.
+resposta-completa: O calendário é técnico e não estabelece o início da obrigatoriedade geral do split payment.
+base-legal: Receita Federal, comunicado de 30/09/2026
+pagina: /guias-praticos/split-payment/
+ancora: testes-integracao
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2026-12-23
+relacionadas: sp-002; sp-001
+linha-do-tempo: 2 de outubro de 2026: indicação das associações para a primeira fase | 15 de outubro de 2026: início dos testes | 13 de novembro de 2026: formulários e orientações | 16 de novembro de 2026: solicitação direta dos demais PSPs
+---
+id: sp-004
+pergunta: Quem executa o split payment?
+variacoes: Quem faz o split payment? | Quem separa o IBS e a CBS no pagamento? | Quais são os participantes do split payment? | Os bancos fazem o split payment? | Quem opera o split payment?
+palavras-chave: split payment; psp; prestadores de serviços de pagamento; bancos; adquirentes; operadores; fornecedor; plataforma
+siglas: PSP; CGIBS
+categoria: split-payment
+tema: split payment
+resposta-curta: A segregação é executada pelos prestadores de serviços de pagamento e pelos operadores dos sistemas (bancos e adquirentes), conforme regras do CGIBS e da Receita Federal. Fornecedor, adquirente ou plataforma transmitem os dados necessários.
+base-legal: LC 214/2025, arts. 31 a 35; Res. CGIBS nº 6/2026 e Decreto nº 12.955/2026, arts. 28 a 35
+pagina: /guias-praticos/split-payment/
+ancora: essencial
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2027-02-15
+relacionadas: sp-001; sp-005
+---
+id: sp-005
+pergunta: Quais são os procedimentos do split payment?
+variacoes: O que é o procedimento padrão do split payment? | O que é o procedimento simplificado do split payment? | Quais as modalidades do split payment? | Como o valor do split é calculado? | Diferença entre split padrão e simplificado
+palavras-chave: split payment; procedimento padrão; procedimento simplificado; art. 32; art. 33; consulta; percentual; apuração
+siglas: CGIBS
+categoria: split-payment
+tema: split payment
+resposta-curta: A LC 214/2025 prevê o procedimento padrão (art. 32), em que o prestador consulta o sistema do CGIBS e da Receita antes de liberar os recursos, e o simplificado (art. 33), que aplica percentuais previamente definidos, com ajuste na apuração.
+base-legal: LC 214/2025, arts. 32 e 33 (explicitados pela LC 227/2026)
+pagina: /guias-praticos/split-payment/
+ancora: modalidades
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2027-02-15
+relacionadas: sp-001; sp-004

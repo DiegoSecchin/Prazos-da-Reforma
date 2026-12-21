@@ -1,0 +1,106 @@
+/* Guias Práticos · leitura (v27). Visual de referência: pacote do ChatGPT (assets/guias-praticos/leitura.css),
+   adaptado para dentro do portal. Todo o texto vem dos dados GUIAS do próprio portal. Só fontes locais. */
+@font-face{font-family:GplTitulo;src:url('/assets/fontes/playfair-display-latin-600-normal.woff2') format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:GplTitulo;src:url('/assets/fontes/playfair-display-latin-ext-600-normal.woff2') format('woff2');font-weight:600;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF}
+
+#guias-decks.gd-modo-leitura .gd-controls{display:none!important}
+#guias-decks.gd-modo-leitura .gd-frame{background:#faf9f4;border-color:#c9d1c7;border-width:1px;border-radius:14px;box-shadow:none}
+#guias-decks.gd-modo-leitura .gd-viewport{transition:none}
+
+.gpl{--gpl-papel:#faf9f4;--gpl-tinta:#182e29;--gpl-texto:#2d3935;--gpl-verde:#165c4a;--gpl-linha:#c9d1c7;--gpl-leve:#edf1e9;--gpl-suave:#496157;
+  --gpl-ui:'Segoe UI',-apple-system,Arial,sans-serif;--gpl-titulo:GplTitulo,Georgia,serif;
+  background:var(--gpl-papel);color:var(--gpl-texto);font-family:var(--gpl-ui);font-size:1.06rem;line-height:1.57;text-align:left;padding:clamp(1.1rem,3vw,2.4rem)}
+.gpl *{box-sizing:border-box}
+.gpl a,#guias-decks .gpl a{color:var(--gpl-verde)!important;text-underline-offset:.19em}
+.gpl a:focus-visible,.gpl summary:focus-visible,.gpl button:focus-visible,.gpl [tabindex="-1"]:focus-visible{outline:3px solid #087856;outline-offset:3px}
+
+/* Abertura */
+.gpl-abertura{display:grid;grid-template-columns:1fr 1.04fr;align-items:center;gap:5%;padding-bottom:clamp(1.4rem,3vw,2.6rem);border-bottom:1px solid var(--gpl-linha)}
+.gpl-capa{order:2;margin:0;aspect-ratio:1.55;overflow:hidden;background:var(--gpl-leve);border-radius:4px}
+.gpl-capa img,.gpl-capa svg{width:100%;height:100%;object-fit:cover;display:block}
+.gpl-abertura-texto{order:1;min-width:0}
+.gpl-topico{display:inline-block;font-size:.84rem;font-weight:700;color:var(--gpl-verde);border-top:3px solid var(--gpl-verde);padding-top:.62rem;letter-spacing:.01em}
+.gpl-titulo{font:600 clamp(2rem,3.6vw,3.4rem)/1.06 var(--gpl-titulo);letter-spacing:-.04em;color:var(--gpl-tinta);margin:.45em 0 .35em;text-wrap:balance;overflow-wrap:break-word}
+.gpl-titulo .gd-money{color:var(--gpl-verde)}
+.gpl-lead{font-size:clamp(1.04rem,1.5vw,1.22rem);line-height:1.5;max-width:46ch;margin:0 0 .9rem}
+.gpl-chips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.2rem 0 .8rem}
+.gpl-chip{display:inline-flex;align-items:center;min-height:32px;padding:.25rem .75rem;border:1px solid var(--gpl-linha);border-radius:99px;background:#fff;font-size:.9rem;color:var(--gpl-tinta)}
+.gpl-desde{display:block;font-size:.95rem;color:var(--gpl-suave)}
+.gpl .rev-normativa{margin-top:1rem;text-align:left}
+
+/* Corpo com índice lateral */
+.gpl-layout{display:grid;grid-template-columns:minmax(160px,220px) minmax(0,1fr);gap:clamp(1.6rem,5vw,4.5rem);padding-top:clamp(1.4rem,3vw,2.6rem)}
+.gpl-indice{font-size:.98rem;align-self:start;position:sticky;top:1.2rem}
+.gpl-indice strong{display:block;color:var(--gpl-tinta);font-size:.94rem;margin-bottom:.45rem}
+.gpl-indice a{display:flex;align-items:center;min-height:44px;padding:.4rem 0;border-bottom:1px solid var(--gpl-linha);text-decoration:none;line-height:1.3}
+.gpl-indice a:hover{text-decoration:underline}
+.gpl-corpo{min-width:0}
+
+/* Passos em acordeão, abertos por padrão */
+.gpl-passos{list-style:none;margin:0;padding:0}
+.gpl-passo{border-top:1px solid var(--gpl-linha);scroll-margin-top:1rem}
+.gpl-passo:last-child{border-bottom:1px solid var(--gpl-linha)}
+.gpl-passo>summary{list-style:none;display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;align-items:start;gap:.2rem 1rem;min-height:44px;padding:1rem 0 .7rem;cursor:pointer}
+.gpl-passo>summary::-webkit-details-marker{display:none}
+.gpl-passo>summary::after{content:"";width:.6rem;height:.6rem;margin-top:.8rem;border-right:2px solid var(--gpl-verde);border-bottom:2px solid var(--gpl-verde);transform:rotate(45deg);transition:transform .2s ease}
+.gpl-passo:not([open])>summary::after{transform:rotate(-45deg)}
+.gpl-passo-rotulo{grid-column:1/-1;font-size:.8rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--gpl-suave)}
+.gpl-num{margin:0;font:600 1.9rem/1 var(--gpl-titulo);color:var(--gpl-verde);min-width:2.2ch}
+.gpl-passo h3{margin:0;font:600 clamp(1.25rem,2.2vw,1.6rem)/1.22 var(--gpl-titulo);color:var(--gpl-tinta);letter-spacing:-.02em}
+.gpl-passo-corpo{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem;padding:0 0 1.2rem calc(2.2ch + 1rem)}
+.gpl-desc{margin:0 0 .75rem;max-width:66ch;overflow-wrap:anywhere}
+.gpl-ref{display:inline-block;font-size:.9rem;line-height:1.4;color:var(--gpl-suave);border-left:3px solid var(--gpl-linha);padding:.1rem 0 .1rem .6rem}
+.gpl-icone{width:64px;height:64px;object-fit:contain}
+
+/* TEA: cartões com tons da base */
+.gpl-tea .gpl-passo-corpo{display:block}
+.gpl-tea-corpo p{margin:.35rem 0 .72rem;max-width:68ch}
+.gpl-tea-meta{margin-top:.6rem;font-size:.92rem}
+.gpl-tea-meta-rotulo{display:block;font-weight:700;color:var(--gpl-tinta)}
+.gpl-tea-meta-valor{color:var(--gpl-suave)}
+.gpl-tea-links{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.6rem}
+.gpl-tea-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 .2rem}
+.gpl-passo.t1{border-top-color:#165c4a}.gpl-passo.t2{border-top-color:#7a4d10}.gpl-passo.t3{border-top-color:#1f4f7a}.gpl-passo.t4{border-top-color:#6b2f5a}
+.gpl-passo.gpl-transicao h3{font-style:italic}
+
+/* Prazos: tabela; no celular, linha do tempo com o mesmo conteúdo */
+.gpl-prazos{margin-top:2rem;border-top:2px solid var(--gpl-tinta);scroll-margin-top:1rem}
+.gpl-prazos>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:.7rem 0;cursor:pointer;color:var(--gpl-tinta)}
+.gpl-prazos>summary::-webkit-details-marker{display:none}
+#guias-decks .gpl-prazos>summary .gd-lbl{font:600 1.45rem/1.2 var(--gpl-titulo)!important;color:var(--gpl-tinta)!important;letter-spacing:-.02em!important;text-transform:none!important;margin:0!important}
+.gpl-tabela-wrap{overflow-x:auto}
+.gpl-tabela{border-collapse:collapse;width:100%}
+.gpl-tabela th,.gpl-tabela td{text-align:left;vertical-align:top;font-size:.95rem;line-height:1.4;padding:.6rem;border-bottom:1px solid var(--gpl-linha)}
+.gpl-tabela th{background:var(--gpl-leve);color:var(--gpl-tinta)}
+.gpl-tabela tr.gd-crit td{background:#fbf3e2}
+.gpl-tabela .gd-flag{display:inline-block;margin-left:.35rem;font-size:.78rem;font-weight:700;color:#7a3e00;background:#fde7c4;border-radius:99px;padding:.05rem .5rem}
+
+/* Galeria dos relatórios em imagem */
+.gpl-galeria{list-style:none;margin:0;padding:0;display:grid;gap:1.4rem}
+.gpl-galeria figure{margin:0}
+.gpl-galeria img{width:100%;height:auto;display:block;border:1px solid var(--gpl-linha);border-radius:4px;background:#fff}
+
+@media (max-width:780px){
+  .gpl{font-size:1.02rem}
+  .gpl-abertura{grid-template-columns:1fr;gap:1.1rem}
+  .gpl-capa{aspect-ratio:2}
+  .gpl-layout{display:block}
+  .gpl-indice{position:static;margin-bottom:1.4rem}
+  .gpl-indice a{display:inline-flex;margin:0 .9rem 0 0;border-bottom:0;font-size:.95rem}
+  .gpl-passo-corpo{grid-template-columns:1fr;padding-left:0}
+  .gpl-icone{display:none}
+}
+@media (max-width:640px){
+  .gpl-tabela thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .gpl-tabela,.gpl-tabela tbody,.gpl-tabela tr,.gpl-tabela td{display:block;width:100%}
+  .gpl-tabela tr{position:relative;padding:.7rem 0 .7rem 1.3rem;border-left:2px solid var(--gpl-verde);margin-left:.4rem}
+  .gpl-tabela tr::before{content:"";position:absolute;left:-.45rem;top:1rem;width:.8rem;height:.8rem;border-radius:50%;background:var(--gpl-papel);border:2px solid var(--gpl-verde)}
+  .gpl-tabela tr.gd-crit::before{background:#7a3e00;border-color:#7a3e00}
+  .gpl-tabela td{border:0;padding:.15rem 0}
+  .gpl-tabela td::before{content:attr(data-label);display:block;font-size:.76rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--gpl-suave)}
+  .gpl-tabela tr.gd-crit td{background:transparent}
+}
+@media (prefers-reduced-motion:reduce){
+  .gpl *,.gpl *::after,.gpl *::before{transition:none!important;animation:none!important}
+}
+@media print{.gpl-indice{display:none}.gpl-layout,.gpl-abertura{display:block}}

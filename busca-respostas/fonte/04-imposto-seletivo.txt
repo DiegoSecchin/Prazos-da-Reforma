@@ -1,0 +1,83 @@
+# Categoria: Imposto Seletivo. Fonte: glossário e especial "Imposto Seletivo em 2027" do site.
+# Atenção: a data de início do IS aqui segue o especial (MP 1.399/2026, atualizado em 07/11/2026).
+
+id: is-001
+pergunta: O que é o Imposto Seletivo?
+variacoes: O que é o IS? | O que significa Imposto Seletivo? | Qual o conceito de Imposto Seletivo? | Explique o Imposto Seletivo | Imposto Seletivo o que é?
+palavras-chave: imposto seletivo; is; extrafiscal; cigarro; bebidas; saúde; meio ambiente; união
+siglas: IS
+categoria: imposto-seletivo
+tema: Imposto Seletivo
+resposta-curta: O Imposto Seletivo (IS) é um tributo federal extrafiscal que incide sobre bens e serviços prejudiciais à saúde ou ao meio ambiente, como cigarros, bebidas alcoólicas, bebidas açucaradas e certos veículos, para desestimular o consumo. Incide uma única vez e não alcança exportações, energia elétrica nem telecomunicações.
+base-legal: CF, art. 153, VIII e § 6º (EC 132/2023); LC 214/2025, arts. 409 a 438
+pagina: /glossario
+ancora: imposto-seletivo-is
+estado: confirmado
+verificado-em: 2026-11-17
+revisar-em: 2027-02-15
+relacionadas: is-002; is-003; is-005
+---
+id: is-002
+pergunta: Quando começa o Imposto Seletivo?
+variacoes: Quando o Imposto Seletivo entra em vigor? | Quando o IS passa a ser cobrado? | Desde quando o IS é cobrado? | Em que data começa o Imposto Seletivo? | Quando começa a cobrança do IS em 2027?
+palavras-chave: imposto seletivo; is; início; vigência; mp 1.399; 2027; 2 de fevereiro; conversão em lei
+siglas: IS; MP
+categoria: imposto-seletivo
+tema: Imposto Seletivo
+resposta-curta: Pela MP 1.399/2026, as alíquotas do Imposto Seletivo têm efeitos previstos a partir de 2 de fevereiro de 2027, desde que a MP seja convertida em lei até 31 de dezembro de 2026. As alíquotas de 2028 dependem de nova lei.
+base-legal: MP 1.399/2026, arts. 15 e 19; CF, art. 62, § 2º
+pagina: /especiais/imposto-seletivo-2027/
+ancora: calendario
+estado: pendente
+verificado-em: 2026-11-17
+revisar-em: 2026-12-23
+relacionadas: is-001; is-003; is-004
+linha-do-tempo: 4 de novembro de 2026: publicação da MP | 31 de dezembro de 2026: prazo para conversão em lei | 2 de fevereiro de 2027: início previsto dos efeitos | 1º de janeiro de 2028: alíquotas da futura lei
+---
+id: is-003
+pergunta: Quais as alíquotas do Imposto Seletivo em 2027?
+variacoes: Qual a alíquota do Imposto Seletivo? | Quanto é o Imposto Seletivo? | Quais os percentuais do IS em 2027? | Quanto custa o IS na cerveja e no refrigerante? | Alíquotas do IS pela MP 1.399
+palavras-chave: imposto seletivo; is; alíquotas; mp 1.399; bebidas; cerveja; veículos; aeronaves; minerais; 2027
+siglas: IS; MP
+categoria: imposto-seletivo
+tema: Imposto Seletivo
+resposta-curta: Segundo a MP 1.399/2026, as bebidas açucaradas têm alíquota de 2,6% e a cerveja de malte, 4,2%, chegando a 24% em vinhos e destilados. Aeronaves abrangidas têm 6,8%, e a extração dos minerais listados tem alíquota zero em 2027.
+base-legal: MP 1.399/2026, art. 6º e Anexos IV e V
+pagina: /especiais/imposto-seletivo-2027/
+ancora: setores
+estado: proposta
+verificado-em: 2026-11-17
+revisar-em: 2026-12-23
+relacionadas: is-002; is-005
+---
+id: is-004
+pergunta: O que é a MP 1.399/2026?
+variacoes: O que a MP 1.399 estabelece? | O que diz a medida provisória do Imposto Seletivo? | Qual a relação entre a MP 1.399 e a CBS? | Para que serve a MP 1.399/2026? | MP 1.399 o que é?
+palavras-chave: mp 1.399; medida provisória; imposto seletivo; alíquotas transitórias; art. 16; cbs; referência
+siglas: MP; IS; CBS
+categoria: imposto-seletivo
+tema: MP 1.399/2026
+resposta-curta: A MP 1.399/2026, de 4 de novembro de 2026, estabeleceu as alíquotas transitórias do Imposto Seletivo. O art. 16 determina que a receita estimada do IS seja considerada para reduzir a referência da CBS em 2027, mas a MP não quantifica essa redução.
+base-legal: MP 1.399/2026, arts. 16 e 19
+pagina: /especiais/cbs-2027/
+ancora: t-metodo
+estado: pendente
+verificado-em: 2026-11-17
+revisar-em: 2026-12-23
+relacionadas: is-002; is-003; cbs-003
+---
+id: is-005
+pergunta: Quais produtos pagam Imposto Seletivo?
+variacoes: Sobre o que incide o Imposto Seletivo? | Quais bens têm Imposto Seletivo? | Cigarro e bebida pagam Imposto Seletivo? | Quais são os produtos do Anexo XVII da MP 1.399? | Lista de produtos do IS
+palavras-chave: imposto seletivo; produtos; incidência; paga; pagam; cigarro; bebida; ncm; veículos; aeronaves; fumígenos; bebidas; minerais; anexo xvii
+siglas: IS; NCM; MP
+categoria: imposto-seletivo
+tema: Imposto Seletivo
+resposta-curta: Pela MP 1.399/2026, o IS alcança veículos, aeronaves, embarcações de recreio, produtos fumígenos, bebidas alcoólicas, bebidas açucaradas, bens minerais extraídos (com alíquota zero em 2027) e concursos de prognósticos. O enquadramento depende do código NCM e da operação.
+base-legal: MP 1.399/2026, art. 7º e Anexo XVII
+pagina: /especiais/imposto-seletivo-2027/
+ancora: tabela-xvii
+estado: proposta
+verificado-em: 2026-11-17
+revisar-em: 2026-12-23
+relacionadas: is-001; is-003

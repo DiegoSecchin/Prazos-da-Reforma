@@ -1,0 +1,34 @@
+{
+ "cobertas": [
+  ["quando entra em vigor o IBS","vig-001"],["quando começa a CBS","vig-002"],["qual a alíquota da CBS em 2027","cbs-002"],
+  ["o que é split payment","sp-001"],["o que é Imposto Seletivo","is-001"],["quem paga o IBS","ibs-002"],["quando acaba o ICMS","vig-003"],
+  ["o que é o Comitê Gestor","cg-001"],["quando o ICMS deixa de existir","vig-003"],["split peyment","sp-001"],["aliquota cbs 2027","cbs-002"],
+  ["qdo começa o ibs","vig-001"],["o que é cashback","ibs-004"],["quando começa o imposto seletivo","is-002"],["quanto vai ser a alíquota do IBS","ibs-003"],
+  ["quando termina a transição","vig-005"],["o que é a CBS","cbs-001"],["quando o split payment vira obrigatório","sp-002"],["o que é a nota fiscal com CBS","df-001"],
+  ["quando acaba o ISS","vig-004"],["quando o ISS deixa de existir","vig-004"],["quando acabam o PIS e a Cofins","vig-007"],["em que ano acaba a cofins","vig-007"],
+  ["o que é o IBS","ibs-001"],["ibs o que é","ibs-001"],["explique a CBS","cbs-001"],["qual a alíquota do IBS","ibs-003"],["quanto é a alíquota da CBS","cbs-002"],
+  ["como o TCU calculou a CBS","cbs-003"],["o que é o redutor de compras públicas","cbs-005"],["o que acontece se o Senado não fixar a alíquota","cbs-004"],
+  ["qual o prazo do senado para fixar a alíquota da cbs","cbs-004"],["quando o imposto seletivo entra em vigor","is-002"],["qual a alíquota do IS","is-003"],
+  ["cigarro paga imposto seletivo","is-005"],["o que é a MP 1.399","is-004"],["quando começam os testes do split payment","sp-003"],["quem faz o split payment","sp-004"],
+  ["o que é procedimento simplificado do split","sp-005"],["qual a data do split payment","sp-002"],["o que muda na nota fiscal","df-001"],["o que é cst","df-003"],
+  ["o que é cclasstrib","df-004"],["o que é apuração assistida","df-005"],["quando a nfs-e passa a ter ibs e cbs","df-002"],["o que é o cgibs","cg-001"],
+  ["qual lei criou o comitê gestor","cg-002"],["qual o regulamento do ibs","cg-003"],["prazo do simples nacional 2027","pz-001"],
+  ["até quando posso cancelar a opção do simples","pz-001"],["prazo do cib nos municípios","pz-003"],["até quando habilitar no fcbf","pz-004"],
+  ["tolerância da nfse até quando","pz-002"],["o que é alíquota de referência","ibs-006"],["o que é a alíquota teste","vig-006"],["o que muda em 2026","vig-006"],
+  ["como funciona o cashback","ibs-004"],["como o ibs é dividido entre estados e municípios","ibs-005"],["quando o ibs começa a substituir o icms","vig-001"],
+  ["quando começa a cobrança da cbs","vig-002"],["qdo acaba o icms","vig-003"],["ibs quando começa","vig-001"],["aliquota ibs","ibs-003"],
+  ["imposto seltivo","is-001"],["comite gestro","cg-001"],["cashbak","ibs-004"],["quando aciba o icms","vig-003"],["split paymnet","sp-001"],
+  ["alicota da cbs em 2027","cbs-002"],["quando começa a contribuição sobre bens e serviços","vig-002"],["quanto é o imposto sobre bens e serviços","ibs-003"],
+  ["quando o pagamento fracionado é obrigatório","sp-002"],["o que são os procedimentos padrão e simplificado do split payment","sp-005"]
+ ],
+ "sem_cobertura": [
+  "o que é o ITBI","qual a alíquota do ICMS","o que é a zona franca de manaus na reforma","quem paga o ITCMD","qual a alíquota da CBS em 2028",
+  "quando acaba o IPI","qual a alíquota do imposto seletivo em 2028","como declarar imposto de renda","quando começa o ITCMD progressivo","o que é o FNDR",
+  "o que é o REF regime especial de fiscalização","quanto é o IOF","o que muda para o simples nacional","quando começa o IBS em 2025","o que é o devedor contumaz"
+ ],
+ "fora_do_tema": [
+  "qual a capital da frança","receita de bolo de cenoura","quanto custa um iphone","previsão do tempo amanhã","quem ganhou a copa do mundo",
+  "como tirar passaporte","horário da farmácia","cotação do dólar hoje","melhor filme de 2026","como emagrecer rápido","o que é inflação",
+  "como abrir uma empresa","qual o melhor celular","quando é o feriado de natal","o que é um buraco negro"
+ ]
+}

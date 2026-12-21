@@ -1,0 +1,35 @@
+/* Moldura comum da Área Educacional. Só classes ae-m-, sem regra global. */
+.ae-m-barra{position:relative;display:flex;align-items:center;gap:10px;box-sizing:border-box;height:52px;padding:0 max(10px,calc((100% - 1180px)/2));background:#faf8f2;border-bottom:1px solid #c6cbcd;color:#132c48;font:14px/1.2 Arial,Helvetica,sans-serif;z-index:80}
+.ae-m-barra.ae-m-fixa{position:sticky;top:0}
+.ae-m-barra a,.ae-m-barra button{color:#132c48}
+.ae-m-voltar{display:inline-flex;align-items:center;min-height:44px;flex:none;font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap}
+.ae-m-nome{flex:1 1 auto;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:14px;text-align:center}
+.ae-m-extra{display:inline-flex;align-items:center;min-height:44px;flex:none;font-weight:700;text-decoration:underline;white-space:nowrap}
+.ae-m-menu{display:inline-flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;margin:0;padding:0;background:transparent;border:1px solid #c6cbcd;border-radius:6px;cursor:pointer}
+.ae-m-icone,.ae-m-icone::before,.ae-m-icone::after{display:block;width:18px;height:2px;background:#132c48;border-radius:1px}
+.ae-m-icone{position:relative}
+.ae-m-icone::before,.ae-m-icone::after{content:"";position:absolute;left:0}
+.ae-m-icone::before{top:-6px}.ae-m-icone::after{top:6px}
+.ae-m-voltar:hover,.ae-m-extra:hover,.ae-m-item:hover{text-decoration:underline}
+.ae-m-barra a:focus-visible,.ae-m-barra button:focus-visible,.ae-m-rodape a:focus-visible,.ae-m-pilula:focus-visible{outline:3px solid #b55132;outline-offset:2px}
+.ae-m-painel{position:absolute;top:52px;right:max(10px,calc((100% - 1180px)/2));width:min(360px,calc(100vw - 20px));max-height:calc(100vh - 70px);overflow-y:auto;box-sizing:border-box;padding:8px 0;background:#fff;border:1px solid #c6cbcd;border-radius:8px;box-shadow:0 12px 32px rgba(0,0,0,.22);z-index:130}
+.ae-m-painel[hidden]{display:none}
+.ae-m-painel-titulo{margin:0;padding:6px 16px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f5f72}
+.ae-m-lista{list-style:none;margin:0;padding:0}
+.ae-m-item{display:flex;align-items:center;box-sizing:border-box;min-height:44px;padding:6px 16px;font-size:14px;line-height:1.3;text-decoration:none;color:#132c48}
+.ae-m-item[aria-current="page"]{font-weight:700;background:#eef1f4;box-shadow:inset 4px 0 0 #132c48}
+.ae-m-guias{border-top:1px solid #e1e4e6;margin-top:4px}
+.ae-m-rodape{display:flex;gap:10px;box-sizing:border-box;width:100%;max-width:1180px;margin:28px auto 20px;padding:0 10px;font:14px/1.25 Arial,Helvetica,sans-serif}
+.ae-m-passo{display:flex;flex-direction:column;justify-content:center;flex:1 1 0;min-width:0;box-sizing:border-box;min-height:48px;padding:8px 12px;border:2px solid #132c48;border-radius:6px;background:#fff;color:#132c48;text-decoration:none}
+.ae-m-proximo{text-align:right;background:#132c48;color:#fff}
+.ae-m-passo-texto{font-weight:700;font-size:14px}
+.ae-m-passo-nome{font-size:12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;opacity:.9}
+.ae-m-passo:hover .ae-m-passo-texto{text-decoration:underline}
+.ae-m-pilula{position:fixed;top:60px;left:8px;z-index:120;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;background:rgba(255,255,255,.9);box-shadow:0 2px 8px rgba(0,0,0,.18);color:#0b0c0c;font:700 14px/1.2 Arial,Helvetica,sans-serif;text-decoration:none;white-space:nowrap}
+@media (max-width:760px){
+.ae-m-barra{gap:6px;padding:0 8px}
+.ae-m-nome{font-size:13px}
+}
+@media (max-width:420px){
+.ae-m-voltar{font-size:13px}
+}
