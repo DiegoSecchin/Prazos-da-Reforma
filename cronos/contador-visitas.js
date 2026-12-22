@@ -24,6 +24,9 @@
   /* Limite de espera de cada chamada ao servico remoto, em milissegundos. */
   var LIMITE_MS = 8000;
   var CACHE_KEY = 'pdr-visitas-abacus-last';
+  /* Ultima contagem deste navegador neste dominio, em milissegundos. */
+  var ULTIMA_CONTAGEM_KEY = 'pdr-visitas-ultima-contagem';
+  var INTERVALO_MS = 24 * 60 * 60 * 1000;
 
   /*
    * Modo sem contagem, para auditorias e testes.
@@ -137,6 +140,32 @@
     } catch (_) {}
   }
 
+  /*
+   * Reserva a contagem antes da chamada remota. O horario fica gravado de
+   * forma sincrona para outra aba ou carregamento simultaneo nao somar junto.
+   * Sem localStorage, a reserva vale para a sessao da aba. Sem nenhum dos
+   * dois armazenamentos, a pagina apenas le o total.
+   */
+  function reservarContagem() {
+    var agora = Date.now();
+    try {
+      if (!window.localStorage) throw new Error('localStorage indisponivel');
+      var ultima = Number(localStorage.getItem(ULTIMA_CONTAGEM_KEY));
+      if (isFinite(ultima) && ultima > 0 && agora - ultima < INTERVALO_MS) return false;
+      localStorage.setItem(ULTIMA_CONTAGEM_KEY, String(agora));
+      return true;
+    } catch (_) {
+      try {
+        if (!window.sessionStorage) return false;
+        if (sessionStorage.getItem(ULTIMA_CONTAGEM_KEY)) return false;
+        sessionStorage.setItem(ULTIMA_CONTAGEM_KEY, String(agora));
+        return true;
+      } catch (__) {
+        return false;
+      }
+    }
+  }
+
   function executar() {
     /*
      * v25: nas paginas de secao o numero nao aparece, mas a visita continua
@@ -171,8 +200,28 @@
       mostrar(comBase(live));
     }
 
-    /* O parametro impede que navegador ou intermediario reutilize um /hit. */
+    /* O parametro impede que navegador ou intermediario reutilize a resposta. */
     var nonce = Date.now().toString(36) + '-' + Math.random().toString(36).slice(2);
+    function lerTotal() {
+      return buscarComLimite(COUNTER_GET_URL + '?nonce=' + encodeURIComponent(nonce))
+        .then(function (live) {
+          aplicar(live, '/get');
+        }, function (error) {
+          avisar('/get', error);
+        });
+    }
+
+    /*
+     * Uma contagem por navegador neste dominio a cada 24 horas. Dentro do
+     * intervalo, F5 e navegacao interna apenas leem o total compartilhado.
+     */
+    if (!reservarContagem()) {
+      lerTotal().catch(function (error) {
+        avisar('exibicao', error);
+      });
+      return;
+    }
+
     buscarComLimite(COUNTER_URL + '?nonce=' + encodeURIComponent(nonce))
       .then(function (live) {
         aplicar(live, '/hit');
@@ -182,12 +231,7 @@
          * O /hit nunca e repetido: a visita pode ter sido somada no servidor
          * mesmo sem resposta. Apenas le o total atual, sem somar.
          */
-        return buscarComLimite(COUNTER_GET_URL + '?nonce=' + encodeURIComponent(nonce))
-          .then(function (live) {
-            aplicar(live, '/get');
-          }, function (error2) {
-            avisar('/get', error2);
-          });
+        return lerTotal();
       })
       .catch(function (error) {
         avisar('exibicao', error);
