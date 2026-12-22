@@ -38,8 +38,6 @@
 .memoria code{font-family:var(--mono);font-size:12.5px;word-break:break-word}
 @media (min-width:720px){.tribs{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:420px){.tipos.t4{grid-template-columns:1fr 1fr}.tipos.t4 label:nth-child(2) span{border-right:0}.tipos.t4 label:nth-child(-n+2) span{border-bottom:1px solid var(--pr-borda-forte)}.tres{grid-template-columns:1fr}}
-.fonte-oficial{background:var(--pr-realce-fundo);border:1px solid var(--borda-q);border-radius:var(--raio);padding:14px 16px;margin:0 0 16px}
-.fonte-oficial p{margin:0;line-height:1.5}
 .cenarios .nota{margin:0 0 10px;line-height:1.45}
 .cenario-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .cenario-grid button,.atalhos button,.sugestoes button,.acoes-res button{font:inherit;color:var(--pr-texto);background:var(--pr-fundo);border:1px solid var(--pr-borda-forte);border-radius:10px;cursor:pointer}
@@ -60,3 +58,16 @@
 .entendimento{background:var(--pr-realce-fundo);border:1px solid var(--borda-q);border-radius:10px;padding:11px 13px;margin-top:10px;line-height:1.5}
 .entendimento strong{color:var(--pr-titulo)}
 #cc-setor-itens .sugestoes{margin-top:8px}
+
+.topo .faixa-compacta{flex-wrap:nowrap;padding-top:9px;padding-bottom:9px}
+.topo-esquerda{display:flex;align-items:center;gap:9px;flex:0 0 auto}
+.seta-voltar{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border:1px solid rgba(255,255,255,.55);border-radius:50%;color:#fff;font-size:17px;line-height:1;text-decoration:none}
+.seta-voltar:hover{color:#fff;background:rgba(255,255,255,.12)}
+.marca-reforma{color:#fff;font-family:var(--serif);font-size:16px;font-weight:700;text-decoration:none;white-space:nowrap}
+.marca-reforma:hover{color:#fff;text-decoration:underline}
+.titulo-topo{font-family:var(--serif);font-size:clamp(18px,4.8vw,25px);line-height:1.1;margin:0;text-align:right;white-space:nowrap}
+.fontes-legais{width:100%}
+.fontes-legais summary{cursor:pointer;color:#fff;font-size:14px;font-weight:700}
+.fontes-conteudo{margin-top:12px;line-height:1.5}
+.fontes-conteudo p{margin:0 0 10px}
+@media (max-width:420px){.topo .faixa-compacta{gap:8px;padding-left:12px;padding-right:12px}.topo-esquerda{gap:7px}.seta-voltar{width:28px;height:28px}.marca-reforma{font-size:14px}.titulo-topo{font-size:15px}}

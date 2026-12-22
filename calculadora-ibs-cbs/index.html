@@ -24,22 +24,12 @@
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="topo">
-<div class="faixa">
-<a class="marca" href="/">Prazos da Reforma Tributária</a>
-<a class="voltar" href="/">Voltar</a>
+<div class="faixa faixa-compacta">
+<div class="topo-esquerda"><a class="seta-voltar" href="/" aria-label="Voltar" title="Voltar">←</a><a class="marca-reforma" href="/">Prazos da Reforma</a></div>
+<h1 class="titulo-topo">Calculadora IBS e CBS</h1>
 </div>
 </header>
-<div class="abertura">
-<div class="in">
-<span class="chapeu">Calculadora</span>
-<h1>Calculadora de IBS e CBS</h1>
-</div>
-</div>
 <main id="conteudo">
-<section class="fonte-oficial" aria-label="Fonte dos dados">
-<p><strong>Base oficial, tela simplificada.</strong> As tabelas e as regras de cálculo vêm do código aberto da <a href="https://github.com/ReceitaFederal/calculadora-rtc-regime-regular" target="_blank" rel="noopener">Calculadora de Tributos da Receita Federal</a> (base V0074). Aqui, a mesma conta aparece sem a linguagem de sistema: você escolhe uma situação conhecida ou informa o código do produto ou do serviço.</p>
-<p>Exemplos para R$ 1.000,00 em março de 2027: tributação integral, R$ 105,00; redução de 30%, R$ 73,50; redução de 40%, R$ 63,00; redução de 50%, R$ 52,50; redução de 60%, R$ 42,00; redução de 70%, R$ 31,50; alíquota zero, R$ 0,00. No ano-teste de 2026, para R$ 1.000,00: tributação integral, R$ 10,00; redução de 30%, R$ 7,00; redução de 40%, R$ 6,00; redução de 50%, R$ 5,00; redução de 60%, R$ 4,00; redução de 70%, R$ 3,00; Prouni, R$ 0,40. Em 2026, CBS de 0,9%, IBS estadual de 0,1% e IBS municipal de 0%. Em janeiro e fevereiro de 2027, os mesmos 0,9%, 0,1% e 0%. De março de 2027, CBS de 10,4%, IBS estadual de 0,05% e IBS municipal de 0,05%. Em 2028, IBS estadual de 0,05% e municipal de 0,05%. A transição vai de 2026 a 2032, passando por 2029, 2030 e 2031 e o regime permanente começa em 2033.</p>
-</section>
 <form class="cartao" id="cc-form" autocomplete="off" novalidate>
 <div class="passo pergunta">
 <h2 class="pt">Pergunte do seu jeito</h2>
@@ -134,8 +124,17 @@
 </main>
 <footer class="rodape">
 <div class="in">
-<span><a href="/classificacao-tributaria/">Classificação tributária</a> · <a href="/">Prazos da Reforma Tributária</a></span>
-<span class="lic">Regras e dados da <a href="https://github.com/ReceitaFederal/calculadora-rtc-regime-regular" target="_blank" rel="noopener">Calculadora de Tributos da Receita Federal</a>, base V0074, distribuídos sob <a href="/classificacao-tributaria/LICENSE.txt">licença MIT</a>. A interface e os exemplos são do Prazos da Reforma Tributária.</span>
+<details class="fontes-legais">
+<summary>Fontes oficiais e bases legais</summary>
+<div class="fontes-conteudo">
+<section class="fonte-texto" aria-label="Fonte dos dados">
+<p><strong>Base oficial, tela simplificada.</strong> As tabelas e as regras de cálculo vêm do código aberto da <a href="https://github.com/ReceitaFederal/calculadora-rtc-regime-regular" target="_blank" rel="noopener">Calculadora de Tributos da Receita Federal</a> (base V0074). Aqui, a mesma conta aparece sem a linguagem de sistema: você escolhe uma situação conhecida ou informa o código do produto ou do serviço.</p>
+<p>Exemplos para R$ 1.000,00 em março de 2027: tributação integral, R$ 105,00; redução de 30%, R$ 73,50; redução de 40%, R$ 63,00; redução de 50%, R$ 52,50; redução de 60%, R$ 42,00; redução de 70%, R$ 31,50; alíquota zero, R$ 0,00. No ano-teste de 2026, para R$ 1.000,00: tributação integral, R$ 10,00; redução de 30%, R$ 7,00; redução de 40%, R$ 6,00; redução de 50%, R$ 5,00; redução de 60%, R$ 4,00; redução de 70%, R$ 3,00; Prouni, R$ 0,40. Em 2026, CBS de 0,9%, IBS estadual de 0,1% e IBS municipal de 0%. Em janeiro e fevereiro de 2027, os mesmos 0,9%, 0,1% e 0%. De março de 2027, CBS de 10,4%, IBS estadual de 0,05% e IBS municipal de 0,05%. Em 2028, IBS estadual de 0,05% e municipal de 0,05%. A transição vai de 2026 a 2032, passando por 2029, 2030 e 2031 e o regime permanente começa em 2033.</p>
+</section>
+<p>Regras e dados da <a href="https://github.com/ReceitaFederal/calculadora-rtc-regime-regular" target="_blank" rel="noopener">Calculadora de Tributos da Receita Federal</a>, base V0074, distribuídos sob <a href="/classificacao-tributaria/LICENSE.txt">licença MIT</a>. A interface e os exemplos são do Prazos da Reforma Tributária.</p>
+<p><a href="/classificacao-tributaria/">Ver ficha do código e classificação tributária</a> · <a href="/">Prazos da Reforma Tributária</a></p>
+</div>
+</details>
 </div>
 </footer>
 <script src="/calculadora-ibs-cbs/motor.js" defer></script>
