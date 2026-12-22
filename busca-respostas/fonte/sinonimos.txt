@@ -37,3 +37,18 @@ distribuicao = distribuida | distribuido | distribuir | dividido | dividida | di
 quando = data | datas | em que ano | em que data | a partir de quando | desde quando | que dia
 
 entidades: ibs, cbs, is, icms, iss, pis, cofins, ipi, iof, cgibs, tcu, senado, split, cashback, simples, cib, fcbf, nfe, nfse, cst, cclasstrib, mp, dere
+
+imposto novo = ibs e cbs | novo imposto | imposto da reforma
+remedio = medicamento | medicamentos
+macaxeira = mandioca | aipim
+celular = smartphone | telefone celular
+carro = automovel | veiculo
+moto = motocicleta
+geladeira = refrigerador
+escola = mensalidade escolar | ensino | colegio
+advogado = advocacia | honorarios
+contador = contabilidade
+aluguel = locacao de imovel | arrendamento de imovel
+plano de saude = assistencia a saude | convenio medico
+agro = agropecuario | agricultura | produtor rural
+mercado = supermercado | compra de mercado

@@ -36,12 +36,66 @@
 </div>
 </div>
 <main id="conteudo">
+<section class="fonte-oficial" aria-label="Fonte dos dados">
+<p><strong>Base oficial, tela simplificada.</strong> As tabelas e as regras de cálculo vêm do código aberto da <a href="https://github.com/ReceitaFederal/calculadora-rtc-regime-regular" target="_blank" rel="noopener">Calculadora de Tributos da Receita Federal</a> (base V0074). Aqui, a mesma conta aparece sem a linguagem de sistema: você escolhe uma situação conhecida ou informa o código do produto ou do serviço.</p>
+<p>Exemplos para R$ 1.000,00 em março de 2027: tributação integral, R$ 105,00; redução de 30%, R$ 73,50; redução de 40%, R$ 63,00; redução de 50%, R$ 52,50; redução de 60%, R$ 42,00; redução de 70%, R$ 31,50; alíquota zero, R$ 0,00. No ano-teste de 2026, para R$ 1.000,00: tributação integral, R$ 10,00; redução de 30%, R$ 7,00; redução de 40%, R$ 6,00; redução de 50%, R$ 5,00; redução de 60%, R$ 4,00; redução de 70%, R$ 3,00; Prouni, R$ 0,40. Em 2026, CBS de 0,9%, IBS estadual de 0,1% e IBS municipal de 0%. Em janeiro e fevereiro de 2027, os mesmos 0,9%, 0,1% e 0%. De março de 2027, CBS de 10,4%, IBS estadual de 0,05% e IBS municipal de 0,05%. Em 2028, IBS estadual de 0,05% e municipal de 0,05%. A transição vai de 2026 a 2032, passando por 2029, 2030 e 2031 e o regime permanente começa em 2033.</p>
+</section>
 <form class="cartao" id="cc-form" autocomplete="off" novalidate>
+<div class="passo pergunta">
+<h2 class="pt">Pergunte do seu jeito</h2>
+<p class="nota">Não precisa saber NCM, NBS nem código. Escreva como você falaria com uma pessoa. Se não informar o valor, usamos <strong>R$ 1.000,00</strong> como exemplo.</p>
+<div class="campo">
+<label class="sr" for="cc-pergunta">Sua pergunta</label>
+<input id="cc-pergunta" type="search" placeholder="Quanto vou pagar na venda de algodão em 2027?" enterkeyhint="search">
+<button type="button" id="cc-perguntar">Responder</button>
+<button type="button" id="cc-falar">Falar</button>
+</div>
+<div class="sugestoes" aria-label="Exemplos de perguntas">
+<span>Exemplos:</span>
+<button type="button" data-pergunta="Quanto vou pagar de imposto novo na venda de algodão em 2027?">Algodão em 2027</button>
+<button type="button" data-pergunta="Quanto dá de imposto numa mensalidade escolar de 1.500 reais em 2027?">Mensalidade escolar</button>
+<button type="button" data-pergunta="Vendi 10 mil reais de soja. Quanto pago em 2027?">Venda de soja</button>
+<button type="button" data-pergunta="Quanto pago no aluguel de 2.000 reais em 2027?">Aluguel</button>
+<button type="button" data-pergunta="Vendi 5 mil reais de mandioca em 2027. Quanto pago?">Mandioca</button>
+<button type="button" data-pergunta="Quanto dá de imposto no sabonete e no detergente em 2027?">Mercado</button>
+<button type="button" data-pergunta="Quanto pago numa consulta com dentista em 2027?">Dentista</button>
+<button type="button" data-pergunta="O que é split payment?">O que é split payment?</button>
+</div>
+<div class="sugestoes" aria-label="Escolher por setor">
+<span>Não sabe o nome? Escolha:</span>
+<button type="button" data-setor="agro">Agro</button>
+<button type="button" data-setor="mercado">Mercado</button>
+<button type="button" data-setor="saude">Saúde</button>
+<button type="button" data-setor="educacao">Educação</button>
+<button type="button" data-setor="casa">Casa e imóvel</button>
+<button type="button" data-setor="servicos">Serviços</button>
+<button type="button" data-setor="transporte">Transporte</button>
+</div>
+<div id="cc-setor-itens"></div>
+<p class="erro" id="cc-pergunta-erro" role="alert"></p>
+<div id="cc-entendimento" aria-live="polite"></div>
+</div>
+<div class="passo cenarios">
+<h2 class="pt">Ou comece por uma situação conhecida</h2>
+<p class="nota">Os exemplos usam <strong>R$ 1.000,00</strong> em <strong>março de 2027</strong>, quando a CBS de referência passa a 10,4%. Depois do clique, você pode trocar valor, data e código.</p>
+<div class="cenario-grid" id="cc-cenarios">
+<button type="button" data-cenario="comum"><strong>Produto comum</strong><span>Smartphone · tributação integral</span></button>
+<button type="button" data-cenario="arroz"><strong>Arroz</strong><span>Cesta básica · alíquota zero</span></button>
+<button type="button" data-cenario="medicamento"><strong>Medicamento</strong><span>Registrado na Anvisa · redução de 60%</span></button>
+<button type="button" data-cenario="escola"><strong>Mensalidade escolar</strong><span>Educação · redução de 60%</span></button>
+<button type="button" data-cenario="advocacia"><strong>Honorários de advocacia</strong><span>Profissão intelectual · redução de 30%</span></button>
+<button type="button" data-cenario="aluguel"><strong>Aluguel de imóvel</strong><span>Locação · redução de 70%</span></button>
+</div>
+</div>
 <div class="passo">
 <h2 class="pt"><span class="np">1</span> Operação</h2>
 <div class="duas">
-<label class="cmp"><span>Valor da operação (R$)</span><input id="cc-valor" inputmode="decimal" placeholder="1.000,00"></label>
+<label class="cmp"><span>Valor da operação (R$)</span><input id="cc-valor" inputmode="decimal" value="1.000,00" placeholder="1.000,00"></label>
 <label class="cmp"><span>Data</span><input id="cc-data" type="date" min="2026-01-01" max="2033-12-31"></label>
+</div>
+<div class="atalhos" aria-label="Valores e datas frequentes">
+<span>Valor:</span><button type="button" data-valor="100,00">R$ 100</button><button type="button" data-valor="1.000,00">R$ 1.000</button><button type="button" data-valor="10.000,00">R$ 10.000</button>
+<span>Data:</span><button type="button" data-data="hoje">Hoje</button><button type="button" data-data="2027-03-01">Março de 2027</button>
 </div>
 </div>
 <div class="passo">
@@ -60,6 +114,7 @@
 <input id="cc-q" type="search" placeholder="Código ou descrição" enterkeyhint="search">
 <button type="button" id="cc-buscar">Buscar</button>
 </div>
+<div class="sugestoes" id="cc-sugestoes" aria-label="Buscas frequentes"></div>
 <p class="erro" id="cc-erro" role="alert"></p>
 <div id="cc-achados"></div>
 <div id="cc-opcoes"></div>
@@ -68,9 +123,9 @@
 <summary>Usar outras alíquotas</summary>
 <p class="nota">Preencha só se quiser simular alíquotas diferentes das de referência, por exemplo a CBS de 2028, que ainda não foi fixada. Em pontos percentuais.</p>
 <div class="tres">
-<label class="cmp"><span>CBS (%)</span><input id="cc-nCBS" inputmode="decimal"></label>
-<label class="cmp"><span>IBS estadual (%)</span><input id="cc-nIBSUF" inputmode="decimal"></label>
-<label class="cmp"><span>IBS municipal (%)</span><input id="cc-nIBSMun" inputmode="decimal"></label>
+<label class="cmp"><span>CBS (%)</span><input id="cc-nCBS" inputmode="decimal" placeholder="Referência"></label>
+<label class="cmp"><span>IBS estadual (%)</span><input id="cc-nIBSUF" inputmode="decimal" placeholder="Referência"></label>
+<label class="cmp"><span>IBS municipal (%)</span><input id="cc-nIBSMun" inputmode="decimal" placeholder="Referência"></label>
 </div>
 </details>
 <button type="submit" class="calcular" id="cc-calcular">Calcular</button>
@@ -80,7 +135,7 @@
 <footer class="rodape">
 <div class="in">
 <span><a href="/classificacao-tributaria/">Classificação tributária</a> · <a href="/">Prazos da Reforma Tributária</a></span>
-<span class="lic">Regras e dados da Calculadora de Tributos da Receita Federal do Brasil, distribuídos sob <a href="/classificacao-tributaria/LICENSE.txt">licença MIT</a>.</span>
+<span class="lic">Regras e dados da <a href="https://github.com/ReceitaFederal/calculadora-rtc-regime-regular" target="_blank" rel="noopener">Calculadora de Tributos da Receita Federal</a>, base V0074, distribuídos sob <a href="/classificacao-tributaria/LICENSE.txt">licença MIT</a>. A interface e os exemplos são do Prazos da Reforma Tributária.</span>
 </div>
 </footer>
 <script src="/calculadora-ibs-cbs/motor.js" defer></script>

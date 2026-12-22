@@ -16,7 +16,7 @@ OBRIGATORIOS = ['id', 'pergunta', 'variacoes', 'chaves', 'categoria', 'tema', 'r
                 'estado', 'verificado', 'revisar']
 ESTADOS = ['confirmado', 'pendente', 'proposta', 'sem confirmacao']
 CATEGORIAS = ['vigencia-e-cronograma', 'ibs', 'cbs', 'imposto-seletivo', 'split-payment', 'documentos-fiscais',
-              'comite-gestor', 'prazos']
+              'comite-gestor', 'prazos', 'calculadora-e-produtos']
 LISTAS = ('variacoes', 'chaves', 'siglas', 'relacionadas')
 
 
