@@ -101,6 +101,9 @@
 /questoes-de-concurso/reforma-tributaria /questoes/ 302!
 /questoes-de-concurso/reforma-tributaria/ /questoes/ 302!
 
+/guias-praticos/nf-s-e /guias-praticos/nfs-e/ 301
+/guias-praticos/nf-s-e/ /guias-praticos/nfs-e/ 301
+
 # Rotas dinâmicas dos Guias Práticos
 /guias-praticos/* /guias-praticos/index.html 200
 
