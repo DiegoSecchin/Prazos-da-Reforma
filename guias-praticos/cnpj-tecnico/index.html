@@ -1,0 +1,1641 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CNPJ técnico — qual escolher? | Prazos da Reforma</title>
+<meta name="description" content="Guia prático para comparar pessoa física com CNPJ técnico, empresa e regimes em 2027, por profissão e faturamento.">
+<link rel="canonical" href="https://prazosdareforma.com.br/guias-praticos/cnpj-tecnico/">
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Chart.js para gráficos interativos -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- Tipografia editorial -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            serif: ['Source Serif 4', 'Georgia', 'serif']
+          },
+          colors: {
+            paper: '#F8F6F1',
+            sand: '#EFECE5',
+            line: '#E4DFD4',
+            ink: '#1A2229',
+            body: '#4A5560',
+            muted: '#737D87',
+            petrol: '#1E4E5F',
+            petrolSoft: '#EAF2F4',
+            sage: '#4A7C77',
+            terra: '#B55239',
+            terraSoft: '#F8EBE7',
+            ochre: '#A37A2C',
+            ochreSoft: '#F6F0E1'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      background-color: #F8F6F1;
+      color: #1A2229;
+      overflow-x: hidden;
+    }
+    .tabular { font-variant-numeric: tabular-nums; }
+    .fade-in { animation: fadeIn 0.24s ease-out; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .prof-card .prof-photo {
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease;
+    }
+    .prof-card:hover .prof-photo {
+      transform: scale(1.045);
+    }
+    .chart-box {
+      position: relative;
+      width: 100%;
+      height: 310px;
+    }
+    @media (min-width: 768px) {
+      .chart-box { height: 340px; }
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    input[type="range"] { accent-color: #1E4E5F; }
+    svg { display: block; }
+  </style>
+</head>
+<body class="font-sans antialiased text-ink selection:bg-petrol selection:text-white">
+
+  <!-- Barra superior única e enxuta -->
+  <header class="sticky top-0 z-40 bg-paper/95 backdrop-blur-md border-b border-line">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-4">
+      <button type="button" onclick="navigate('inicio')" class="text-sm font-medium text-ink tracking-tight hover:text-petrol transition-colors truncate text-left">
+        CNPJ técnico <span class="text-muted font-normal hidden sm:inline">— Guia 2027</span>
+      </button>
+      <nav aria-label="Navegação principal" class="flex items-center gap-1 sm:gap-2">
+        <button type="button" data-nav="inicio" onclick="navigate('inicio')" class="nav-link px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium transition-colors">Início</button>
+        <button type="button" data-nav="profissoes" onclick="navigate('profissoes')" class="nav-link px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium transition-colors">Profissões</button>
+        <button type="button" data-nav="multas" onclick="navigate('multas')" class="nav-link px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium transition-colors">Multas</button>
+        <button type="button" data-nav="notas" onclick="navigate('notas')" class="nav-link px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium transition-colors">Notas</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
+
+    <!-- ==================== VIEW 1: INÍCIO ==================== -->
+    <section id="view-inicio" class="view-section fade-in space-y-12">
+
+      <!-- Abertura limpa e direta para revisão editorial -->
+      <div class="max-w-3xl space-y-4">
+        <h1 class="font-serif font-bold text-3xl sm:text-5xl text-ink tracking-tight leading-[1.1]">
+          CNPJ técnico: qual escolher?
+        </h1>
+        <p class="text-base text-body leading-relaxed">
+          Na maior parte dos serviços profissionais, operar como pessoa física com CNPJ técnico sai mais caro do que abrir empresa — pela soma do Imposto de Renda de até 27,5% e dos encargos pagos por contratantes empresas. Selecione sua atividade abaixo para comparar os números de 2027.
+        </p>
+      </div>
+
+      <!-- Vitrine fotográfica das 5 profissões -->
+      <div id="home-prof-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5"></div>
+
+      <!-- Bloco secundário: Consulta rápida + Trajetória 2027-2033 -->
+      <div class="pt-10 border-t border-line grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+        <!-- Consulta rápida -->
+        <div class="lg:col-span-5 bg-white border border-line rounded-2xl p-6 space-y-5">
+          <h2 class="font-serif font-bold text-xl text-ink">Consulta rápida</h2>
+
+          <div class="space-y-3.5">
+            <div>
+              <label for="wiz-prof" class="block text-xs font-medium text-muted mb-1">Profissão</label>
+              <select id="wiz-prof" onchange="handleWizardProf()" class="w-full rounded-xl border border-line bg-paper px-3.5 py-2.5 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-petrol">
+                <option value="medicina">Medicina</option>
+                <option value="advocacia">Advocacia</option>
+                <option value="motorista">Motorista ou entregador</option>
+                <option value="locador">Locador de imóveis</option>
+                <option value="rural">Produtor rural</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="wiz-tier" class="block text-xs font-medium text-muted mb-1">Faturamento anual</label>
+              <select id="wiz-tier" onchange="renderWizardResult()" class="w-full rounded-xl border border-line bg-paper px-3.5 py-2.5 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-petrol"></select>
+            </div>
+
+            <div>
+              <span class="block text-xs font-medium text-muted mb-1">Clientes principais</span>
+              <div class="grid grid-cols-2 gap-2">
+                <button type="button" id="wiz-b2c" onclick="setWizardMarket('b2c')" class="py-2 px-3 rounded-xl text-xs font-medium border transition-colors">Pessoas físicas (B2C)</button>
+                <button type="button" id="wiz-b2b" onclick="setWizardMarket('b2b')" class="py-2 px-3 rounded-xl text-xs font-medium border transition-colors">Empresas (B2B)</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="wiz-output" class="pt-4 border-t border-line space-y-3"></div>
+        </div>
+
+        <!-- Gráfico de trajetória 2027–2033 -->
+        <div class="lg:col-span-7 bg-white border border-line rounded-2xl p-6 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <h2 class="font-serif font-bold text-xl text-ink">Alíquotas efetivas de IBS e CBS (2027–2033)</h2>
+            <div class="inline-flex rounded-lg bg-sand p-0.5 border border-line text-xs">
+              <button type="button" id="ceil-265" onclick="setCeiling(26.5)" class="px-2.5 py-1 rounded-md font-medium transition-colors">Teto 26,5%</button>
+              <button type="button" id="ceil-280" onclick="setCeiling(28.0)" class="px-2.5 py-1 rounded-md font-medium transition-colors">Cenário 28%</button>
+            </div>
+          </div>
+          <div class="chart-box">
+            <canvas id="trajectoryChart"></canvas>
+          </div>
+          <p class="text-xs text-muted">
+            Linha contínua: alíquotas confirmadas para 2027–2028 (CBS 10,40% + IBS 0,10%). Linha tracejada: projeção com substituição gradual do ISS até 2033.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2: PROFISSÕES ==================== -->
+    <section id="view-profissoes" class="view-section hidden fade-in space-y-8">
+
+      <!-- Seletor horizontal limpo entre as 5 profissões -->
+      <div class="flex items-center justify-between gap-3 border-b border-line pb-4 overflow-x-auto no-scrollbar">
+        <div id="prof-strip" class="flex items-center gap-1.5"></div>
+        <div class="hidden md:flex items-center gap-2 shrink-0 text-xs text-muted">
+          <button type="button" onclick="stepProfile(-1)" class="px-2.5 py-1.5 rounded-lg border border-line hover:bg-white text-ink transition-colors">&larr; Anterior</button>
+          <button type="button" onclick="stepProfile(1)" class="px-2.5 py-1.5 rounded-lg border border-line hover:bg-white text-ink transition-colors">Próxima &rarr;</button>
+        </div>
+      </div>
+
+      <!-- Cabeçalho visual da profissão com fotografia editorial em destaque -->
+      <div class="bg-white border border-line rounded-2xl overflow-hidden grid grid-cols-1 md:grid-cols-12">
+        <div id="prof-hero-art" class="md:col-span-5 bg-sand relative overflow-hidden min-h-[240px] md:min-h-[340px]"></div>
+        <div class="md:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-6">
+          <div class="space-y-2.5">
+            <h1 id="prof-title" class="font-serif font-bold text-2xl sm:text-3xl text-ink leading-tight"></h1>
+            <p id="prof-summary" class="text-sm text-body leading-relaxed"></p>
+            <p id="prof-rule-line" class="text-xs text-muted pt-1"></p>
+          </div>
+
+          <!-- Controles de cenário e métrica -->
+          <div class="space-y-3 pt-4 border-t border-line">
+            <div class="flex flex-wrap items-center gap-2" id="scenario-controls"></div>
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="inline-flex rounded-lg bg-sand p-0.5 border border-line text-xs" id="metric-controls">
+                <button type="button" data-m="liquido" onclick="setMetric('liquido')" class="m-btn px-2.5 py-1 rounded-md font-medium transition-colors">Líquido (R$)</button>
+                <button type="button" data-m="efB2C" onclick="setMetric('efB2C')" class="m-btn px-2.5 py-1 rounded-md font-medium transition-colors">Ef. B2C (%)</button>
+                <button type="button" data-m="efB2B" onclick="setMetric('efB2B')" class="m-btn px-2.5 py-1 rounded-md font-medium transition-colors">Ef. B2B (%)</button>
+              </div>
+              <div id="contextual-controls" class="flex flex-wrap items-center gap-2"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Alerta discreto de preço rígido quando ativado -->
+      <div id="rigid-note" class="hidden rounded-xl border border-terra/30 bg-terraSoft/60 px-4 py-3 text-xs sm:text-sm text-ink"></div>
+
+      <!-- Três indicadores limpos (sem caixas empilhadas excessivas) -->
+      <div id="prof-metrics" class="grid grid-cols-1 sm:grid-cols-3 gap-4"></div>
+
+      <!-- Painel único com 4 abas internas -->
+      <div class="bg-white border border-line rounded-2xl p-6 space-y-6">
+        <div class="flex items-center gap-1 border-b border-line pb-3 overflow-x-auto no-scrollbar">
+          <button type="button" data-sub="comparativo" onclick="setSubTab('comparativo')" class="sub-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">Comparativo</button>
+          <button type="button" data-sub="tributos" onclick="setSubTab('tributos')" class="sub-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">Tributos e custos</button>
+          <button type="button" data-sub="destaque" onclick="setSubTab('destaque')" class="sub-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">Ponto decisivo</button>
+          <button type="button" data-sub="tabela" onclick="setSubTab('tabela')" class="sub-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">Tabela completa</button>
+        </div>
+
+        <!-- Aba 1: Comparativo -->
+        <div id="panel-comparativo" class="sub-panel space-y-6">
+          <div class="chart-box">
+            <canvas id="compareChart"></canvas>
+          </div>
+          <div id="verdict-grid" class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-4 border-t border-line"></div>
+        </div>
+
+        <!-- Aba 2: Tributos e custos -->
+        <div id="panel-tributos" class="sub-panel hidden space-y-4">
+          <p class="text-sm text-body">Distribuição anual de tributos diretos, indiretos e custos operacionais por regime no cenário selecionado.</p>
+          <div class="chart-box">
+            <canvas id="breakdownChart"></canvas>
+          </div>
+        </div>
+
+        <!-- Aba 3: Ponto decisivo -->
+        <div id="panel-destaque" class="sub-panel hidden"></div>
+
+        <!-- Aba 4: Tabela completa -->
+        <div id="panel-tabela" class="sub-panel hidden space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <p id="table-context" class="text-xs sm:text-sm text-body"></p>
+            <button type="button" id="btn-memory" onclick="toggleMemory()" class="text-xs font-medium text-petrol hover:underline">Ver premissas do cálculo</button>
+          </div>
+          <div id="memory-box" class="hidden rounded-xl bg-paper border border-line p-4 text-xs text-body space-y-2 leading-relaxed"></div>
+          <div class="overflow-x-auto border border-line rounded-xl">
+            <table class="w-full text-left border-collapse text-xs">
+              <thead id="table-head" class="bg-sand text-ink text-[11px] font-semibold"></thead>
+              <tbody id="table-body" class="divide-y divide-line bg-white tabular"></tbody>
+            </table>
+          </div>
+          <p id="table-footnote" class="text-xs text-muted"></p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ==================== VIEW 3: MULTAS ==================== -->
+    <section id="view-multas" class="view-section hidden fade-in space-y-8">
+      <div class="max-w-3xl space-y-2">
+        <h1 class="font-serif font-bold text-2xl sm:text-3xl text-ink">Riscos, multas e PNCT em 2027</h1>
+        <p class="text-sm sm:text-base text-body leading-relaxed">
+          Atuar sem CNPJ obrigatório ou omitir documento fiscal eletrônico em 2027 gera multa cadastral de 10 UPF e penalidade de 31,5% sobre o valor bruto da operação, mesmo em setores com alíquota reduzida ou isenção.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-5 bg-white border border-line rounded-2xl p-6 space-y-5">
+          <div class="space-y-2">
+            <span class="block text-xs font-medium text-muted">Cenário da UPF 2027</span>
+            <div id="upf-buttons" class="grid grid-cols-2 gap-2"></div>
+          </div>
+
+          <div class="space-y-2 pt-3 border-t border-line">
+            <div class="flex items-center justify-between">
+              <label for="rev-slider" class="text-xs font-medium text-muted">Receita anual sem DF-e</label>
+              <span id="rev-display" class="font-serif font-bold text-lg text-terra tabular">R$ 180.000</span>
+            </div>
+            <input id="rev-slider" type="range" min="20000" max="2500000" step="10000" value="180000" oninput="renderPenalty()" class="w-full cursor-pointer">
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <button type="button" onclick="setOmitted(100000)" class="px-2.5 py-1 rounded-lg bg-sand hover:bg-line text-xs text-ink">R$ 100 mil</button>
+              <button type="button" onclick="setOmitted(180000)" class="px-2.5 py-1 rounded-lg bg-sand hover:bg-line text-xs text-ink">R$ 180 mil</button>
+              <button type="button" onclick="setOmitted(270000)" class="px-2.5 py-1 rounded-lg bg-sand hover:bg-line text-xs text-ink">R$ 270 mil</button>
+              <button type="button" onclick="setOmitted(1200000)" class="px-2.5 py-1 rounded-lg bg-sand hover:bg-line text-xs text-ink">R$ 1,2 milhão</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3 pt-2">
+            <div class="rounded-xl bg-paper border border-line p-3.5">
+              <span class="block text-xs text-muted">Cadastro (10 UPF)</span>
+              <span id="pen-upf" class="block font-serif font-bold text-lg text-ink mt-0.5 tabular">R$ 2.089,40</span>
+            </div>
+            <div class="rounded-xl bg-terraSoft/65 border border-terra/25 p-3.5">
+              <span class="block text-xs text-terra">Omissão DF-e (31,5%)</span>
+              <span id="pen-dfe" class="block font-serif font-bold text-lg text-terra mt-0.5 tabular">R$ 56.700,00</span>
+            </div>
+            <div class="rounded-xl bg-paper border border-line p-3.5">
+              <span class="block text-xs text-muted">Regular (-50%)</span>
+              <span id="pen-reg" class="block font-semibold text-base text-ink mt-0.5 tabular">R$ 28.350,00</span>
+            </div>
+            <div class="rounded-xl bg-petrolSoft/65 border border-petrol/20 p-3.5">
+              <span class="block text-xs text-petrol">PNCT 2027 (-60%)</span>
+              <span id="pen-pnct" class="block font-semibold text-base text-petrol mt-0.5 tabular">R$ 22.680,00</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 bg-white border border-line rounded-2xl p-6 space-y-4">
+          <h2 class="font-serif font-bold text-lg text-ink">Descontos da multa cadastral: Regular vs. PNCT 2027</h2>
+          <div class="chart-box">
+            <canvas id="penaltyChart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- PNCT 2027 em 5 passos clicáveis -->
+      <div class="bg-white border border-line rounded-2xl p-6 space-y-4">
+        <h2 class="font-serif font-bold text-lg text-ink">Como funciona o escudo de boa-fé (PNCT 2027)</h2>
+        <div id="pnct-strip" class="grid grid-cols-1 sm:grid-cols-5 gap-2.5"></div>
+        <p id="pnct-detail" class="text-sm text-body leading-relaxed pt-2"></p>
+      </div>
+
+      <!-- Radar jurídico conciso -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-white border border-line rounded-2xl p-5 space-y-1.5">
+          <h3 class="font-semibold text-sm text-ink">CPF na lei versus CNPJ por decreto</h3>
+          <p class="text-xs sm:text-sm text-body leading-relaxed">A LC 214/2025 aponta o CPF como cadastro único da pessoa física, enquanto o Decreto 12.955/2026 e a Res. CGIBS 6/2026 impõem CNPJ por ato infralegal.</p>
+        </div>
+        <div class="bg-white border border-line rounded-2xl p-5 space-y-1.5">
+          <h3 class="font-semibold text-sm text-ink">STF: início em 2027 e Lucro Presumido</h3>
+          <p class="text-xs sm:text-sm text-body leading-relaxed">Plenário manteve por 7&times;3 a CBS em 1º/01/2027 (ADIs 8.053 e 8.071). Pende julgamento das ADIs 7.936, 7.944 e 7.982 sobre o acréscimo de presunção acima de R$ 5 milhões.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 4: NOTAS ==================== -->
+    <section id="view-notas" class="view-section hidden fade-in space-y-6">
+      <div class="max-w-3xl space-y-2">
+        <h1 class="font-serif font-bold text-2xl sm:text-3xl text-ink">Notas metodológicas e fontes</h1>
+        <p class="text-sm sm:text-base text-body">
+          Parâmetros adotados nas simulações, pontos em aberto na data-base de 21 de dezembro de 2026 e atos normativos oficiais.
+        </p>
+      </div>
+
+      <div class="bg-white border border-line rounded-2xl p-6 space-y-5">
+        <div class="flex flex-wrap gap-1.5 border-b border-line pb-3">
+          <button type="button" data-nt="premissas" onclick="setNotesTab('premissas')" class="nt-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium transition-colors">Premissas (13)</button>
+          <button type="button" data-nt="auditoria" onclick="setNotesTab('auditoria')" class="nt-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium transition-colors">Pendências (12)</button>
+          <button type="button" data-nt="fontes" onclick="setNotesTab('fontes')" class="nt-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium transition-colors">Fontes oficiais</button>
+        </div>
+
+        <div id="notes-premissas" class="nt-panel overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs">
+            <thead class="bg-sand text-ink font-semibold">
+              <tr>
+                <th class="px-3.5 py-2.5">Parâmetro</th>
+                <th class="px-3.5 py-2.5">Valor adotado</th>
+                <th class="px-3.5 py-2.5">Status</th>
+                <th class="px-3.5 py-2.5">Base normativa</th>
+              </tr>
+            </thead>
+            <tbody id="params-body" class="divide-y divide-line"></tbody>
+          </table>
+        </div>
+
+        <div id="notes-auditoria" class="nt-panel hidden space-y-4">
+          <input id="audit-search" type="search" oninput="renderAudit()" placeholder="Filtrar pendência ou norma..." class="w-full sm:w-80 rounded-xl border border-line bg-paper px-3.5 py-2 text-xs text-ink focus:outline-none focus:ring-2 focus:ring-petrol">
+          <div id="audit-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3.5"></div>
+        </div>
+
+        <div id="notes-fontes" class="nt-panel hidden space-y-6"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-line mt-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs text-muted">
+      <span>Data-base: 21/12/2026 &bull; Estudo comparativo de transição IBS/CBS</span>
+      <span>Simulações técnicas de caráter informativo.</span>
+    </div>
+  </footer>
+
+<script>
+// ==================== ESTADO GLOBAL ====================
+const state = {
+  view: 'inicio',
+  ceiling: 26.5,
+  wizMarket: 'b2c',
+  prof: 'medicina',
+  scenario: '1.1',
+  metric: 'liquido',
+  subTab: 'comparativo',
+  rigid: false,
+  loa: 'A',
+  driverType: 'passageiros',
+  ruralGroup: 'grupo2',
+  ruralCapex: 0,
+  ruralTac: 0,
+  upfIdx: 1,
+  pnctIdx: 0,
+  notesTab: 'premissas'
+};
+
+const charts = {};
+const profOrder = ['medicina', 'advocacia', 'motorista', 'locador', 'rural'];
+
+// ==================== UTILITÁRIOS ====================
+function brl(v, dec = 2) {
+  if (v === null || v === undefined || Number.isNaN(v)) return '—';
+  return new Intl.NumberFormat('pt-BR', {
+    style: 'currency',
+    currency: 'BRL',
+    minimumFractionDigits: dec,
+    maximumFractionDigits: dec
+  }).format(v);
+}
+
+function brlShort(v) {
+  if (Math.abs(v) >= 1000000) return 'R$ ' + (v / 1000000).toFixed(1).replace('.', ',') + 'M';
+  if (Math.abs(v) >= 1000) return 'R$ ' + Math.round(v / 1000) + 'k';
+  return 'R$ ' + Math.round(v);
+}
+
+function pct(v, dec = 2) {
+  if (v === null || v === undefined || Number.isNaN(v)) return '—';
+  return v.toFixed(dec).replace('.', ',') + '%';
+}
+
+function killChart(k) {
+  if (charts[k]) {
+    charts[k].destroy();
+    delete charts[k];
+  }
+}
+
+function hasChartLib() {
+  return typeof Chart !== 'undefined';
+}
+
+// ==================== FOTOGRAFIAS EDITORIAIS PÚBLICAS (PEXELS) ====================
+const professionPhotos = {
+  medicina: {
+    src: '/assets/guias-praticos/cnpj-tecnico/8376187 .svg',
+    backup: '/assets/guias-praticos/cnpj-tecnico/5998470 .svg',
+    fallback: 'https://placehold.co/900x1000/1E4E5F/F8F6F1?text=Medicina',
+    alt: 'Médica em consultório moderno utilizando computador',
+    pos: 'object-top'
+  },
+  advocacia: {
+    src: '/assets/guias-praticos/cnpj-tecnico/8730785 .svg',
+    backup: '/assets/guias-praticos/cnpj-tecnico/8731041 .svg',
+    fallback: 'https://placehold.co/900x1000/1A2229/F8F6F1?text=Advocacia',
+    alt: 'Advogados analisando documentos e livros jurídicos em escritório',
+    pos: 'object-center'
+  },
+  motorista: {
+    src: '/assets/guias-praticos/cnpj-tecnico/17654952 .svg',
+    backup: '/assets/guias-praticos/cnpj-tecnico/14532938 .svg',
+    fallback: 'https://placehold.co/900x1000/A37A2C/F8F6F1?text=Motorista',
+    alt: 'Motorista dirigindo veículo em avenida urbana',
+    pos: 'object-center'
+  },
+  locador: {
+    src: '/assets/guias-praticos/cnpj-tecnico/34969630 .svg',
+    backup: '/assets/guias-praticos/cnpj-tecnico/37764953 .svg',
+    fallback: 'https://placehold.co/900x1000/B55239/F8F6F1?text=Imoveis',
+    alt: 'Fachada de edifício residencial contemporâneo ao entardecer',
+    pos: 'object-center'
+  },
+  rural: {
+    src: '/assets/guias-praticos/cnpj-tecnico/31678058 .svg',
+    backup: '/assets/guias-praticos/cnpj-tecnico/9940116 .svg',
+    fallback: 'https://placehold.co/900x1000/4A7C77/F8F6F1?text=Produtor+Rural',
+    alt: 'Vista aérea de colheita de soja no Brasil',
+    pos: 'object-center'
+  }
+};
+
+function handlePhotoError(img, backupUrl, fallbackUrl) {
+  if (!img.dataset.triedBackup) {
+    img.dataset.triedBackup = '1';
+    img.src = backupUrl;
+  } else {
+    img.onerror = null;
+    img.src = fallbackUrl;
+  }
+}
+
+function renderPhotoTag(key, extraClass) {
+  const ph = professionPhotos[key];
+  return `<img src="${ph.src}" alt="${ph.alt}" loading="lazy" decoding="async" onerror="handlePhotoError(this, '${ph.backup}', '${ph.fallback}')" class="w-full h-full object-cover ${ph.pos} contrast-[1.03] saturate-[0.92] ${extraClass || ''}">`;
+}
+
+// ==================== DADOS DO DOSSIÊ ====================
+const profiles = {
+  medicina: {
+    name: 'Medicina',
+    shortVerdict: 'PJ domina: Simples III até R$ 600k; Lucro Presumido acima.',
+    summary: 'Profissão vedada ao MEI e ao nanoempreendedor. A alíquota de IBS/CBS em 2027 tem redução de 60% (4,20%), mas o IRPF de até 27,5% e a CPP de 20% em contratos B2B tornam a PFAE 413-8 a opção menos eficiente.',
+    ruleLine: 'CNAE 8630-5/03 • IBS/CBS 4,20% (-60%) • Fator R ≥ 28% no Simples III',
+    defaultScenario: '1.1',
+    scenarios: [
+      {
+        id: '1.1',
+        label: 'R$ 300 mil/ano',
+        revenue: 300000,
+        rigidLoss: 12092.13,
+        rigidNote: 'Sem repasse dos 4,20% ao paciente (preço final travado em R$ 300 mil), os regimes por fora perdem R$ 12.092,13 de base, deixando o Simples Padrão III na liderança B2C.',
+        context: 'Consultório com aluguel PJ R$ 48k, insumos R$ 18k, serviços R$ 18k (crédito IVA R$ 4.158) e 1 secretária CLT (base R$ 22.222,22).',
+        memory: '<p><strong>Receita e preço B2C:</strong> Base R$ 300 mil (R$ 312.600 nos regimes por fora; R$ 300.000 no Simples Padrão).</p><p><strong>PF PFAE 413-8:</strong> Livro-Caixa resulta em base de R$ 184.622,23; INSS teto R$ 21.336; IRPF R$ 33.998,95; custo B2B com 20% CPP sobe a R$ 360 mil.</p><p><strong>Simples III (Fator R):</strong> Alíquota efetiva 8,08% (DAS R$ 24.240); pró-labore de R$ 60k/ano isento de IRPF pela Lei 15.270/2025.</p>',
+        footnote: '*Equiparação hospitalar (8%/12%) exige sociedade empresária, normas Anvisa e segregação de procedimentos, não cobrindo consultas isoladas.',
+        rows: [
+          { name: 'PF PFAE (413-8)', isPF: true, porFora: true, pB2C: 312600, iva: 8442, iss: 1200, pjEnc: 6177.78, titular: 55334.95, comp: 5400, liquido: 123887.27, cB2B: 360000, efB2C: 39.63, efB2B: 34.41 },
+          { name: 'Simples Padrão III', isPF: false, porFora: false, pB2C: 300000, iva: 4145.04, iss: 7756.80, pjEnc: 12338.16, titular: 6600, comp: 6600, liquido: 150402, cB2B: 295854.96, efB2C: 50.13, efB2B: 50.84 },
+          { name: 'Simples Híbrido III', isPF: false, porFora: true, pB2C: 312600, iva: 8442, iss: 7756.80, pjEnc: 12338.16, titular: 6600, comp: 8400, liquido: 156905.04, cB2B: 300000, efB2C: 50.19, efB2B: 52.30 },
+          { name: 'Simples Padrão V', isPF: false, porFora: false, pB2C: 300000, iva: 8489.25, iss: 8415, pjEnc: 32595.75, titular: 2300.76, comp: 6600, liquido: 129441.24, cB2B: 291510.75, efB2C: 43.15, efB2B: 44.40 },
+          { name: 'Lucro Presumido (32%)', isPF: false, porFora: true, pB2C: 312600, iva: 8442, iss: 9000, pjEnc: 33400.98, titular: 2300.76, comp: 12600, liquido: 134698.27, cB2B: 300000, efB2C: 43.09, efB2B: 44.90 },
+          { name: 'LP Equip. Hospitalar*', isPF: false, porFora: true, pB2C: 312600, iva: 8442, iss: 9000, pjEnc: 17200.98, titular: 2300.76, comp: 12600, liquido: 150898.27, cB2B: 300000, efB2C: 48.27, efB2B: 50.30 },
+          { name: 'Lucro Real', isPF: false, porFora: true, pB2C: 312600, iva: 8442, iss: 9000, pjEnc: 40870.50, titular: 2300.76, comp: 24600, liquido: 115228.74, cB2B: 300000, efB2C: 36.86, efB2B: 38.41 }
+        ]
+      },
+      {
+        id: '1.2',
+        label: 'R$ 1,2 milhão/ano',
+        revenue: 1200000,
+        rigidLoss: 0,
+        context: 'Clínica unipessoal com aluguel R$ 120k, insumos R$ 120k, serviços R$ 60k (crédito IVA R$ 15.120) e folha CLT base R$ 77.777,78.',
+        memory: '<p><strong>PF PFAE 413-8:</strong> Base Livro-Caixa R$ 793.177,77; INSS teto R$ 21.336; IRPF R$ 201.351,73; custo B2B R$ 1,44M.</p><p><strong>Simples III (13,03%):</strong> Pró-labore de R$ 252k para atingir Fator R gera IRPF de R$ 53.544,24 e derruba a eficiência.</p><p><strong>Lucro Presumido (32%):</strong> ISS R$ 36k, IRPJ R$ 72k, CSLL R$ 34.560 e IRPFM de R$ 3.708,03 sobre renda total de R$ 635k.</p>',
+        footnote: '*Escalonar dividendos abaixo de R$ 50 mil/mês evita a retenção mensal de 10% prevista na Lei 15.270/2025.',
+        rows: [
+          { name: 'PF PFAE (413-8)', isPF: true, porFora: true, pB2C: 1250400, iva: 35280, iss: 1200, pjEnc: 21622.22, titular: 222687.73, comp: 5400, liquido: 565090.05, cB2B: 1440000, efB2C: 45.19, efB2B: 39.24 },
+          { name: 'Simples Padrão III', isPF: false, porFora: false, pB2C: 1200000, iva: 25971.40, iss: 50817, pjEnc: 79571.60, titular: 65279.04, comp: 6600, liquido: 572640.96, cB2B: 1174028.60, efB2C: 47.72, efB2B: 48.78 },
+          { name: 'Simples Híbrido III', isPF: false, porFora: true, pB2C: 1250400, iva: 35280, iss: 50817, pjEnc: 79571.60, titular: 65279.04, comp: 8400, liquido: 611932.35, cB2B: 1200000, efB2C: 48.94, efB2B: 50.99 },
+          { name: 'Simples Padrão V', isPF: false, porFora: false, pB2C: 1200000, iva: 43834.35, iss: 48069, pjEnc: 136996.65, titular: 2300.76, comp: 6600, liquido: 563079.24, cB2B: 1156165.65, efB2C: 46.92, efB2B: 48.70 },
+          { name: 'Lucro Presumido (32%)', isPF: false, porFora: true, pB2C: 1250400, iva: 35280, iss: 36000, pjEnc: 132365.42, titular: 6008.79, comp: 12600, liquido: 629025.79, cB2B: 1200000, efB2C: 50.31, efB2B: 52.42 },
+          { name: 'LP Equip. Hospitalar*', isPF: false, porFora: true, pB2C: 1250400, iva: 35280, iss: 36000, pjEnc: 53165.42, titular: 15899.14, comp: 12600, liquido: 698335.43, cB2B: 1200000, efB2C: 55.85, efB2B: 58.19 },
+          { name: 'Lucro Real', isPF: false, porFora: true, pB2C: 1250400, iva: 35280, iss: 36000, pjEnc: 242756.14, titular: 2300.76, comp: 24600, liquido: 510343.10, cB2B: 1200000, efB2C: 40.81, efB2B: 42.53 }
+        ]
+      }
+    ],
+    verdicts: [
+      { title: 'Simples Anexo III (até ~R$ 600k)', text: 'Vence com folga enquanto o pró-labore do Fator R se beneficia da isenção de IRPF até R$ 60k/ano. Híbrido para hospitais/operadoras (B2B); Padrão para B2C com preço rígido.' },
+      { title: 'Lucro Presumido (acima de R$ 700k)', text: 'Substitui o Simples quando o IRPF sobre o pró-labore do Fator R pesa demais. Com equiparação hospitalar (8%/12%), lidera já a partir de R$ 300k.' },
+      { title: 'PFAE 413-8 (só no início)', text: 'Faz sentido apenas abaixo de R$ 80k–100k/ano atendendo pessoas físicas com despesas altas dedutíveis no Livro-Caixa.' }
+    ]
+  },
+
+  advocacia: {
+    name: 'Advocacia',
+    shortVerdict: 'SUA no Simples Anexo IV lidera até R$ 1,5M–1,8M sem Fator R.',
+    summary: 'Vedada ao MEI e ao nanoempreendedor, com redução de 30% no IBS/CBS (7,35% em 2027). Como o Anexo IV dispensa Fator R, a sociedade unipessoal (SUA) supera largamente a PFAE 413-8 em todas as faixas.',
+    ruleLine: 'CNAE 6911-7/01 • IBS/CBS 7,35% (-30%) • Anexo IV sem Fator R',
+    defaultScenario: '2.1',
+    scenarios: [
+      {
+        id: '2.1',
+        label: 'R$ 240 mil/ano',
+        revenue: 240000,
+        rigidLoss: 16432.23,
+        rigidNote: 'Sem repasse dos 7,35% ao cliente pessoa física, os regimes por fora perdem R$ 16.432,23 de receita base, reforçando a liderança do Simples Padrão IV.',
+        context: 'Advogado solo sem empregados CLT: aluguel/coworking R$ 24k, softwares R$ 24k, OAB/custas R$ 12k (crédito IVA R$ 3.276).',
+        memory: '<p><strong>PF PFAE 413-8:</strong> Em B2C paga INSS teto (R$ 21.336) + IRPF R$ 32.397,84. Em B2B o contratante arca com +20% de CPP patronal (custo R$ 288 mil).</p><p><strong>SUA Simples IV (5,625%):</strong> DAS de R$ 13.500 + CPP de R$ 4.183,20 sobre pró-labore de 1 SM (isento de IRPF).</p><p><strong>Regra PJ (-30%):</strong> Exige os 5 requisitos cumulativos do art. 127, § 1º, II da LC 214/2025.</p>',
+        footnote: 'Com a extinção do ISS até 2033, a alíquota indireta efetiva da advocacia subirá para a faixa de 18,55% a 19,60%.',
+        rows: [
+          { name: 'PF PFAE (413-8) B2C', isPF: true, porFora: true, pB2C: 257640, iva: 14364, iss: 1200, pjEnc: 0, titular: 53733.84, comp: 5400, liquido: 119666.16, cB2B: 288000, efB2C: 46.45, efB2B: 41.55 },
+          { name: 'PF PFAE (413-8) B2B', isPF: true, porFora: true, pB2C: 257640, iva: 14364, iss: 1200, pjEnc: 0, titular: 45149.04, comp: 5400, liquido: 128250.96, cB2B: 288000, efB2C: 49.78, efB2B: 44.53 },
+          { name: 'SUA Simples Padrão IV', isPF: false, porFora: false, pB2C: 240000, iva: 3375, iss: 5400, pjEnc: 8908.20, titular: 2300.76, comp: 6600, liquido: 150140.04, cB2B: 236625, efB2C: 62.56, efB2B: 63.45 },
+          { name: 'SUA Simples Híbrido IV', isPF: false, porFora: true, pB2C: 257640, iva: 14364, iss: 5400, pjEnc: 8908.20, titular: 2300.76, comp: 8400, liquido: 154991.04, cB2B: 240000, efB2C: 60.16, efB2B: 64.58 },
+          { name: 'SUA Lucro Presumido', isPF: false, porFora: true, pB2C: 257640, iva: 14364, iss: 7200, pjEnc: 22615.20, titular: 2300.76, comp: 12600, liquido: 135284.04, cB2B: 240000, efB2C: 52.51, efB2B: 56.37 },
+          { name: 'Soc. LP + ISS Fixo SUP', isPF: false, porFora: true, pB2C: 257640, iva: 14364, iss: 2650, pjEnc: 22615.20, titular: 2300.76, comp: 12600, liquido: 139834.04, cB2B: 240000, efB2C: 54.27, efB2B: 58.26 },
+          { name: 'SUA Lucro Real', isPF: false, porFora: true, pB2C: 257640, iva: 14364, iss: 7200, pjEnc: 33727.39, titular: 2300.76, comp: 24600, liquido: 112171.85, cB2B: 240000, efB2C: 43.54, efB2B: 46.74 }
+        ]
+      },
+      {
+        id: '2.2',
+        label: 'R$ 1,2 milhão/ano',
+        revenue: 1200000,
+        rigidLoss: 0,
+        context: 'Escritório boutique / SUA estruturada: aluguel R$ 96k, sistemas R$ 84k (crédito IVA R$ 11.844) e folha CLT base R$ 90k.',
+        memory: '<p><strong>Simples IV (10,685%):</strong> Mantém pró-labore de 1 SM e gera IRPFM de R$ 19.209 (Padrão) ou R$ 25.440 (Híbrido), ainda muito abaixo do IRPF da PF.</p><p><strong>Soc. LP + ISS Fixo SUP:</strong> ISS fixo de R$ 2.650/ano até 2033 aproxima o resultado do Simples IV em bancas pluripessoais.</p>',
+        footnote: 'A opção pelo Simples Híbrido para o 2º semestre de 2027 ocorre entre 1º e 31 de março de 2027.',
+        rows: [
+          { name: 'PF PFAE (413-8) B2C', isPF: true, porFora: true, pB2C: 1288200, iva: 76356, iss: 1200, pjEnc: 24120, titular: 251370.84, comp: 5400, liquido: 640709.16, cB2B: 1440000, efB2C: 49.74, efB2B: 44.49 },
+          { name: 'PF PFAE (413-8) B2B', isPF: true, porFora: true, pB2C: 1288200, iva: 76356, iss: 1200, pjEnc: 24120, titular: 242786.04, comp: 5400, liquido: 649293.96, cB2B: 1440000, efB2C: 50.40, efB2B: 45.09 },
+          { name: 'SUA Simples Padrão IV', isPF: false, porFora: false, pB2C: 1200000, iva: 29490.60, iss: 51288, pjEnc: 70524.60, titular: 21510.23, comp: 6600, liquido: 731542.57, cB2B: 1170509.40, efB2C: 60.96, efB2B: 62.50 },
+          { name: 'SUA Simples Híbrido IV', isPF: false, porFora: true, pB2C: 1288200, iva: 76356, iss: 51288, pjEnc: 70524.60, titular: 27741.15, comp: 8400, liquido: 764846.25, cB2B: 1200000, efB2C: 59.37, efB2B: 63.74 },
+          { name: 'SUA Lucro Presumido', isPF: false, porFora: true, pB2C: 1288200, iva: 76356, iss: 36000, pjEnc: 134863.20, titular: 19470.23, comp: 12600, liquido: 719866.57, cB2B: 1200000, efB2C: 55.88, efB2B: 59.99 },
+          { name: 'Soc. LP + ISS Fixo SUP', isPF: false, porFora: true, pB2C: 1288200, iva: 76356, iss: 2650, pjEnc: 134863.20, titular: 24539.56, comp: 12600, liquido: 748147.24, cB2B: 1200000, efB2C: 58.08, efB2B: 62.35 },
+          { name: 'SUA Lucro Real', isPF: false, porFora: true, pB2C: 1288200, iva: 76356, iss: 36000, pjEnc: 280716.67, titular: 2300.76, comp: 24600, liquido: 579182.57, cB2B: 1200000, efB2C: 44.96, efB2B: 48.27 }
+        ]
+      }
+    ],
+    verdicts: [
+      { title: 'SUA Simples Anexo IV', text: 'Melhor escolha até R$ 1,5M–1,8M/ano. Padrão vence em clientes pessoa física; Híbrido maximiza a eficiência em contratos corporativos (B2B).' },
+      { title: 'Sociedade LP + ISS Fixo SUP', text: 'Alternativa forte acima de R$ 1,5M/ano em bancas pluripessoais enquanto durar o ISS fixo (até 2033).' },
+      { title: 'PFAE 413-8', text: 'Só se justifica em atuação eventual abaixo de R$ 60 mil/ano voltada a pessoas físicas.' }
+    ]
+  },
+
+  motorista: {
+    name: 'Motorista e Entregador',
+    shortVerdict: 'MEI ou Nano até o teto da LOA 2027; Simples III acima.',
+    summary: 'Elegível ao MEI e à regra de 25% do nanoempreendedor (dispensado de CNPJ até 2028 no IBS). O teto exato depende da sanção da LOA 2027: R$ 110k/220k (Cenário A) ou R$ 81k/162k (Cenário B).',
+    ruleLine: 'CNAEs 4923-0/02 e 5320-2/02 • IBS/CBS 10,50% se contribuinte • IRPF 60% passag. / 10% carga',
+    defaultScenario: '3.2',
+    scenarios: [
+      {
+        id: '3.1',
+        label: 'R$ 96 mil/ano',
+        revenue: 96000,
+        rigidLoss: 0,
+        context: '25% da receita = R$ 24k. Custos operacionais = 45% (R$ 43,2k). IRPF zera para passageiros (60% = R$ 57,6k < R$ 60k).',
+        memory: '<p><strong>LOA 2027:</strong> No Cenário A (teto MEI R$ 110k), o MEI sem contabilidade lidera (R$ 47.554). No Cenário B (teto R$ 81k), o MEI fica vedado e o Nanoempreendedor 11% assume a liderança (R$ 46.371).</p>',
+        footnote: 'Não é permitido acumular enquadramento como MEI e nanoempreendedor simultaneamente.',
+        rows: [
+          { name: 'Nano (INSS Normal)', eligA: true, eligB: true, isPF: true, porFora: false, pB2C: 96000, iva: 0, iss: 0, pjEnc: 0, titular: 4706.10, comp: 600, liquido: 43965.90, cB2B: 96000, efB2C: 45.80, efB2B: 45.80 },
+          { name: 'Nano (INSS 11% SM)', eligA: true, eligB: true, isPF: true, porFora: false, pB2C: 96000, iva: 0, iss: 0, pjEnc: 0, titular: 2300.76, comp: 600, liquido: 46371.24, cB2B: 96000, efB2C: 48.30, efB2B: 48.30 },
+          { name: 'MEI (c/ Contabilidade)', eligA: true, eligB: false, isPF: false, porFora: false, pB2C: 96000, iva: 0, iss: 1117.80, pjEnc: 0, titular: 0, comp: 1800, liquido: 46354.20, cB2B: 96000, efB2C: 48.29, efB2B: 48.29 },
+          { name: 'MEI (s/ Contab. 16%)', eligA: true, eligB: false, isPF: false, porFora: false, pB2C: 96000, iva: 0, iss: 1117.80, pjEnc: 0, titular: 0, comp: 600, liquido: 47554.20, cB2B: 96000, efB2C: 49.54, efB2B: 49.54 },
+          { name: 'PF PFAE (413-8)', eligA: true, eligB: true, isPF: true, porFora: true, pB2C: 106080, iva: 6552, iss: 600, pjEnc: 0, titular: 4706.10, comp: 4200, liquido: 43293.90, cB2B: 99840, efB2C: 40.81, efB2B: 43.36 },
+          { name: 'Simples Padrão III', eligA: true, eligB: true, isPF: false, porFora: false, pB2C: 96000, iva: 898.56, iss: 4861.44, pjEnc: 0, titular: 2300.76, comp: 4800, liquido: 36411.24, cB2B: 95101.44, efB2C: 37.93, efB2B: 38.29 }
+        ]
+      },
+      {
+        id: '3.2',
+        label: 'R$ 180 mil/ano (Crítico)',
+        revenue: 180000,
+        rigidLoss: 0,
+        context: 'Zona crítica entre R$ 162k e R$ 220k (25% = R$ 45k). Custos operacionais = R$ 81k. MEI vedado em ambos os cenários.',
+        memory: '<p><strong>Corte LOA 2027:</strong> No Cenário A, segue dispensado como Nanoempreendedor. No Cenário B (teto bruto R$ 162k), perde a dispensa e precisa optar por Simples III ou PFAE 413-8.</p><p><strong>Entregador (10% IRPF):</strong> Zera o imposto de renda na PF (base R$ 18k), mudando o ranking frente ao motorista de passageiros.</p>',
+        footnote: 'Use os botões Cenário A / B e Passageiros / Entregador acima para testar a inversão de liderança.',
+        rows: [
+          { name: 'Nano (INSS Normal)', eligA: true, eligB: false, isPF: true, porFora: false, pB2C: 180000, iva: 0, iss: 0, pjEnc: 0, titular: 22044.24, comp: 600, liquido: 69740.76, cB2B: 180000, efB2C: 38.74, efB2B: 38.74 },
+          { name: 'Nano (INSS 11% SM)', eligA: true, eligB: false, isPF: true, porFora: false, pB2C: 180000, iva: 0, iss: 0, pjEnc: 0, titular: 16245.00, comp: 600, liquido: 75540.00, cB2B: 180000, efB2C: 41.97, efB2B: 41.97 },
+          { name: 'PF PFAE (413-8)', eligA: true, eligB: true, isPF: true, porFora: true, pB2C: 198900, iva: 12285, iss: 600, pjEnc: 0, titular: 22044.24, comp: 4200, liquido: 72155.76, cB2B: 187200, efB2C: 36.28, efB2B: 38.54 },
+          { name: 'Simples Padrão III', eligA: true, eligB: true, isPF: false, porFora: false, pB2C: 180000, iva: 1684.80, iss: 9115.20, pjEnc: 0, titular: 2300.76, comp: 4800, liquido: 74484.24, cB2B: 178315.20, efB2C: 41.38, efB2B: 41.77 },
+          { name: 'Simples Híbrido III', eligA: true, eligB: true, isPF: false, porFora: true, pB2C: 198900, iva: 12285, iss: 9115.20, pjEnc: 0, titular: 2300.76, comp: 6600, liquido: 80984.04, cB2B: 180000, efB2C: 40.72, efB2B: 44.99 },
+          { name: 'Lucro Presumido', eligA: true, eligB: true, isPF: false, porFora: true, pB2C: 198900, iva: 12285, iss: 15847.20, pjEnc: 0, titular: 2300.76, comp: 9600, liquido: 71252.04, cB2B: 180000, efB2C: 35.82, efB2B: 39.58 }
+        ]
+      },
+      {
+        id: '3.3',
+        label: 'R$ 240 mil/ano',
+        revenue: 240000,
+        rigidLoss: 0,
+        context: 'Acima dos dois tetos (25% = R$ 60k). MEI e Nano inelegíveis. Custos operacionais = R$ 108k.',
+        memory: '<p><strong>PF PFAE vs. Simples III:</strong> O IRPF de R$ 23.844 sobre 60% da receita derruba a PFAE 413-8. O Simples Padrão III (7,30%) entrega +R$ 6.003 líquidos e tarifa R$ 25,2k menor ao passageiro.</p>',
+        footnote: 'Plataformas podem emitir NFS-e consolidada e recolher por substituição mediante anuência do motorista.',
+        rows: [
+          { name: 'PF PFAE (413-8)', eligA: true, eligB: true, isPF: true, porFora: true, pB2C: 265200, iva: 16380, iss: 600, pjEnc: 0, titular: 34644.24, comp: 4200, liquido: 92555.76, cB2B: 249600, efB2C: 34.90, efB2B: 37.08 },
+          { name: 'Simples Padrão III', eligA: true, eligB: true, isPF: false, porFora: false, pB2C: 240000, iva: 2995.92, iss: 14524.08, pjEnc: 0, titular: 2300.76, comp: 4800, liquido: 98559.24, cB2B: 237004.08, efB2C: 41.07, efB2B: 41.59 },
+          { name: 'Simples Híbrido III', eligA: true, eligB: true, isPF: false, porFora: true, pB2C: 265200, iva: 16380, iss: 14524.08, pjEnc: 0, titular: 2300.76, comp: 6600, liquido: 108575.16, cB2B: 240000, efB2C: 40.94, efB2B: 45.24 },
+          { name: 'Lucro Presumido', eligA: true, eligB: true, isPF: false, porFora: true, pB2C: 265200, iva: 16380, iss: 19735.20, pjEnc: 0, titular: 2300.76, comp: 9600, liquido: 100364.04, cB2B: 240000, efB2C: 37.84, efB2B: 41.82 }
+        ]
+      }
+    ],
+    verdicts: [
+      { title: 'MEI (até R$ 81k ou R$ 110k)', text: 'Maior retenção líquida da faixa inicial, cobertura previdenciária de 1 SM e dispensa de nota para consumidor final.' },
+      { title: 'Nanoempreendedor (até R$ 162k ou R$ 220k)', text: 'Dispensa CNPJ e DF-e até 2028 no IBS (sem prazo final na CBS). Vence na faixa intermediária e em toda a extensão para entregadores.' },
+      { title: 'Simples III (acima do teto)', text: 'Elimina o IRPF de até 27,5% de motoristas de passageiros e supera a PFAE 413-8 tanto no B2C quanto no B2B.' }
+    ]
+  },
+
+  locador: {
+    name: 'Locador de Imóveis',
+    shortVerdict: 'ITBI decide: PFAE resiste em carteira limítrofe; Holding LP em yield alto.',
+    summary: 'A locação só entra no IBS/CBS com mais de 3 imóveis e receita acima de ~R$ 261,2k/ano (alíquota de 3,15% em 2027). Como o Simples é vedado, a escolha real é entre PFAE 413-8 e holding patrimonial — onde o custo do ITBI define o prazo de retorno.',
+    ruleLine: 'Gatilho: > 3 imóveis e > ~R$ 261,2k/ano • IBS/CBS 3,15% (-70%) • Redutor R$ 653/mês',
+    defaultScenario: '4.1',
+    scenarios: [
+      {
+        id: '4.1',
+        label: 'Residencial R$ 270k (4 imóveis)',
+        revenue: 270000,
+        rigidLoss: 7288.02,
+        rigidNote: 'Sem repasse dos 3,15% no aluguel residencial, a base cai R$ 7.288,02, reforçando a vantagem de permanecer abaixo do gatilho (≤ 3 imóveis).',
+        context: 'Carteira de R$ 4,5M (yield 6% a.a.). Adm. 8% + manutenção PJ R$ 12k. Redutor social anual: R$ 31.346,40. Custo de ITBI + escrituras na holding: R$ 147 mil.',
+        memory: '<p><strong>IVA 2027:</strong> (R$ 270k − R$ 31.346,40) × 3,15% = R$ 7.517,59 menos crédito R$ 3.528 = R$ 3.989,59 líquido.</p><p><strong>Payback do ITBI:</strong> A holding no Lucro Presumido economiza R$ 19.334,28/ano, levando <strong>7,60 anos</strong> (ou mais de 10 anos a valor presente) para recuperar os R$ 147 mil de transferência.</p>',
+        footnote: 'Ato Conjunto 12/2026 instituiu NFS-e via DPS na data de cada pagamento; até 3 imóveis não há incidência de IBS/CBS.',
+        rows: [
+          { name: 'PF Não Contr. (≤3 imóv.)', isPF: true, porFora: false, pB2C: 270000, iva: 0, iss: 0, pjEnc: 0, titular: 52554.24, comp: 1200, liquido: 179117.76, cB2B: 270000, efB2C: 66.34, efB2B: 66.34, payback: '—' },
+          { name: 'PF PFAE Regular (3,15%)', isPF: true, porFora: true, pB2C: 277517.59, iva: 3989.59, iss: 0, pjEnc: 0, titular: 52554.24, comp: 4800, liquido: 179045.76, cB2B: 270000, efB2C: 64.52, efB2B: 66.31, payback: '—' },
+          { name: 'PF PFAE Art. 487 (3,65%)', isPF: true, porFora: true, pB2C: 279855, iva: 9855, iss: 0, pjEnc: 0, titular: 52554.24, comp: 4800, liquido: 175517.76, cB2B: 279855, efB2C: 62.72, efB2B: 62.72, payback: '—' },
+          { name: 'Holding Lucro Presumido', isPF: false, porFora: true, pB2C: 277517.59, iva: 3989.59, iss: 0, pjEnc: 27219.96, titular: 0, comp: 10800, liquido: 198380.04, cB2B: 270000, efB2C: 71.48, efB2B: 73.47, payback: '7,60 anos' },
+          { name: 'Holding Lucro Real', isPF: false, porFora: true, pB2C: 277517.59, iva: 3989.59, iss: 0, pjEnc: 26956.15, titular: 0, comp: 18000, liquido: 191443.85, cB2B: 270000, efB2C: 68.98, efB2B: 70.91, payback: '11,86 anos' }
+        ]
+      },
+      {
+        id: '4.2',
+        label: 'Comercial R$ 960k (8 imóveis)',
+        revenue: 960000,
+        rigidLoss: 0,
+        context: 'Carteira de R$ 12M (yield 8% a.a.). Sem redutor social. Custo de ITBI + escrituras na holding: R$ 372 mil.',
+        memory: '<p><strong>Holding LP:</strong> Economia anual de R$ 117.879,49 recupera os R$ 372 mil de ITBI em <strong>3,16 anos</strong>, mesmo já descontando IRPFM de R$ 21.592,79.</p><p><strong>Trava 3,65% (Art. 487):</strong> Perde R$ 10.080/ano em 2027–2028, mas economiza R$ 45.600/ano em 2033 em contratos comerciais antigos de longo prazo.</p>',
+        footnote: 'No art. 487, a eficiência B2B pressupõe apropriação de crédito pelo inquilino PJ.',
+        rows: [
+          { name: 'PF PFAE Regular (3,15%)', isPF: true, porFora: true, pB2C: 990240, iva: 20160, iss: 0, pjEnc: 0, titular: 232404.24, comp: 4800, liquido: 626795.76, cB2B: 960000, efB2C: 63.30, efB2B: 65.29, payback: '—' },
+          { name: 'PF PFAE Art. 487 (3,65%)', isPF: true, porFora: true, pB2C: 995040, iva: 35040, iss: 0, pjEnc: 0, titular: 232404.24, comp: 4800, liquido: 616715.76, cB2B: 960000, efB2C: 61.98, efB2B: 64.24, payback: '—' },
+          { name: 'Holding Lucro Presumido', isPF: false, porFora: true, pB2C: 990240, iva: 20160, iss: 0, pjEnc: 86931.96, titular: 21592.79, comp: 10800, liquido: 744675.25, cB2B: 960000, efB2C: 75.20, efB2B: 77.57, payback: '3,16 anos' },
+          { name: 'Holding Lucro Real', isPF: false, porFora: true, pB2C: 990240, iva: 20160, iss: 0, pjEnc: 163670.23, titular: 0, comp: 18000, liquido: 682329.77, cB2B: 960000, efB2C: 68.91, efB2B: 71.08, payback: '6,70 anos' }
+        ]
+      }
+    ],
+    verdicts: [
+      { title: 'PF PFAE 413-8 (carteira limítrofe)', text: 'Em imóveis antigos com yield baixo (6%) e receita perto do gatilho, o ITBI de 3% torna a migração lenta (7,6 anos de payback).' },
+      { title: 'Holding Lucro Presumido (yield ≥ 8%)', text: 'Acima de R$ 450k–500k/ano, a diferença contra o IRPF de 27,5% paga o ITBI em cerca de 3 anos — e novas aquisições diretas na PJ evitam o ITBI.' },
+      { title: 'Trava de 3,65% (Art. 487)', text: 'Evitar no residencial (anula o redutor social). Útil apenas em contratos comerciais anteriores a 16/01/2025 com vigência além de 2030.' }
+    ]
+  },
+
+  rural: {
+    name: 'Produtor Rural',
+    shortVerdict: 'PF é competitiva: crédito presumido < R$ 3,6M e teto IRPF 20% acima.',
+    summary: 'É o único perfil em que a pessoa física (PRPF 412-0) vence com consistência. Abaixo de R$ 3,6M, o produtor decide entre crédito presumido ou opção voluntária pelo 412-0; acima disso, o teto de 20% do IRPF rural e a exclusão do IRPFM superam a PJ rural.',
+    ruleLine: 'Natureza 412-0 • IBS/CBS 4,20% (-60%) • Teto IRPF 20% e isenção de IRPFM',
+    defaultScenario: '5.1',
+    scenarios: [
+      {
+        id: '5.1',
+        label: 'Soja R$ 2,5M (< R$ 3,6M)',
+        revenue: 2500000,
+        rigidLoss: 0,
+        context: 'Margem de 40%: insumos agro R$ 1M (4,2%) + diesel/peças R$ 300k (10,5%) = R$ 73.500 de IVA recuperável.',
+        memory: '<p><strong>Equalização B2B na soja:</strong> A cerealista toma crédito presumido de R$ 63.740,16 do Não Contribuinte. Optando pelo 412-0 e equalizando o custo líquido do comprador, o produtor retém +R$ 10.773,57/ano.</p><p><strong>Troca de cultura ou CAPEX:</strong> No milho (Grupo 4), ficar Não Contribuinte ganha; em anos de compra de máquinas, optar pelo 412-0 gera crédito imediato de 10,5%.</p>',
+        footnote: 'A opção pelo regime regular (PRPF 412-0) abaixo de R$ 3,6M é irretratável para todo o ano-calendário.',
+        rows: [
+          { name: 'PRPF Não Contribuinte', isPF: true, porFora: false, pB2C: 2500000, iva: 73500, iss: 43458.33, pjEnc: 0, titular: 121744.24, comp: 8400, liquido: 752897.43, cB2B: 2436259.84, credAdq: 63740.16, efB2C: 30.12, efB2B: 30.90 },
+          { name: 'PRPF Optante (+4,2%)', isPF: true, porFora: true, pB2C: 2605000, iva: 31500, iss: 43458.33, pjEnc: 0, titular: 121744.24, comp: 12000, liquido: 822797.43, cB2B: 2500000, credAdq: 105000, efB2C: 31.59, efB2B: 32.91 },
+          { name: 'PRPF Optante (Equal. B2B)', isPF: true, porFora: true, pB2C: 2538582.76, iva: 28822.91, iss: 42350.32, pjEnc: 0, titular: 118238.53, comp: 12000, liquido: 763670.99, cB2B: 2436259.84, credAdq: 102322.91, efB2C: 30.08, efB2B: 31.35 }
+        ]
+      },
+      {
+        id: '5.2',
+        label: 'Soja R$ 6,0M (> R$ 3,6M)',
+        revenue: 6000000,
+        rigidLoss: 0,
+        context: 'Contribuinte obrigatório (margem 30%). LCDPR exigido na PF acima de R$ 4,8M.',
+        memory: '<p><strong>Reversão PF vs. PJ em 2027:</strong> A PF mantém teto de 20% na base do IRPF rural, exclusão da parcela isenta no IRPFM e Funrural menor (1,7383% vs. 2,38% na PJ), vencendo o Lucro Presumido por R$ 46.743,40/ano.</p>',
+        footnote: 'Acima de R$ 5M, a PJ no Lucro Presumido sofre acréscimo de 20% na presunção (LC 239/2026) e IRPFM de 10% sobre dividendos.',
+        rows: [
+          { name: 'PRPF 412-0 Obrigatório', isPF: true, porFora: true, pB2C: 6252000, iva: 75600, iss: 104300, pjEnc: 0, titular: 314244.24, comp: 15600, liquido: 1365855.76, cB2B: 6000000, efB2C: 21.85, efB2B: 22.76 },
+          { name: 'PJ Agro Lucro Presumido', isPF: false, porFora: true, pB2C: 6252000, iva: 75600, iss: 149283.96, pjEnc: 166780, titular: 146823.68, comp: 18000, liquido: 1319112.36, cB2B: 6000000, efB2C: 21.10, efB2B: 21.99 },
+          { name: 'PJ Agro Lucro Real', isPF: false, porFora: true, pB2C: 6252000, iva: 75600, iss: 149283.96, pjEnc: 520714.27, titular: 16199.53, comp: 30000, liquido: 1083802.24, cB2B: 6000000, efB2C: 17.34, efB2B: 18.06 }
+        ]
+      }
+    ],
+    verdicts: [
+      { title: 'Não Contribuinte (< R$ 3,6M)', text: 'Ideal em culturas com crédito presumido alto (milho, trigo, feijão, cana, aves e suínos) quando não há investimento pesado em máquinas.' },
+      { title: 'Optante PRPF 412-0 (< R$ 3,6M)', text: 'Vantajoso em anos de CAPEX relevante (crédito de 10,5%), culturas de crédito presumido baixo (café arábica, leite, integrados) e frete TAC.' },
+      { title: 'Acima de R$ 3,6M: PRPF 412-0', text: 'Retém +R$ 46,7k/ano sobre a PJ no Lucro Presumido graças ao teto de 20% do IRPF rural e isenção do IRPFM.' }
+    ]
+  }
+};
+
+const cropGroups = [
+  { id: 'grupo1', label: 'Grupo 1 — Café arábica, leite cru, banana, uva', cbs: 0.0232, ibs: 0.00022 },
+  { id: 'grupo2', label: 'Grupo 2 — Soja em grão, laranja, maçã, alho', cbs: 0.0259, ibs: 0.00025 },
+  { id: 'grupo3', label: 'Grupo 3 — Trigo, feijão, cana, café conilon', cbs: 0.0436, ibs: 0.00040 },
+  { id: 'grupo4', label: 'Grupo 4 — Milho, arroz, tomate, aves e suínos', cbs: 0.0408, ibs: 0.00038 },
+  { id: 'integrado', label: 'Produtor integrado — Todos os bens e serviços', cbs: 0.0158, ibs: 0.00015 },
+  { id: 'geral', label: 'Percentual geral — Demais bens e serviços', cbs: 0.0312, ibs: 0.00029 }
+];
+
+const upfList = [
+  { label: 'Base 2026', unit: 200.00, mult: 2000.00, pImpR: 1000.00, pImpP: 800.00, parImpR: 1200.00, parImpP: 1000.00, pPosR: 1400.00, pPosP: 1200.00, parPosR: 1600.00, parPosP: 1400.00 },
+  { label: 'IPCA Jan–Nov (+4,47%)', unit: 208.94, mult: 2089.40, pImpR: 1044.70, pImpP: 835.76, parImpR: 1253.64, parImpP: 1044.70, pPosR: 1462.58, pPosP: 1253.64, parPosR: 1671.52, parPosP: 1462.58 },
+  { label: 'IPCA 12m (+4,82%)', unit: 209.63, mult: 2096.30, pImpR: 1048.15, pImpP: 838.52, parImpR: 1257.78, parImpP: 1048.15, pPosR: 1467.41, pPosP: 1257.78, parPosR: 1677.04, parPosP: 1467.41 },
+  { label: 'Focus (+5,18%)', unit: 210.36, mult: 2103.60, pImpR: 1051.80, pImpP: 841.44, parImpR: 1262.16, parImpP: 1051.80, pPosR: 1472.52, pPosP: 1262.16, parPosR: 1682.88, parPosP: 1472.52 }
+];
+
+const pnctList = [
+  { num: '1', title: 'Adesão automática', text: 'Todos os contribuintes entram automaticamente no PNCT durante 2027 (Ato Conjunto RFB/CGIBS 9/2026), sem necessidade de requerimento prévio.' },
+  { num: '2', title: 'Lacuna normativa', text: 'Protege contra penalidades acessórias em pontos ainda sem regulamentação clara, como serviço profissional isolado ou emissão 413-8 na locação.' },
+  { num: '3', title: 'Boa-fé objetiva', text: 'Exige cinco requisitos: boa-fé, fundamentação técnica coerente, ausência de dolo ou omissão deliberada e colaboração com o Fisco.' },
+  { num: '4', title: 'Registro prévio', text: 'A interpretação adotada deve ser formalizada por manifestação técnica antes de eventual fiscalização, com atendimento aos alertas de autorregularização.' },
+  { num: '5', title: 'Limites', text: 'Não dispensa o tributo principal nem acoberta descumprimento de obrigações já inequívocas, como omitir nota em atividade habitual.' }
+];
+
+const paramsList = [
+  { p: 'Alíquota padrão 2027', v: 'CBS 10,40% + IBS 0,10% = 10,50%', s: 'Confirmada', r: 'Res. Senado 61/2026; LC 214/2025' },
+  { p: 'Reduções setoriais 2027', v: 'Saúde/Agro -60% (4,20%); Advocacia -30% (7,35%); Locação -70% (3,15%)', s: 'Confirmada', r: 'LC 214/2025, arts. 127–138 e 261' },
+  { p: 'Teto IBS/CBS em 2033', v: '26,50% (teto legal) e 28,00% (cenário de sensibilidade)', s: 'Projeção', r: 'Cartilha MF / LC 214/2025' },
+  { p: 'Simples Nacional 2027', v: 'Anexos III, IV e V com partilha CBS/IBS substituindo PIS/Cofins', s: 'Confirmada', r: 'Res. CGSN 196/2026' },
+  { p: 'IRPF 2027', v: 'Isenção até R$ 5 mil/mês (R$ 60 mil/ano); desconto simplificado R$ 17.640', s: 'Confirmada', r: 'Lei 15.270/2025' },
+  { p: 'Dividendos e IRPFM', v: 'IRRF 10% > R$ 50k/mês/PJ; IRPFM 0–10% entre R$ 600k e R$ 1,2M', s: 'Confirmada', r: 'Lei 15.270/2025, arts. 6º-A, 16-A e 16-B' },
+  { p: 'LP > R$ 5M e Funrural', v: '+20% na presunção (LC 239/2026); Funrural PF 1,7383% e PJ 2,38%', s: 'Confirmada*', r: 'LC 239/2026 (ADIs pendentes STF)' },
+  { p: 'Crédito presumido rural e TAC', v: 'Rural: 1,58%–4,36% CBS; TAC: 4,48% CBS e 0,054% IBS', s: 'Confirmada', r: 'Portarias MF/CGIBS 16 e 17/2026' },
+  { p: 'Teto MEI e Nano 2027', v: 'Cenário A: R$ 110k/55k; Cenário B: R$ 81k/40,5k', s: 'Condicionada', r: 'LC 238/2026; LOA 2027 (PLN 24/2026)' },
+  { p: 'Salário mínimo e teto INSS', v: 'SM R$ 1.743,00; Teto RGPS R$ 8.890,00', s: 'Estimativa', r: 'INPC 12m nov/26 + PIB 2025' },
+  { p: 'Correção IPCA 2027', v: 'Locação ~R$ 261,2k; Redutor R$ 653,05; UPF R$ 200–210,36', s: 'Estimativa', r: 'Ato Conjunto RFB/CGIBS 13/2026' },
+  { p: 'Honorários e compliance', v: 'PFAE R$ 4,2k–5,4k; Simples R$ 4,8k–8,4k; LP R$ 9,6k–18k; LR R$ 18k–30k', s: 'Estimativa', r: 'Benchmarks de mercado 2026–2027' },
+  { p: 'Fluxo 413-8 locação / isolado', v: 'Sem nota técnica específica 413-8 nem definição de serviço isolado', s: 'Lacuna', r: 'Ato Conjunto 12/2026; ATCs 1–17/2026' }
+];
+
+const auditList = [
+  { t: 'Anexo XI Res. CGSN 140/2018', s: 'Confirmado', d: 'Mantém vedação a medicina e advocacia e inclusão de motorista e motoboy.' },
+  { t: 'Ato Conjunto RFB/CGIBS 6/2026', s: 'Confirmado', d: 'Dispensa nanoempreendedor de CNPJ e DF-e até 31/12/2028 (DOU Extra 29/08/2026).' },
+  { t: 'Ato Conjunto RFB/CGIBS 8/2026', s: 'Confirmado', d: 'Dispensa PRPF e TAC não contribuintes em 2027–2028 (DOU Extra 18/11/2026).' },
+  { t: 'ADE Cocad 96/2026', s: 'Confirmado', d: 'Institui a natureza jurídica 413-8 para pessoa física (DOU 30/11/2026).' },
+  { t: 'Resolução CGIBS 23/2026', s: 'Confirmado', d: 'Preserva PF no art. 105 e exige DF-e em até 5 dias nos pagamentos antecipados.' },
+  { t: 'App PFAE v2 e Guia > v1.2', s: 'Em aberto', d: 'Baixa cadastral, comprovantes específicos e TAC previstos para o 1º trimestre de 2027.' },
+  { t: 'Decreto 13.140/2026 no IBS', s: 'Em aberto', d: 'CBS dispensou nanoempreendedor sem prazo final; no IBS depende do CGIBS a partir de 2029.' },
+  { t: 'NFS-e de locação PF (413-8)', s: 'Parcial', d: 'Ato 12/2026 definiu NFS-e via DPS no pagamento, mas falta nota técnica para o código 413-8.' },
+  { t: 'Serviço profissional isolado', s: 'Em aberto', d: 'Sem critério normativo objetivo sobre habitualidade; recomendar proteção via PNCT 2027.' },
+  { t: 'LOA 2027 (PLN 24/2026)', s: 'Pendente', d: 'Aprovada no Congresso em 17/12/2026, aguardando sanção para definir Cenário A vs. B.' },
+  { t: 'Tabela IPCA jan/2027', s: 'Pendente', d: 'Regra definida no Ato 13/2026; primeira tabela oficial sai no último dia útil de dez/2026.' },
+  { t: 'Recolhimento transitório 2027', s: 'Confirmado', d: 'Ato Conjunto 15/2026 postergou vencimentos definitivos de jan–out/2027.' }
+];
+
+const sourcesGroups = [
+  {
+    name: 'Legislação Federal',
+    items: [
+      { n: 'LC 214/2025 (compilada com LC 227/2026)', u: 'https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm' },
+      { n: 'LC 238/2026 (limites MEI e cláusula LOA 2027–2029)', u: 'https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm' },
+      { n: 'Decreto 12.955/2026 (Regulamento da CBS)', u: 'https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm' },
+      { n: 'Decreto 13.075/2026 (início 1º/01/2027 PF e PRPF)', u: 'https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13075.htm' },
+      { n: 'Senado Federal — Resolução 61/2026 (CBS 2027)', u: 'https://www25.senado.leg.br/web/atividade/materias/-/materia/176876' },
+      { n: 'Congresso Nacional — LOA 2027 (PLN 24/2026)', u: 'https://www.congressonacional.leg.br/web/orcamento/acompanhe/orcamento-anual/-/loa/2027' }
+    ]
+  },
+  {
+    name: 'CGIBS, Receita Federal e Ministério da Fazenda',
+    items: [
+      { n: 'Resoluções CGIBS (nº 6, 13, 23 e 24/2026)', u: 'https://cgibs.gov.br/resolucoes' },
+      { n: 'Portarias Conjuntas MF/CGIBS nº 16 e 17/2026', u: 'https://www.cgibs.gov.br/portarias-conjuntas' },
+      { n: 'Ato Conjunto 9/2026 — PNCT 2027', u: 'https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria/ato-conjunto-rfb-cgibs-9-01-12-docx.pdf' },
+      { n: 'Guia CNPJ para Pessoas Físicas v1.2 (RFB)', u: 'https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-da-pessoa-fisica/cnpj_para_pessoas_fisicas_guia_perguntas_respostas_1.2.pdf' },
+      { n: 'Cartilha Oficial da CBS (Ministério da Fazenda)', u: 'https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/' },
+      { n: 'Simples Nacional — Anexo XI Res. CGSN 140/2018', u: 'https://www8.receita.fazenda.gov.br/simplesnacional/arquivos/manual/anexo_xi.pdf' }
+    ]
+  }
+];
+
+// ==================== NAVEGAÇÃO PRINCIPAL ====================
+function navigate(viewId) {
+  state.view = viewId;
+  document.querySelectorAll('.view-section').forEach(sec => {
+    sec.classList.toggle('hidden', sec.id !== 'view-' + viewId);
+  });
+  document.querySelectorAll('.nav-link').forEach(btn => {
+    const active = btn.getAttribute('data-nav') === viewId;
+    btn.className = active
+      ? 'nav-link px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-ink text-white transition-colors'
+      : 'nav-link px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-body hover:bg-sand transition-colors';
+  });
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+
+  requestAnimationFrame(() => {
+    if (viewId === 'inicio') renderTrajectory();
+    if (viewId === 'profissoes') renderProfession();
+    if (viewId === 'multas') renderPenaltyView();
+    if (viewId === 'notas') renderNotes();
+  });
+}
+
+// ==================== VIEW 1: INÍCIO ====================
+function renderHomeGrid() {
+  const el = document.getElementById('home-prof-grid');
+  if (!el) return;
+  el.innerHTML = profOrder.map(key => {
+    const p = profiles[key];
+    return `
+      <button type="button" onclick="openProfession('${key}')" class="prof-card group text-left bg-white border border-line hover:border-petrol rounded-2xl overflow-hidden transition-all duration-300 hover:shadow-md flex flex-col">
+        <div class="w-full aspect-[16/10] sm:aspect-[4/5] bg-sand overflow-hidden relative">
+          ${renderPhotoTag(key, 'prof-photo')}
+        </div>
+        <div class="p-4 flex-1 flex flex-col justify-between gap-2 border-t border-line/70">
+          <h2 class="font-serif font-bold text-lg text-ink group-hover:text-petrol transition-colors leading-snug">${p.name}</h2>
+          <p class="text-xs text-body leading-relaxed">${p.shortVerdict}</p>
+        </div>
+      </button>
+    `;
+  }).join('');
+}
+
+function openProfession(key, scenarioId, metric) {
+  state.prof = key;
+  state.scenario = scenarioId || profiles[key].defaultScenario;
+  if (metric) state.metric = metric;
+  state.rigid = false;
+  state.subTab = 'comparativo';
+  navigate('profissoes');
+}
+
+function handleWizardProf() {
+  const p = document.getElementById('wiz-prof').value;
+  const tierSel = document.getElementById('wiz-tier');
+  tierSel.innerHTML = profiles[p].scenarios.map(s => `<option value="${s.id}">${s.label}</option>`).join('');
+  setWizardMarket(state.wizMarket);
+}
+
+function setWizardMarket(m) {
+  state.wizMarket = m;
+  const b2c = document.getElementById('wiz-b2c');
+  const b2b = document.getElementById('wiz-b2b');
+  if (b2c && b2b) {
+    b2c.className = m === 'b2c'
+      ? 'py-2 px-3 rounded-xl text-xs font-medium border bg-petrol text-white border-petrol transition-colors'
+      : 'py-2 px-3 rounded-xl text-xs font-medium border bg-paper text-body border-line hover:bg-sand transition-colors';
+    b2b.className = m === 'b2b'
+      ? 'py-2 px-3 rounded-xl text-xs font-medium border bg-petrol text-white border-petrol transition-colors'
+      : 'py-2 px-3 rounded-xl text-xs font-medium border bg-paper text-body border-line hover:bg-sand transition-colors';
+  }
+  renderWizardResult();
+}
+
+function renderWizardResult() {
+  const p = document.getElementById('wiz-prof').value;
+  const t = document.getElementById('wiz-tier').value;
+  const m = state.wizMarket;
+  const sc = profiles[p].scenarios.find(s => s.id === t) || profiles[p].scenarios[0];
+
+  const key = m === 'b2b' ? 'efB2B' : 'efB2C';
+  const eligible = sc.rows.filter(r => r.eligA !== false);
+  const sorted = [...eligible].sort((a, b) => b[key] - a[key]);
+  const best = sorted[0];
+  const pf = sc.rows.find(r => r.isPF);
+  const diff = best && pf ? best.liquido - pf.liquido : 0;
+
+  let summaryLine = diff > 100
+    ? `Rende ${brl(diff)}/ano a mais que a PF de referência (${pct(best[key])} de eficiência ${m.toUpperCase()}).`
+    : `A própria pessoa física é competitiva neste recorte (${pct(best[key])} de eficiência ${m.toUpperCase()}).`;
+
+  if (p === 'locador' && t === '4.1') {
+    summaryLine = 'Holding LP gera +R$ 19.334/ano, mas o ITBI (R$ 147 mil) exige 7,60 anos de payback; PFAE tende a resistir.';
+  } else if (p === 'motorista' && t === '3.2') {
+    summaryLine = 'Zona crítica da LOA 2027: Nano 11% vence no Cenário A (teto R$ 220k); Simples III assume no Cenário B (teto R$ 162k).';
+  }
+
+  document.getElementById('wiz-output').innerHTML = `
+    <div>
+      <span class="text-xs text-muted">Arranjo mais eficiente</span>
+      <p class="font-serif font-bold text-lg text-petrol mt-0.5">${best.name}</p>
+      <p class="text-xs text-body mt-1 leading-relaxed">${summaryLine}</p>
+    </div>
+    <button type="button" onclick="openProfession('${p}', '${t}', '${m === 'b2b' ? 'efB2B' : 'liquido'}')" class="w-full py-2.5 px-4 rounded-xl bg-ink hover:bg-petrol text-white text-xs font-medium transition-colors">
+      Abrir simulação completa &rarr;
+    </button>
+  `;
+}
+
+function setCeiling(val) {
+  state.ceiling = val;
+  const b1 = document.getElementById('ceil-265');
+  const b2 = document.getElementById('ceil-280');
+  if (b1 && b2) {
+    b1.className = val === 26.5 ? 'px-2.5 py-1 rounded-md font-medium bg-ink text-white transition-colors' : 'px-2.5 py-1 rounded-md font-medium text-body hover:text-ink transition-colors';
+    b2.className = val === 28.0 ? 'px-2.5 py-1 rounded-md font-medium bg-ink text-white transition-colors' : 'px-2.5 py-1 rounded-md font-medium text-body hover:text-ink transition-colors';
+  }
+  renderTrajectory();
+}
+
+function renderTrajectory() {
+  const cv = document.getElementById('trajectoryChart');
+  if (!cv || !hasChartLib()) return;
+  killChart('trajectory');
+
+  const c = state.ceiling;
+  const ibsFull = c - 10.4;
+  const years = ['2027', '2028', '2029', '2030', '2031', '2032', '2033'];
+  const std = [10.5, 10.5, 10.4 + ibsFull * 0.1, 10.4 + ibsFull * 0.2, 10.4 + ibsFull * 0.3, 10.4 + ibsFull * 0.4, c].map(n => Number(n.toFixed(2)));
+  const dash = ctx => ctx.p0DataIndex >= 1 ? [5, 4] : undefined;
+
+  charts.trajectory = new Chart(cv.getContext('2d'), {
+    type: 'line',
+    data: {
+      labels: years,
+      datasets: [
+        { label: 'Padrão (cheia)', data: std, borderColor: '#1A2229', backgroundColor: '#1A2229', borderWidth: 2.2, pointRadius: 3, tension: 0.15, segment: { borderDash: dash } },
+        { label: 'Advocacia (-30%)', data: std.map(v => Number((v * 0.7).toFixed(2))), borderColor: '#B55239', backgroundColor: '#B55239', borderWidth: 2.2, pointRadius: 3, tension: 0.15, segment: { borderDash: dash } },
+        { label: 'Saúde e Agro (-60%)', data: std.map(v => Number((v * 0.4).toFixed(2))), borderColor: '#1E4E5F', backgroundColor: '#1E4E5F', borderWidth: 2.2, pointRadius: 3, tension: 0.15, segment: { borderDash: dash } },
+        { label: 'Locação (-70%)', data: std.map(v => Number((v * 0.3).toFixed(2))), borderColor: '#A37A2C', backgroundColor: '#A37A2C', borderWidth: 2.2, pointRadius: 3, tension: 0.15, segment: { borderDash: dash } }
+      ]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      interaction: { mode: 'index', intersect: false },
+      plugins: {
+        legend: { position: 'bottom', labels: { usePointStyle: true, boxWidth: 7, padding: 14, font: { family: 'Inter', size: 11 } } },
+        tooltip: { backgroundColor: '#1A2229', padding: 10, callbacks: { label: ctx => `${ctx.dataset.label}: ${pct(ctx.parsed.y)}` } }
+      },
+      scales: {
+        y: { beginAtZero: true, suggestedMax: 30, grid: { color: '#ECE8DF' }, ticks: { callback: v => v + '%', font: { size: 11 }, color: '#737D87' } },
+        x: { grid: { display: false }, ticks: { font: { size: 11 }, color: '#4A5560' } }
+      }
+    }
+  });
+}
+
+// ==================== VIEW 2: PROFISSÕES ====================
+function stepProfile(delta) {
+  const idx = profOrder.indexOf(state.prof);
+  const next = profOrder[(idx + delta + profOrder.length) % profOrder.length];
+  openProfession(next);
+}
+
+function setScenario(id) {
+  state.scenario = id;
+  state.rigid = false;
+  renderProfession();
+}
+
+function setMetric(m) {
+  state.metric = m;
+  renderProfession();
+}
+
+function setSubTab(tab) {
+  state.subTab = tab;
+  renderProfession();
+}
+
+function toggleRigid() {
+  state.rigid = !state.rigid;
+  renderProfession();
+}
+
+function setLoa(val) {
+  state.loa = val;
+  renderProfession();
+}
+
+function setDriverType(val) {
+  state.driverType = val;
+  renderProfession();
+}
+
+function toggleMemory() {
+  const box = document.getElementById('memory-box');
+  const btn = document.getElementById('btn-memory');
+  const hidden = box.classList.toggle('hidden');
+  btn.textContent = hidden ? 'Ver premissas do cálculo' : 'Ocultar premissas';
+}
+
+function computeRows(profKey, sc) {
+  return sc.rows.map(r => {
+    const row = { ...r };
+    if (profKey === 'motorista') {
+      row.eligible = state.loa === 'A' ? row.eligA : row.eligB;
+      if (sc.id === '3.2' && state.driverType === 'entregador') {
+        if (row.name === 'Nano (INSS Normal)') {
+          row.liquido = 83685.00; row.titular = 8100.00; row.efB2C = 46.49; row.efB2B = 46.49;
+        } else if (row.name === 'PF PFAE (413-8)') {
+          row.liquido = 86100.00; row.titular = 8100.00; row.efB2C = 43.29; row.efB2B = 45.99;
+        }
+      }
+    } else {
+      row.eligible = true;
+    }
+
+    if (state.rigid && sc.rigidLoss > 0 && row.porFora) {
+      row.liquidoAdj = Math.max(0, row.liquido - sc.rigidLoss);
+      row.pB2CAdj = sc.revenue;
+      row.efB2CAdj = (row.liquidoAdj / sc.revenue) * 100;
+    } else {
+      row.liquidoAdj = row.liquido;
+      row.pB2CAdj = row.pB2C;
+      row.efB2CAdj = row.efB2C;
+    }
+    return row;
+  });
+}
+
+function renderProfession() {
+  const k = state.prof;
+  const p = profiles[k];
+  const sc = p.scenarios.find(s => s.id === state.scenario) || p.scenarios[0];
+
+  // Strip superior de profissões
+  document.getElementById('prof-strip').innerHTML = profOrder.map(id => {
+    const active = id === k;
+    return `<button type="button" onclick="openProfession('${id}')" class="px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition-colors ${active ? 'bg-petrol text-white' : 'text-body hover:bg-sand'}">${profiles[id].name}</button>`;
+  }).join('');
+
+  // Hero com fotografia editorial em tela cheia na coluna esquerda
+  document.getElementById('prof-hero-art').innerHTML = renderPhotoTag(k, 'absolute inset-0');
+  document.getElementById('prof-title').textContent = p.name;
+  document.getElementById('prof-summary').textContent = p.summary;
+  document.getElementById('prof-rule-line').textContent = p.ruleLine;
+
+  // Cenários
+  document.getElementById('scenario-controls').innerHTML = p.scenarios.map(s => {
+    const active = s.id === sc.id;
+    return `<button type="button" onclick="setScenario('${s.id}')" class="px-3 py-1.5 rounded-lg text-xs font-medium border transition-colors ${active ? 'bg-ink text-white border-ink' : 'bg-paper text-body border-line hover:bg-sand'}">${s.label}</button>`;
+  }).join('');
+
+  // Métricas
+  document.querySelectorAll('.m-btn').forEach(btn => {
+    const active = btn.getAttribute('data-m') === state.metric;
+    btn.className = active
+      ? 'm-btn px-2.5 py-1 rounded-md font-medium bg-petrol text-white transition-colors'
+      : 'm-btn px-2.5 py-1 rounded-md font-medium text-body hover:text-ink transition-colors';
+  });
+
+  // Controles contextuais
+  let ctxHtml = '';
+  if (sc.rigidLoss > 0) {
+    ctxHtml += `<button type="button" onclick="toggleRigid()" class="px-3 py-1.5 rounded-lg text-xs font-medium border transition-colors ${state.rigid ? 'bg-terra text-white border-terra' : 'bg-white text-terra border-terra/40 hover:bg-terraSoft'}">${state.rigid ? 'Preço B2C rígido: ativo' : 'Testar preço B2C rígido'}</button>`;
+  }
+  if (k === 'motorista') {
+    ctxHtml += `
+      <div class="inline-flex rounded-lg bg-sand p-0.5 border border-line text-xs">
+        <button type="button" onclick="setLoa('A')" class="px-2.5 py-1 rounded-md font-medium ${state.loa === 'A' ? 'bg-ochre text-white' : 'text-body'}">LOA A (110k/220k)</button>
+        <button type="button" onclick="setLoa('B')" class="px-2.5 py-1 rounded-md font-medium ${state.loa === 'B' ? 'bg-terra text-white' : 'text-body'}">LOA B (81k/162k)</button>
+      </div>`;
+    if (sc.id === '3.2') {
+      ctxHtml += `
+        <div class="inline-flex rounded-lg bg-sand p-0.5 border border-line text-xs">
+          <button type="button" onclick="setDriverType('passageiros')" class="px-2.5 py-1 rounded-md font-medium ${state.driverType === 'passageiros' ? 'bg-ink text-white' : 'text-body'}">Passageiros</button>
+          <button type="button" onclick="setDriverType('entregador')" class="px-2.5 py-1 rounded-md font-medium ${state.driverType === 'entregador' ? 'bg-ink text-white' : 'text-body'}">Entregador</button>
+        </div>`;
+    }
+  }
+  document.getElementById('contextual-controls').innerHTML = ctxHtml;
+
+  const rigidEl = document.getElementById('rigid-note');
+  if (state.rigid && sc.rigidLoss > 0) {
+    rigidEl.classList.remove('hidden');
+    rigidEl.textContent = sc.rigidNote;
+  } else {
+    rigidEl.classList.add('hidden');
+  }
+
+  // Cálculos e 3 indicadores
+  const rows = computeRows(k, sc);
+  const elig = rows.filter(r => r.eligible);
+  const mKey = state.metric === 'liquido' ? 'liquidoAdj' : state.metric === 'efB2C' ? 'efB2CAdj' : 'efB2B';
+  const sorted = [...elig].sort((a, b) => b[mKey] - a[mKey]);
+  const leader = sorted[0];
+  const pfRef = rows.find(r => r.isPF);
+
+  let diffText = '—';
+  let diffSub = '';
+  if (leader && pfRef) {
+    if (leader.name === pfRef.name) {
+      diffText = 'PF lidera';
+      const second = sorted[1];
+      diffSub = second ? `+${state.metric === 'liquido' ? brl(leader.liquidoAdj - second.liquidoAdj) : (leader[mKey] - second[mKey]).toFixed(2).replace('.', ',') + ' p.p.'} sobre o 2º` : '';
+    } else {
+      const d = leader[mKey] - pfRef[mKey];
+      diffText = state.metric === 'liquido' ? '+' + brl(d) : '+' + d.toFixed(2).replace('.', ',') + ' p.p.';
+      diffSub = `frente a ${pfRef.name}`;
+    }
+  }
+
+  let thirdLabel = 'Custo B2B na PF';
+  let thirdVal = pfRef ? brl(pfRef.cB2B, 0) : '—';
+  let thirdSub = leader ? `No líder: ${brl(leader.cB2B, 0)}` : '';
+  if (k === 'locador') {
+    thirdLabel = 'Payback do ITBI (Holding LP)';
+    const lp = rows.find(r => r.name.includes('Lucro Presumido'));
+    thirdVal = lp ? lp.payback : '—';
+    thirdSub = sc.id === '4.1' ? 'ITBI + escrituras: R$ 147 mil' : 'ITBI + escrituras: R$ 372 mil';
+  } else if (k === 'rural' && sc.id === '5.1') {
+    thirdLabel = 'Crédito ao comprador';
+    thirdVal = brl(leader.credAdq || 0, 0);
+    thirdSub = 'Não contribuinte: R$ 63.740';
+  } else if (k === 'motorista' && sc.id === '3.2') {
+    thirdLabel = 'Teto bruto Nano (LOA ' + state.loa + ')';
+    thirdVal = state.loa === 'A' ? 'R$ 220 mil' : 'R$ 162 mil';
+    thirdSub = state.loa === 'A' ? 'Dispensado em R$ 180k' : 'Obrigatório em R$ 180k';
+  }
+
+  document.getElementById('prof-metrics').innerHTML = `
+    <div class="bg-white border border-line rounded-2xl p-5">
+      <span class="text-xs text-muted">Arranjo líder</span>
+      <p class="font-serif font-bold text-lg text-ink mt-1">${leader ? leader.name : '—'}</p>
+      <p class="text-sm font-medium text-petrol mt-0.5 tabular">${leader ? (state.metric === 'liquido' ? brl(leader.liquidoAdj) + '/ano' : pct(leader[mKey])) : '—'}</p>
+    </div>
+    <div class="bg-white border border-line rounded-2xl p-5">
+      <span class="text-xs text-muted">Diferença vs. PF</span>
+      <p class="font-serif font-bold text-lg text-ink mt-1 tabular">${diffText}</p>
+      <p class="text-xs text-muted mt-0.5">${diffSub}</p>
+    </div>
+    <div class="bg-white border border-line rounded-2xl p-5">
+      <span class="text-xs text-muted">${thirdLabel}</span>
+      <p class="font-serif font-bold text-lg text-ink mt-1 tabular">${thirdVal}</p>
+      <p class="text-xs text-muted mt-0.5">${thirdSub}</p>
+    </div>
+  `;
+
+  // Abas internas
+  document.querySelectorAll('.sub-tab').forEach(btn => {
+    const active = btn.getAttribute('data-sub') === state.subTab;
+    btn.className = active
+      ? 'sub-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-ink text-white whitespace-nowrap transition-colors'
+      : 'sub-tab px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-body hover:bg-sand whitespace-nowrap transition-colors';
+  });
+  ['comparativo', 'tributos', 'destaque', 'tabela'].forEach(t => {
+    document.getElementById('panel-' + t).classList.toggle('hidden', t !== state.subTab);
+  });
+
+  if (state.subTab === 'comparativo') {
+    renderCompareChart(elig, mKey, leader ? leader.name : '');
+    document.getElementById('verdict-grid').innerHTML = p.verdicts.map(v => `
+      <div class="space-y-1">
+        <h3 class="font-semibold text-sm text-ink">${v.title}</h3>
+        <p class="text-xs text-body leading-relaxed">${v.text}</p>
+      </div>
+    `).join('');
+  } else if (state.subTab === 'tributos') {
+    renderBreakdownChart(k, sc, elig);
+  } else if (state.subTab === 'destaque') {
+    renderSpecialPanel(k, sc);
+  } else if (state.subTab === 'tabela') {
+    renderDataTable(k, sc, rows, leader ? leader.name : '');
+  }
+}
+
+function renderCompareChart(elig, mKey, leaderName) {
+  const cv = document.getElementById('compareChart');
+  if (!cv || !hasChartLib()) return;
+  killChart('compare');
+  charts.compare = new Chart(cv.getContext('2d'), {
+    type: 'bar',
+    data: {
+      labels: elig.map(r => r.name),
+      datasets: [{
+        data: elig.map(r => Number(r[mKey].toFixed(2))),
+        backgroundColor: elig.map(r => r.name === leaderName ? '#1E4E5F' : r.isPF ? '#B55239' : '#A9B2BA'),
+        borderRadius: 6,
+        barPercentage: 0.68
+      }]
+    },
+    options: {
+      indexAxis: 'y',
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: { display: false },
+        tooltip: { backgroundColor: '#1A2229', padding: 10, callbacks: { label: c => state.metric === 'liquido' ? brl(c.parsed.x) : pct(c.parsed.x) } }
+      },
+      scales: {
+        x: { beginAtZero: true, grid: { color: '#ECE8DF' }, ticks: { callback: v => state.metric === 'liquido' ? brlShort(v) : v + '%', font: { size: 11 }, color: '#737D87' } },
+        y: { grid: { display: false }, ticks: { font: { size: 11 }, color: '#1A2229' } }
+      }
+    }
+  });
+}
+
+function renderBreakdownChart(k, sc, elig) {
+  const cv = document.getElementById('breakdownChart');
+  if (!cv || !hasChartLib()) return;
+  killChart('breakdown');
+  const tax2 = k === 'rural' ? 'Funrural / INSS' : k === 'motorista' ? 'DAS / ISS' : 'ISS';
+  charts.breakdown = new Chart(cv.getContext('2d'), {
+    type: 'bar',
+    data: {
+      labels: elig.map(r => r.name),
+      datasets: [
+        { label: 'IVA líquido', data: elig.map(r => r.iva), backgroundColor: '#1E4E5F', borderRadius: 2 },
+        { label: tax2, data: elig.map(r => r.iss), backgroundColor: '#4A7C77', borderRadius: 2 },
+        { label: 'IRPJ / CSLL / Encargos', data: elig.map(r => r.pjEnc), backgroundColor: '#A37A2C', borderRadius: 2 },
+        { label: 'INSS + IRPF + IRPFM', data: elig.map(r => r.titular), backgroundColor: '#B55239', borderRadius: 2 },
+        { label: 'Compliance', data: elig.map(r => r.comp), backgroundColor: '#A9B2BA', borderRadius: 2 }
+      ]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: { position: 'bottom', labels: { usePointStyle: true, boxWidth: 7, font: { size: 11 } } },
+        tooltip: { backgroundColor: '#1A2229', padding: 10, callbacks: { label: c => `${c.dataset.label}: ${brl(c.parsed.y)}` } }
+      },
+      scales: {
+        x: { stacked: true, grid: { display: false }, ticks: { font: { size: 10.5 }, color: '#1A2229' } },
+        y: { stacked: true, beginAtZero: true, grid: { color: '#ECE8DF' }, ticks: { callback: v => brlShort(v), font: { size: 11 }, color: '#737D87' } }
+      }
+    }
+  });
+}
+
+function renderSpecialPanel(k, sc) {
+  const box = document.getElementById('panel-destaque');
+  killChart('special');
+
+  if (k === 'medicina' || k === 'advocacia') {
+    box.innerHTML = `
+      <div class="space-y-4">
+        <p class="text-sm text-body leading-relaxed">Em R$ 1,2 milhão/ano, o Fator R (28% de folha + pró-labore) eleva o IRPF do médico no Anexo III e desloca a liderança para o Lucro Presumido. Na advocacia, o Anexo IV dispensa Fator R e mantém o Simples na frente.</p>
+        <div class="chart-box"><canvas id="specialChart"></canvas></div>
+      </div>`;
+    if (!hasChartLib()) return;
+    charts.special = new Chart(document.getElementById('specialChart').getContext('2d'), {
+      type: 'bar',
+      data: {
+        labels: ['PF PFAE', 'Simples Padrão', 'Simples Híbrido', 'Lucro Presumido', 'LP Equip. / SUP'],
+        datasets: [
+          { label: 'Medicina (Ef. B2B %)', data: [39.24, 48.78, 50.99, 52.42, 58.19], backgroundColor: '#1E4E5F', borderRadius: 5 },
+          { label: 'Advocacia (Ef. B2B %)', data: [44.49, 62.50, 63.74, 59.99, 62.35], backgroundColor: '#A37A2C', borderRadius: 5 }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { position: 'bottom', labels: { usePointStyle: true, font: { size: 11 } } },
+          tooltip: { backgroundColor: '#1A2229', callbacks: { label: c => `${c.dataset.label}: ${pct(c.parsed.y)}` } }
+        },
+        scales: {
+          y: { beginAtZero: true, max: 75, grid: { color: '#ECE8DF' }, ticks: { callback: v => v + '%', font: { size: 11 } } },
+          x: { grid: { display: false }, ticks: { font: { size: 11 } } }
+        }
+      }
+    });
+  } else if (k === 'motorista') {
+    const isA = state.loa === 'A';
+    box.innerHTML = `
+      <div class="space-y-5">
+        <p class="text-sm text-body leading-relaxed">Régua de receita bruta anual no <strong>Cenário ${isA ? 'A (LOA confirmada)' : 'B (sem renúncia na LOA)'}</strong>. Entre R$ 162 mil e R$ 220 mil está a zona crítica que define se o motorista permanece dispensado de CNPJ ou entra no regime regular.</p>
+        <div class="h-11 rounded-xl overflow-hidden flex text-xs font-medium border border-line">
+          <div style="width:${isA ? '42%' : '31%'}" class="bg-petrol text-white flex items-center justify-center px-2 text-center">MEI (&le; ${isA ? '110k' : '81k'})</div>
+          <div style="width:${isA ? '42%' : '31%'}" class="bg-ochre text-white flex items-center justify-center px-2 text-center">Nano (&le; ${isA ? '220k' : '162k'})</div>
+          <div style="width:${isA ? '16%' : '38%'}" class="bg-terra text-white flex items-center justify-center px-2 text-center">Contribuinte</div>
+        </div>
+        <p class="text-xs text-body leading-relaxed">Para entregadores e motoboys (tributação de 10% no IRPF), o imposto de renda zera em R$ 180 mil/ano — retendo R$ 83.685 no Nano (Cenário A) e R$ 86.100 na PFAE com repasse (Cenário B).</p>
+      </div>`;
+  } else if (k === 'locador') {
+    const is41 = sc.id === '4.1';
+    const itbi = is41 ? 147000 : 372000;
+    const lpS = is41 ? 19334.28 : 117879.49;
+    const lrS = is41 ? 12398.09 : 55534.01;
+    const yrs = Array.from({ length: 13 }, (_, i) => 'Ano ' + i);
+    box.innerHTML = `
+      <div class="space-y-4">
+        <p class="text-sm text-body leading-relaxed">Fluxo acumulado da migração para holding frente à PFAE 413-8. O cruzamento da linha zero marca o payback simples do ITBI: <strong>${is41 ? '7,60 anos' : '3,16 anos'} no Lucro Presumido</strong> e <strong>${is41 ? '11,86 anos' : '6,70 anos'} no Lucro Real</strong>.</p>
+        <div class="chart-box"><canvas id="specialChart"></canvas></div>
+      </div>`;
+    if (!hasChartLib()) return;
+    charts.special = new Chart(document.getElementById('specialChart').getContext('2d'), {
+      type: 'line',
+      data: {
+        labels: yrs,
+        datasets: [
+          { label: 'Holding LP vs. PFAE', data: yrs.map((_, i) => Math.round(-itbi + lpS * i)), borderColor: '#1E4E5F', backgroundColor: '#1E4E5F', borderWidth: 2.2, pointRadius: 2.5 },
+          { label: 'Holding LR vs. PFAE', data: yrs.map((_, i) => Math.round(-itbi + lrS * i)), borderColor: '#A37A2C', backgroundColor: '#A37A2C', borderWidth: 2, pointRadius: 2.5 },
+          { label: 'Ponto de equilíbrio', data: yrs.map(() => 0), borderColor: '#B55239', borderDash: [5, 5], borderWidth: 1.5, pointRadius: 0 }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        interaction: { mode: 'index', intersect: false },
+        plugins: {
+          legend: { position: 'bottom', labels: { usePointStyle: true, font: { size: 11 } } },
+          tooltip: { backgroundColor: '#1A2229', callbacks: { label: c => `${c.dataset.label}: ${brl(c.parsed.y, 0)}` } }
+        },
+        scales: {
+          y: { grid: { color: '#ECE8DF' }, ticks: { callback: v => brlShort(v), font: { size: 11 } } },
+          x: { grid: { display: false }, ticks: { font: { size: 10.5 } } }
+        }
+      }
+    });
+  } else if (k === 'rural') {
+    box.innerHTML = `
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <div class="lg:col-span-5 space-y-4">
+          <p class="text-sm text-body">Simule o impacto da cultura (Portaria 17/2026), compra de máquinas (10,5%) e frete TAC (Portaria 16/2026) na base de R$ 2,5 milhões/ano.</p>
+          <div>
+            <label for="r-group" class="block text-xs text-muted mb-1">Cultura</label>
+            <select id="r-group" onchange="updateRural()" class="w-full rounded-xl border border-line bg-paper px-3 py-2 text-xs text-ink">
+              ${cropGroups.map(g => `<option value="${g.id}" ${g.id === state.ruralGroup ? 'selected' : ''}>${g.label}</option>`).join('')}
+            </select>
+          </div>
+          <div>
+            <div class="flex justify-between text-xs mb-1">
+              <span class="text-muted">CAPEX máquinas / obras</span>
+              <span id="r-capex-val" class="font-semibold text-petrol tabular">${brl(state.ruralCapex, 0)}</span>
+            </div>
+            <input id="r-capex" type="range" min="0" max="1500000" step="50000" value="${state.ruralCapex}" oninput="updateRural()" class="w-full cursor-pointer">
+          </div>
+          <div>
+            <div class="flex justify-between text-xs mb-1">
+              <span class="text-muted">Frete TAC anual</span>
+              <span id="r-tac-val" class="font-semibold text-petrol tabular">${brl(state.ruralTac, 0)}</span>
+            </div>
+            <input id="r-tac" type="range" min="0" max="300000" step="15000" value="${state.ruralTac}" oninput="updateRural()" class="w-full cursor-pointer">
+          </div>
+          <p id="r-result" class="text-xs leading-relaxed p-3 rounded-xl bg-paper border border-line"></p>
+        </div>
+        <div class="lg:col-span-7"><div class="chart-box"><canvas id="specialChart"></canvas></div></div>
+      </div>`;
+    updateRural();
+  }
+}
+
+function updateRural() {
+  const gSel = document.getElementById('r-group');
+  const cap = document.getElementById('r-capex');
+  const tac = document.getElementById('r-tac');
+  if (!gSel || !cap || !tac) return;
+
+  state.ruralGroup = gSel.value;
+  state.ruralCapex = Number(cap.value);
+  state.ruralTac = Number(tac.value);
+  document.getElementById('r-capex-val').textContent = brl(state.ruralCapex, 0);
+  document.getElementById('r-tac-val').textContent = brl(state.ruralTac, 0);
+
+  const g = cropGroups.find(c => c.id === state.ruralGroup);
+  const rev = 2500000;
+  const pres = rev * (g.cbs / (1 + g.cbs)) + rev * (g.ibs / (1 + g.ibs));
+  const baseIn = 73500;
+  const capCred = state.ruralCapex * 0.105;
+  const tacCred = state.ruralTac * (0.0448 / 1.0448 + 0.00054 / 1.00054);
+  const optTotal = baseIn + capCred + tacCred;
+  const diff = optTotal - pres;
+
+  document.getElementById('r-result').innerHTML = diff >= 0
+    ? `<strong class="text-petrol">Optante PRPF 412-0 gera +${brl(diff)} em créditos</strong> (${brl(optTotal)} reais vs. ${brl(pres)} presumidos).`
+    : `<strong class="text-sage">Não Contribuinte gera +${brl(Math.abs(diff))} de vantagem</strong> (${brl(pres)} presumidos vs. ${brl(optTotal)} reais).`;
+
+  killChart('special');
+  if (!hasChartLib()) return;
+  charts.special = new Chart(document.getElementById('specialChart').getContext('2d'), {
+    type: 'bar',
+    data: {
+      labels: ['Não Contribuinte (presumido)', 'Optante 412-0 (créditos reais)'],
+      datasets: [
+        { label: 'Presumido', data: [Number(pres.toFixed(2)), 0], backgroundColor: '#4A7C77', borderRadius: 5 },
+        { label: 'Insumos base', data: [0, baseIn], backgroundColor: '#1E4E5F', borderRadius: 5 },
+        { label: 'CAPEX (10,5%)', data: [0, Number(capCred.toFixed(2))], backgroundColor: '#A37A2C', borderRadius: 5 },
+        { label: 'Frete TAC', data: [0, Number(tacCred.toFixed(2))], backgroundColor: '#B55239', borderRadius: 5 }
+      ]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: { position: 'bottom', labels: { usePointStyle: true, font: { size: 11 } } },
+        tooltip: { backgroundColor: '#1A2229', callbacks: { label: c => `${c.dataset.label}: ${brl(c.parsed.y)}` } }
+      },
+      scales: {
+        x: { stacked: true, grid: { display: false }, ticks: { font: { size: 11 } } },
+        y: { stacked: true, beginAtZero: true, grid: { color: '#ECE8DF' }, ticks: { callback: v => brlShort(v), font: { size: 11 } } }
+      }
+    }
+  });
+}
+
+function renderDataTable(k, sc, rows, leaderName) {
+  document.getElementById('table-context').textContent = sc.context;
+  document.getElementById('memory-box').innerHTML = sc.memory;
+  document.getElementById('table-footnote').textContent = sc.footnote;
+
+  const isDriver = k === 'motorista';
+  const isLoc = k === 'locador';
+  document.getElementById('table-head').innerHTML = `
+    <tr>
+      <th class="px-3 py-2.5">Regime</th>
+      ${isDriver ? '<th class="px-2.5 py-2.5 text-center">LOA</th>' : ''}
+      <th class="px-2.5 py-2.5 text-right">Preço B2C</th>
+      <th class="px-2.5 py-2.5 text-right">IVA líq.</th>
+      <th class="px-2.5 py-2.5 text-right">${k === 'rural' ? 'Funrural' : 'ISS / DAS'}</th>
+      <th class="px-2.5 py-2.5 text-right">PJ / Enc.</th>
+      <th class="px-2.5 py-2.5 text-right">Titular</th>
+      <th class="px-2.5 py-2.5 text-right">Líquido</th>
+      <th class="px-2.5 py-2.5 text-right">Ef. B2C</th>
+      <th class="px-2.5 py-2.5 text-right">${isLoc ? 'Payback' : 'Ef. B2B'}</th>
+    </tr>`;
+
+  document.getElementById('table-body').innerHTML = rows.map(r => {
+    const lead = r.eligible && r.name === leaderName;
+    const cls = !r.eligible ? 'bg-sand/50 text-muted opacity-65' : lead ? 'bg-petrolSoft/55' : 'hover:bg-paper';
+    return `
+      <tr class="${cls}">
+        <td class="px-3 py-2.5 font-medium text-ink whitespace-nowrap">${r.name}</td>
+        ${isDriver ? `<td class="px-2.5 py-2.5 text-center">${r.eligible ? 'Sim' : 'Vedado'}</td>` : ''}
+        <td class="px-2.5 py-2.5 text-right whitespace-nowrap">${brl(r.pB2CAdj)}</td>
+        <td class="px-2.5 py-2.5 text-right whitespace-nowrap">${brl(r.iva)}</td>
+        <td class="px-2.5 py-2.5 text-right whitespace-nowrap">${brl(r.iss)}</td>
+        <td class="px-2.5 py-2.5 text-right whitespace-nowrap">${brl(r.pjEnc)}</td>
+        <td class="px-2.5 py-2.5 text-right whitespace-nowrap">${brl(r.titular)}</td>
+        <td class="px-2.5 py-2.5 text-right font-semibold whitespace-nowrap ${lead ? 'text-petrol' : 'text-ink'}">${r.eligible ? brl(r.liquidoAdj) : '—'}</td>
+        <td class="px-2.5 py-2.5 text-right whitespace-nowrap">${r.eligible ? pct(r.efB2CAdj) : '—'}</td>
+        <td class="px-2.5 py-2.5 text-right whitespace-nowrap">${isLoc ? (r.payback || '—') : (r.eligible ? pct(r.efB2B) : '—')}</td>
+      </tr>`;
+  }).join('');
+}
+
+// ==================== VIEW 3: MULTAS ====================
+function setUpf(i) {
+  state.upfIdx = i;
+  renderPenalty();
+}
+
+function setOmitted(v) {
+  document.getElementById('rev-slider').value = v;
+  renderPenalty();
+}
+
+function setPnct(i) {
+  state.pnctIdx = i;
+  renderPnct();
+}
+
+function renderPenaltyView() {
+  renderPenalty();
+  renderPnct();
+}
+
+function renderPenalty() {
+  document.getElementById('upf-buttons').innerHTML = upfList.map((u, i) => `
+    <button type="button" onclick="setUpf(${i})" class="text-left rounded-xl border px-3 py-2 text-xs transition-colors ${i === state.upfIdx ? 'bg-petrol text-white border-petrol' : 'bg-paper text-ink border-line hover:bg-sand'}">
+      <span class="block font-medium">${u.label}</span>
+      <span class="block text-[11px] opacity-80 tabular">${brl(u.unit)}</span>
+    </button>`).join('');
+
+  const u = upfList[state.upfIdx];
+  const rev = Number(document.getElementById('rev-slider').value);
+  const dfe = rev * 0.315;
+
+  document.getElementById('rev-display').textContent = brl(rev, 0);
+  document.getElementById('pen-upf').textContent = brl(u.mult);
+  document.getElementById('pen-dfe').textContent = brl(dfe);
+  document.getElementById('pen-reg').textContent = brl(dfe * 0.5);
+  document.getElementById('pen-pnct').textContent = brl(dfe * 0.4);
+
+  const cv = document.getElementById('penaltyChart');
+  if (cv && hasChartLib()) {
+    killChart('penalty');
+    charts.penalty = new Chart(cv.getContext('2d'), {
+      type: 'bar',
+      data: {
+        labels: ['À vista (impug.)', 'Parcel. (impug.)', 'À vista (pós-prazo)', 'Parcel. (pós-prazo)'],
+        datasets: [
+          { label: 'Sem desconto', data: [u.mult, u.mult, u.mult, u.mult], backgroundColor: '#D8D2C6', borderRadius: 4 },
+          { label: 'Regular', data: [u.pImpR, u.parImpR, u.pPosR, u.parPosR], backgroundColor: '#B55239', borderRadius: 4 },
+          { label: 'PNCT 2027', data: [u.pImpP, u.parImpP, u.pPosP, u.parPosP], backgroundColor: '#1E4E5F', borderRadius: 4 }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { position: 'bottom', labels: { usePointStyle: true, font: { size: 11 } } },
+          tooltip: { backgroundColor: '#1A2229', callbacks: { label: c => `${c.dataset.label}: ${brl(c.parsed.y)}` } }
+        },
+        scales: {
+          y: { beginAtZero: true, grid: { color: '#ECE8DF' }, ticks: { callback: v => brl(v, 0), font: { size: 11 } } },
+          x: { grid: { display: false }, ticks: { font: { size: 11 } } }
+        }
+      }
+    });
+  }
+}
+
+function renderPnct() {
+  document.getElementById('pnct-strip').innerHTML = pnctList.map((st, i) => `
+    <button type="button" onclick="setPnct(${i})" class="text-left rounded-xl border p-3 transition-colors ${i === state.pnctIdx ? 'bg-ink text-white border-ink' : 'bg-paper text-ink border-line hover:border-petrol'}">
+      <span class="block text-xs font-semibold">${st.num}. ${st.title}</span>
+    </button>`).join('');
+  document.getElementById('pnct-detail').textContent = pnctList[state.pnctIdx].text;
+}
+
+// ==================== VIEW 4: NOTAS ====================
+function setNotesTab(t) {
+  state.notesTab = t;
+  renderNotes();
+}
+
+function renderNotes() {
+  document.querySelectorAll('.nt-btn').forEach(btn => {
+    const active = btn.getAttribute('data-nt') === state.notesTab;
+    btn.className = active
+      ? 'nt-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-ink text-white transition-colors'
+      : 'nt-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-body hover:bg-sand transition-colors';
+  });
+  ['premissas', 'auditoria', 'fontes'].forEach(p => {
+    document.getElementById('notes-' + p).classList.toggle('hidden', p !== state.notesTab);
+  });
+
+  if (state.notesTab === 'premissas') {
+    document.getElementById('params-body').innerHTML = paramsList.map(x => `
+      <tr class="hover:bg-paper">
+        <td class="px-3.5 py-2.5 font-medium text-ink">${x.p}</td>
+        <td class="px-3.5 py-2.5 text-body">${x.v}</td>
+        <td class="px-3.5 py-2.5 text-petrol font-medium whitespace-nowrap">${x.s}</td>
+        <td class="px-3.5 py-2.5 text-muted">${x.r}</td>
+      </tr>`).join('');
+  } else if (state.notesTab === 'auditoria') {
+    renderAudit();
+  } else if (state.notesTab === 'fontes') {
+    document.getElementById('notes-fontes').innerHTML = sourcesGroups.map(g => `
+      <div class="space-y-2">
+        <h2 class="font-serif font-bold text-base text-ink">${g.name}</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs">
+          ${g.items.map(it => `
+            <a href="${it.u}" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-2 rounded-xl border border-line bg-paper hover:border-petrol px-3.5 py-2.5 text-body hover:text-petrol transition-colors">
+              <span>${it.n}</span>
+              <span class="text-muted">&nearr;</span>
+            </a>`).join('')}
+        </div>
+      </div>`).join('');
+  }
+}
+
+function renderAudit() {
+  const q = (document.getElementById('audit-search').value || '').toLowerCase().trim();
+  const list = auditList.filter(a => !q || (a.t + ' ' + a.s + ' ' + a.d).toLowerCase().includes(q));
+  document.getElementById('audit-grid').innerHTML = list.map(a => `
+    <div class="rounded-xl border border-line bg-paper p-4 space-y-1">
+      <div class="flex items-center justify-between gap-2">
+        <h3 class="font-semibold text-xs sm:text-sm text-ink">${a.t}</h3>
+        <span class="text-[11px] font-medium text-petrol whitespace-nowrap">${a.s}</span>
+      </div>
+      <p class="text-xs text-body leading-relaxed">${a.d}</p>
+    </div>`).join('');
+}
+
+// ==================== INICIALIZAÇÃO ====================
+function initApp() {
+  try {
+    renderHomeGrid();
+    handleWizardProf();
+    setCeiling(26.5);
+    navigate('inicio');
+  } catch (err) {
+    console.error('Erro ao inicializar a apresentação:', err);
+  }
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initApp);
+} else {
+  initApp();
+}
+
+window.addEventListener('load', () => {
+  try {
+    if (state.view === 'inicio' && !charts.trajectory) renderTrajectory();
+  } catch (err) {
+    console.error('Erro ao desenhar gráfico inicial:', err);
+  }
+});
+</script>
+<script src="/cronos/contador-visitas.js" defer></script>
+</body>
+</html>
