@@ -22,5 +22,5 @@ relacionadas: cbs-001; vig-002
 linha-do-tempo: 2026: alíquota-teste de 0,9% | 2027: recolhimento efetivo
 
 # estado aceita: confirmado | pendente | proposta | sem confirmacao
-# categoria aceita: vigencia-e-cronograma | ibs | cbs | imposto-seletivo | split-payment | documentos-fiscais | comite-gestor | prazos
+# categoria aceita: vigencia-e-cronograma | ibs | cbs | imposto-seletivo | split-payment | documentos-fiscais | comite-gestor | prazos | calculadora-e-produtos
 # linha-do-tempo é opcional: use "quando: texto" separados por |

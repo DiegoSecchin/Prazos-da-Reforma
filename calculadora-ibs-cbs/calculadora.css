@@ -38,3 +38,25 @@
 .memoria code{font-family:var(--mono);font-size:12.5px;word-break:break-word}
 @media (min-width:720px){.tribs{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:420px){.tipos.t4{grid-template-columns:1fr 1fr}.tipos.t4 label:nth-child(2) span{border-right:0}.tipos.t4 label:nth-child(-n+2) span{border-bottom:1px solid var(--pr-borda-forte)}.tres{grid-template-columns:1fr}}
+.fonte-oficial{background:var(--pr-realce-fundo);border:1px solid var(--borda-q);border-radius:var(--raio);padding:14px 16px;margin:0 0 16px}
+.fonte-oficial p{margin:0;line-height:1.5}
+.cenarios .nota{margin:0 0 10px;line-height:1.45}
+.cenario-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.cenario-grid button,.atalhos button,.sugestoes button,.acoes-res button{font:inherit;color:var(--pr-texto);background:var(--pr-fundo);border:1px solid var(--pr-borda-forte);border-radius:10px;cursor:pointer}
+.cenario-grid button{text-align:left;padding:11px 12px;line-height:1.3}
+.cenario-grid button strong{display:block;color:var(--pr-titulo)}
+.cenario-grid button span{display:block;font-size:13px;color:var(--pr-suave);margin-top:2px}
+.cenario-grid button:hover,.cenario-grid button.ativo,.atalhos button:hover,.sugestoes button:hover,.acoes-res button:hover{border-color:var(--pr-destaque);background:var(--pr-realce-fundo)}
+.atalhos,.sugestoes{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:9px;font-size:13px;color:var(--pr-suave)}
+.atalhos button,.sugestoes button{padding:6px 9px}
+.sugestoes:empty{display:none}
+.comparativo{background:var(--pr-realce-fundo);border:1px solid var(--borda-q);border-radius:10px;padding:11px 13px;margin:0 0 12px;line-height:1.45}
+.comparativo strong{color:var(--pr-titulo)}
+.acoes-res{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.acoes-res button{padding:9px 12px;font-weight:700}
+.fonte-res{font-size:13px;color:var(--pr-suave);line-height:1.45;margin:12px 0 0}
+@media (max-width:560px){.cenario-grid{grid-template-columns:1fr}.duas{grid-template-columns:1fr}}
+.pergunta .nota{margin:0 0 10px;line-height:1.45}
+.entendimento{background:var(--pr-realce-fundo);border:1px solid var(--borda-q);border-radius:10px;padding:11px 13px;margin-top:10px;line-height:1.5}
+.entendimento strong{color:var(--pr-titulo)}
+#cc-setor-itens .sugestoes{margin-top:8px}
