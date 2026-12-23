@@ -349,7 +349,7 @@
           rodape.innerHTML =
             '<div class="pdr-barra-links" role="navigation" aria-label="Seções do site">' + links() + '</div>' +
             '<p>Prazos da Reforma Tributária: IBS, CBS, prazos, calculadora e guias práticos gratuitos.</p>' +
-            '<p><a style="color:#fdf8ec!important" href="https://instagram.com/diegosecchin" target="_blank" rel="noopener noreferrer">Conheça o autor · @diegosecchin</a></p>';
+            '<p><a style="color:#fdf8ec!important;display:inline-flex" href="https://instagram.com/diegosecchin" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></p>';
           document.body.appendChild(rodape);
         }
       } catch (_) {}
