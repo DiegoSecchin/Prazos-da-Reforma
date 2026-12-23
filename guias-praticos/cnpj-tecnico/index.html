@@ -72,6 +72,28 @@
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     input[type="range"] { accent-color: #1E4E5F; }
   </style>
+<style id="rodadaC-cnpj-layout">
+/* Rodada C: correcao defensiva de layout. Itens de grade podem encolher
+   (min-width:0) para nenhum cartao ser cortado a direita; textos longos
+   quebram dentro do cartao; grades vazias nao deixam espaco. Conteudo e
+   navegacao intactos. */
+html,body{max-width:100%}
+body{overflow-x:clip}
+main,.view-section{min-width:0;max-width:100%}
+main .grid>*{min-width:0;max-width:100%}
+main button,main select,main input{max-width:100%}
+main img,main canvas,main svg,main table{max-width:100%}
+#home-featured-grid>button,#catalog-grid>button{width:100%;min-width:0}
+#home-featured-grid h3,#catalog-grid h2{overflow-wrap:break-word}
+#home-featured-grid:empty,#catalog-grid:empty,#catalog-filters:empty{display:none}
+#sim-quick-switch{max-width:100%}
+nav[aria-label="Navegação mobile"] button{min-width:0}
+@media(max-width:640px){
+  main{padding-top:1rem}
+  #view-inicio>*+*{margin-top:1.5rem}
+  #sim-quick-switch{width:100%}
+}
+</style>
 </head>
 <body class="font-sans antialiased text-ink selection:bg-petrol selection:text-white pb-20 sm:pb-0">
 
