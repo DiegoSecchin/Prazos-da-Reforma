@@ -789,3 +789,50 @@ mostraSugestoes();atualizaReferencias();
 })();
 
 })();
+
+/* Um caminho principal por vez: perguntar, situação conhecida ou ajustar. */
+(function(){
+  var botoes=document.querySelectorAll('[data-caminho]');
+  var paineis=document.querySelectorAll('[data-painel]');
+  function mostrar(nome){
+    botoes.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-caminho')===nome?'true':'false');});
+    paineis.forEach(function(p){p.hidden=p.getAttribute('data-painel')!==nome;});
+  }
+  botoes.forEach(function(b){b.addEventListener('click',function(){mostrar(b.getAttribute('data-caminho'));});});
+  var campo=document.getElementById('cc-pergunta');
+  var caixa=document.getElementById('cc-sugestoes-pergunta');
+  function norm(x){return x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+  if(campo&&caixa){
+    var carregando=false;
+    function carregarBase(){
+      if(window.CC_PERGUNTAS||carregando)return;carregando=true;
+      var sc=document.createElement('script');sc.src='/calculadora-ibs-cbs/perguntas-sugestoes.js';
+      sc.onload=function(){campo.dispatchEvent(new Event('input'));};
+      document.head.appendChild(sc);
+    }
+    campo.addEventListener('focus',carregarBase);
+    campo.addEventListener('input',function(){
+      carregarBase();
+      var q=norm(campo.value.trim());
+      if(q.length<3){caixa.hidden=true;caixa.innerHTML='';return;}
+      var base=window.CC_PERGUNTAS||[];var achadas=[];
+      for(var i=0;i<base.length&&achadas.length<6;i++){
+        var n=norm(base[i]);
+        var palavras=q.split(' ');var ok=palavras.every(function(w){return n.split(' ').some(function(p){return p.indexOf(w)===0;});});if(ok)achadas.push(base[i]);
+      }
+      if(!achadas.length){caixa.hidden=true;caixa.innerHTML='';return;}
+      caixa.innerHTML='';
+      achadas.forEach(function(pergunta){
+        var b=document.createElement('button');b.type='button';b.textContent=pergunta;
+        b.addEventListener('click',function(){
+          campo.value=pergunta;caixa.hidden=true;
+          var r=document.getElementById('cc-perguntar');if(r)r.click();
+        });
+        caixa.appendChild(b);
+      });
+      caixa.hidden=false;
+    });
+    campo.addEventListener('blur',function(){setTimeout(function(){caixa.hidden=true;},150);});
+  }
+  mostrar('pergunta');
+})();

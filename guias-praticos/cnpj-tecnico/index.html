@@ -78,6 +78,7 @@
   <!-- Barra superior (limpa no celular; navegação horizontal no desktop) -->
   <header class="sticky top-0 z-40 bg-paper/95 backdrop-blur-md border-b border-line">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-3">
+      <a href="/" class="text-sm font-medium text-petrol whitespace-nowrap hover:underline" aria-label="Voltar à página inicial do Prazos da Reforma">&#8592; Prazos da Reforma</a>
       <button type="button" onclick="navigate('inicio')" class="text-sm font-medium text-ink tracking-tight hover:text-petrol transition-colors truncate text-left">
         CNPJ técnico <span class="text-muted font-normal">— 2027</span>
       </button>
@@ -101,6 +102,7 @@
         <h1 class="font-serif font-bold text-3xl sm:text-5xl text-ink tracking-tight leading-[1.12]">
           CNPJ técnico 2027: por onde você quer começar?
         </h1>
+        <p class="text-sm text-muted mt-3">Para as regras da inscrição da pessoa física, veja também o <a class="text-petrol font-medium hover:underline" href="/guias-praticos/cnpj-pessoa-fisica/">Guia 20, CNPJ da pessoa física</a>.</p>
       </div>
 
       <!-- Dois caminhos diretos, sem textos longos -->
@@ -137,7 +139,7 @@
         <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
           <h2 class="font-serif font-bold text-xl text-ink">Acesso direto por profissão</h2>
           <div class="relative w-full sm:w-80">
-            <input id="home-quick-search" type="search" oninput="handleHomeSearch(this.value)" placeholder="Digite sua profissão (ex.: dentista, dev, airbnb)..." class="w-full rounded-xl border border-line bg-white px-4 py-2.5 text-sm text-ink placeholder:text-muted focus:outline-none focus:ring-2 focus:ring-petrol">
+            <input id="home-quick-search" type="search" oninput="handleHomeSearch(this.value)" placeholder="Digite sua profissão..." class="w-full rounded-xl border border-line bg-white px-4 py-2.5 text-sm text-ink placeholder:text-muted focus:outline-none focus:ring-2 focus:ring-petrol">
             <div id="home-search-dropdown" class="hidden absolute left-0 right-0 top-full mt-1.5 bg-white border border-line rounded-xl shadow-lg z-30 max-h-64 overflow-y-auto divide-y divide-line"></div>
           </div>
         </div>

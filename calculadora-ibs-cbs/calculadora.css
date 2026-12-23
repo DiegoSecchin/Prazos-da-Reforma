@@ -71,3 +71,44 @@
 .fontes-conteudo{margin-top:12px;line-height:1.5}
 .fontes-conteudo p{margin:0 0 10px}
 @media (max-width:420px){.topo .faixa-compacta{gap:8px;padding-left:12px;padding-right:12px}.topo-esquerda{gap:7px}.seta-voltar{width:28px;height:28px}.marca-reforma{font-size:14px}.titulo-topo{font-size:15px}}
+
+/* Experiência da calculadora: paleta provisória num lugar só.
+   Trocar estes valores quando Diego decidir a paleta do site. */
+:root{--calc-papel:#f8f6f1;--calc-tinta:#1a2229;--calc-suave:#5c665f;--calc-linha:#ddd5c7;--calc-acao:#1e4e5f;--calc-realce:#efe7da}
+body{background:var(--calc-papel)}
+main{max-width:980px}
+.calc-abertura{max-width:720px;padding:34px 4px 22px}
+.calc-kicker{margin:0 0 8px;color:var(--calc-suave);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.calc-abertura h2{font-family:var(--serif);font-size:clamp(34px,6vw,54px);line-height:1.05;color:var(--calc-tinta);margin:0 0 12px}
+.calc-abertura p:last-child{font-size:18px;line-height:1.55;color:var(--calc-suave);margin:0}
+.calc-caminhos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 14px}
+.calc-caminhos button{font:inherit;text-align:left;background:#fff;border:1px solid var(--calc-linha);border-radius:16px;padding:16px;cursor:pointer;color:var(--calc-tinta)}
+.calc-caminhos button strong{display:block;font-family:var(--serif);font-size:19px;margin-bottom:4px}
+.calc-caminhos button span{color:var(--calc-suave);font-size:14px;line-height:1.4}
+.calc-caminhos button[aria-pressed="true"]{border-color:var(--calc-acao);background:var(--calc-realce);box-shadow:inset 0 0 0 1px var(--calc-acao)}
+.cartao{background:#fff;border:1px solid var(--calc-linha);border-radius:20px;padding:26px;box-shadow:0 12px 34px rgba(26,34,41,.07)}
+.pergunta .pt,.cenarios .pt{font-family:var(--serif);font-size:28px;color:var(--calc-tinta)}
+.pergunta .campo{display:grid;grid-template-columns:1fr auto auto;gap:8px}
+.pergunta .campo input{font-size:18px;padding:15px 16px;border:1px solid var(--calc-linha);border-radius:14px;background:#fff;color:var(--calc-tinta)}
+#cc-perguntar{background:var(--calc-acao);color:#fff;border:0;border-radius:14px;padding:0 22px;font:inherit;font-weight:700;cursor:pointer}
+#cc-falar{background:#fff;color:var(--calc-tinta);border:1px solid var(--calc-linha);border-radius:14px;padding:0 18px;font:inherit;font-weight:700;cursor:pointer}
+.sugestoes button,.cenario-grid button{border-color:var(--calc-linha);border-radius:999px;background:#fff}
+.cenario-grid{grid-template-columns:repeat(3,1fr);gap:12px}
+.cenario-grid button{border-radius:16px;padding:18px;min-height:112px}
+.cenario-grid button strong{font-family:var(--serif);font-size:20px;color:var(--calc-tinta)}
+.exemplo-rotulo{display:inline-block;margin:14px 0 8px;padding:5px 10px;border-radius:999px;background:var(--calc-realce);color:var(--calc-tinta);font-size:13px;font-weight:700}
+.calcular{background:var(--calc-acao);border-radius:14px}
+.total{background:var(--calc-tinta);border-radius:18px;padding:20px}
+.total strong{font-size:38px}
+@media(max-width:720px){.calc-caminhos{grid-template-columns:1fr}.cenario-grid{grid-template-columns:1fr}.pergunta .campo{grid-template-columns:1fr 1fr}.pergunta .campo input{grid-column:1/-1}#cc-perguntar,#cc-falar{padding:13px}.cartao{padding:20px}.calc-abertura{padding-top:24px}}
+
+.topo-pilha{display:flex;flex-direction:column;gap:2px}
+.titulo-topo{text-align:left;font-size:clamp(24px,4vw,34px)}
+.calc-caminhos{display:flex;gap:6px;margin:18px 0 12px}
+.calc-caminhos button{border-radius:999px;padding:8px 16px;font-weight:700}
+.cartao{padding:22px}
+
+.sugestoes-pergunta{display:grid;margin-top:8px;border:1px solid var(--calc-linha);border-radius:14px;overflow:hidden;background:#fff}
+.sugestoes-pergunta button{font:inherit;text-align:left;background:#fff;border:0;border-bottom:1px solid var(--calc-linha);padding:13px 16px;cursor:pointer;color:var(--calc-tinta)}
+.sugestoes-pergunta button:last-child{border-bottom:0}
+.sugestoes-pergunta button:hover{background:var(--calc-realce)}

@@ -25,31 +25,23 @@
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="topo">
 <div class="faixa faixa-compacta">
-<div class="topo-esquerda"><a class="seta-voltar" href="/" aria-label="Voltar" title="Voltar">←</a><a class="marca-reforma" href="/">Prazos da Reforma</a></div>
-<h1 class="titulo-topo">Calculadora IBS e CBS</h1>
+<div class="topo-pilha"><div class="topo-esquerda"><a class="seta-voltar" href="/" aria-label="Voltar" title="Voltar">←</a><a class="marca-reforma" href="/">Prazos da Reforma</a></div>
+<h1 class="titulo-topo">Calculadora IBS e CBS</h1></div>
 </div>
 </header>
 <main id="conteudo">
+<nav class="calc-caminhos" aria-label="Como começar">
+<button type="button" data-caminho="pergunta" aria-pressed="true">Perguntar</button>
+<button type="button" data-caminho="cenarios" aria-pressed="false">Exemplos</button>
+<button type="button" data-caminho="manual" aria-pressed="false">Ajustar</button>
+</nav>
 <form class="cartao" id="cc-form" autocomplete="off" novalidate>
-<div class="passo pergunta">
-<h2 class="pt">Pergunte do seu jeito</h2>
-<p class="nota">Não precisa saber NCM, NBS nem código. Escreva como você falaria com uma pessoa. Se não informar o valor, usamos <strong>R$ 1.000,00</strong> como exemplo.</p>
+<div class="passo pergunta" data-painel="pergunta">
 <div class="campo">
 <label class="sr" for="cc-pergunta">Sua pergunta</label>
-<input id="cc-pergunta" type="search" placeholder="Quanto vou pagar na venda de algodão em 2027?" enterkeyhint="search">
+<input id="cc-pergunta" type="search" placeholder="Faça sua pergunta" enterkeyhint="search">
 <button type="button" id="cc-perguntar">Responder</button>
 <button type="button" id="cc-falar">Falar</button>
-</div>
-<div class="sugestoes" aria-label="Exemplos de perguntas">
-<span>Exemplos:</span>
-<button type="button" data-pergunta="Quanto vou pagar de imposto novo na venda de algodão em 2027?">Algodão em 2027</button>
-<button type="button" data-pergunta="Quanto dá de imposto numa mensalidade escolar de 1.500 reais em 2027?">Mensalidade escolar</button>
-<button type="button" data-pergunta="Vendi 10 mil reais de soja. Quanto pago em 2027?">Venda de soja</button>
-<button type="button" data-pergunta="Quanto pago no aluguel de 2.000 reais em 2027?">Aluguel</button>
-<button type="button" data-pergunta="Vendi 5 mil reais de mandioca em 2027. Quanto pago?">Mandioca</button>
-<button type="button" data-pergunta="Quanto dá de imposto no sabonete e no detergente em 2027?">Mercado</button>
-<button type="button" data-pergunta="Quanto pago numa consulta com dentista em 2027?">Dentista</button>
-<button type="button" data-pergunta="O que é split payment?">O que é split payment?</button>
 </div>
 <div class="sugestoes" aria-label="Escolher por setor">
 <span>Não sabe o nome? Escolha:</span>
@@ -62,10 +54,11 @@
 <button type="button" data-setor="transporte">Transporte</button>
 </div>
 <div id="cc-setor-itens"></div>
+<div id="cc-sugestoes-pergunta" class="sugestoes-pergunta" hidden></div>
 <p class="erro" id="cc-pergunta-erro" role="alert"></p>
 <div id="cc-entendimento" aria-live="polite"></div>
 </div>
-<div class="passo cenarios">
+<div class="passo cenarios" data-painel="cenarios" hidden>
 <h2 class="pt">Ou comece por uma situação conhecida</h2>
 <p class="nota">Os exemplos usam <strong>R$ 1.000,00</strong> em <strong>março de 2027</strong>, quando a CBS de referência passa a 10,4%. Depois do clique, você pode trocar valor, data e código.</p>
 <div class="cenario-grid" id="cc-cenarios">
@@ -77,6 +70,7 @@
 <button type="button" data-cenario="aluguel"><strong>Aluguel de imóvel</strong><span>Locação · redução de 70%</span></button>
 </div>
 </div>
+<div data-painel="manual" hidden>
 <div class="passo">
 <h2 class="pt"><span class="np">1</span> Operação</h2>
 <div class="duas">
@@ -119,6 +113,7 @@
 </div>
 </details>
 <button type="submit" class="calcular" id="cc-calcular">Calcular</button>
+</div>
 </form>
 <div id="cc-res" aria-live="polite"></div>
 </main>

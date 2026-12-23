@@ -5559,3 +5559,17 @@ estado: confirmado
 verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
+id: calc-cnpj-tecnico-guia
+pergunta: O que é o CNPJ técnico e qual devo escolher?
+variacoes: CNPJ técnico | Qual CNPJ técnico escolher? | Preciso de CNPJ técnico em 2027? | CNPJ técnico por profissão | Como funciona o CNPJ técnico? | Simulador de CNPJ técnico
+palavras-chave: cnpj técnico; cnpj tecnico; inscrição pessoa física; profissão; faturamento; simulador
+siglas: CNPJ; IBS; CBS
+categoria: calculadora-e-produtos
+tema: CNPJ técnico
+resposta-curta: O guia do CNPJ técnico ajuda a comparar pessoa física, empresa e regimes por profissão e faturamento, com simulador por profissão. A inscrição da pessoa física contribuinte produz efeitos a partir de 2027.
+base-legal: LC 214/2025; regulamentos do IBS e da CBS
+pagina: /guias-praticos/cnpj-tecnico
+ancora: view-inicio
+estado: confirmado
+verificado-em: 2026-12-22
+revisar-em: 2027-03-01
