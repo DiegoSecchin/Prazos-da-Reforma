@@ -14209,5 +14209,19 @@ body #conteudo .porta .porta-cards{margin:0!important;padding:.2rem .9rem 1rem;g
 }
 @media(prefers-reduced-motion:reduce){body #conteudo .porta-seta{transition:none}}
 </style>
+<style id="home-sem-barra-foto-inteira">
+/* Diego, 23/12/2026: sem a barra azul de atalhos no topo da home (ela vem do
+   script do contador; aqui so fica escondida, o contador nao muda) e foto do
+   letreiro inteira, sem corte, no computador e no celular. */
+body .pdr-barra{display:none!important}
+body #conteudo .ref-home-top{padding-top:.5rem!important}
+body #conteudo header.ref-hero-header{aspect-ratio:1216/692;display:flex;flex-direction:column;padding:.7rem .9rem .8rem!important}
+@media(min-width:640px){body #conteudo header.ref-hero-header{aspect-ratio:2144/872;padding:.9rem 1.1rem 1rem!important}}
+body #conteudo header.ref-hero-header .v15-barra{margin-bottom:.25rem!important}
+body #conteudo header.ref-hero-header .v15-linha{margin-top:auto;align-items:flex-end!important}
+body #conteudo header.ref-hero-header .v15-foto img{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important}
+body #conteudo header.ref-hero-header .v22-camada img{object-fit:contain!important;object-position:center!important}
+body #conteudo .ref-home-top>div.relative{margin-top:.7rem!important}
+</style>
 </body>
 </html>
