@@ -14307,5 +14307,18 @@ body footer.site-footer .site-footer-autor-wrap{display:block!important;visibili
 body footer.site-footer .site-footer-autor-wrap a{display:inline-flex!important;align-items:center!important;gap:.45rem!important;visibility:visible!important;opacity:1!important}
 body .pdr-rodape{display:none!important}
 </style>
+<style id="topo-ajuste6">
+/* Diego, 23/12/2026: faixa busca + Conheca o autor + Videoaulas junto a
+   base do letreiro, nao logo abaixo do titulo no terco superior; titulo
+   legivel logo acima da faixa, foto inteira. Ancoragem absoluta na base
+   para nao depender do fluxo flex do cabecalho. */
+body #conteudo header.ref-hero-header{position:relative!important}
+body #conteudo header.ref-hero-header .v15-linha{position:absolute!important;left:1.1rem!important;right:1.1rem!important;bottom:4.7rem!important;margin:0!important;z-index:20!important;align-items:flex-end!important}
+body #conteudo header.ref-hero-header .topo-faixa{position:absolute!important;left:1.1rem!important;right:1.1rem!important;bottom:1rem!important;margin:0!important;z-index:30!important}
+@media(max-width:639px){
+ body #conteudo header.ref-hero-header .v15-linha{left:.9rem!important;right:.9rem!important;bottom:4.3rem!important}
+ body #conteudo header.ref-hero-header .topo-faixa{left:.9rem!important;right:.9rem!important;bottom:.8rem!important}
+}
+</style>
 </body>
 </html>
