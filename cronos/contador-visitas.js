@@ -278,7 +278,7 @@
 
     function links() {
       return SECOES.map(function (s) {
-        return '<a href="' + s[1] + '">' + s[0] + '</a>';
+        return '<a style="color:#fdf8ec!important;text-decoration:none!important" href="' + s[1] + '">' + s[0] + '</a>';
       }).join('');
     }
 
@@ -297,7 +297,7 @@
         var barra = document.createElement('div');
         barra.className = 'pdr-barra';
         barra.innerHTML =
-          '<a class="pdr-barra-nome" href="/">Prazos da Reforma</a>' +
+          '<a class="pdr-barra-nome" style="color:#fdf8ec!important;text-decoration:none!important" href="/">Prazos da Reforma</a>' +
           '<div class="pdr-barra-links" role="navigation" aria-label="Seções do site">' + links() + '</div>' +
           '<form role="search"><label><span hidden>Buscar no site</span>' +
           '<input type="search" placeholder="Buscar" autocomplete="off"></label></form>';
@@ -318,13 +318,19 @@
         });
         document.body.insertBefore(barra, document.body.firstChild);
 
+        /* Esconde o rodape antigo de favoritos, substituido pelo unico. */
+        var nos = document.querySelectorAll('footer, .rodape, [class*="footer"]');
+        nos.forEach(function (el) {
+          if (/AOS FAVORITOS/i.test(el.textContent || '')) el.style.display = 'none';
+        });
+
         if (!document.querySelector('.pdr-rodape')) {
           var rodape = document.createElement('div');
           rodape.className = 'pdr-rodape';
           rodape.innerHTML =
             '<div class="pdr-barra-links" role="navigation" aria-label="Seções do site">' + links() + '</div>' +
             '<p>Prazos da Reforma Tributária: IBS, CBS, prazos, calculadora e guias práticos gratuitos.</p>' +
-            '<p><a href="https://instagram.com/diegosecchin" target="_blank" rel="noopener noreferrer">Conheça o autor · @diegosecchin</a></p>';
+            '<p><a style="color:#fdf8ec!important" href="https://instagram.com/diegosecchin" target="_blank" rel="noopener noreferrer">Conheça o autor · @diegosecchin</a></p>';
           document.body.appendChild(rodape);
         }
       } catch (_) {}
