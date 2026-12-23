@@ -264,6 +264,8 @@
     ];
     var CSS =
       'body div.prazo-volta-bar#prazo-volta-bar{display:none!important;visibility:hidden!important}' +
+      'header.topo .marca,header.mast .brand{display:none!important}' +
+      'header.topo .faixa,header.mast .wrap{justify-content:flex-end!important}' +
       '.pdr-barra{position:relative!important;z-index:9990!important;display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:.35rem 1rem!important;padding:.5rem 1rem!important;background:#14365e!important;color:#fdf8ec!important;font:600 .92rem/1.4 system-ui,-apple-system,"Segoe UI",sans-serif!important;float:none!important;width:auto!important;height:auto!important;box-sizing:border-box!important}' +
       '.pdr-barra a{color:#fdf8ec!important;text-decoration:none!important;white-space:nowrap!important;background:none!important;position:static!important;float:none!important}' +
       '.pdr-barra a:hover,.pdr-barra a:focus{text-decoration:underline!important}' +
