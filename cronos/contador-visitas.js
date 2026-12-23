@@ -244,3 +244,96 @@
     executar();
   }
 })();
+
+/*
+ * Rodada 2: barra superior e rodape unicos do portal.
+ * Bloco separado e defensivo: qualquer falha aqui nao afeta a contagem.
+ * Usa divs com classes proprias e estilos embutidos fortes, porque o CSS
+ * das secoes estiliza nav/footer genericos e deformaria a barra.
+ */
+(function () {
+  'use strict';
+  try {
+    var SECOES = [
+      ['Calculadora', '/calculadora-ibs-cbs/'],
+      ['Guias práticos', '/guias-praticos/'],
+      ['Contador de prazos', '/contador-de-prazos/'],
+      ['Classificação tributária', '/classificacao-tributaria/'],
+      ['Tabelas fiscais', '/tabelas-fiscais/'],
+      ['Educacional', '/area-educacional/']
+    ];
+    var CSS =
+      '.pdr-barra{position:relative!important;z-index:9990!important;display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:.35rem 1rem!important;padding:.5rem 1rem!important;background:#14365e!important;color:#fdf8ec!important;font:600 .92rem/1.4 system-ui,-apple-system,"Segoe UI",sans-serif!important;float:none!important;width:auto!important;height:auto!important;box-sizing:border-box!important}' +
+      '.pdr-barra a{color:#fdf8ec!important;text-decoration:none!important;white-space:nowrap!important;background:none!important;position:static!important;float:none!important}' +
+      '.pdr-barra a:hover,.pdr-barra a:focus{text-decoration:underline!important}' +
+      '.pdr-barra .pdr-barra-nome{font-family:Georgia,"Times New Roman",serif!important;font-size:1.02rem!important;margin-right:.4rem!important}' +
+      '.pdr-barra .pdr-barra-links{display:flex!important;flex-wrap:wrap!important;gap:.25rem .9rem!important;position:static!important;float:none!important;background:none!important;width:auto!important;height:auto!important;padding:0!important;margin:0!important;box-shadow:none!important;border:0!important}' +
+      '.pdr-barra form{margin-left:auto!important;display:flex!important;position:static!important;float:none!important;background:none!important;width:auto!important;padding:0!important;margin-top:0!important;margin-bottom:0!important}' +
+      '.pdr-barra input[type=search]{border:1px solid #fdf8ec!important;border-radius:999px!important;padding:.28rem .8rem!important;font:inherit!important;font-weight:400!important;min-width:9rem!important;background:#fdf8ec!important;color:#14365e!important;position:static!important}' +
+      '.pdr-rodape{position:relative!important;clear:both!important;margin-top:3rem!important;padding:1.6rem 1rem 2rem!important;background:#14365e!important;color:#fdf8ec!important;text-align:center!important;font:400 .92rem/1.7 system-ui,-apple-system,"Segoe UI",sans-serif!important;float:none!important;width:auto!important;box-sizing:border-box!important}' +
+      '.pdr-rodape .pdr-barra-links{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;gap:.25rem .9rem!important;position:static!important;float:none!important;background:none!important;width:auto!important;height:auto!important;padding:0!important;margin:0!important;box-shadow:none!important;border:0!important}' +
+      '.pdr-rodape a{color:#fdf8ec!important;margin:0 .45rem!important;white-space:nowrap!important;background:none!important;position:static!important;float:none!important}' +
+      '.pdr-rodape p{margin:.3rem auto!important;max-width:760px!important;color:#fdf8ec!important;position:static!important;float:none!important}' +
+      '@media(max-width:640px){.pdr-barra form{margin-left:0!important;width:100%!important}.pdr-barra input[type=search]{flex:1!important}}';
+
+    function links() {
+      return SECOES.map(function (s) {
+        return '<a href="' + s[1] + '">' + s[0] + '</a>';
+      }).join('');
+    }
+
+    function inserir() {
+      try {
+        if (!document.body) return;
+        /* Pagina que so redireciona nao ganha barra nem rodape. */
+        if (document.querySelector('meta[http-equiv="refresh" i]')) return;
+        if (document.querySelector('.pdr-barra')) return;
+
+        var estilo = document.createElement('style');
+        estilo.setAttribute('data-pdr-barra', '1');
+        estilo.textContent = CSS;
+        (document.head || document.documentElement).appendChild(estilo);
+
+        var barra = document.createElement('div');
+        barra.className = 'pdr-barra';
+        barra.innerHTML =
+          '<a class="pdr-barra-nome" href="/">Prazos da Reforma</a>' +
+          '<div class="pdr-barra-links" role="navigation" aria-label="Seções do site">' + links() + '</div>' +
+          '<form role="search"><label><span hidden>Buscar no site</span>' +
+          '<input type="search" placeholder="Buscar" autocomplete="off"></label></form>';
+        barra.querySelector('form').addEventListener('submit', function (ev) {
+          ev.preventDefault();
+          var termo = barra.querySelector('input').value.trim();
+          var campo = document.getElementById('site-search-input');
+          if (campo) {
+            campo.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            campo.focus();
+            if (termo) {
+              campo.value = termo;
+              campo.dispatchEvent(new Event('input', { bubbles: true }));
+            }
+          } else {
+            location.href = '/';
+          }
+        });
+        document.body.insertBefore(barra, document.body.firstChild);
+
+        if (!document.querySelector('.pdr-rodape')) {
+          var rodape = document.createElement('div');
+          rodape.className = 'pdr-rodape';
+          rodape.innerHTML =
+            '<div class="pdr-barra-links" role="navigation" aria-label="Seções do site">' + links() + '</div>' +
+            '<p>Prazos da Reforma Tributária: IBS, CBS, prazos, calculadora e guias práticos gratuitos.</p>' +
+            '<p><a href="https://instagram.com/diegosecchin" target="_blank" rel="noopener noreferrer">Conheça o autor · @diegosecchin</a></p>';
+          document.body.appendChild(rodape);
+        }
+      } catch (_) {}
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', inserir, { once: true });
+    } else {
+      inserir();
+    }
+  } catch (_) {}
+})();
