@@ -71,7 +71,12 @@
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     input[type="range"] { accent-color: #1E4E5F; }
-  </style>
+  button{min-height:44px} input[type="range"]{min-height:44px;width:100%} select{min-height:44px}
+#sim-table-wrap th:first-child,#sim-table-wrap td:first-child{position:sticky;left:0;background:#EFECE5;z-index:2;max-width:150px;white-space:normal}
+#sim-table-wrap td:first-child{background:#fff}
+nav[aria-label="Navegação mobile"] span{font-size:11px!important}
+.overflow-x-auto{scrollbar-width:thin}
+</style>
 <style id="rodadaC-cnpj-layout">
 /* Rodada C: correcao defensiva de layout. Itens de grade podem encolher
    (min-width:0) para nenhum cartao ser cortado a direita; textos longos
@@ -98,9 +103,10 @@ nav[aria-label="Navegação mobile"] button{min-width:0}
 <body class="font-sans antialiased text-ink selection:bg-petrol selection:text-white pb-20 sm:pb-0">
 
   <!-- Barra superior (limpa no celular; navegação horizontal no desktop) -->
+  <div class="sm:hidden px-4 pt-3"><a href="/guias-praticos/" class="inline-flex items-center min-h-[44px] text-sm font-medium text-petrol">&larr; Guias práticos</a></div>
   <header class="hidden sm:block sticky top-0 z-40 bg-paper/95 backdrop-blur-md border-b border-line">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-3">
-      <a href="/" class="text-sm font-medium text-petrol whitespace-nowrap hover:underline" aria-label="Voltar à página inicial do Prazos da Reforma">&#8592; Prazos da Reforma</a>
+      <a href="/guias-praticos/" class="text-sm font-medium text-petrol whitespace-nowrap hover:underline" aria-label="Voltar para Guias práticos">&#8592; Guias práticos</a>
       <button type="button" onclick="navigate('inicio')" class="text-sm font-medium text-ink tracking-tight hover:text-petrol transition-colors truncate text-left">
         CNPJ técnico <span class="text-muted font-normal">— 2027</span>
       </button>
@@ -124,9 +130,11 @@ nav[aria-label="Navegação mobile"] button{min-width:0}
         <h1 class="font-serif font-bold text-3xl sm:text-5xl text-ink tracking-tight leading-[1.12]">
           CNPJ técnico 2027: por onde você quer começar?
         </h1>
+        <div class="rounded-xl bg-ochreSoft/60 border border-ochre/25 px-4 py-3 text-sm text-ink leading-relaxed"><strong>Ressalva de 2027:</strong> o restante do portal noticia o adiamento da cobrança da CBS e do IBS para 1º de março de 2027, por acordo homologado, com referendo do Plenário previsto até 22/12/2026. Esta página não afirma se o referendo ocorreu. A inscrição é tratada a partir de 1º de janeiro de 2027, e o simulador calcula 2027 com doze meses de CBS e IBS. Se o adiamento se confirmar, janeiro e fevereiro tendem a reduzir a cobrança do primeiro ano.</div>
         <p class="text-sm text-muted mt-3">Para as regras da inscrição da pessoa física, veja também o <a class="text-petrol font-medium hover:underline" href="/guias-praticos/cnpj-pessoa-fisica/">Guia 20, CNPJ da pessoa física</a>.</p>
       </div>
 
+      <div class="bg-white border border-line rounded-2xl p-5 text-sm text-body leading-relaxed"><h2 class="font-serif font-bold text-lg text-ink mb-2">Siglas usadas nesta página</h2><p><strong>PFAE:</strong> Pessoa Física com Atividade Econômica, código 413-8. <strong>DF-e:</strong> documento fiscal eletrônico. <strong>UPF:</strong> Unidade Padrão Fiscal, usada nas multas. <strong>PNCT:</strong> programa de conformidade citado no Ato Conjunto RFB/CGIBS 9/2026. <strong>Fator R:</strong> relação entre folha/pró-labore e receita que pode levar ao Anexo III do Simples. <strong>Simples Híbrido:</strong> Simples com IBS e CBS apurados por fora do DAS, gerando crédito integral ao cliente empresa. <strong>Padrão:</strong> IBS e CBS dentro do DAS, com crédito limitado à parcela do DAS.</p></div>
       <!-- Dois caminhos diretos, sem textos longos -->
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
         <button type="button" onclick="navigate('entender')" class="group text-left bg-white border border-line hover:border-petrol active:scale-[0.99] rounded-2xl p-6 sm:p-8 transition-all duration-200 hover:shadow-md flex flex-col justify-between gap-6">
@@ -195,7 +203,7 @@ nav[aria-label="Navegação mobile"] button{min-width:0}
             O que é o CNPJ técnico
           </h1>
           <p class="text-base text-body leading-relaxed">
-            O CNPJ técnico <strong>não abre uma empresa</strong>. É um número de cadastro fiscal criado pela Receita Federal para que pessoas físicas que exercem atividade econômica habitual possam emitir documento fiscal eletrônico e apurar IBS e CBS a partir de <strong>1º de janeiro de 2027</strong>. Para Imposto de Renda, INSS e responsabilidade patrimonial, o titular continua sendo pessoa física.
+            O CNPJ técnico é um número de cadastro fiscal criado pela Receita Federal para que pessoas físicas que exercem atividade econômica habitual possam emitir documento fiscal eletrônico e apurar IBS e CBS, com inscrição tratada a partir de <strong>1º de janeiro de 2027</strong> e cobrança sujeita à ressalva do adiamento para 1º de março de 2027 noticiada no portal. Para Imposto de Renda, INSS e responsabilidade patrimonial, o titular continua sendo pessoa física.
           </p>
         </div>
 
@@ -285,10 +293,10 @@ nav[aria-label="Navegação mobile"] button{min-width:0}
       <div id="study-2" class="study-panel hidden space-y-8">
         <div class="max-w-3xl space-y-3">
           <h1 class="font-serif font-bold text-3xl sm:text-4xl text-ink leading-tight">
-            Por que o CNPJ técnico perde na maioria dos serviços — e as três exceções
+            Por que o CNPJ técnico perde na maioria dos serviços, e as três exceções
           </h1>
           <p class="text-base text-body leading-relaxed">
-            A desvantagem do CNPJ técnico não vem apenas do IBS e da CBS. Ela resulta da combinação entre Imposto de Renda progressivo, restrições do Livro-Caixa e contribuição previdenciária patronal em contratos com empresas.
+            A desvantagem do CNPJ técnico resulta da combinação entre Imposto de Renda progressivo, restrições do Livro-Caixa e contribuição previdenciária patronal em contratos com empresas.
           </p>
         </div>
 
@@ -296,8 +304,8 @@ nav[aria-label="Navegação mobile"] button{min-width:0}
           <div class="bg-white border border-line rounded-2xl p-6 space-y-4">
             <h2 class="font-serif font-bold text-lg text-terra">Os três fatores contra o CNPJ técnico</h2>
             <ul class="space-y-3 text-sm text-body">
-              <li class="leading-relaxed"><strong class="text-ink">1. IRPF de até 27,5%:</strong> Na pessoa física, a sobra após o Livro-Caixa entra diretamente na tabela progressiva. Na PJ, o pró-labore até R$ 60 mil/ano fica isento (Lei 15.270/2025) e o lucro restante é tributado na pessoa jurídica.</li>
-              <li class="leading-relaxed"><strong class="text-ink">2. Encargo de 20% no B2B:</strong> Quando uma empresa contrata um prestador no código 413-8, continua obrigada a recolher 20% de INSS patronal por fora — encargo inexistente ao contratar uma PJ.</li>
+              <li class="leading-relaxed"><strong class="text-ink">1. IRPF de até 27,5%:</strong> Na pessoa física, a sobra após o Livro-Caixa entra diretamente na tabela progressiva. O pró-labore recebido pela pessoa física pode ficar isento até R$ 60 mil/ano (Lei 15.270/2025), como no CPF comum. O lucro restante é tributado na pessoa jurídica.</li>
+              <li class="leading-relaxed"><strong class="text-ink">2. Encargo de 20% no B2B:</strong> Quando uma empresa contrata um prestador no código 413-8, continua obrigada a recolher 20% de INSS patronal por fora. Esse encargo não existe ao contratar uma PJ.</li>
               <li class="leading-relaxed"><strong class="text-ink">3. Rotina fiscal sem benefícios de empresa:</strong> Exige emissão de nota eletrônica, apuração de IBS/CBS e assessoria contábil próxima ao custo de um Simples Nacional, sem acesso ao DAS nem separação patrimonial.</li>
             </ul>
           </div>
@@ -305,9 +313,9 @@ nav[aria-label="Navegação mobile"] button{min-width:0}
           <div class="bg-white border border-line rounded-2xl p-6 space-y-4">
             <h2 class="font-serif font-bold text-lg text-petrol">As três exceções em que a PF resiste</h2>
             <ul class="space-y-3 text-sm text-body">
-              <li class="leading-relaxed"><strong class="text-ink">1. Produtor rural (412-0):</strong> Conta com teto de 20% na base do IRPF rural, exclusão da parcela isenta no IRPFM e Funrural menor que na PJ — superando a pessoa jurídica inclusive acima de R$ 3,6 milhões/ano.</li>
+              <li class="leading-relaxed"><strong class="text-ink">1. Produtor rural (412-0):</strong> Conta com teto de 20% na base do IRPF rural, exclusão da parcela isenta no IRPFM e Funrural menor que na PJ, superando a pessoa jurídica inclusive acima de R$ 3,6 milhões/ano.</li>
               <li class="leading-relaxed"><strong class="text-ink">2. Locador em carteira limítrofe:</strong> Em carteiras residenciais próximas do gatilho e com rentabilidade moderada, pagar cerca de 3% de ITBI para integralizar imóveis em holding gera retorno lento (mais de 7 anos).</li>
-              <li class="leading-relaxed"><strong class="text-ink">3. Renda baixa B2C, MEI ou Nano:</strong> Atuação inicial próxima da isenção de R$ 60 mil/ano atendendo pessoas físicas, ou categorias elegíveis ao Nanoempreendedor/MEI (com destaque para entregadores, que tributam apenas 10% no IRPF).</li>
+              <li class="leading-relaxed"><strong class="text-ink">3. Categorias elegíveis ao MEI ou ao Nanoempreendedor:</strong> nessas categorias, a dispensa ou o MEI pode resistir. Para profissões vedadas ao MEI e ao Nano, renda baixa não basta: no exemplo do advogado a R$ 6 mil/mês, a PJ rende mais no B2C e o CNPJ técnico rende mais no B2B, pelo INSS de 11%.</li>
             </ul>
           </div>
         </div>
@@ -331,7 +339,7 @@ nav[aria-label="Navegação mobile"] button{min-width:0}
             <div class="chart-box">
               <canvas id="trajectoryChart"></canvas>
             </div>
-            <p class="text-xs text-muted">Linha contínua: norma confirmada para 2027–2028 (CBS 10,40% + IBS 0,10%). Linha tracejada: projeção da substituição gradual do ISS até 2033.</p>
+            <p class="text-xs text-muted">Linha contínua: norma confirmada para 2027–2028 (CBS 10,40% + IBS 0,10%), com a ressalva do adiamento da cobrança para 01/03/2027 noticiada no portal. A CBS de 10,40% corresponde aos 10,5% das manchetes menos 0,1 ponto percentual do ADCT. Linha tracejada: projeção da substituição gradual do ISS até 2033.</p>
           </div>
         </div>
 
@@ -348,7 +356,7 @@ nav[aria-label="Navegação mobile"] button{min-width:0}
             As seis faixas tributárias que organizam todas as profissões
           </h1>
           <p class="text-base text-body leading-relaxed">
-            A Reforma Tributária não cria uma regra isolada para cada ocupação: ela enquadra atividades em seis grandes blocos. Clique em qualquer faixa para ver as regras e clique em uma profissão para abrir a simulação dela imediatamente.
+            A Reforma Tributária enquadra atividades em seis grandes blocos. Clique em qualquer faixa para ver as regras e clique em uma profissão para abrir a simulação dela imediatamente.
           </p>
         </div>
 
@@ -394,7 +402,7 @@ nav[aria-label="Navegação mobile"] button{min-width:0}
           <div class="space-y-1 max-w-2xl">
             <h2 class="font-serif font-bold text-lg text-ink">Sua profissão não apareceu na lista?</h2>
             <p class="text-sm text-body leading-relaxed">
-              Você pode rodar uma simulação personalizada escolhendo apenas sua faixa de IBS/CBS e se a atividade permite MEI — ou copiar o modelo abaixo para pedir a simulação completa nos comentários do vídeo.
+              Você pode rodar uma simulação personalizada escolhendo apenas sua faixa de IBS/CBS e se a atividade permite MEI, ou copiar o modelo abaixo para pedir a simulação completa nos comentários do vídeo.
             </p>
           </div>
           <div class="flex flex-wrap gap-2 shrink-0">
@@ -433,6 +441,7 @@ nav[aria-label="Navegação mobile"] button{min-width:0}
               <h1 id="sim-title" class="font-serif font-bold text-2xl sm:text-3xl text-ink leading-tight"></h1>
               <p id="sim-desc" class="text-sm text-body leading-relaxed"></p>
             </div>
+            <div id="sim-advogado-box" class="hidden rounded-xl bg-petrolSoft/60 border border-petrol/25 px-4 py-3 text-xs sm:text-sm text-ink leading-relaxed"></div>
             <div id="sim-alert-box" class="rounded-xl bg-ochreSoft/60 border border-ochre/25 px-4 py-3 text-xs sm:text-sm text-ink leading-relaxed"></div>
           </div>
         </div>
@@ -477,7 +486,7 @@ nav[aria-label="Navegação mobile"] button{min-width:0}
                   <span id="sim-rev-annual" class="block text-[11px] text-muted">R$ 240.000/ano</span>
                 </div>
               </div>
-              <input id="sim-rev-slider" type="range" min="3000" max="150000" step="1000" value="20000" oninput="runSimulation()" class="w-full cursor-pointer">
+              <input id="sim-rev-slider" aria-label="Faturamento mensal bruto" type="range" min="3000" max="150000" step="1000" value="20000" oninput="runSimulation()" class="w-full cursor-pointer">
               <div id="sim-presets" class="flex flex-wrap gap-1.5 pt-0.5"></div>
             </div>
 
@@ -487,7 +496,7 @@ nav[aria-label="Navegação mobile"] button{min-width:0}
                 <label for="sim-exp-slider" class="text-xs font-medium text-muted">Despesas do negócio</label>
                 <span id="sim-exp-label" class="font-semibold text-sm text-ink tabular">25%</span>
               </div>
-              <input id="sim-exp-slider" type="range" min="0" max="75" step="5" value="25" oninput="runSimulation()" class="w-full cursor-pointer">
+              <input id="sim-exp-slider" aria-label="Despesas do negócio em percentual" type="range" min="0" max="75" step="5" value="25" oninput="runSimulation()" class="w-full cursor-pointer">
               <p class="text-[11px] text-muted leading-snug">Aluguel, insumos, sistemas, combustível ou manutenção.</p>
             </div>
 
@@ -538,15 +547,18 @@ nav[aria-label="Navegação mobile"] button{min-width:0}
             <canvas id="simChart"></canvas>
           </div>
 
-          <div class="overflow-x-auto border border-line rounded-xl">
+          <div id="sim-table-wrap" class="overflow-x-auto border border-line rounded-xl">
             <table class="w-full text-left border-collapse text-xs">
               <thead class="bg-sand text-ink font-semibold">
                 <tr>
                   <th class="px-3.5 py-2.5">Formato</th>
-                  <th class="px-2.5 py-2.5 text-right">IVA / Consumo</th>
-                  <th class="px-2.5 py-2.5 text-right">Renda + INSS</th>
-                  <th class="px-2.5 py-2.5 text-right">Contab. / Custos</th>
                   <th class="px-2.5 py-2.5 text-right">Líquido Anual</th>
+                  <th class="px-2.5 py-2.5 text-right">Receita</th>
+                  <th class="px-2.5 py-2.5 text-right">+ IBS/CBS repassado</th>
+                  <th class="px-2.5 py-2.5 text-right">Despesas</th>
+                  <th class="px-2.5 py-2.5 text-right">IBS/CBS a recolher</th>
+                  <th class="px-2.5 py-2.5 text-right">Renda, INSS e ISS</th>
+                  <th class="px-2.5 py-2.5 text-right">Contab. / Custos</th>
                   <th class="px-2.5 py-2.5 text-right">Líquido / Mês</th>
                   <th class="px-2.5 py-2.5 text-right" id="sim-col-ef">Eficiência</th>
                 </tr>
@@ -555,6 +567,7 @@ nav[aria-label="Navegação mobile"] button{min-width:0}
             </table>
           </div>
 
+          <div class="rounded-xl bg-paper border border-line p-4 text-xs sm:text-sm text-body leading-relaxed"><strong class="text-ink">Como chegamos ao líquido:</strong> receita, mais o IBS/CBS cobrado por fora e repassado ao cliente, menos despesas, menos IBS/CBS a recolher, menos tributos diretos (renda, INSS e ISS, sempre nesta coluna), menos contabilidade. <strong class="text-ink">Premissas:</strong> crédito sobre despesas de 60% das despesas vezes 8% (4,8% das despesas); Livro-Caixa de 80% das despesas no CNPJ técnico; pró-labore de um salário mínimo no Simples e no Presumido, salvo Fator R; contabilidade anual de R$ 5.400 no CNPJ técnico, R$ 6.600 no Simples Padrão, R$ 8.400 no Híbrido e R$ 12.600 no Presumido; ISS de R$ 1.200/ano no CNPJ técnico e de 3% no Presumido, sem hipótese de ISS fixo de sociedade uniprofissional; cálculo de 2027 com doze meses, apesar da ressalva do adiamento para 01/03/2027.</div>
           <p id="sim-footnote" class="text-xs text-muted leading-relaxed"></p>
         </div>
       </div>
@@ -582,7 +595,7 @@ nav[aria-label="Navegação mobile"] button{min-width:0}
               <label for="rev-slider" class="text-xs font-medium text-muted">Receita anual sem DF-e</label>
               <span id="rev-display" class="font-serif font-bold text-lg text-terra tabular">R$ 180.000</span>
             </div>
-            <input id="rev-slider" type="range" min="20000" max="2500000" step="10000" value="180000" oninput="renderPenalty()" class="w-full cursor-pointer">
+            <input id="rev-slider" aria-label="Receita anual sem documento fiscal eletrônico" type="range" min="20000" max="2500000" step="10000" value="180000" oninput="renderPenalty()" class="w-full cursor-pointer">
             <div class="flex flex-wrap gap-1.5 pt-1">
               <button type="button" onclick="setOmitted(100000)" class="px-2.5 py-1 rounded-lg bg-sand hover:bg-line text-xs text-ink">R$ 100 mil</button>
               <button type="button" onclick="setOmitted(180000)" class="px-2.5 py-1 rounded-lg bg-sand hover:bg-line text-xs text-ink">R$ 180 mil</button>
@@ -612,7 +625,7 @@ nav[aria-label="Navegação mobile"] button{min-width:0}
         </div>
 
         <div class="lg:col-span-7 bg-white border border-line rounded-2xl p-6 space-y-4">
-          <h2 class="font-serif font-bold text-lg text-ink">Descontos da multa cadastral: Regular vs. PNCT 2027</h2>
+          <h2 class="font-serif font-bold text-lg text-ink">Descontos da multa de omissão de DF-e (31,5%): Regular e PNCT 2027</h2>
           <div class="chart-box">
             <canvas id="penaltyChart"></canvas>
           </div>
@@ -645,7 +658,7 @@ nav[aria-label="Navegação mobile"] button{min-width:0}
 
   <footer class="border-t border-line mt-12">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs text-muted">
-      <span>Data-base: dezembro de 2026 &bull; LC 214/2025, LC 238/2026, Res. Senado 61/2026 e Lei 15.270/2025</span>
+      <span>LC 214/2025, LC 238/2026, Res. Senado 61/2026 e Lei 15.270/2025</span>
       <span>Simulações paramétricas de caráter informativo; consulte seu contador antes de alterar o regime.</span>
     </div>
   </footer>
@@ -864,7 +877,7 @@ const professions = [
   { id: 'airbnb', name: 'Locação por Temporada (Airbnb ≤ 90 dias)', cat: 'imoveis', catLabel: 'Imóveis', photo: 'imoveis', reduction: 0.40, meiAllowed: false, simples: 'NONE', specialMode: 'airbnb', defRev: 28000, defExp: 25, maxRev: 120000, desc: 'Locação residencial de curta duração (até 90 dias ininterruptos). Se o locador bater o gatilho (> 3 imóveis e > ~R$ 261,2k/ano), segue regras de hotelaria.', alert: 'Pegadinha pesada da LC 214 (art. 253): locação por temporada acima do gatilho perde a redução de 70% e o redutor social, passando para redução de apenas 40% (6,30% em 2027 — o dobro da locação tradicional).' },
 
   // ---- AGRO, EDUCAÇÃO REGULAR E CULTURA (-60% -> 4,20%) ----
-  { id: 'rural_graos', name: 'Produtor Rural — Grãos (Soja / Milho)', cat: 'agro_edu', catLabel: 'Agronegócio', photo: 'rural', reduction: 0.60, meiAllowed: false, simples: 'NONE', specialMode: 'rural', defRev: 210000, defExp: 60, maxRev: 600000, desc: 'Natureza jurídica 412-0 (PRPF). Dispensado até 31/12/2028 abaixo de R$ 3,6M/ano (com crédito presumido da Portaria 17/2026). Obrigatório acima do teto.', alert: 'A pessoa física rural tem vantagens estruturais únicas: teto de 20% na base do IRPF rural, exclusão da parcela isenta no IRPFM e Funrural inferior ao da PJ — vencendo a PJ rural mesmo acima de R$ 3,6M/ano.' },
+  { id: 'rural_graos', name: 'Produtor Rural — Grãos (Soja / Milho)', cat: 'agro_edu', catLabel: 'Agronegócio', photo: 'rural', reduction: 0.60, meiAllowed: false, simples: 'NONE', specialMode: 'rural', defRev: 210000, defExp: 60, maxRev: 600000, desc: 'Natureza jurídica 412-0 (PRPF). Dispensado até 31/12/2028 abaixo de R$ 3,6M/ano (com crédito presumido da Portaria 17/2026). Obrigatório acima do teto.', alert: 'A pessoa física rural tem vantagens estruturais únicas: teto de 20% na base do IRPF rural, exclusão da parcela isenta no IRPFM e Funrural inferior ao da PJ, vencendo a PJ rural mesmo acima de R$ 3,6M/ano.' },
   { id: 'rural_pecuaria', name: 'Produtor Rural — Café / Leite / Pecuária', cat: 'agro_edu', catLabel: 'Agronegócio', photo: 'rural', reduction: 0.60, meiAllowed: false, simples: 'NONE', specialMode: 'rural', defRev: 150000, defExp: 65, maxRev: 500000, desc: 'Produtor rural PF em pecuária, leite cru ou cafeicultura (PRPF 412-0). Mesma dispensa abaixo de R$ 3,6M/ano e redução de 60% (4,20% em 2027).', alert: 'Na Portaria 17/2026, café arábica e leite cru têm crédito presumido menor (2,32% CBS), o que torna a opção voluntária pelo 412-0 atraente quando há alto volume de insumos tributados ou compra de máquinas.' },
   { id: 'ensino_regular', name: 'Escola / Ensino Regular (Anexo II)', cat: 'agro_edu', catLabel: 'Educação (-60%)', photo: 'ensino', reduction: 0.60, meiAllowed: false, simples: 'III', specialMode: 'standard', defRev: 30000, defExp: 45, maxRev: 150000, desc: 'Ensino infantil, fundamental, médio, técnico e superior listados no Anexo II da LC 214/2025 (-60% → 4,20% em 2027).', alert: 'A redução de 60% restringe-se à mensalidade dos 9 itens de ensino regular do Anexo II. Venda de material didático próprio, uniformes ou cursos livres paralelos seguem regras distintas.' },
   { id: 'artista_eventos', name: 'Artista / Músico / Produtor de Eventos', cat: 'agro_edu', catLabel: 'Cultura (-60%)', photo: 'foto', reduction: 0.60, meiAllowed: false, simples: 'III_FR', specialMode: 'standard', defRev: 15000, defExp: 30, maxRev: 120000, desc: 'Produções artísticas, espetáculos, audiovisual, feiras e convenções previstos no Anexo X da LC 214/2025 (-60% → 4,20% em 2027).', alert: 'Para espetáculos e audiovisual, o art. 139, § 1º exige produção realizada no País com maioria de obras ou artistas brasileiros. Músico independente em pequena escala também pode verificar elegibilidade ao MEI (Anexo XI).' },
@@ -887,7 +900,7 @@ const compareData = {
   ],
   tecnico: [
     { k: 'Natureza jurídica', v: 'Continua Pessoa Física (413-8 PFAE ou 412-0 PRPF). Não constitui empresa.' },
-    { k: 'Imposto de Renda', v: 'Permanece no IRPF (até 27,5% com Livro-Caixa limitado — ou teto de 20% no produtor rural).' },
+    { k: 'Imposto de Renda', v: 'Permanece no IRPF (até 27,5% com Livro-Caixa limitado, ou teto de 20% no produtor rural).' },
     { k: 'IBS / CBS e Nota Fiscal', v: 'Exige emissão de documento fiscal eletrônico e apuração regular de créditos e débitos em 2027.' },
     { k: 'Custo para cliente PJ', v: 'No código 413-8, a empresa contratante segue pagando 20% de INSS patronal por fora.' },
     { k: 'Patrimônio pessoal', v: 'Sem separação patrimonial.' },
@@ -904,26 +917,26 @@ const compareData = {
 };
 
 const whoProfiles = [
-  { label: 'Profissional liberal na PF', status: 'Obrigatório em 01/01/2027', tone: 'terra', title: 'Médico, dentista, advogado, psicólogo, arquiteto, engenheiro, desenvolvedor...', text: 'Atividades intelectuais vedadas ao MEI também são vedadas ao Nanoempreendedor. Quem seguir faturando habitualmente no CPF precisa do CNPJ técnico 413-8 já em janeiro de 2027 — ou migrar para PJ antes.' },
+  { label: 'Profissional liberal na PF', status: 'Obrigatório em 01/01/2027', tone: 'terra', title: 'Médico, dentista, advogado, psicólogo, arquiteto, engenheiro, desenvolvedor...', text: 'Atividades intelectuais vedadas ao MEI também são vedadas ao Nanoempreendedor. Quem seguir faturando habitualmente no CPF precisa do CNPJ técnico 413-8 já em janeiro de 2027, ou migrar para PJ antes.' },
   { label: 'Quem já tem MEI ou PJ', status: 'Não precisa de 413-8', tone: 'petrol', title: 'Toda a atividade já passa pela empresa', text: 'Se você já fatura 100% pelo MEI, Simples Nacional, Lucro Presumido ou Real, não precisa tirar CNPJ técnico. Só entraria se mantiver uma segunda fonte no CPF que atinja o gatilho (ex.: mais de 3 imóveis alugados).' },
   { label: 'Motorista / entregador de app', status: 'Dispensado até o teto LOA', tone: 'ochre', title: 'Regra de 25% no Nanoempreendedor', text: 'Apenas 25% da receita bruta entra na conta do limite de Nanoempreendedor: dispensa até R$ 220 mil/ano (Cenário A) ou R$ 162 mil/ano (Cenário B), além da opção de MEI até R$ 110k/81k.' },
   { label: 'Profissões do Anexo XI (MEI)', status: 'Dispensado no teto Nano', tone: 'petrol', title: 'Fotógrafo, cabeleireiro, eletricista, professor de curso livre...', text: 'Atividades permitidas no Anexo XI têm acesso ao Nanoempreendedor (metade do teto do MEI: R$ 55k no Cenário A ou R$ 40,5k no B), dispensado de CNPJ técnico e DF-e até 2028 no IBS (sem prazo final na CBS).' },
-  { label: 'Locador de imóveis próprios', status: 'Gatilho duplo obrigatório', tone: 'ochre', title: 'Mais de 3 imóveis E mais de ~R$ 261,2k/ano', text: 'Os dois critérios são cumulativos. Quem tem até 3 imóveis ou fatura abaixo de ~R$ 261,2 mil/ano continua fora do IBS/CBS e sem CNPJ técnico 413-8.' },
+  { label: 'Locador de imóveis próprios', status: 'Gatilho duplo obrigatório', tone: 'ochre', title: 'Mais de 3 imóveis e mais de ~R$ 261,2k/ano', text: 'Os dois critérios são cumulativos. Quem tem até 3 imóveis ou fatura abaixo de ~R$ 261,2 mil/ano continua fora do IBS/CBS e sem CNPJ técnico 413-8.' },
   { label: 'Produtor rural / TAC', status: 'Dispensados até 2028 abaixo do teto', tone: 'petrol', title: 'PRPF 412-0 (> R$ 3,6M) e TAC (Ato 8/2026)', text: 'Produtores rurais abaixo de R$ 3,6 milhões/ano e caminhoneiros autônomos (TAC) ficam dispensados até 31/12/2028, gerando crédito presumido para compradores PJ (Portarias 16 e 17/2026).' }
 ];
 
 const pocketNumbers = [
   { val: '10,50%', label: 'Alíquota padrão 2027', detail: 'Em 2027 entram 10,40% de CBS + 0,10% de IBS por fora. Reduções: -30% vira 7,35%; -40% vira 6,30%; -60% vira 4,20%; -70% vira 3,15%.' },
-  { val: 'R$ 60 mil', label: 'Isenção IRPF / ano', detail: 'Lei 15.270/2025 isenta até R$ 5 mil/mês no IRPF, mas NÃO dispensa IBS/CBS nem CNPJ técnico. Acima de R$ 600k/ano aplica-se o imposto mínimo (IRPFM de 0% a 10%).' },
+  { val: 'R$ 60 mil', label: 'Isenção IRPF / ano', detail: 'Lei 15.270/2025 isenta até R$ 5 mil/mês no IRPF, mas não dispensa IBS/CBS nem CNPJ técnico. Acima de R$ 600k/ano aplica-se o imposto mínimo (IRPFM de 0% a 10%).' },
   { val: '31,5%', label: 'Multa sem DF-e', detail: 'Omitir documento fiscal eletrônico até 2032 gera multa de 31,5% sobre o valor bruto (10,5% CBS + 21% IBS), mesmo em operações reduzidas ou isentas, além de 10 UPF (~R$ 2.090) por falta de cadastro.' },
   { val: '2027–2033', label: 'Escada da transição', detail: 'Em 2027–2028 o ISS e o ICMS convivem com a CBS cheia e IBS de 0,10%. De 2029 a 2032, ISS e ICMS recuam enquanto o IBS sobe até o teto estimado de 26,5% (ou 28%) em 2033.' }
 ];
 
 const studyBuckets = [
-  { title: 'Saúde (-60% → 4,20%)', rule: 'LC 214, art. 130 e Anexo III (30 itens NBS) • Vedado MEI/Nano', ids: ['medico', 'dentista', 'psicologo', 'fisioterapeuta', 'nutricionista', 'fonoaudiologo', 'enfermeiro', 'biomedico', 'farmaceutico', 'optometrista'], note: 'A redução acompanha o serviço listado pela NBS no Anexo III. Terapia ocupacional não aparece nomeada nos 30 itens e Médico Veterinário entra na faixa de -30%.' },
+  { title: 'Saúde (-60% → 4,20%)', rule: 'LC 214, art. 130 e Anexo III (30 itens NBS) • Vedado MEI/Nano', ids: ['medico', 'dentista', 'psicologo', 'fisioterapeuta', 'nutricionista', 'fonoaudiologo', 'enfermeiro', 'biomedico', 'farmaceutico', 'optometrista'], note: 'A redução acompanha o serviço listado pela NBS no Anexo III. Terapia ocupacional não aparece nomeada nos 30 itens e médico veterinário entra na faixa de -30%.' },
   { title: '18 Profissões (-30% → 7,35%)', rule: 'LC 214, art. 127 • Rol fechado fiscalizado por conselho • Vedado MEI/Nano', ids: ['advogado', 'arquiteto', 'engenheiro', 'contador', 'personal', 'veterinario', 'administrador', 'economista', 'tecnico_cft', 'biologo_quimico', 'relacoes_publicas'], note: 'Na pessoa jurídica, exige 5 requisitos cumulativos (só sócios PF habilitados, sem sócio PJ, sem participação em outra PJ, objeto restrito e atuação direta). Educação Física (PJ) foi dispensada dessas travas (§ 3º).' },
   { title: 'Tech e Negócios (10,50%)', rule: 'Alíquota padrão cheia • Vedado MEI e Nanoempreendedor', ids: ['desenvolvedor', 'marketing_trafego', 'consultor', 'corretor_imoveis', 'corretor_seguros', 'representante_comercial', 'infoprodutor', 'publicitario_designer'], note: 'Ter diploma ou conselho (CRECI, CORE) não garante desconto de 30%: quem está fora do art. 127 paga 10,50% em 2027 e até 26,5% em 2033 fora do Simples Padrão.' },
-  { title: 'Serviços com MEI / Nano (10,50%)', rule: 'Anexo XI da Res. CGSN 140/2018 • Escada de dispensa antes do 413-8', ids: ['motorista_app', 'entregador_app', 'caminhoneiro_tac', 'fotografo', 'cabeleireiro', 'esteticista', 'eletricista', 'prof_particular'], note: 'Acesso prévio ao Nanoempreendedor dispensado e ao MEI. Motoristas e entregadores usam base de 25% no Nano; caminhoneiros TAC têm dispensa própria até 2028 (Ato 8/2026).' },
+  { title: 'Serviços com MEI / Nano (10,50%)', rule: 'Anexo XI da Res. CGSN 140/2018 • Escada de dispensa antes do 413-8', ids: ['motorista_app', 'entregador_app', 'caminhoneiro_tac', 'fotografo', 'cabeleireiro', 'esteticista', 'eletricista', 'prof_particular'], note: 'Quem é elegível ao Nanoempreendedor fica dispensado do CNPJ técnico; quem prefere, pode avaliar o MEI. Motoristas e entregadores usam base de 25% no Nano; caminhoneiros TAC têm dispensa própria até 2028 (Ato 8/2026).' },
   { title: 'Imóveis (-70% ou -40%)', rule: 'LC 214, arts. 251–261 • Gatilho: > 3 imóveis E > ~R$ 261,2k/ano • Simples vedado', ids: ['locador_res', 'locador_com', 'airbnb'], note: 'Locação tradicional tem -70% (3,15% + redutor social no residencial). Curta temporada (≤ 90 dias, Airbnb) acima do gatilho cai na regra de hotelaria: -40% (6,30%) e sem redutor social.' },
   { title: 'Agro, Educação e Cultura (-60%)', rule: 'PRPF 412-0, Anexo II (ensino regular) e Anexo X (cultura/eventos)', ids: ['rural_graos', 'rural_pecuaria', 'ensino_regular', 'artista_eventos'], note: 'Produtor rural PF tem teto de 20% no IRPF e isenção no IRPFM. Na educação, -60% cobre apenas ensino regular (Anexo II); cursos livres vão para alíquota cheia.' }
 ];
@@ -963,11 +976,9 @@ const TAX_2027 = {
 };
 
 // Cálculo anual do IRPF 2027 (Lei 15.270/2025: isenção até R$ 60k/ano + redutor até R$ 88,2k/ano + tabela progressiva)
-function calcIrpf2027(grossTaxableAnnual, legalDeductions) {
+function calcIrpf2027(grossTaxableAnnual, legalDeductions, allowSimplified) {
   if (grossTaxableAnnual <= 60000) return 0;
-
-  // Base pela opção mais favorável (deduções legais ou desconto simplificado)
-  const ded = Math.max(legalDeductions || 0, TAX_2027.simpDescontoAnual);
+  const ded = allowSimplified === false ? (legalDeductions || 0) : Math.max(legalDeductions || 0, TAX_2027.simpDescontoAnual);
   const base = Math.max(0, grossTaxableAnnual - ded);
 
   let rawTax = 0;
@@ -1116,7 +1127,7 @@ function simulateProfession(prof, monthlyRev, expPct, market, loaMode, imoveisCo
     results.push({
       name: 'CPF Rural Dispensado (< R$ 3,6M)',
       isPF: true,
-      iva: embeddedIva,
+      iva: 0,
       incomeTax: irpf + funrural,
       comp: comp,
       liquido: liq,
@@ -1191,7 +1202,8 @@ function simulateProfession(prof, monthlyRev, expPct, market, loaMode, imoveisCo
       inssOrFun = market === 'b2b'
         ? Math.min(rendLiq * 0.11, inssCapAnnual * 0.11)
         : Math.min(rendLiq * 0.20, inssCapAnnual * 0.20);
-      irpf = calcIrpf2027(rendLiq, inssOrFun);
+      // Livro-Caixa ou desconto simplificado (art. 10 da Lei 9.250/1995), nunca os dois
+      irpf = Math.min(calcIrpf2027(rendLiq, inssOrFun, false), calcIrpf2027(rev, 0, true));
       cB2B = rev * 1.20; // CPP patronal 20%
     }
 
@@ -1203,8 +1215,10 @@ function simulateProfession(prof, monthlyRev, expPct, market, loaMode, imoveisCo
       name: mode === 'rural' ? 'CNPJ Técnico Rural (412-0)' : 'CNPJ Técnico PF (413-8)',
       isPF: true,
       isTecnico: true,
-      iva: ivaNet + issPf,
-      incomeTax: irpf + inssOrFun,
+      iva: ivaNet,
+      incomeTax: irpf + inssOrFun + issPf,
+      despesas: exp + inputCredit,
+      repassado: ivaGross,
       comp: comp,
       liquido: liqExact,
       pB2C: pB2C,
@@ -1290,6 +1304,8 @@ function simulateProfession(prof, monthlyRev, expPct, market, loaMode, imoveisCo
       name: `PJ Simples Híbrido (${labelSuffix})`,
       isPF: false,
       iva: ivaNetH,
+      despesas: exp + inputCredit,
+      repassado: ivaGrossH,
       incomeTax: dasRest + cppExtra + inssSoc + irSoc + irpfmHib,
       comp: compHib,
       liquido: liqHib,
@@ -1353,8 +1369,10 @@ function simulateProfession(prof, monthlyRev, expPct, market, loaMode, imoveisCo
     results.push({
       name: isHolding ? 'Holding Lucro Presumido' : 'PJ Lucro Presumido',
       isPF: false,
-      iva: ivaNet + issPj,
-      incomeTax: irpj + csll + funPj + cppSoc + inssSoc + irpfm,
+      iva: ivaNet,
+      despesas: exp + inputCredit,
+      repassado: ivaGross,
+      incomeTax: issPj + irpj + csll + funPj + cppSoc + inssSoc + irpfm,
       comp: comp,
       liquido: liq,
       pB2C: pB2C,
@@ -1364,7 +1382,7 @@ function simulateProfession(prof, monthlyRev, expPct, market, loaMode, imoveisCo
     });
   }
 
-  return results;
+  return results.map(r => ({ despesas: exp, repassado: 0, receita: rev, ...r }));
 }
 
 // ==================== DADOS MULTAS E PERGUNTAS ====================
@@ -1376,8 +1394,8 @@ const upfList = [
 ];
 
 const pnctList = [
-  { num: '1', title: 'Inclusão automática', text: 'Todos os contribuintes e responsáveis entram automaticamente no PNCT em 2027 (Ato Conjunto RFB/CGIBS 9/2026), sem requerimento prévio.' },
-  { num: '2', title: 'Dúvida interpretativa', text: 'Protege contra penalidades acessórias em lacunas normativas — como serviço profissional isolado ou emissão 413-8 na locação.' },
+  { num: '1', title: 'Entrada sem requerimento', text: 'Todos os contribuintes e responsáveis entram no PNCT em 2027 sem requerimento prévio (Ato Conjunto RFB/CGIBS 9/2026). A proteção, porém, depende dos requisitos e da manifestação técnica formal dos itens seguintes.' },
+  { num: '2', title: 'Dúvida interpretativa', text: 'Protege contra penalidades acessórias em lacunas normativas, como serviço profissional isolado ou emissão 413-8 na locação.' },
   { num: '3', title: 'Cinco requisitos', text: 'Exige boa-fé objetiva, coerência, fundamentação técnica da interpretação adotada, ausência de dolo e colaboração com a fiscalização.' },
   { num: '4', title: 'Registro prévio', text: 'A posição adotada deve constar de manifestação técnica formal (art. 8º) e atender aos alertas de autorregularização.' },
   { num: '5', title: 'Limites claros', text: 'Não dispensa o pagamento do tributo principal nem acoberta omissão de documento fiscal em atividade habitual já regulamentada.' }
@@ -1393,17 +1411,17 @@ const faqCategories = [
 ];
 
 const faqData = [
-  { cat: 'obrigacao', q: 'Se eu tirar o CNPJ técnico, viro empresa e perco meu emprego CLT ou seguro-desemprego?', a: 'Não. O CNPJ técnico (413-8 ou 412-0) não cria pessoa jurídica, não abre empresa e não transforma você em empresário. Trata-se apenas de um cadastro fiscal da pessoa física para emissão de nota eletrônica e apuração de IBS/CBS.' },
+  { cat: 'obrigacao', q: 'Se eu tirar o CNPJ técnico, viro empresa e perco meu emprego CLT ou seguro-desemprego?', a: 'Não. O CNPJ técnico (413-8 ou 412-0) não cria pessoa jurídica, não abre empresa e não transforma você em empresário. É um cadastro fiscal da pessoa física para emissão de nota eletrônica e apuração de IBS/CBS.' },
   { cat: 'obrigacao', q: 'Já sou MEI ou tenho empresa no Simples Nacional. Preciso tirar CNPJ técnico?', a: 'Não, desde que toda a sua atividade econômica já seja faturada pela PJ. O CNPJ técnico só entraria se você tiver uma atividade paralela rodando no CPF que ultrapasse os gatilhos legais (por exemplo, mais de 3 imóveis alugados no CPF acima de ~R$ 261 mil/ano).' },
   { cat: 'ir', q: 'Ganho menos de R$ 5 mil por mês como autônomo. Estou livre do CNPJ técnico?', a: 'Atenção: a isenção de até R$ 5 mil/mês (R$ 60 mil/ano) da Lei 15.270/2025 vale apenas para o Imposto de Renda (IRPF). Se a profissão for vedada ao MEI/Nanoempreendedor (como psicólogo, dentista, advogado ou desenvolvedor) e houver atuação habitual na PF, a exigência do CNPJ técnico de IBS/CBS continua existindo.' },
   { cat: 'mei', q: 'Médico, dentista, psicólogo, personal ou desenvolvedor pode ser Nanoempreendedor?', a: 'Não. A LC 214/2025 veda o enquadramento como Nanoempreendedor para profissões intelectuais que já são proibidas no MEI (Anexo XI da Resolução CGSN 140/2018).' },
-  { cat: 'setores', q: 'Toda profissão com faculdade ou conselho tem desconto de 30% no IBS e na CBS?', a: 'Não. O art. 127 da LC 214/2025 traz uma lista fechada de 18 profissões (advogados, arquitetos, engenheiros, contadores, personal trainers, veterinários, administradores, economistas, entre outros). Profissões fora dessa lista e fora do Anexo III de saúde — como desenvolvedores, corretores de imóveis, representantes comerciais e gestores de tráfego — pagam alíquota cheia (10,50% em 2027).' },
+  { cat: 'setores', q: 'Toda profissão com faculdade ou conselho tem desconto de 30% no IBS e na CBS?', a: 'Não. O art. 127 da LC 214/2025 traz uma lista fechada de 18 profissões (advogados, arquitetos, engenheiros, contadores, personal trainers, veterinários, administradores, economistas, entre outros). Profissões fora dessa lista e fora do Anexo III de saúde, como desenvolvedores, corretores de imóveis, representantes comerciais e gestores de tráfego pagam alíquota cheia (10,50% em 2027).' },
   { cat: 'setores', q: 'Médico veterinário entra na redução de 60% da saúde?', a: 'Não. O Anexo III (-60%) abrange serviços de saúde humana. Médicos veterinários e zootecnistas foram enquadrados no art. 127, com redução de 30% (7,35% em 2027).' },
   { cat: 'setores', q: 'Aluguel por temporada (Airbnb) tem a mesma alíquota de 3,15% do aluguel comum?', a: 'Não. Se o proprietário pessoa física ultrapassar o gatilho de 3 imóveis e ~R$ 261,2 mil/ano, contratos residenciais de até 90 dias seguem a regra de hotelaria (art. 253): redução de apenas 40% (6,30% em 2027) e sem direito ao redutor social.' },
   { cat: 'obrigacao', q: 'E quem faz apenas um serviço eventual ou esporádico na pessoa física?', a: 'Ainda existe lacuna normativa sobre um critério numérico de habitualidade para serviço isolado (art. 21, I, "c"). Para serviços genuinamente esporádicos, o PNCT 2027 protege quem documenta boa-fé. Recorrência mensal caracteriza atividade econômica habitual.' },
-  { cat: 'multas', q: 'Se uma empresa me contratar pelo CNPJ técnico 413-8, ela deixa de pagar os 20% de INSS patronal?', a: 'Não. Como o 413-8 continua sendo pessoa física, a empresa contratante permanece obrigada a recolher 20% de contribuição previdenciária patronal sobre o valor pago — principal razão pela qual o 413-8 perde competitividade no B2B.' },
+  { cat: 'multas', q: 'Se uma empresa me contratar pelo CNPJ técnico 413-8, ela deixa de pagar os 20% de INSS patronal?', a: 'Não. Como o 413-8 continua sendo pessoa física, a empresa contratante permanece obrigada a recolher 20% de contribuição previdenciária patronal sobre o valor pago. Essa é a principal razão pela qual o 413-8 perde competitividade no B2B.' },
   { cat: 'obrigacao', q: 'Quanto custa abrir e manter o CNPJ técnico?', a: 'A inscrição no aplicativo PFAE da Receita Federal é gratuita. O custo prático vem da rotina mensal de emissão de DF-e, apuração de créditos/débitos de IBS/CBS e escrituração do Livro-Caixa, que costuma exigir assessoria contábil em valor próximo ao de uma PJ no Simples.' },
-  { cat: 'multas', q: 'A multa de 31,5% por falta de nota vale mesmo para atividades com redução ou isenção?', a: 'Sim. Pela redação do art. 341-G, § 5º da LC 214/2025, a penalidade por omissão de documento fiscal eletrônico até 2032 incide sobre o valor bruto da operação (10,5% CBS + 21% IBS), inclusive em operações com alíquota reduzida ou isenta.' },
+  { cat: 'multas', q: 'A multa de 31,5% por falta de nota vale mesmo para atividades com redução ou isenção?', a: 'Sim. Pela redação do art. 341-G, § 5º, da LC 214/2025, a penalidade por omissão de documento fiscal eletrônico até 2032 incide sobre o valor bruto da operação (10,5% CBS + 21% IBS), inclusive em operações com alíquota reduzida ou isenta.' },
   { cat: 'setores', q: 'Para produtor rural, vale mais a pena ficar na pessoa física (412-0) ou abrir empresa?', a: 'Em 2027, a pessoa física rural (PRPF 412-0) costuma vencer a PJ rural mesmo acima de R$ 3,6 milhões/ano, graças ao teto de 20% na base do IRPF rural, à exclusão da parcela isenta do IRPFM e ao Funrural menor que o da pessoa jurídica.' }
 ];
 
@@ -1416,8 +1434,9 @@ const navTitles = {
   perguntas: 'Perguntas'
 };
 
-function navigate(viewId) {
+function navigate(viewId, skipHash) {
   state.view = viewId;
+  if (!skipHash) { const h = state.activeProfId && viewId==='simulador' ? state.activeProfId : viewId; if (location.hash !== '#'+h) history.pushState(null,'','#'+h); }
   document.querySelectorAll('.view-section').forEach(sec => {
     sec.classList.toggle('hidden', sec.id !== 'view-' + viewId);
   });
@@ -1489,8 +1508,9 @@ function handleHomeSearch(val) {
 }
 
 // ==================== VIEW 2: ENTENDER ====================
-function goStudyStep(idx) {
+function goStudyStep(idx, skipHash) {
   state.studyStep = idx;
+  if (!skipHash && state.view==='entender') history.pushState(null,'','#entender-'+idx);
   document.querySelectorAll('.study-panel').forEach((el, i) => el.classList.toggle('hidden', i !== idx));
   document.querySelectorAll('.study-tab').forEach((btn, i) => {
     btn.className = i === idx
@@ -1678,9 +1698,10 @@ function renderCatalog() {
   }).join('');
 }
 
-function openProfession(profId) {
+function openProfession(profId, skipHash) {
   const p = professions.find(x => x.id === profId) || professions[0];
   state.activeProfId = p.id;
+  if (!skipHash && location.hash !== '#'+p.id) history.pushState(null,'','#'+p.id);
   document.getElementById('home-search-dropdown').classList.add('hidden');
 
   if (state.view !== 'simulador') {
@@ -1690,8 +1711,9 @@ function openProfession(profId) {
   }
 }
 
-function closeProfession() {
+function closeProfession(skipHash) {
   state.activeProfId = null;
+  if (!skipHash) history.pushState(null,'','#simulador');
   renderCatalog();
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
@@ -1750,6 +1772,8 @@ function renderSimDetail() {
   document.getElementById('sim-title').textContent = p.name;
   document.getElementById('sim-desc').textContent = p.desc;
   document.getElementById('sim-alert-box').textContent = p.alert;
+  const advBox = document.getElementById('sim-advogado-box');
+  if (p.id === 'advogado') { advBox.classList.remove('hidden'); advBox.innerHTML = '<strong>No CPF, você precisa do 413-8</strong> se seguir faturando habitualmente como pessoa física. O cálculo considera <strong>um sócio só</strong> e ISS de 3% no Lucro Presumido; a hipótese de <strong>ISS fixo da sociedade uniprofissional</strong> não está calculada e pode mudar a comparação. Veja também <button type="button" onclick="navigate(\'multas\')" class="underline font-medium text-petrol">Multas e PNCT</button>.'; } else { advBox.classList.add('hidden'); advBox.innerHTML=''; }
 
   // Configura controles
   const revSlider = document.getElementById('sim-rev-slider');
@@ -1818,7 +1842,7 @@ function runSimulation() {
   const efKey = state.simMarket === 'b2b' ? 'efB2B' : 'efB2C';
   const sortKey = state.simMetric === 'liquido' ? 'liquido' : efKey;
   const sorted = [...rows].sort((a, b) => b[sortKey] - a[sortKey]);
-  const best = sorted[0];
+  const best = [...rows].sort((a,b)=>b.liquido-a.liquido)[0];
   const tecnico = rows.find(r => r.isTecnico);
 
   // KPIs
@@ -1843,7 +1867,7 @@ function runSimulation() {
 
   document.getElementById('sim-kpis').innerHTML = `
     <div class="bg-white border border-petrol/25 rounded-2xl p-5">
-      <span class="text-xs text-petrol font-medium">Formato mais eficiente</span>
+      <span class="text-xs text-petrol font-medium">Formato com maior líquido (mesmo critério da economia)</span>
       <p class="font-serif font-bold text-lg text-ink mt-1 leading-snug">${best.name}</p>
       <p class="text-sm font-medium text-petrol mt-0.5 tabular">${brl(best.liquido, 0)}/ano (${brl(best.liquido / 12, 0)}/mês)</p>
     </div>
@@ -1871,7 +1895,7 @@ function runSimulation() {
     charts.sim = new Chart(cv.getContext('2d'), {
       type: 'bar',
       data: {
-        labels: rows.map(r => r.name),
+        labels: rows.map(r => r.name.replace('PJ Simples Padrão','Simples Padrão').replace('PJ Simples Híbrido','Simples Híbrido').replace('CNPJ Técnico PF (413-8)','CNPJ Técnico').replace('PJ Lucro Presumido','Lucro Presumido')),
         datasets: [{
           data: rows.map(r => Number((state.simMetric === 'liquido' ? r.liquido : r[efKey]).toFixed(2))),
           backgroundColor: rows.map(r => r.name === best.name ? '#1E4E5F' : r.isTecnico ? '#B55239' : '#A9B2BA'),
@@ -1883,6 +1907,7 @@ function runSimulation() {
         indexAxis: 'y',
         responsive: true,
         maintainAspectRatio: false,
+        layout: { padding: { left: 12, right: 8 } },
         plugins: {
           legend: { display: false },
           tooltip: {
@@ -1918,11 +1943,14 @@ function runSimulation() {
     const cls = isBest ? 'bg-petrolSoft/55' : r.isTecnico ? 'bg-terraSoft/25' : 'hover:bg-paper';
     return `
       <tr class="${cls}">
-        <td class="px-3.5 py-2.5 font-medium text-ink whitespace-nowrap">${r.name}</td>
+        <td class="px-3.5 py-2.5 font-medium text-ink">${r.name}</td>
+        <td class="px-2.5 py-2.5 text-right font-semibold whitespace-nowrap ${isBest ? 'text-petrol' : 'text-ink'}">${brl(r.liquido, 0)}</td>
+        <td class="px-2.5 py-2.5 text-right whitespace-nowrap">${brl(r.receita, 0)}</td>
+        <td class="px-2.5 py-2.5 text-right whitespace-nowrap">${brl(r.repassado, 0)}</td>
+        <td class="px-2.5 py-2.5 text-right whitespace-nowrap">${brl(r.despesas, 0)}</td>
         <td class="px-2.5 py-2.5 text-right whitespace-nowrap">${brl(r.iva, 0)}</td>
         <td class="px-2.5 py-2.5 text-right whitespace-nowrap">${brl(r.incomeTax, 0)}</td>
         <td class="px-2.5 py-2.5 text-right whitespace-nowrap">${brl(r.comp, 0)}</td>
-        <td class="px-2.5 py-2.5 text-right font-semibold whitespace-nowrap ${isBest ? 'text-petrol' : 'text-ink'}">${brl(r.liquido, 0)}</td>
         <td class="px-2.5 py-2.5 text-right whitespace-nowrap">${brl(r.liquido / 12, 0)}</td>
         <td class="px-2.5 py-2.5 text-right whitespace-nowrap font-medium">${pct(r[efKey])}</td>
       </tr>`;
@@ -2066,7 +2094,13 @@ function initV2() {
     setCeiling(26.5);
     renderCatalog();
     renderFaqs();
-    navigate('inicio');
+    const h = decodeURIComponent(location.hash.replace('#',''));
+    const prof = professions.find(x=>x.id===h);
+    if (prof) { state.activeProfId=prof.id; navigate('simulador', true); }
+    else if (h.startsWith('entender-')) { navigate('entender', true); goStudyStep(Math.min(3,Math.max(0,Number(h.split('-')[1])||0)), true); }
+    else if (['inicio','entender','simulador','multas','perguntas'].includes(h)) navigate(h, true);
+    else navigate('inicio', true);
+    window.addEventListener('hashchange', () => { const hh=decodeURIComponent(location.hash.replace('#','')); const pp=professions.find(x=>x.id===hh); if(pp){state.activeProfId=pp.id;navigate('simulador',true);} else if(hh.startsWith('entender-')){navigate('entender',true);goStudyStep(Math.min(3,Math.max(0,Number(hh.split('-')[1])||0)),true);} else if(['inicio','entender','simulador','multas','perguntas'].includes(hh)){ if(hh==='simulador') state.activeProfId=null; navigate(hh,true);} });
   } catch (err) {
     console.error('Erro ao inicializar a Versão 2:', err);
   }
