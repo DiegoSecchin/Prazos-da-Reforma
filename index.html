@@ -14283,5 +14283,29 @@ body #conteudo .ref-home-top>div.relative{display:none!important}
 <script id="topo-ajuste3-js">
 (function(){var h=document.querySelector('header.ref-hero-header');if(!h)return;var busca=document.getElementById('site-search');var botoes=h.querySelector('.v15-botoes');if(!busca||!botoes)return;var faixa=document.createElement('div');faixa.className='topo-faixa';faixa.appendChild(busca);faixa.appendChild(botoes);h.appendChild(faixa);})();
 </script>
+<style id="topo-ajuste5">
+/* Diego, 23/12/2026: botoes Conheca o autor e Videoaulas visiveis na faixa
+   inferior, ao lado da busca; rodape visivel so com Conheca o autor.
+   Causas corrigidas: a regra antiga da busca (width:100%!important;
+   flex:none!important) empurrava os botoes para fora do letreiro, que tem
+   overflow hidden; e o script do contador esconde o rodape da pagina por
+   conter o texto de favoritos, enquanto o rodape injetado segue escondido. */
+body #conteudo header.ref-hero-header .topo-faixa #site-search{flex:1 1 auto!important;width:auto!important;max-width:560px!important;min-width:0!important}
+body #conteudo header.ref-hero-header .topo-faixa .v15-botoes{display:flex!important;flex:0 0 auto!important;visibility:visible!important;opacity:1!important;transform:none!important}
+body #conteudo header.ref-hero-header .topo-faixa .v15-botoes .ref-action-btn{display:inline-flex!important;align-items:center!important;visibility:visible!important;opacity:1!important}
+body #conteudo header.ref-hero-header .topo-faixa .v15-botoes .ref-action-btn>span:first-child{display:inline-flex!important;visibility:visible!important}
+@media(min-width:640px){
+ body #conteudo header.ref-hero-header .topo-faixa .topo-btn-texto{display:inline!important;visibility:visible!important}
+}
+@media(max-width:639px){
+ body #conteudo header.ref-hero-header .topo-faixa .v15-botoes .ref-action-btn{width:44px!important;min-width:44px!important;justify-content:center!important}
+ body #conteudo header.ref-hero-header .topo-faixa .topo-btn-texto{display:none!important}
+}
+body footer.site-footer{display:block!important;visibility:visible!important;opacity:1!important}
+body footer.site-footer .site-footer-line1,body footer.site-footer .site-footer-support{display:none!important}
+body footer.site-footer .site-footer-autor-wrap{display:block!important;visibility:visible!important;opacity:1!important;text-align:center!important;margin-top:0!important}
+body footer.site-footer .site-footer-autor-wrap a{display:inline-flex!important;align-items:center!important;gap:.45rem!important;visibility:visible!important;opacity:1!important}
+body .pdr-rodape{display:none!important}
+</style>
 </body>
 </html>
