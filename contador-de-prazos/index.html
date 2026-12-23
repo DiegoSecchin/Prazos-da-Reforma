@@ -3760,18 +3760,6 @@ body.prazo-em-gaveta .portal-intro--with-logo{display:none!important}
 
 <div class="hero" id="hero"></div>
 <div class="metrics" id="metrics"></div>
-<div class="tl-trigger-wrap">
-<button aria-controls="tl-wrap" aria-expanded="false" class="tl-trigger" id="tl-trigger" onclick="toggleTimeline()" type="button">
-<span class="tl-txt">Ver linha do tempo completa</span><span aria-hidden="true" class="tl-chv">▼</span>
-</button>
-</div>
-<div aria-hidden="true" class="tl-wrap" id="tl-wrap">
-<div class="tl-sticky" id="tl-sticky"><button onclick="toggleTimeline()" type="button">Recolher linha do tempo</button></div>
-<h3 class="tl-head">Cronologia da Reforma Tributária: de 2023 ao regime permanente</h3>
-<div class="tl" id="tl-track"></div>
-<div id="tl-end-slot"></div>
-<div class="tl-collapse"><button onclick="toggleTimeline()" type="button">Recolher linha do tempo</button></div>
-</div>
 <div aria-label="Filtrar prazos por situação" class="tabs" id="tabs" role="group"></div>
 <div aria-label="Filtrar prazos por categoria" class="cats" id="cats" role="group"></div>
 <div class="list" id="list"></div>
@@ -10700,17 +10688,6 @@ function renderHero(){
       (mesma.length?'<p class="v17-cd-maislinha"><a class="v17-cd-mais" href="#cdn-'+mesma[0].id+'" onclick="return v17IrPara(event,'+mesma[0].id+')">+'+mesma.length+' prazo'+(mesma.length>1?'s':'')+' nesta data</a></p>':'')+
     '</article>';
 
-  html+='<section class="v17-seq" aria-labelledby="v17-seq-tit">'+
-        '<h2 class="v17-seq-tit" id="v17-seq-tit">Na sequência</h2><ol class="v17-seq-lista">';
-  for(var i=1;i<up.length;i++){
-    var m=up[i],d=daysDiff(m.date);
-    html+='<li><a class="v17-seq-item" href="#cdn-'+m.id+'" onclick="return v17IrPara(event,'+m.id+')">'+
-            '<span class="v17-seq-data">'+fmtDate(m.date)+'</span>'+
-            '<span class="v17-seq-ident">'+esc(m.ident)+'</span>'+
-            '<span class="v17-seq-meta">'+v17Cat(CAT[m.cat])+'<span id="cd-md-'+m.id+'" class="v17-seq-rel">'+v17Rel(d)+'</span></span>'+
-          '</a></li>';
-  }
-  html+='</ol></section>';
   el.innerHTML=html;
 }
 
@@ -13706,7 +13683,7 @@ body .card-cat,#ctr-body .card-cat,body .tl-cat,#ctr-body .tl-cat,body .cd-chip,
 }
 
 /* ── 2. Contador: card principal ───────────────────────────────────── */
-#ctr-body .v17-cd-hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;align-items:start;margin:0 0 24px}
+#ctr-body .v17-cd-hero{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;align-items:start;margin:0 0 24px}
 #ctr-body .v17-cd-card{background:var(--pr-fundo);border:1px solid var(--pr-creme-borda);border-radius:var(--pr-raio-m);
   box-shadow:var(--pr-sombra-1);padding:22px 26px 20px;min-width:0}
 #ctr-body .v17-cd-topo{display:flex;align-items:center;justify-content:space-between;gap:8px 12px;flex-wrap:wrap}
