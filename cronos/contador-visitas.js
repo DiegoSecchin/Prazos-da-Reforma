@@ -263,6 +263,7 @@
       ['Educacional', '/area-educacional/']
     ];
     var CSS =
+      '#prazo-volta-bar{display:none!important}' +
       '.pdr-barra{position:relative!important;z-index:9990!important;display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:.35rem 1rem!important;padding:.5rem 1rem!important;background:#14365e!important;color:#fdf8ec!important;font:600 .92rem/1.4 system-ui,-apple-system,"Segoe UI",sans-serif!important;float:none!important;width:auto!important;height:auto!important;box-sizing:border-box!important}' +
       '.pdr-barra a{color:#fdf8ec!important;text-decoration:none!important;white-space:nowrap!important;background:none!important;position:static!important;float:none!important}' +
       '.pdr-barra a:hover,.pdr-barra a:focus{text-decoration:underline!important}' +
@@ -295,6 +296,8 @@
         if (!document.body) return;
         /* Pagina que so redireciona nao ganha barra nem rodape. */
         if (document.querySelector('meta[http-equiv="refresh" i]')) return;
+        /* Calculadora: topo enxuto aprovado, sem empilhar barra e rodape unicos. */
+        if (/^\/calculadora-ibs-cbs\//.test(location.pathname)) return;
         if (document.querySelector('.pdr-barra')) return;
 
         var estilo = document.createElement('style');
@@ -309,7 +312,13 @@
           '<div class="pdr-barra-links" role="navigation" aria-label="Seções do site">' + links() + '</div>' +
           '<form role="search"><label><span hidden>Buscar no site</span>' +
           '<input type="search" placeholder="Buscar" autocomplete="off"></label></form>';
-        barra.querySelector('form').addEventListener('submit', function (ev) {
+        /* Pagina com busca propria (home/hero): uma busca so, a da pagina. */
+        if (document.getElementById('site-search-input')) {
+          var formBarra = barra.querySelector('form');
+          if (formBarra) formBarra.remove();
+        }
+        var formBusca = barra.querySelector('form');
+        if (formBusca) formBusca.addEventListener('submit', function (ev) {
           ev.preventDefault();
           var termo = barra.querySelector('input').value.trim();
           var campo = document.getElementById('site-search-input');
