@@ -274,7 +274,15 @@
       '.pdr-rodape .pdr-barra-links{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;gap:.25rem .9rem!important;position:static!important;float:none!important;background:none!important;width:auto!important;height:auto!important;padding:0!important;margin:0!important;box-shadow:none!important;border:0!important}' +
       '.pdr-rodape a{color:#fdf8ec!important;margin:0 .45rem!important;white-space:nowrap!important;background:none!important;position:static!important;float:none!important}' +
       '.pdr-rodape p{margin:.3rem auto!important;max-width:760px!important;color:#fdf8ec!important;position:static!important;float:none!important}' +
-      '@media(max-width:640px){.pdr-barra form{margin-left:0!important;width:100%!important}.pdr-barra input[type=search]{flex:1!important}}';
+      '@media(max-width:640px){' +
+      '.pdr-barra{flex-wrap:nowrap!important;overflow-x:auto!important;gap:.6rem!important;padding:.38rem .6rem!important;font-size:.8rem!important;scrollbar-width:none!important}' +
+      '.pdr-barra::-webkit-scrollbar{display:none!important}' +
+      '.pdr-barra .pdr-barra-nome{font-size:.86rem!important;margin-right:0!important}' +
+      '.pdr-barra .pdr-barra-links{flex-wrap:nowrap!important;gap:.65rem!important}' +
+      '.pdr-barra form{margin-left:0!important;width:auto!important;flex:0 0 auto!important}' +
+      '.pdr-barra input[type=search]{min-width:5.2rem!important;width:5.2rem!important;padding:.18rem .55rem!important}' +
+      '.pdr-rodape{padding:1rem .7rem 1.2rem!important;font-size:.82rem!important;margin-top:1.6rem!important}' +
+      '}';
 
     function links() {
       return SECOES.map(function (s) {
