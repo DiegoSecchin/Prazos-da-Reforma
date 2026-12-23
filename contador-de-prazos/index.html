@@ -10742,6 +10742,15 @@ function renderCats(){
 // ═══════════════════════════════════════════════════════════════════
 function renderList(){
   var list=filterList();
+  /* Rodada B: o próximo prazo já está no destaque (hero); não repetir como
+     primeiro item da lista de futuros. Só sai da lista nessa posição e
+     nessas abas: dados (105 marcos), métricas, filtros e downloads não
+     mudam, e o marco continua nas abas Todos/Passados e acessível por
+     link direto (#cdn-…). Se ele for o único item, a lista o mantém. */
+  if((st.tab==='proximos'||st.tab==='urgentes')&&list.length>1){
+    var prox=getNext();
+    if(prox&&list[0].id===prox.id&&location.hash!=='#cdn-'+prox.id)list=list.slice(1);
+  }
   if(!list.length){document.getElementById('list').innerHTML='<div class="empty">Nenhum prazo para este filtro.</div>';v17Rolagem();return;}
   var html='',mesAnt='';
   for(var i=0;i<list.length;i++){
@@ -10854,7 +10863,7 @@ function render(){
 function tick(){
   var up=getUpcoming(4);
   /* Virada do dia: o prazo de ontem saiu da lista, ou a contagem de dias mudou; o card principal é remontado. */
-  if(up.length&&window.__prazoHeroId!==undefined&&(up[0].id!==window.__prazoHeroId||daysDiff(up[0].date)!==window.__v17HeroDias)){try{renderHero();}catch(_){}}
+  if(up.length&&window.__prazoHeroId!==undefined&&(up[0].id!==window.__prazoHeroId||daysDiff(up[0].date)!==window.__v17HeroDias)){try{var sy=window.scrollY;renderHero();renderList();window.scrollTo(0,sy);}catch(_){}}
   if(up.length){
     // Card principal
     var next=up[0],diff=daysDiff(next.date);
