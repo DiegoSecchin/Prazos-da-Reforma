@@ -21,6 +21,7 @@ var dicas={ncm:'Ex.: 1006.30.21 ou arroz',nbs:'Ex.: 1.1301.10.00 ou consultoria'
 var tipo='ncm';
 var cenarioAtual='';
 var ultimoResumo='';
+var ultimoLink='';
 var perguntaNome='';
 var CENARIOS={
  comum:{nome:'Produto comum (smartphone)',tipo:'ncm',codigo:'8517.13.00',cct:'000001'},
@@ -132,9 +133,9 @@ function calcular(ev,rolar){
       h+='<div class="trib"><h3>'+NOME[t]+' <span class="vl">'+moeda(x.devido||x.calculado)+'</span></h3><dl>';
       h+='<dt>Alíquota</dt><dd>'+pct(x.aliquota)+'</dd>';
       if(x.reducao&&x.reducao.cmp(0)>0)h+='<dt>Redução</dt><dd>'+pct(x.reducao)+'</dd>';
-      h+='<dt>Alíquota efetiva</dt><dd>'+pct(x.aliquotaEfetiva)+'</dd>';
-      h+='<dt>Base de cálculo</dt><dd>'+moeda(x.base)+'</dd>';
-      h+='<dt>Valor calculado</dt><dd>'+moeda(x.calculado)+'</dd>';
+      if(pct(x.aliquotaEfetiva)!==pct(x.aliquota))h+='<dt>Alíquota efetiva</dt><dd>'+pct(x.aliquotaEfetiva)+'</dd>';
+      if(moeda(x.base)!==moeda(M.fr(valor)))h+='<dt>Base de cálculo</dt><dd>'+moeda(x.base)+'</dd>';
+      if(moeda(x.calculado)!==moeda(x.devido||x.calculado))h+='<dt>Valor calculado</dt><dd>'+moeda(x.calculado)+'</dd>';
       if(x.vDif)h+='<dt>Diferido ('+pct(x.pDif)+')</dt><dd>'+moeda(x.vDif)+'</dd>';
       h+='</dl></div>';
     });
@@ -154,7 +155,6 @@ function calcular(ev,rolar){
       h+='</div></details>';
     }
     var baseNum=M.fr(valor),taxaTotal=baseNum.cmp(0)>0?out.total.div(baseNum):null;
-    if(erros.length<3&&taxaTotal)h+='<p class="comparativo">Sobre '+moeda(baseNum)+', CBS e IBS somam <strong>'+moeda(out.total)+'</strong>, ou <strong>'+pct(taxaTotal)+'</strong> do valor informado.</p>';
     if(cls.c!=='000001'&&erros.length<3){
       var integral=null;r[0].itens.forEach(function(it){if(it.c==='000001')integral=it;});
       if(integral){var outInt=M.calcular(integral,calc,al.periodos,{data:d,base:valor,quantidade:'0',nominais:algum?nom:null});
@@ -165,9 +165,9 @@ function calcular(ev,rolar){
     var nomeCenario=perguntaNome?perguntaNome+' · ':cenarioAtual&&CENARIOS[cenarioAtual]?CENARIOS[cenarioAtual].nome+' · ':'';
     ultimoResumo=nomeCenario+'Valor de '+moeda(baseNum)+' em '+br(d)+': CBS + IBS de '+moeda(out.total)+(taxaTotal?' ('+pct(taxaTotal)+' do valor informado)':'')+'. Código '+cls.c+' — '+cls.d+' ('+cls.ref+'). Cálculo pela base oficial V0074 da Calculadora de Tributos da Receita Federal, na página '+location.origin+location.pathname;
     h+='<div class="acoes-res"><button type="button" id="cc-ouvir">Ouvir a resposta</button><button type="button" id="cc-copiar-resumo">Copiar resumo</button><button type="button" id="cc-copiar-link">Copiar link desta simulação</button><button type="button" id="cc-comparar-2026">Comparar com 2026</button><button type="button" id="cc-comparar-2027">Ver março de 2027</button></div>';
-    h+='<p class="fonte-res">Fonte das tabelas e das regras: <a href="https://github.com/ReceitaFederal/calculadora-rtc-regime-regular" target="_blank" rel="noopener">código aberto da Calculadora de Tributos da Receita Federal</a>, base V0074. O enquadramento escolhido precisa corresponder aos requisitos da operação.</p>';
+    h+='<p class="fonte-res"><a href="https://github.com/ReceitaFederal/calculadora-rtc-regime-regular" target="_blank" rel="noopener">Fonte: Calculadora de Tributos da Receita Federal, base V0074</a> · o enquadramento precisa corresponder aos requisitos da operação.</p>';
     h+='<p class="nota" style="margin-top:12px"><a href="/classificacao-tributaria/'+cls.c+'/?data='+d+'">Ver a ficha do código '+cls.c+'</a></p></section>';
-    try{var u=new URL(location.href);u.searchParams.set('valor',valor);u.searchParams.set('data',d);u.searchParams.set('tipo',tipo);u.searchParams.set('codigo',elQ.value.trim());u.searchParams.set('cct',cls.c);[['cbs','cc-nCBS'],['ibsuf','cc-nIBSUF'],['ibsmun','cc-nIBSMun']].forEach(function(par){var v=decimalBR($(par[1]).value);if(v!==null)u.searchParams.set(par[0],v);else u.searchParams.delete(par[0]);});history.replaceState(null,'',u);}catch(e){}
+    try{var u=new URLSearchParams();u.set('valor',valor);u.set('data',d);u.set('tipo',tipo);u.set('codigo',elQ.value.trim());u.set('cct',cls.c);[['cbs','cc-nCBS'],['ibsuf','cc-nIBSUF'],['ibsmun','cc-nIBSMun']].forEach(function(par){var v=decimalBR($(par[1]).value);if(v!==null)u.set(par[0],v);});ultimoLink=location.origin+location.pathname+'?'+u.toString();}catch(e){ultimoLink='';}
     elRes.innerHTML=h;
     if(rolar!==false)elRes.scrollIntoView({behavior:'smooth',block:'start'});
   }).catch(function(e){elRes.innerHTML='<p class="vazio">Não foi possível calcular. Verifique a conexão e tente de novo.</p>';});
@@ -244,7 +244,7 @@ elRes.addEventListener('click',function(e){
     else calcular(null,true);
     return;
   }
-  var texto=e.target.id==='cc-copiar-resumo'?ultimoResumo:e.target.id==='cc-copiar-link'?location.href:'';
+  var texto=e.target.id==='cc-copiar-resumo'?ultimoResumo:e.target.id==='cc-copiar-link'?(ultimoLink||location.href):'';
   if(!texto)return;
   var botao=e.target,original=botao.textContent;
   function pronto(){botao.textContent='Copiado';setTimeout(function(){botao.textContent=original;},1600);}
@@ -783,8 +783,6 @@ mostraSugestoes();atualizaReferencias();
     if(q.get('data'))$('cc-data').value=q.get('data');
     defineTipo(q.get('tipo')||'ncm');elQ.value=q.get('codigo');[['cbs','cc-nCBS'],['ibsuf','cc-nIBSUF'],['ibsmun','cc-nIBSMun']].forEach(function(par){if(q.get(par[0]))$(par[1]).value=q.get(par[0]).replace('.',',');});atualizaReferencias();
     buscaCodigo(q.get('codigo'),true,q.get('cct'),function(){calcular(null,false);});
-  }else{
-    aplicaCenario('comum',false);
   }
 })();
 

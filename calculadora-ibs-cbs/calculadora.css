@@ -52,7 +52,7 @@
 .comparativo strong{color:var(--pr-titulo)}
 .acoes-res{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .acoes-res button{padding:9px 12px;font-weight:700}
-.fonte-res{font-size:13px;color:var(--pr-suave);line-height:1.45;margin:12px 0 0}
+.fonte-res{font-size:12px;color:var(--pr-suave);line-height:1.45;margin:12px 0 0}
 @media (max-width:560px){.cenario-grid{grid-template-columns:1fr}.duas{grid-template-columns:1fr}}
 .pergunta .nota{margin:0 0 10px;line-height:1.45}
 .entendimento{background:var(--pr-realce-fundo);border:1px solid var(--borda-q);border-radius:10px;padding:11px 13px;margin-top:10px;line-height:1.5}

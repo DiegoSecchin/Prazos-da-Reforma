@@ -681,7 +681,7 @@ body{
   color:var(--pr-texto);letter-spacing:-.01em;line-height:1.22;margin-bottom:4px;
 }
 .card-em{font-size:13.5px;color:var(--pr-suave);line-height:1.52;margin-bottom:5px}
-.card-base{font-family:var(--pr-fonte-mono);font-size:12px;color:var(--pr-suave);line-height:1.5;letter-spacing:.01em}
+.card-base{font-family:var(--pr-fonte-texto);font-size:11.5px;color:var(--pr-suave);line-height:1.45}
 .card-obs{
   margin-top:11px;padding:.7rem .85rem;background:var(--pr-fundo);
   border-left:2px solid var(--pr-link);border-radius:0 5px 5px 0;
@@ -3752,7 +3752,7 @@ body.prazo-em-gaveta .portal-intro--with-logo{display:none!important}
 <div aria-controls="ctr-body" aria-expanded="false" class="ctr-toggle site-section-toggle sec-idx-1" id="ctr-toggle" onclick="toggleCtr()" onkeydown="ctrKey(event)" role="button" tabindex="0">
 <div class="sec-toggle-left">
 <span class="ctr-toggle-name">Contador de Prazos da Reforma Tributária</span>
-<span class="sec-toggle-sub">Consulte a entrada em vigor das novas regras e acompanhe os principais prazos da Reforma Tributária por tributo, ano e etapa de implementação.</span>
+<span class="sec-toggle-sub">Entrada em vigor e principais prazos por tributo, ano e etapa.</span>
 </div>
 <span class="ctr-toggle-right">
 
@@ -8642,25 +8642,25 @@ body.prazo-em-gaveta[data-gaveta="questoes"] #sec-questoes{display:block!importa
 .tf-kicker{display:block;font-family:var(--pr-fonte-texto);font-size:13px;font-weight:700;color:var(--pr-suave);margin:0 0 6px}
 .tf-title{font-family:var(--pr-fonte-texto);font-size:26px;line-height:1.15;font-weight:700;color:var(--pr-texto);margin:0 0 8px}
 .tf-copy{font-family:var(--pr-fonte-texto);font-size:16px;line-height:1.5;color:var(--pr-texto);max-width:820px;margin:0}
-.tf-badge{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;margin:14px 0 0;padding:9px 14px;background:var(--pr-fundo);border:1px solid var(--pr-borda);border-left:6px solid var(--pr-link);font-family:var(--pr-fonte-mono);font-size:12.5px;color:var(--pr-texto)}
+.tf-fonte{font-family:var(--pr-fonte-texto);font-size:12px;line-height:1.5;color:var(--pr-suave);margin:14px 0 0}
+.tf-fonte a{color:var(--pr-link);text-decoration:underline;text-underline-offset:3px}
 .tf-badge strong{font-weight:700;color:var(--pr-titulo)}
 .tf-aviso{margin:14px 0 18px;padding:12px 16px;background:var(--pr-fundo);border-left:6px solid var(--pr-borda);font-family:var(--pr-fonte-texto);font-size:14px;line-height:1.55;color:var(--pr-texto);max-width:860px}
 .tf-aviso a{color:var(--pr-link);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .tf-aviso a:hover{color:var(--pr-titulo);text-decoration-thickness:3px}
 .tf-search{margin:0 0 14px;max-width:640px}
-.tf-search-label{display:block;font-family:var(--pr-fonte-texto);font-size:14px;font-weight:700;color:var(--pr-texto);margin:0 0 5px}
 .tf-search-box{display:flex;align-items:stretch;background:var(--pr-fundo);border:2px solid var(--pr-cab);min-height:44px}
 .tf-search-box:focus-within{outline:3px solid var(--pr-foco-realce);outline-offset:0}
 .tf-search-box input{flex:1;min-width:0;border:0;outline:0;background:transparent;font-family:var(--pr-fonte-texto);font-size:16px;color:var(--pr-texto);padding:8px 12px}
 .tf-search-clear{border:0;background:transparent;color:var(--pr-texto);font-size:19px;line-height:1;cursor:pointer;padding:0 12px;display:none}
 .tf-search.has-value .tf-search-clear{display:block}
 .tf-pills{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 14px}
-.tf-pill{font-family:var(--pr-fonte-mono);font-size:12px;font-weight:500;background:var(--pr-fundo);color:var(--pr-titulo);border:1px solid transparent;border-radius:999px;padding:.42rem .8rem;cursor:pointer;transition:background .15s,color .15s,border-color .15s;white-space:nowrap}
+.tf-pill{font-family:var(--pr-fonte-texto);font-size:12px;font-weight:500;background:var(--pr-fundo);color:var(--pr-titulo);border:1px solid transparent;border-radius:999px;padding:.42rem .8rem;cursor:pointer;transition:background .15s,color .15s,border-color .15s;white-space:nowrap}
 .tf-pill:hover{border-color:var(--pr-link)}
 .tf-pill.active{background:var(--pr-destaque);color:var(--pr-cab-texto);font-weight:600}
 .tf-pill:focus-visible{outline:3px solid var(--pr-foco-realce);outline-offset:2px}
 .tf-tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 12px;border-bottom:2px solid var(--pr-borda-forte);padding-bottom:10px}
-.tf-tab{font-family:var(--pr-fonte-mono);font-size:12px;font-weight:500;background:var(--pr-fundo);color:var(--pr-titulo);border:1px solid transparent;border-radius:999px;padding:.5rem .95rem;cursor:pointer;transition:background .15s,color .15s,border-color .15s;white-space:nowrap}
+.tf-tab{font-family:var(--pr-fonte-texto);font-size:12px;font-weight:500;background:var(--pr-fundo);color:var(--pr-titulo);border:1px solid transparent;border-radius:999px;padding:.5rem .95rem;cursor:pointer;transition:background .15s,color .15s,border-color .15s;white-space:nowrap}
 .tf-tab:hover{border-color:var(--pr-link)}
 .tf-tab.active{background:var(--pr-cab);color:var(--pr-cab-texto);font-weight:600}
 .tf-tab:focus-visible{outline:3px solid var(--pr-foco-realce);outline-offset:2px}
@@ -8676,16 +8676,16 @@ body.prazo-em-gaveta[data-gaveta="questoes"] #sec-questoes{display:block!importa
 .tf-row:focus-visible{outline:3px solid var(--pr-foco-realce);outline-offset:-3px}
 .tf-row[aria-expanded="true"]{background:var(--pr-fundo)}
 .tf-row.tf-row-fixa{cursor:default}
-.tf-cod{font-family:var(--pr-fonte-mono);font-weight:700;font-size:13px;color:var(--pr-titulo);white-space:nowrap}
+.tf-cod{font-family:var(--pr-fonte-texto);font-variant-numeric:tabular-nums;font-weight:700;font-size:13px;color:var(--pr-titulo);white-space:nowrap}
 .tf-chev{display:inline-block;margin-right:7px;color:var(--pr-link);font-size:12px;transition:transform .15s}
 .tf-row[aria-expanded="true"] .tf-chev{transform:rotate(90deg)}
 .tf-det td{background:var(--pr-fundo);border-left:6px solid var(--pr-link);padding:14px 16px}
 .tf-det-lab{display:block;font-family:var(--pr-fonte-texto);font-size:12px;font-weight:700;color:var(--pr-suave);margin:0 0 3px;text-transform:uppercase;letter-spacing:.03em}
 .tf-det-txt{font-family:var(--pr-fonte-texto);font-size:14px;line-height:1.55;color:var(--pr-texto);margin:0 0 12px;max-width:860px}
 .tf-det-txt:last-child{margin-bottom:0}
-.tf-det-data{font-family:var(--pr-fonte-mono);font-size:12.5px;color:var(--pr-titulo)}
+.tf-det-data{font-family:var(--pr-fonte-texto);font-variant-numeric:tabular-nums;font-size:12.5px;color:var(--pr-titulo)}
 .tf-empty{padding:22px 16px;font-family:var(--pr-fonte-texto);font-size:15px;color:var(--pr-suave);background:var(--pr-fundo)}
-.tf-count{font-family:var(--pr-fonte-mono);font-size:12px;color:var(--pr-suave);margin:8px 0 0}
+.tf-count{font-family:var(--pr-fonte-texto);font-variant-numeric:tabular-nums;font-size:11.5px;color:var(--pr-suave);margin:8px 0 0}
 @media(max-width:760px){
   .tf-title{font-size:22px}
   .tf-table th,.tf-table td{padding:8px 9px;font-size:13px}
@@ -8697,14 +8697,11 @@ body.prazo-em-gaveta[data-gaveta="questoes"] #sec-questoes{display:block!importa
 <div class="tf-wrap">
 <div class="tf-head">
 <h2 class="tf-title">Tabelas CST, cClassTrib e cCredPres</h2>
-<p class="tf-copy">Consulta às tabelas oficiais da tributação do IBS e da CBS nos documentos fiscais eletrônicos: Código de Situação Tributária (CST), Código de Classificação Tributária (cClassTrib) e Classificação de Crédito Presumido (cCredPres). Quando a tabela oficial traz observações ou o texto do dispositivo, a linha pode ser expandida para exibi-los.</p>
-<p class="tf-badge" id="tf-badge"><span>IT 2025.002</span><span aria-hidden="true">·</span><span>versão <strong id="tf-badge-versao">1.60</strong></span></p>
+<p class="tf-copy">CST, cClassTrib e cCredPres dos documentos fiscais eletrônicos; toque numa linha para ver observações e o dispositivo, quando houver.</p>
 </div>
-<div class="tf-aviso">As tabelas CST, cClassTrib e cCredPres são publicadas e atualizadas pelo Portal Nacional da NF-e via IT 2025.002. Esta seção reflete a versão <strong id="tf-aviso-versao">1.60</strong>. Consulte sempre a versão mais recente em <a href="https://www.nfe.fazenda.gov.br" rel="noopener noreferrer" target="_blank">nfe.fazenda.gov.br</a>.</div>
 <div class="tf-search" id="tf-search">
-<label class="tf-search-label" for="tf-search-input">Buscar por código ou descrição (filtra as três tabelas)</label>
 <div class="tf-search-box">
-<input aria-label="Buscar código ou descrição nas tabelas fiscais" autocomplete="off" id="tf-search-input" placeholder="Ex.: 200, monofásica, crédito" spellcheck="false" type="search"/>
+<input aria-label="Buscar código ou descrição nas tabelas fiscais" autocomplete="off" id="tf-search-input" placeholder="Buscar por código ou descrição (ex.: 200, monofásica, crédito)" spellcheck="false" type="search"/>
 <button aria-label="Limpar busca" class="tf-search-clear" id="tf-search-clear" type="button">×</button>
 </div>
 </div>
@@ -8740,6 +8737,7 @@ body.prazo-em-gaveta[data-gaveta="questoes"] #sec-questoes{display:block!importa
 </div>
 <p class="tf-count" id="tf-count-ccred"></p>
 </div>
+<p class="tf-fonte">Fonte: IT 2025.002, versão <strong id="tf-aviso-versao">1.60</strong>, do Portal Nacional da NF-e — consulte a versão mais recente em <a href="https://www.nfe.fazenda.gov.br" rel="noopener noreferrer" target="_blank">nfe.fazenda.gov.br</a>.</p>
 </div>
 <script id="tabelas-fiscais-js">
 (function(){
@@ -8747,7 +8745,7 @@ body.prazo-em-gaveta[data-gaveta="questoes"] #sec-questoes{display:block!importa
 
 /* ═══════════════════════════════════════════════════════════════
    FONTE E VERSÃO — editar aqui quando a IT 2025.002 for atualizada.
-   O badge do topo e o aviso de atualização leem deste objeto.
+   A linha de fonte ao fim da seção lê deste objeto.
    ═══════════════════════════════════════════════════════════════ */
 var TF_FONTE = {
   norma: 'IT 2025.002',
@@ -9071,7 +9069,7 @@ function tfRender(){
     if(!tbody) return;
     var colunas=tfColunas(cfg),nCols=colunas.length;
     var itens=tfFiltra(cfg);
-    if(tabEl) tabEl.textContent=cfg.rotulo+' ('+itens.length+')';
+    if(tabEl) tabEl.textContent=cfg.rotulo;
     if(!cfg.dados.length){
       tbody.innerHTML='<tr><td class="tf-empty" colspan="'+nCols+'">Tabela aguardando a carga dos dados oficiais da '+tfEsc(TF_FONTE.norma)+'.</td></tr>';
       if(countEl) countEl.textContent='';
@@ -9500,7 +9498,7 @@ else document.addEventListener('DOMContentLoaded',tfInit);
 #ctr-body .tl-trigger .tl-txt,#ctr-body .tl-trigger .tl-chv{color:var(--pr-cab-texto)!important}
 
 /* ── Selos e base normativa dos cartoes de marco ── */
-#ctr-body .card-base{background:var(--pr-fundo)!important;color:var(--pr-titulo)!important;border-color:var(--pr-borda)!important}
+#ctr-body .card-base{background:transparent!important;color:var(--pr-suave)!important;border-color:transparent!important}
 #ctr-body .card-pend{background:var(--pr-fundo)!important;color:var(--pr-alerta-texto)!important;border-color:var(--pr-alerta)!important}
 #ctr-body .card-rec{background:var(--pr-fundo)!important;color:var(--pr-sucesso-texto)!important;border-color:var(--pr-sucesso)!important}
 #ctr-body .cd-mini2{background:var(--pr-fundo)!important;border-color:var(--pr-borda)!important}
