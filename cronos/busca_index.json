@@ -1,6 +1,6 @@
 {
   "gerado_a_partir_de": "index.html (corpo compartilhado) + TCE/MA + plataforma de questões + Reforma News + Professor Diego Secchin (23/08/2026) + área educacional (livretos, cadernos interativos e páginas de Material para Concursos)",
-  "total": 1214,
+  "total": 1215,
   "itens": [
     {
       "id": "pagina-adiamento-marco-2027",
@@ -21,6 +21,48 @@
         "Imposto Seletivo",
         "STF",
         "referendo"
+      ],
+      "externo": true
+    },
+    {
+      "id": "pagina-erros-nfs-e",
+      "titulo": "Erros do emissor da NFS-e com IBS e CBS",
+      "conteudo": "O que significa cada aviso do emissor da nota fiscal de serviço, com o código do erro, o campo a corrigir e o documento oficial: data de competência, NBS, código indicador da operação, CST, cClassTrib, cliente, destinatário, locação, imóvel e condomínio.",
+      "secao": "Seções do site",
+      "rota": "/documentos-fiscais/erros-nfs-e/",
+      "ancora": "",
+      "termos": [
+        "erro",
+        "rejeição",
+        "nota recusada",
+        "aviso",
+        "emissor",
+        "NFS-e",
+        "DPS",
+        "leiaute 2",
+        "São Paulo",
+        "E0850",
+        "E0855",
+        "E0322",
+        "E0316",
+        "E0860",
+        "E0859",
+        "E0901",
+        "E0902",
+        "E0958",
+        "E0959",
+        "E0961",
+        "E0239",
+        "E0919",
+        "E0309",
+        "E0931",
+        "E0932",
+        "E0937",
+        "E0938",
+        "E0933",
+        "E0963",
+        "E0975",
+        "632"
       ],
       "externo": true
     },

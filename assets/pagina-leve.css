@@ -34,3 +34,17 @@
 @media (max-width:560px){.caminhos{flex-direction:column}}
 .leitura .fim{margin:22px 0 0;font-size:15px}
 .rodape .in{max-width:800px;justify-content:flex-start}
+
+/* Lista de avisos com o texto literal, a explicação e o campo a corrigir. */
+.codigos{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.codigos a,.avisos .cod{border:1px solid var(--pr-borda);border-radius:7px;background:var(--pr-fundo);font-size:14px;font-weight:600;line-height:1.3;white-space:nowrap}
+.codigos a{padding:6px 10px;text-decoration:none}
+.codigos a:hover{border-color:var(--pr-borda-forte)}
+.avisos{margin:0}
+.aviso{padding:16px 0 18px;border-top:1px solid var(--pr-borda);scroll-margin-top:10px}
+.aviso dt{font-weight:700;color:var(--pr-titulo);line-height:1.45;overflow-wrap:anywhere}
+.aviso dd{margin:7px 0 0}
+.aviso .base{display:block;margin-top:7px}
+.avisos .cod{padding:1px 7px;margin-left:4px;color:var(--pr-suave);font-size:13px}
+.aviso:target{background:var(--pr-realce-fundo);box-shadow:-12px 0 0 var(--pr-realce-fundo),12px 0 0 var(--pr-realce-fundo)}
+.leitura .docs{margin-top:26px}
