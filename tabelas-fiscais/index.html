@@ -8209,15 +8209,18 @@ return s.join('');
   }
   function guideSlug(g){return g.slug || slugifyGuide(g.tab||String(g.num));}
   function guideLabel(g){return g.num+' · '+g.tab;}
-  /* Guia aberto: título da aba e cabeçalho da seção indicam o guia; no menu, voltam ao original. */
-  var tituloSecaoGuias=document.title,guiaMarcado=false;
+  /* Guia aberto: título da aba, H1 e cabeçalho da seção indicam o guia; no menu, voltam aos da seção.
+     O título da aba é o mesmo <title> do arquivo do guia. Guia sem arquivo próprio usa o nome dele. */
+  var TITULO_GUIA={"split-payment":"Split payment: quando começa e o que já está definido","obrigacoes-acessorias":"Obrigações acessórias do IBS e da CBS: datas por documento","nfs-e":"NFS-e na Reforma Tributária: IBS, CBS e rejeições | Prazos da Reforma","simples-nacional":"Simples Nacional na Reforma Tributária | Prazos da Reforma","compras-governamentais":"Compras governamentais no IBS e na CBS | Prazos da Reforma","cnpj-pessoa-fisica":"CNPJ para pessoa física na Reforma Tributária | Prazos da Reforma","regulamentos-cbs-ibs-versao-2":"Regulamentos do IBS e da CBS: versão 2 | Prazos da Reforma","fcbf-relatorio":"Relatório FCBF e Reforma Tributária | Prazos da Reforma","elisao-e-evasao":"Elisão e evasão fiscal na Reforma Tributária | Prazos da Reforma"};
+  var guiaMarcado=false;
   function marcarGuia(g){
     if(!g&&!guiaMarcado)return;
     guiaMarcado=!!g;
     try{
       var t=document.querySelector('#gp-sec-toggle .gp-section-title');
-      if(t){var sp=t.querySelector('.gp-trilha');if(!sp){sp=document.createElement('span');sp.className='gp-trilha';t.appendChild(sp);}sp.textContent=g?' › '+guideLabel(g):'';}
-      document.title=g?guideLabel(g)+' · Guias Práticos · Prazos da Reforma':tituloSecaoGuias;
+      if(t){var sp=t.querySelector('.gp-trilha');if(!sp){sp=document.createElement('span');sp.className='gp-trilha';t.appendChild(sp);}sp.textContent=g?' › '+g.tab:'';}
+      document.title=g?(TITULO_GUIA[guideSlug(g)]||g.tab+' · Guias Práticos · Prazos da Reforma'):'Guias Práticos de IBS e CBS · Prazos da Reforma';
+      var h1=document.querySelector('h1.route-page-title');if(h1)h1.textContent=g?(g.partes?g.tab:gplTexto(g.titulo.join(''))):'Guias Práticos de IBS e CBS';
     }catch(_){}
   }
   function guideIndexFromSlug(slug){
@@ -12060,7 +12063,7 @@ function filterQc(btn, eixo){
   };
 
   /* Título da aba por endereço, igual ao <title> de cada página (nome do menu primeiro). */
-  var TITULO_POR_PATH = {"/": "Prazos da Reforma Tributária: IBS, CBS e a transição", "/atualizacoes": "Atualizações do Portal · Prazos da Reforma", "/calculadora": "Calculadora Oficial CBS/IBS/IS · Prazos da Reforma", "/calculadoraoficial": "Calculadora Oficial CBS/IBS/IS · Prazos da Reforma", "/cgibs": "Comitê Gestor do IBS (CGIBS) · Prazos da Reforma", "/contador-de-prazos": "Contador de Prazos da Reforma — Cronograma IBS e CBS", "/contencioso-tributario": "Contencioso Tributário do IBS e da CBS · Prazos da Reforma", "/delegacoes-normativas": "Lacunas Normativas: delegações em cadeia · Prazos da Reforma", "/documentos-fiscais": "Documentos Fiscais — NF-e, NFS-e, DPS · Prazos da Reforma", "/glossario": "Glossário — IBS, CBS e termos técnicos · Prazos da Reforma", "/guias-praticos": "Guias Práticos de IBS e CBS · Prazos da Reforma", "/imoveis": "Imóveis — IBS e CBS por perfil · Prazos da Reforma", "/area-educacional": "Área Educacional · Prazos da Reforma", "/inovacoes-normativas": "Inovações Normativas — EC 132 e LC 214 · Prazos da Reforma", "/projetos-de-lei": "Projetos de Lei da Reforma Tributária · Prazos da Reforma", "/questoes": "Questões de Concurso — IBS e CBS · Prazos da Reforma", "/radar-da-reforma": "Reforma News · Prazos da Reforma", "/repasses-fundos-transferencias": "Gráficos Técnicos: Repasses, Fundos e Transferências · Prazos da Reforma", "/tabelas-fiscais": "Tabelas Fiscais: CST, cClassTrib e cCredPres · Prazos da Reforma", "/contencioso": "Contencioso Tributário do IBS e da CBS · Prazos da Reforma", "/comite-gestor-do-ibs": "Comitê Gestor do IBS (CGIBS) · Prazos da Reforma", "/questoes-de-concurso": "Questões de Concurso — IBS e CBS · Prazos da Reforma", "/imóveis": "Imóveis — IBS e CBS por perfil · Prazos da Reforma", "/atualizações": "Atualizações do Portal · Prazos da Reforma", "/tabelas": "Tabelas Fiscais: CST, cClassTrib e cCredPres · Prazos da Reforma", "/radar": "Reforma News · Prazos da Reforma"};
+  var TITULO_POR_PATH = {"/": "Prazos da Reforma Tributária: IBS e CBS de 2026 a 2033", "/atualizacoes": "Atualizações do Portal · Prazos da Reforma", "/calculadora": "Calculadora Oficial CBS/IBS/IS · Prazos da Reforma", "/calculadoraoficial": "Calculadora Oficial CBS/IBS/IS · Prazos da Reforma", "/cgibs": "Comitê Gestor do IBS (CGIBS) · Prazos da Reforma", "/contador-de-prazos": "Calendário da Reforma Tributária 2027: prazos em PDF e Excel", "/contencioso-tributario": "Contencioso do IBS e da CBS: quem julga e como corre o processo", "/delegacoes-normativas": "Lacunas Normativas: delegações em cadeia · Prazos da Reforma", "/documentos-fiscais": "Documentos Fiscais — NF-e, NFS-e, DPS · Prazos da Reforma", "/glossario": "Glossário — IBS, CBS e termos técnicos · Prazos da Reforma", "/guias-praticos": "Guias Práticos de IBS e CBS · Prazos da Reforma", "/imoveis": "Imóveis — IBS e CBS por perfil · Prazos da Reforma", "/area-educacional": "Área Educacional · Prazos da Reforma", "/inovacoes-normativas": "Inovações Normativas — EC 132 e LC 214 · Prazos da Reforma", "/projetos-de-lei": "Projetos de Lei da Reforma Tributária · Prazos da Reforma", "/questoes": "Questões de Concurso — IBS e CBS · Prazos da Reforma", "/radar-da-reforma": "Reforma News · Prazos da Reforma", "/repasses-fundos-transferencias": "Gráficos Técnicos: Repasses, Fundos e Transferências · Prazos da Reforma", "/tabelas-fiscais": "Tabelas Fiscais: CST, cClassTrib e cCredPres · Prazos da Reforma", "/contencioso": "Contencioso do IBS e da CBS: quem julga e como corre o processo", "/comite-gestor-do-ibs": "Comitê Gestor do IBS (CGIBS) · Prazos da Reforma", "/questoes-de-concurso": "Questões de Concurso — IBS e CBS · Prazos da Reforma", "/imóveis": "Imóveis — IBS e CBS por perfil · Prazos da Reforma", "/atualizações": "Atualizações do Portal · Prazos da Reforma", "/tabelas": "Tabelas Fiscais: CST, cClassTrib e cCredPres · Prazos da Reforma", "/radar": "Reforma News · Prazos da Reforma"};
   function tituloDaRota() {
     var p = (location.pathname || '/').replace(/\/+$/, '') || '/';
     return TITULO_POR_PATH[p] || null;
@@ -12129,6 +12132,7 @@ function filterQc(btn, eixo){
     document.body.classList.remove('prazo-em-gaveta');
     document.body.removeAttribute('data-gaveta');
     if (TITULO_POR_PATH['/']) document.title = TITULO_POR_PATH['/'];
+    var h1 = document.querySelector('h1.route-page-title'); if (h1) h1.textContent = 'Prazos da Reforma Tributária: IBS, CBS e a transição';
     window.scrollTo({top: 0, behavior: 'smooth'});
     /* Limpar URL se estiver numa rota */
     if (window.location.pathname !== '/' && window.history && window.history.pushState) {
