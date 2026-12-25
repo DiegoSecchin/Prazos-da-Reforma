@@ -4224,36 +4224,6 @@ estado: confirmado
 verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
-id: calc-exp-01-cesta-basica
-pergunta: O que é cesta básica na reforma tributária?
-variacoes: Como funciona cesta básica? | Cesta básica paga imposto novo? | Explique cesta básica de forma simples | Quanto pago de imposto novo em cesta básica em 2027? | Cesta básica imposto novo 2027?
-palavras-chave: cesta basica; cesta basica; reforma tributária; ibs; cbs; explicação
-siglas: IBS; CBS
-categoria: calculadora-e-produtos
-tema: Cesta básica
-resposta-curta: Os produtos da Cesta Básica Nacional relacionados na lei têm alíquota zero de IBS e CBS. Arroz, feijão, leite, café e carnes, por exemplo, podem entrar nessa regra conforme o produto exato. Pergunte pelo nome do alimento para ver a conta.
-base-legal: LC 214/2025, art. 125
-pagina: /calculadora-ibs-cbs
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-21
-revisar-em: 2027-03-01
----
-id: calc-exp-02-simples-nacional-e-mei
-pergunta: O que é simples nacional e mei na reforma tributária?
-variacoes: Como funciona simples nacional e mei? | Simples Nacional e MEI paga imposto novo? | Explique simples nacional e mei de forma simples | Quanto pago de imposto novo em simples nacional e mei em 2027? | Simples Nacional e MEI imposto novo 2027? | Quanto pago de imposto novo em simples nacional em 2027? | Quanto pago de imposto novo em mei em 2027?
-palavras-chave: simples nacional e mei; simples nacional; mei; microempreendedor; reforma tributária; ibs; cbs; explicação
-siglas: IBS; CBS
-categoria: calculadora-e-produtos
-tema: Simples Nacional e MEI
-resposta-curta: Esta calculadora faz a conta do regime regular do IBS e da CBS. Quem está no Simples Nacional ou é MEI tem regra própria e não deve usar este resultado como se fosse a guia do mês. Pergunte pelo produto para ver a tributação fora do Simples.
-base-legal: LC 214/2025, regime do Simples Nacional
-pagina: /calculadora-ibs-cbs
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-21
-revisar-em: 2027-03-01
----
 id: calc-exp-03-combustivel
 pergunta: O que é combustível na reforma tributária?
 variacoes: Como funciona combustível? | Combustível paga imposto novo? | Explique combustível de forma simples | Quanto pago de imposto novo em combustível em 2027? | Combustível imposto novo 2027? | Quanto pago de imposto novo em gasolina em 2027? | Quanto pago de imposto novo em diesel em 2027?
@@ -4293,21 +4263,6 @@ categoria: calculadora-e-produtos
 tema: Serviço financeiro
 resposta-curta: Banco, seguro, empréstimo e consórcio têm regime específico. A base não é simplesmente o valor total da operação, então esta calculadora não deve aplicar a alíquota comum sobre juros, prêmio ou parcela.
 base-legal: LC 214/2025, regime específico dos serviços financeiros
-pagina: /calculadora-ibs-cbs
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-21
-revisar-em: 2027-03-01
----
-id: calc-exp-06-credito-do-imposto
-pergunta: O que é crédito do imposto na reforma tributária?
-variacoes: Como funciona crédito do imposto? | Crédito do imposto paga imposto novo? | Explique crédito do imposto de forma simples | Quanto pago de imposto novo em crédito do imposto em 2027? | Crédito do imposto imposto novo 2027? | Quanto pago de imposto novo em credito tributario em 2027?
-palavras-chave: credito do imposto; credito tributario; reforma tributária; ibs; cbs; explicação
-siglas: IBS; CBS
-categoria: calculadora-e-produtos
-tema: Crédito do imposto
-resposta-curta: Na regra geral, a empresa que compra um bem ou serviço para sua atividade pode aproveitar como crédito o IBS e a CBS pagos na compra, abatendo do imposto devido na venda. É isso que evita cobrar imposto sobre imposto ao longo da cadeia. Há exceções, como uso pessoal e alguns regimes específicos.
-base-legal: LC 214/2025, regras de creditamento do IBS e da CBS
 pagina: /calculadora-ibs-cbs
 ancora: conteudo
 estado: confirmado
@@ -4494,21 +4449,6 @@ estado: confirmado
 verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
-id: calc-exp-19-autonomo
-pergunta: O que é autônomo na reforma tributária?
-variacoes: Como funciona autônomo? | Autônomo paga imposto novo? | Explique autônomo de forma simples | Quanto pago de imposto novo em autônomo em 2027? | Autônomo imposto novo 2027? | Quanto pago de imposto novo em profissional liberal em 2027?
-palavras-chave: autonomo; autonomo; profissional liberal; trabalhador por conta propria; reforma tributária; ibs; cbs; explicação
-siglas: IBS; CBS
-categoria: calculadora-e-produtos
-tema: Autônomo
-resposta-curta: Autônomo pode ser contribuinte do IBS e da CBS conforme a atividade e o regime. Algumas profissões intelectuais regulamentadas têm redução de 30%, e há regras para autônomo não contribuinte em situações específicas.
-base-legal: LC 214/2025, contribuinte e profissões intelectuais
-pagina: /calculadora-ibs-cbs
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-21
-revisar-em: 2027-03-01
----
 id: calc-exp-20-contribuinte
 pergunta: O que é contribuinte na reforma tributária?
 variacoes: Como funciona contribuinte? | Contribuinte paga imposto novo? | Explique contribuinte de forma simples | Quanto pago de imposto novo em contribuinte em 2027? | Contribuinte imposto novo 2027? | Quanto pago de imposto novo em quem paga o imposto novo em 2027?
@@ -4608,36 +4548,6 @@ categoria: calculadora-e-produtos
 tema: Fundo de Desenvolvimento Regional
 resposta-curta: É o fundo para reduzir desigualdades regionais e sociais, financiando infraestrutura, inovação e atividades produtivas.
 base-legal: EC 132/2023, Fundo Nacional de Desenvolvimento Regional
-pagina: /calculadora-ibs-cbs
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-21
-revisar-em: 2027-03-01
----
-id: calc-exp-27-reforma-tributaria
-pergunta: O que é reforma tributária na reforma tributária?
-variacoes: Como funciona reforma tributária? | Reforma tributária paga imposto novo? | Explique reforma tributária de forma simples | Quanto pago de imposto novo em reforma tributária em 2027? | Reforma tributária imposto novo 2027? | Quanto pago de imposto novo em novo sistema tributario em 2027?
-palavras-chave: reforma tributaria; reforma tributaria; novo sistema tributario; reforma tributária; ibs; cbs; explicação
-siglas: IBS; CBS
-categoria: calculadora-e-produtos
-tema: Reforma tributária
-resposta-curta: É a troca dos tributos atuais sobre consumo por um modelo com CBS federal, IBS de estados e municípios e Imposto Seletivo para produtos prejudiciais à saúde ou ao meio ambiente.
-base-legal: EC 132/2023 e LC 214/2025
-pagina: /calculadora-ibs-cbs
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-21
-revisar-em: 2027-03-01
----
-id: calc-exp-28-iva-dual
-pergunta: O que é iva dual na reforma tributária?
-variacoes: Como funciona iva dual? | IVA dual paga imposto novo? | Explique iva dual de forma simples | Quanto pago de imposto novo em iva dual em 2027? | IVA dual imposto novo 2027? | Quanto pago de imposto novo em imposto sobre valor agregado em 2027?
-palavras-chave: iva dual; iva dual; imposto sobre valor agregado; reforma tributária; ibs; cbs; explicação
-siglas: IBS; CBS
-categoria: calculadora-e-produtos
-tema: IVA dual
-resposta-curta: É o modelo com dois impostos sobre valor agregado: a CBS, da União, e o IBS, de estados e municípios, com regras parecidas e cobrança no destino.
-base-legal: EC 132/2023, CBS e IBS
 pagina: /calculadora-ibs-cbs
 ancora: conteudo
 estado: confirmado
@@ -4884,24 +4794,9 @@ estado: confirmado
 verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
-id: calc-exp-45-quem-tem-direito-ao-cashback
-pergunta: O que é quem tem direito ao cashback na reforma tributária?
-variacoes: Como funciona quem tem direito ao cashback? | Quem tem direito ao cashback paga imposto novo? | Explique quem tem direito ao cashback de forma simples | Quanto pago de imposto novo em quem tem direito ao cashback em 2027? | Quem tem direito ao cashback imposto novo 2027? | 
-palavras-chave: quem tem direito ao cashback; ; reforma tributária; ibs; cbs; explicação
-siglas: IBS; CBS
-categoria: calculadora-e-produtos
-tema: Quem tem direito ao cashback
-resposta-curta: O cashback é voltado a famílias de baixa renda inscritas nos cadastros sociais, para compras definidas na lei. Não é desconto automático para todo comprador.
-base-legal: LC 214/2025 e EC 132/2023, quem tem direito ao cashback
-pagina: /calculadora-ibs-cbs
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-21
-revisar-em: 2027-03-01
----
 id: calc-exp-46-quem-fixa-a-aliquota
 pergunta: O que é quem fixa a alíquota na reforma tributária?
-variacoes: Como funciona quem fixa a alíquota? | Quem fixa a alíquota paga imposto novo? | Explique quem fixa a alíquota de forma simples | Quanto pago de imposto novo em quem fixa a alíquota em 2027? | Quem fixa a alíquota imposto novo 2027?
+variacoes: Como funciona quem fixa a alíquota? | Quem fixa a alíquota paga imposto novo? | Explique quem fixa a alíquota de forma simples | Quanto pago de imposto novo em quem fixa a alíquota em 2027? | Quem fixa a alíquota imposto novo 2027? | 
 palavras-chave: quem fixa a aliquota; ; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
 categoria: calculadora-e-produtos
@@ -4974,21 +4869,6 @@ estado: confirmado
 verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
-id: calc-exp-51-credito-nas-compras-da-empresa
-pergunta: O que é crédito nas compras da empresa na reforma tributária?
-variacoes: Como funciona crédito nas compras da empresa? | Crédito nas compras da empresa paga imposto novo? | Explique crédito nas compras da empresa de forma simples | Quanto pago de imposto novo em crédito nas compras da empresa em 2027? | Crédito nas compras da empresa imposto novo 2027? | Quanto pago de imposto novo em aproveitar credito em 2027?
-palavras-chave: credito nas compras da empresa; aproveitar credito; reforma tributária; ibs; cbs; explicação
-siglas: IBS; CBS
-categoria: calculadora-e-produtos
-tema: Crédito nas compras da empresa
-resposta-curta: No regime regular, a empresa aproveita crédito do IBS e da CBS pagos nas compras ligadas à atividade, salvo vedações. É isso que evita imposto sobre imposto.
-base-legal: LC 214/2025 e EC 132/2023, crédito nas compras da empresa
-pagina: /calculadora-ibs-cbs
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-21
-revisar-em: 2027-03-01
----
 id: calc-exp-52-produtor-rural
 pergunta: O que é produtor rural na reforma tributária?
 variacoes: Como funciona produtor rural? | Produtor rural paga imposto novo? | Explique produtor rural de forma simples | Quanto pago de imposto novo em produtor rural em 2027? | Produtor rural imposto novo 2027? | Quanto pago de imposto novo em pequeno produtor em 2027?
@@ -5004,21 +4884,6 @@ estado: confirmado
 verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
-id: calc-exp-53-mei-no-imposto-novo
-pergunta: O que é mei no imposto novo na reforma tributária?
-variacoes: Como funciona mei no imposto novo? | MEI no imposto novo paga imposto novo? | Explique mei no imposto novo de forma simples | Quanto pago de imposto novo em mei no imposto novo em 2027? | MEI no imposto novo imposto novo 2027?
-palavras-chave: mei no imposto novo; ; reforma tributária; ibs; cbs; explicação
-siglas: IBS; CBS
-categoria: calculadora-e-produtos
-tema: MEI no imposto novo
-resposta-curta: O MEI continua em regime próprio e simplificado. A conta do regime regular desta calculadora não é a conta do MEI.
-base-legal: LC 214/2025 e EC 132/2023, mei no imposto novo
-pagina: /calculadora-ibs-cbs
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-21
-revisar-em: 2027-03-01
----
 id: calc-exp-54-credito-ao-comprar-do-simples
 pergunta: O que é crédito ao comprar do simples na reforma tributária?
 variacoes: Como funciona crédito ao comprar do simples? | Crédito ao comprar do Simples paga imposto novo? | Explique crédito ao comprar do simples de forma simples | Quanto pago de imposto novo em crédito ao comprar do simples em 2027? | Crédito ao comprar do Simples imposto novo 2027? | Quanto pago de imposto novo em comprar de empresa do simples em 2027?
@@ -5028,21 +4893,6 @@ categoria: calculadora-e-produtos
 tema: Crédito ao comprar do Simples
 resposta-curta: Comprar de empresa do Simples Nacional pode gerar crédito para o comprador do regime regular em valor equivalente ao imposto cobrado na operação, conforme a regra aplicável.
 base-legal: LC 214/2025 e EC 132/2023, crédito ao comprar do simples
-pagina: /calculadora-ibs-cbs
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-21
-revisar-em: 2027-03-01
----
-id: calc-exp-55-efeito-no-preco
-pergunta: O que é efeito no preço na reforma tributária?
-variacoes: Como funciona efeito no preço? | Efeito no preço paga imposto novo? | Explique efeito no preço de forma simples | Quanto pago de imposto novo em efeito no preço em 2027? | Efeito no preço imposto novo 2027?
-palavras-chave: efeito no preco; ; reforma tributária; ibs; cbs; explicação
-siglas: IBS; CBS
-categoria: calculadora-e-produtos
-tema: Efeito no preço
-resposta-curta: O efeito no preço depende do produto, da alíquota, do crédito da cadeia e da concorrência. Produto com alíquota zero tende a aliviar; serviço hoje pouco tributado pode ficar mais caro.
-base-legal: LC 214/2025 e EC 132/2023, efeito no preço
 pagina: /calculadora-ibs-cbs
 ancora: conteudo
 estado: confirmado
@@ -5073,21 +4923,6 @@ categoria: calculadora-e-produtos
 tema: Uniformidade do IBS
 resposta-curta: O IBS tem alíquota uniforme para bens e serviços, com reduções e regimes específicos previstos na lei. Não é cada produto com uma alíquota inventada.
 base-legal: LC 214/2025 e EC 132/2023, uniformidade do IBS
-pagina: /calculadora-ibs-cbs
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-21
-revisar-em: 2027-03-01
----
-id: calc-exp-58-tributos-que-acabam
-pergunta: O que é tributos que acabam na reforma tributária?
-variacoes: Como funciona tributos que acabam? | Tributos que acabam paga imposto novo? | Explique tributos que acabam de forma simples | Quanto pago de imposto novo em tributos que acabam em 2027? | Tributos que acabam imposto novo 2027? | Quanto pago de imposto novo em quais impostos acabam em 2027? | Quanto pago de imposto novo em impostos que acabam em 2027?
-palavras-chave: tributos que acabam; quais impostos acabam; impostos que acabam; tributos extintos; cinco tributos; reforma tributária; ibs; cbs; explicação
-siglas: IBS; CBS
-categoria: calculadora-e-produtos
-tema: Tributos que acabam
-resposta-curta: Na transição, PIS, Cofins, IPI, ICMS e ISS são substituídos pelo desenho com CBS, IBS e Imposto Seletivo. A troca é gradual até o regime permanente.
-base-legal: EC 132/2023 e LC 214/2025, tributos que acabam
 pagina: /calculadora-ibs-cbs
 ancora: conteudo
 estado: confirmado
@@ -5133,21 +4968,6 @@ categoria: calculadora-e-produtos
 tema: PIS e Cofins na reforma
 resposta-curta: PIS e Cofins são substituídos pela CBS federal no novo desenho, com transição prevista na lei.
 base-legal: EC 132/2023 e LC 214/2025, pis e cofins na reforma
-pagina: /calculadora-ibs-cbs
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-21
-revisar-em: 2027-03-01
----
-id: calc-exp-62-ipi-na-reforma
-pergunta: O que é ipi na reforma na reforma tributária?
-variacoes: Como funciona ipi na reforma? | IPI na reforma paga imposto novo? | Explique ipi na reforma de forma simples | Quanto pago de imposto novo em ipi na reforma em 2027? | IPI na reforma imposto novo 2027? | Quanto pago de imposto novo em fim do ipi em 2027?
-palavras-chave: ipi na reforma; fim do ipi; reforma tributária; ibs; cbs; explicação
-siglas: IBS; CBS
-categoria: calculadora-e-produtos
-tema: IPI na reforma
-resposta-curta: O IPI perde o papel geral de imposto sobre produtos industrializados e fica concentrado em situações ligadas à Zona Franca de Manaus, conforme a transição.
-base-legal: EC 132/2023 e LC 214/2025, ipi na reforma
 pagina: /calculadora-ibs-cbs
 ancora: conteudo
 estado: confirmado
@@ -5283,21 +5103,6 @@ categoria: calculadora-e-produtos
 tema: Taxas e iluminação pública
 resposta-curta: Taxa de lixo e contribuição de iluminação pública são cobranças municipais próprias. Não são IBS nem CBS.
 base-legal: EC 132/2023 e LC 214/2025, taxas e iluminação pública
-pagina: /calculadora-ibs-cbs
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-21
-revisar-em: 2027-03-01
----
-id: calc-exp-72-simples-nacional-continua
-pergunta: O que é simples nacional continua na reforma tributária?
-variacoes: Como funciona simples nacional continua? | Simples Nacional continua paga imposto novo? | Explique simples nacional continua de forma simples | Quanto pago de imposto novo em simples nacional continua em 2027? | Simples Nacional continua imposto novo 2027? | Quanto pago de imposto novo em fim do simples em 2027?
-palavras-chave: simples nacional continua; fim do simples; reforma tributária; ibs; cbs; explicação
-siglas: IBS; CBS
-categoria: calculadora-e-produtos
-tema: Simples Nacional continua
-resposta-curta: O Simples Nacional continua, com adaptação ao IBS e à CBS. A empresa pode avaliar o regime regular para fins de crédito, conforme a lei.
-base-legal: EC 132/2023 e LC 214/2025, simples nacional continua
 pagina: /calculadora-ibs-cbs
 ancora: conteudo
 estado: confirmado
@@ -5484,36 +5289,6 @@ estado: confirmado
 verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
-id: calc-exp-85-quando-pis-e-cofins-acabam
-pergunta: O que é quando pis e cofins acabam na reforma tributária?
-variacoes: Como funciona quando pis e cofins acabam? | Quando PIS e Cofins acabam paga imposto novo? | Explique quando pis e cofins acabam de forma simples | Quanto pago de imposto novo em quando pis e cofins acabam em 2027? | Quando PIS e Cofins acabam imposto novo 2027?
-palavras-chave: quando pis e cofins acabam; ; reforma tributária; ibs; cbs; explicação
-siglas: IBS; CBS
-categoria: calculadora-e-produtos
-tema: Quando PIS e Cofins acabam
-resposta-curta: PIS e Cofins são extintos com a entrada plena da CBS no desenho da transição. A calculadora usa março de 2027 como marco da CBS de referência nos dados atuais.
-base-legal: EC 132/2023, ADCT, transição; LC 214/2025
-pagina: /calculadora-ibs-cbs
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-21
-revisar-em: 2027-03-01
----
-id: calc-exp-86-quando-icms-e-iss-acabam
-pergunta: O que é quando icms e iss acabam na reforma tributária?
-variacoes: Como funciona quando icms e iss acabam? | Quando ICMS e ISS acabam paga imposto novo? | Explique quando icms e iss acabam de forma simples | Quanto pago de imposto novo em quando icms e iss acabam em 2027? | Quando ICMS e ISS acabam imposto novo 2027?
-palavras-chave: quando icms e iss acabam; ; reforma tributária; ibs; cbs; explicação
-siglas: IBS; CBS
-categoria: calculadora-e-produtos
-tema: Quando ICMS e ISS acabam
-resposta-curta: ICMS e ISS são reduzidos de 2029 a 2032 e extintos no regime permanente de 2033.
-base-legal: EC 132/2023, ADCT, transição; LC 214/2025
-pagina: /calculadora-ibs-cbs
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-21
-revisar-em: 2027-03-01
----
 id: calc-exp-87-contrato-durante-a-transicao
 pergunta: O que é contrato durante a transição na reforma tributária?
 variacoes: Como funciona contrato durante a transição? | Contrato durante a transição paga imposto novo? | Explique contrato durante a transição de forma simples | Quanto pago de imposto novo em contrato durante a transição em 2027? | Contrato durante a transição imposto novo 2027?
@@ -5559,17 +5334,3 @@ estado: confirmado
 verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
-id: calc-cnpj-tecnico-guia
-pergunta: O que é o CNPJ técnico e qual devo escolher?
-variacoes: CNPJ técnico | Qual CNPJ técnico escolher? | Preciso de CNPJ técnico em 2027? | CNPJ técnico por profissão | Como funciona o CNPJ técnico? | Simulador de CNPJ técnico
-palavras-chave: cnpj técnico; cnpj tecnico; inscrição pessoa física; profissão; faturamento; simulador
-siglas: CNPJ; IBS; CBS
-categoria: calculadora-e-produtos
-tema: CNPJ técnico
-resposta-curta: O guia do CNPJ técnico ajuda a comparar pessoa física, empresa e regimes por profissão e faturamento, com simulador por profissão. A inscrição da pessoa física contribuinte produz efeitos a partir de 2027.
-base-legal: LC 214/2025; regulamentos do IBS e da CBS
-pagina: /guias-praticos/cnpj-tecnico
-ancora: view-inicio
-estado: confirmado
-verificado-em: 2026-12-22
-revisar-em: 2027-03-01

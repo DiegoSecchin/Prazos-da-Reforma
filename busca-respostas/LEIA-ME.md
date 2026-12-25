@@ -4,7 +4,7 @@ Esta pasta guarda as perguntas e respostas prontas da busca do site principal. N
 
 ## O que cada pasta tem
 
-- `fonte/`: os arquivos de perguntas, um por categoria (`01-vigencia-e-cronograma.txt`, `02-ibs.txt` e assim por diante). É aqui que se trabalha. `modelo.txt` mostra um item em branco e `sinonimos.txt` guarda sinônimos e siglas.
+- `fonte/`: os arquivos de perguntas, um por categoria (`01-vigencia-e-cronograma.txt`, `02-ibs.txt` e assim por diante). É aqui que se trabalha. `modelo.txt` mostra um item em branco e `sinonimos.txt` guarda sinônimos e siglas. `10-perguntas-do-dia-a-dia.txt` reúne as perguntas em linguagem comum, mantidas à mão. O `09-calculadora-e-produtos.txt` é gerado por `ferramentas/gerar_perguntas_calculadora.js`: o que for escrito direto nele se perde na próxima geração, e os temas que já têm resposta à mão ficam na lista `MANUAIS` do gerador.
 - `ferramentas/`: `validar.py` confere os arquivos e `gerar_indice.py` cria o `indice.json`. Precisam de Python 3, sem instalar nada.
 - `motor.js`: o motor de busca que roda no navegador. Normalmente não se mexe nele.
 - `indice.json`: gerado. Não editar à mão.

@@ -2,17 +2,17 @@
 
 id: df-001
 pergunta: O que muda na nota fiscal com a reforma tributária?
-variacoes: Como fica a NF-e com a reforma? | O que muda na nota fiscal eletrônica com IBS e CBS? | Quais campos novos a nota fiscal passa a ter? | A nota fiscal vai ter IBS e CBS? | NF-e na reforma tributária
+variacoes: Como fica a NF-e com a reforma? | O que muda na nota fiscal eletrônica com IBS e CBS? | Quais campos novos a nota fiscal passa a ter? | A nota fiscal vai ter IBS e CBS? | NF-e na reforma tributária | Preciso emitir nota fiscal diferente? | vou ter que emitir nota diferente | a nota fiscal muda para mim?
 palavras-chave: nota fiscal; nf-e; documento fiscal; campos; ibs; cbs; imposto seletivo; cclasstrib; cst; apuração
 siglas: NF-e; IBS; CBS; IS
 categoria: documentos-fiscais
 tema: NF-e
-resposta-curta: A NF-e passa a ter grupos de campos próprios para IBS, CBS e Imposto Seletivo, além dos novos códigos de classificação e de situação tributária. A nota deixa de apenas registrar a operação e passa a ser o insumo direto da apuração dos novos tributos.
-base-legal: NT NF-e/NFC-e 2025.002, v.1.52
-pagina: /glossario
-ancora: nf-e-no-regime-pos-reforma
+resposta-curta: Sim, a nota fiscal eletrônica ganha campos novos para o IBS (Imposto sobre Bens e Serviços), a CBS (Contribuição sobre Bens e Serviços) e o Imposto Seletivo, além de códigos que dizem como cada item é tributado. Para quem é do Simples Nacional fora do regime regular, a obrigação começa em 1º de março de 2027.
+base-legal: LC 214/2025, art. 60; Ato Conjunto RFB/CGIBS nº 4/2026, § 1º, com a redação do Ato Conjunto nº 27/2026; NT NF-e/NFC-e 2025.002
+pagina: /documentos-fiscais
+ancora: sec-documentos
 estado: confirmado
-verificado-em: 2026-11-17
+verificado-em: 2026-12-25
 revisar-em: 2027-02-15
 relacionadas: df-002; df-003; df-004; df-005
 ---

@@ -104,12 +104,12 @@ relacionadas: vig-001; vig-002
 ---
 id: vig-007
 pergunta: Quando acabam o PIS e a Cofins?
-variacoes: Quando o PIS e a Cofins deixam de existir? | Quando são extintos o PIS e a Cofins? | Até quando existe a Cofins? | Em que ano acaba o PIS? | Quando o PIS e a Cofins terminam?
+variacoes: Quando o PIS e a Cofins deixam de existir? | Quando são extintos o PIS e a Cofins? | Até quando existe a Cofins? | Em que ano acaba o PIS? | Quando o PIS e a Cofins terminam? | PIS e Cofins acabam quando? | quando o pis e cofins vao acabar | fim do pis e da cofins
 palavras-chave: pis; cofins; extinção; fim; 2027; cbs; efd-contribuições
 siglas: PIS; COFINS; CBS
 categoria: vigencia-e-cronograma
 tema: PIS e Cofins
-resposta-curta: O PIS e a Cofins são extintos em 1º de março de 2027, pelo acordo homologado pelo STF em 21 de dezembro de 2026, sujeito a referendo do Plenário. A CBS assume a função dessas contribuições.
+resposta-curta: Em 1º de março de 2027, pelo acordo homologado pelo Supremo Tribunal Federal (STF). O PIS (Programa de Integração Social) e a Cofins (contribuição para a seguridade social), embutidos nos preços, dão lugar à CBS (Contribuição sobre Bens e Serviços). A decisão já vale e está sujeita a referendo do Plenário do STF.
 base-legal: ADCT, art. 126, II; LC 214/2025, arts. 6º e 7º; EC 132/2023, art. 3º; acordo homologado nas ADIs 8053 e 8071
 pagina: /contador-de-prazos
 ancora: sec-contador
