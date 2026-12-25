@@ -10,7 +10,7 @@ CAMPOS = {
     'id': 'id', 'pergunta': 'pergunta', 'variacoes': 'variacoes', 'palavras-chave': 'chaves', 'siglas': 'siglas',
     'categoria': 'categoria', 'tema': 'tema', 'resposta-curta': 'resposta', 'resposta-completa': 'completa',
     'base-legal': 'base', 'pagina': 'pagina', 'ancora': 'ancora', 'estado': 'estado',
-    'verificado-em': 'verificado', 'revisar-em': 'revisar', 'relacionadas': 'relacionadas', 'linha-do-tempo': 'tempo',
+    'verificado-em': 'verificado', 'revisar-em': 'revisar', 'relacionadas': 'relacionadas', 'linha-do-tempo': 'tempo', 'gatilhos': 'gatilhos',
 }
 OBRIGATORIOS = ['id', 'pergunta', 'variacoes', 'chaves', 'categoria', 'tema', 'resposta', 'base', 'pagina', 'ancora',
                 'estado', 'verificado', 'revisar']

@@ -117,3 +117,4 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-01-15
 relacionadas: vig-002; cbs-001
+gatilhos: pis cofins + fim deixo recolher pagar somem mes ? ate @quando

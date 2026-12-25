@@ -12,7 +12,7 @@ def main():
     for it in itens:
         o = {k: it[k] for k in ('id', 'pergunta', 'variacoes', 'chaves', 'siglas', 'categoria', 'tema', 'resposta',
                                 'completa', 'base', 'pagina', 'ancora', 'estado', 'verificado', 'revisar',
-                                'relacionadas', 'tempo') if it.get(k)}
+                                'relacionadas', 'tempo', 'gatilhos') if it.get(k)}
         saida.append(o)
     indice = {'versao': 1, 'sinonimos': grupos, 'entidades': entidades, 'itens': saida}
     destino = os.path.join(lib.RAIZ_BUSCA, 'indice.json')

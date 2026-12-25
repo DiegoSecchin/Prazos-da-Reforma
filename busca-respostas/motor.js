@@ -80,6 +80,14 @@
     return d[la][lb];
   }
 
+  /* Gatilhos (só usados quando a pontuação não encontra resposta). Formato no item:
+     "assunto1 assunto2 + intencao1 intencao2 ? opcional1 opcional2 @quem"; regras alternativas separadas por ";".
+     Cada grupo antes do "?" precisa aparecer, e nenhuma palavra da pergunta pode ficar fora dos grupos,
+     das opcionais ou desta lista neutra. Perguntas de quando, quanto, quem ou prazo exigem a marca "@". */
+  var NEUTRAS = ('queria reforma tributaria tributo novo nova com esse essa isso tal coisa negocio afinal entao algum alguma algo ' +
+    'vou vai vao ficar fica ficara ficarao sera seria serao ter tera terao causa partir depois 2027 mim tenho sou estou devo pode posso ' +
+    'muda pagar paga pago pagam ibs cbs').split(' ');
+
   function criar(indice, opcoes) {
     var cfg = {}; var k;
     for (k in CFG) cfg[k] = CFG[k];
@@ -155,7 +163,16 @@
       var tipos = {};
       [it.pergunta].concat(it.variacoes || []).forEach(function (q) { var t = tipoDe(q); if (t) tipos[t] = 1; });
       if (tipos.prazo) tipos.quando = 1; if (tipos.quando) tipos.prazo = 1;
-      return { it: it, tf: tf, chave: chave, tam: tamanho, tipo: tipoDe(it.pergunta), tipos: tipos, qtok: qtok, qsets: qsets };
+      var regras = String(it.gatilhos || '').split(';').map(function (txt) {
+        var tipos = {}; txt = txt.replace(/@([a-z]+)/g, function (m, t) { tipos[t] = 1; return ' '; });
+        var partes = txt.split('?'), permitidas = {};
+        var grupos = partes[0].split('+').map(function (g) {
+          var s = {}; g.split(/\s+/).forEach(function (p) { conteudo(p).forEach(function (w) { s[w] = 1; permitidas[w] = 1; }); }); return s;
+        }).filter(function (s) { return Object.keys(s).length; });
+        (partes[1] || '').split(/\s+/).forEach(function (p) { conteudo(p).forEach(function (w) { permitidas[w] = 1; }); });
+        return { grupos: grupos, permitidas: permitidas, tipos: tipos };
+      }).filter(function (r) { return r.grupos.length; });
+      return { regras: regras, it: it, tf: tf, chave: chave, tam: tamanho, tipo: tipoDe(it.pergunta), tipos: tipos, qtok: qtok, qsets: qsets };
     });
     var porId = {}, exatas = {};
     itens.forEach(function (x) {
@@ -190,7 +207,26 @@
       return null;
     }
 
+    var neutras = {}; NEUTRAS.forEach(function (p) { conteudo(p).forEach(function (w) { neutras[w] = 1; }); });
+    /* Um único item precisa atender; com dois ou mais, não responde. */
+    function porGatilho(consulta) {
+      var ws = conteudo(consulta, true), tipo = tipoDe(consulta), exige = { quando: 1, prazo: 1, quanto: 1, quem: 1 };
+      var achados = itens.filter(function (x) {
+        return x.regras.some(function (r) {
+          if (exige[tipo] && !r.tipos[tipo]) return false;
+          return r.grupos.every(function (g) { return ws.some(function (w) { return g[w]; }); }) &&
+            ws.every(function (w) { return r.permitidas[w] || neutras[w]; });
+        });
+      });
+      return achados.length === 1 ? achados[0].it : null;
+    }
     function responder(consulta) {
+      var r = pontuar(consulta);
+      if (r.item || r.motivo === 'vazia') return r;
+      var it = porGatilho(consulta);
+      return it ? { item: it, motivo: 'gatilho', candidatos: [{ id: it.id }] } : r;
+    }
+    function pontuar(consulta) {
       var vazio = { item: null, motivo: 'vazia', candidatos: [] };
       var igual = exatas[chaveExata(consulta)];
       if (igual) return { item: igual, motivo: 'exata', score: 9, cobertura: 1, candidatos: [{ id: igual.id }] };

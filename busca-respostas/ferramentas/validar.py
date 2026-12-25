@@ -56,6 +56,10 @@ def main():
             if i in ids:
                 erros.append('%s: id repetido (também em %s)' % (rotulo, ids[i]))
             ids[i] = loc
+        for regra in (it.get('gatilhos') or '').split(';'):
+            r = regra.strip()
+            if r and (r.count('?') > 1 or not r.split('?')[0].replace('+', ' ').strip() or re.search(r'@(?!(quem|quando|quanto|prazo)\b)', r)):
+                erros.append('%s: gatilho mal formado: "%s"' % (rotulo, r))
         v = it.get('variacoes') or []
         if v and not (3 <= len(v) <= 8):
             erros.append('%s: variações devem ser de 3 a 8 (há %d)' % (rotulo, len(v)))

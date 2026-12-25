@@ -26,6 +26,8 @@ Campo obrigatório vazio, item sem base legal ou sem página, link ou âncora qu
 
 Ele compara a pergunta digitada com as perguntas e variações de cada item (sem acento, sem diferença de maiúscula, com sinônimos, siglas e correção de erro de digitação), pontua por relevância e pelo tipo de pergunta (quando, quanto, quem, o que é, prazo, como). Só responde quando a confiança é alta: todas as palavras importantes precisam aparecer, a sigla ou o ano citado precisa estar no item e não pode haver empate com outro item. Na dúvida não responde, e a busca comum do site continua como está.
 
+Quando a pontuação não encontra resposta, o motor tenta o campo opcional `gatilhos`, usado nas perguntas do dia a dia. Formato: `assunto + intenção ? opcionais @quem`, com regras alternativas separadas por `;`. Cada grupo antes do `?` precisa aparecer, nenhuma outra palavra pode sobrar (além da lista neutra do `motor.js`) e só um item pode atender. Perguntas de quando, quanto, quem ou prazo exigem a marca `@`.
+
 ## Regras fixas
 
 Zero invenção. Fonte primária. Sem emoji. Sem travessão como pausa. Prazos com a regra B1 do Contador de Prazos. Nas checagens no navegador, use `?sem-contagem=1`.

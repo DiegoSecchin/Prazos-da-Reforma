@@ -63,6 +63,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: ibs-001; cbs-001
+gatilhos: cashback devolucao devolver volta ? direito baixa renda familia cadunico recebe receber dinheiro pobre imposto @quem
 ---
 id: ibs-005
 pergunta: Como o IBS é dividido entre estados e municípios?

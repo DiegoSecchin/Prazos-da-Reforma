@@ -16,6 +16,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-05; dia-04; dia-02
+gatilhos: entender resumo explicar explica explique mudaram trata ? tributaria palavra pouca funciona dessa nos dos impostos
 ---
 id: dia-02
 pergunta: O que muda no meu bolso com a reforma?
@@ -32,6 +33,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-03; ibs-004; dia-16
+gatilhos: bolso orcamento consumidor ? afeta sentir diferente pesar vida casa compra comprar impacto muda
 ---
 id: dia-03
 pergunta: Os preços vão subir ou cair?
@@ -48,6 +50,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-02; dia-16
+gatilhos: preco caro barato ? produto mercadoria mercado tudo compra custo vida baixar baixa cair geral
 ---
 id: dia-04
 pergunta: O que é o IVA dual?
@@ -64,6 +67,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-27; ibs-001; cbs-001
+gatilhos: iva duplo dual ? valor agregado sobre nome chama dois porque explica funciona significa falam seria
 ---
 id: dia-05
 pergunta: Quais impostos vão acabar?
@@ -79,6 +83,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-26; vig-007; dia-24
+gatilhos: fim somem sumir eliminada eliminado desaparecer desaparecem extinta extinto + tributo cobranca antiga antigo lista ? quais
 ---
 id: dia-06
 pergunta: O que muda em 2027?
@@ -95,6 +100,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-01-15
 relacionadas: vig-002; is-002; dia-05
+gatilhos: 2027 + muda diferente novidade inicio passa valer vigor ? fica entra partir
 ---
 id: dia-07
 pergunta: Sou MEI, o que muda para mim?
@@ -111,10 +117,11 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-08; dia-10
+gatilhos: mei + muda fazer pagar paga recolher preocupar ? abri abrir individual causa continua ibs cbs
 ---
 id: dia-08
 pergunta: Sou do Simples Nacional, o que muda?
-variacoes: O que muda para o Simples Nacional? | Minha empresa é do Simples, o que muda? | o Simples Nacional continua com a reforma? | sou do simples vou pagar ibs e cbs? | o simples nacional vai acabar? | sou optante do simples e agora | sou do simples nacinal o que muda | empresa do simples muda o que
+variacoes: O que muda para o Simples Nacional? | Minha empresa é do Simples, o que muda? | o Simples Nacional continua com a reforma? | sou do simples vou pagar ibs e cbs? | o simples nacional vai acabar? | sou optante do simples e agora | sou do simples nacinal o que muda | quando o Simples Nacional acaba?
 palavras-chave: simples nacional; simples; híbrido; das; crédito; empresa pequena; optante; loja; minha empresa
 siglas: IBS; CBS
 categoria: cbs
@@ -127,6 +134,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-09; pz-001
+gatilhos: simples + muda das optante continua algo ? nacional empresa firma pequena microempresa ; das + empresa microempresa + continua existir existindo ? pequena
 ---
 id: dia-09
 pergunta: Preciso escolher o regime regular de IBS e CBS?
@@ -143,6 +151,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-08; pz-001; dia-27
+gatilhos: regular fora puro hibrido + obrigado obrigada obrigatorio optar sair melhor apurar escolher devo ? regime simples das dentro ir ficar
 ---
 id: dia-10
 pergunta: Sou autônomo, vou pagar IBS e CBS?
@@ -159,6 +168,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-12; dia-11; dia-07
+gatilhos: autonomo bico + pega incide recolher cbs ibs ? faz conta propria pintor pedreiro eletricista encanador diarista manicure cabeleireiro motorista servico @quem
 ---
 id: dia-11
 pergunta: O que é o CNPJ técnico?
@@ -175,6 +185,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-12; dia-10
+gatilhos: cnpj + funcao serve significa negocio seria ? tecnico fisica pessoa qual
 ---
 id: dia-12
 pergunta: Quem precisa do CNPJ técnico?
@@ -191,6 +202,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-11; dia-10; dia-20
+gatilhos: cnpj + inscricao obrigado sendo atende autonomo ? tecnico fisica pessoa fazer psicologo dentista medico advogado @quem
 ---
 id: dia-14
 pergunta: Cerveja e refrigerante vão ficar mais caros?
@@ -207,6 +219,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: is-002; is-003; dia-15
+gatilhos: cerveja refrigerante refri breja bebida + caro preco barato ? seletivo pecado
 ---
 id: dia-15
 pergunta: Carro vai ficar mais caro?
@@ -223,6 +236,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: is-002; is-005; dia-14
+gatilhos: carro veiculo + caro preco barato ? comprar sair zero
 ---
 id: dia-16
 pergunta: O que é a cesta básica com alíquota zero?
@@ -239,6 +253,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-02; dia-03
+gatilhos: comida alimento cesta + isento isenta zero serve basica ? nacional lista livre cesta
 ---
 id: dia-17
 pergunta: Remédio vai pagar imposto?
@@ -255,6 +270,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-18; dia-02
+gatilhos: remedio farmacia + caro preco barato menor desconto reducao baixar isento ? terao
 ---
 id: dia-18
 pergunta: Plano de saúde e consulta médica pagam menos?
@@ -271,6 +287,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-17; dia-19
+gatilhos: saude consulta medico + caro preco barato menor desconto diminuir diminui reducao ? plano
 ---
 id: dia-19
 pergunta: Escola e faculdade pagam menos?
@@ -287,6 +304,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-18; dia-02
+gatilhos: escola faculdade + caro preco barato desconto menor reducao ? particular filho mensalidade
 ---
 id: dia-20
 pergunta: O aluguel vai ficar mais caro?
@@ -303,6 +321,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-21; dia-12
+gatilhos: aluguel + caro preco barato paga pagar incide ? vive imovel alugado apartamento casa receber recebo mensal @quem
 ---
 id: dia-21
 pergunta: Vender meu imóvel vai pagar IBS e CBS?
@@ -319,6 +338,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-20; dia-12
+gatilhos: vender venda vendi vendo + imovel casa apartamento terreno ? incide pais meus
 ---
 id: dia-24
 pergunta: O que acontece com o ICMS e o ISS?
@@ -335,6 +355,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: vig-003; vig-004; dia-05
+gatilhos: icms iss + fim lugar vem futuro continua ? estadual municipal
 ---
 id: dia-26
 pergunta: O IPI vai acabar?
@@ -351,6 +372,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-05; is-002
+gatilhos: ipi + fim zerado zerar existir deixar continua ? ainda cobrado
 ---
 id: dia-27
 pergunta: O que é crédito de IBS e CBS?
@@ -367,6 +389,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-04; dia-09
+gatilhos: credito creditos aproveitamento descontar abater ? compra mercadoria paguei funciona empresa aproveitar
 ---
 id: dia-28
 pergunta: O split payment muda o que eu recebo nas vendas?
@@ -383,6 +406,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-02-15
 relacionadas: sp-001; sp-002
+gatilhos: split dividido retido + recebo receber menos cai retido ? pagamento cliente pix cartao venda governo conta caixa quando
 ---
 id: dia-29
 pergunta: O que muda para quem vende pela internet?
@@ -399,6 +423,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-07; dia-08; dia-28
+gatilhos: online internet plataforma marketplace virtual + venda vendo vender ? loja
 ---
 id: dia-30
 pergunta: Onde vejo quanto vou pagar de imposto?
@@ -415,6 +440,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-02; dia-27
+gatilhos: calcular calculadora simular ? site quero produto existe conta
 ---
 id: calc-cnpj-tecnico-guia
 pergunta: Qual CNPJ técnico devo escolher?

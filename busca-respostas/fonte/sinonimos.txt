@@ -64,3 +64,5 @@ calculadora = simulador | simular | calcular
 muda = mudar | mudam | novidade | novidades
 iva = imposto sobre valor agregado
 medico = hospital | clinica
+# "tem taxa" pergunta por tarifa, que nao e aliquota
+tarifa = tem taxa | cobra taxa | paga taxa | cobram taxa
