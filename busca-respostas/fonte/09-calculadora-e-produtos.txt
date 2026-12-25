@@ -5169,21 +5169,6 @@ estado: confirmado
 verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
-id: calc-exp-77-janeiro-e-fevereiro-de-2027
-pergunta: O que é janeiro e fevereiro de 2027 na reforma tributária?
-variacoes: Como funciona janeiro e fevereiro de 2027? | Janeiro e fevereiro de 2027 paga imposto novo? | Explique janeiro e fevereiro de 2027 de forma simples | Quanto pago de imposto novo em janeiro e fevereiro de 2027 em 2027? | Janeiro e fevereiro de 2027 imposto novo 2027?
-palavras-chave: janeiro e fevereiro de 2027; ; reforma tributária; ibs; cbs; explicação
-siglas: IBS; CBS
-categoria: calculadora-e-produtos
-tema: Janeiro e fevereiro de 2027
-resposta-curta: Em janeiro e fevereiro de 2027, os dados atuais mantêm CBS de 0,9%, IBS estadual de 0,1% e IBS municipal de 0%, conforme o acordo registrado na base.
-base-legal: EC 132/2023, ADCT, transição; LC 214/2025
-pagina: /calculadora-ibs-cbs
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-21
-revisar-em: 2027-03-01
----
 id: calc-exp-78-marco-de-2027
 pergunta: O que é março de 2027 na reforma tributária?
 variacoes: Como funciona março de 2027? | Março de 2027 paga imposto novo? | Explique março de 2027 de forma simples | Quanto pago de imposto novo em março de 2027 em 2027? | Março de 2027 imposto novo 2027? | Quanto pago de imposto novo em imposto novo em 2027 em 2027?

@@ -62,13 +62,13 @@
   ["quanto vai ser a alíquota da cbs", "cbs-002"],
   ["advogado autônomo vai pagar mais imposto?", "calc-245-profissao-intelectual-por-autonomo"],
   ["igreja vai pagar ibs?", "calc-235-fornecimento-por-entidade-religiosa"],
-  ["exportação paga cbs?", "calc-exp-38-exportacao-de-servico"]
+  ["exportação paga cbs?", "calc-exp-38-exportacao-de-servico"],
+  ["fgts muda com a reforma?", "calc-exp-69-fgts-continua"]
  ],
  "sem_cobertura": [
   "o itcmd vai aumentar?",
   "a taxa de lixo vai acabar?",
   "o iof do cartão acaba?",
-  "fgts muda com a reforma?",
   "uísque vai ficar mais caro?",
   "diesel vai subir?",
   "energia solar paga imposto seletivo?",

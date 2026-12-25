@@ -456,3 +456,19 @@ ancora: view-inicio
 estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-01
+---
+id: dia-31
+pergunta: O que vale em janeiro e fevereiro de 2027?
+variacoes: O que acontece em janeiro e fevereiro de 2027? | Em janeiro de 2027 já paga CBS? | janeiro de 2027 o que muda | fevereiro de 2027 paga imposto novo? | Como funciona janeiro e fevereiro de 2027? | em janeiro já vou pagar o imposto novo? | em janeiro já paga o imposto novo?
+palavras-chave: janeiro; fevereiro; 2027; teste; destaque; nota fiscal; pis; cofins; ipi
+siglas: IBS; CBS
+categoria: vigencia-e-cronograma
+tema: janeiro e fevereiro de 2027
+resposta-curta: Continua valendo o sistema atual, com PIS (Programa de Integração Social), Cofins (contribuição para a seguridade social) e IPI (Imposto sobre Produtos Industrializados). A CBS (Contribuição sobre Bens e Serviços) e o IBS (Imposto sobre Bens e Serviços) só são cobrados a partir de 1º de março. Até lá, a nota fiscal já mostra os dois, com 10,4% e 0,1%, apenas como teste.
+base-legal: acordo homologado nas ADIs 8053 e 8071; comunicado conjunto RFB/CGIBS de 23/12/2026
+pagina: /documentos-fiscais
+ancora: sec-documentos
+estado: confirmado
+verificado-em: 2026-12-25
+revisar-em: 2027-01-15
+relacionadas: dia-06; vig-002
