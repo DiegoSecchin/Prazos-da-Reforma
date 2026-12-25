@@ -44,7 +44,7 @@ E.filter(e=>bases[e[1]]).forEach((e,i)=>{
  if(MANUAIS.has(e[1]))return;
  out.push(
 'id: calc-exp-'+String(i+1).padStart(2,'0')+'-'+slug(e[1]),
-'pergunta: O que é '+e[1].toLowerCase()+' na reforma tributária?',
+'pergunta: '+(/continua|^Quem |^Para quem |fora desta/.test(e[1])?e[1]:'O que é '+e[1].split(' ').map(w=>/^[A-Z]{2,}$|^cClassTrib$/.test(w)?w:w.toLowerCase()).join(' ')).replace(/ na reforma$/,'')+' na reforma tributária?',
 'variacoes: Como funciona '+e[1].toLowerCase()+'? | '+e[1]+' paga imposto novo? | Explique '+e[1].toLowerCase()+' de forma simples | Quanto pago de imposto novo em '+e[1].toLowerCase()+' em 2027? | '+e[1]+' imposto novo 2027? | '+[...new Set(e[0].source.split('|').map(t=>t.replace(/\\b/g,'').replace(/[()]/g,'').trim()).filter(t=>/^[a-z0-9 ]+$/.test(t)&&!/^(comeco|inicio) de 2027$/.test(t)))].slice(0,2).map(t=>'Quanto pago de imposto novo em '+t+' em 2027?').join(' | '),
 'palavras-chave: '+norm(e[1])+'; '+[...new Set(e[0].source.split('|').map(t=>t.replace(/\\b/g,'').replace(/[()]/g,'').trim()).filter(t=>/^[a-z0-9 ]+$/.test(t)&&!/^(comeco|inicio) de 2027$/.test(t)))].join('; ')+'; reforma tributária; ibs; cbs; explicação',
 'siglas: IBS; CBS',

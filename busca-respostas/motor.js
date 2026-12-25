@@ -88,6 +88,19 @@
     'vou vai vao ficar fica ficara ficarao sera seria serao ter tera terao causa partir depois 2027 mim tenho sou estou devo pode posso ' +
     'muda pagar paga pago pagam ibs cbs').split(' ');
 
+  /* Sugestões "Você quis perguntar?": usadas só quando não há resposta direta, sem mudar os limites dela. */
+  /* Sinais de que a pergunta trata de tributos; sem nenhum deles, nada é sugerido. */
+  var DOMINIO = ('imposto tributo tributacao tributaria reforma taxa taxado taxada cobranca pagar paga pago preco caro barato valor desconto ' +
+    'isencao isento nota nfe cnpj mei simples aliquota ibs cbs is icm icms iss ipi pis cofim cofins split cashback transicao prazo ' +
+    'empresa vender venda vendo credito contador iptu ipva itcmd heranca calcular calculadora devolucao volta cesta aluguel cartao pix');
+  /* Palavras que não definem o assunto. */
+  var GENERICAS = ('reforma tributaria tributacao tributo novo nova pagar paga pago vai vou ficar muda preciso precisa fazer ter tem caro barato preco ' +
+    'valor aumento afinal perdido esse essa tal negocio coisa cobranca inicio fim acontece com ate desconto transicao empresa toda hoje ano 2027 ' +
+    'vender venda vendo vendi comprar compra compro receber recebo cliente continua continuo continuam menos menor tudo gente causa disso ' +
+    'to estou ta entao sera alguma algum coisas sobre ai la');
+  var INTENCOES = ['caro barato preco', 'muda', 'inicio', 'fim', 'desconto reducao menor isencao', 'volta cashback devolucao', 'calcular calculadora'];
+  var SUGESTAO = { corte: 0.55, maximo: 3 };
+
   function criar(indice, opcoes) {
     var cfg = {}; var k;
     for (k in CFG) cfg[k] = CFG[k];
@@ -172,7 +185,12 @@
         (partes[1] || '').split(/\s+/).forEach(function (p) { conteudo(p).forEach(function (w) { permitidas[w] = 1; }); });
         return { grupos: grupos, permitidas: permitidas, tipos: tipos };
       }).filter(function (r) { return r.grupos.length; });
-      return { regras: regras, it: it, tf: tf, chave: chave, tam: tamanho, tipo: tipoDe(it.pergunta), tipos: tipos, qtok: qtok, qsets: qsets };
+      var forte = {}, perg = {};
+      conteudo([it.pergunta, it.tema].join(' ')).forEach(function (w) { forte[w] = 1; });
+      var perto = {}, especificas = 0; /* opcionais dos gatilhos: valem como assunto só se a intenção também bater */
+      regras.forEach(function (r) { Object.keys(r.grupos[0]).forEach(function (w) { forte[w] = 1; }); Object.keys(r.permitidas).forEach(function (w) { perto[w] = 1; }); });
+      [it.pergunta].concat(it.variacoes || []).forEach(function (q) { conteudo(q).forEach(function (w) { perg[w] = 1; }); });
+      return { forte: forte, perto: perto, perg: perg, regras: regras, it: it, tf: tf, chave: chave, tam: tamanho, tipo: tipoDe(it.pergunta), tipos: tipos, qtok: qtok, qsets: qsets };
     });
     var porId = {}, exatas = {};
     itens.forEach(function (x) {
@@ -220,11 +238,57 @@
       });
       return achados.length === 1 ? achados[0].it : null;
     }
+    var ultimaOrdem = [];
+    function conjunto(texto) { var s = {}; conteudo(texto).forEach(function (w) { s[w] = 1; }); return s; }
+    var dominio = conjunto(DOMINIO), genericas = conjunto(GENERICAS), intencoes = INTENCOES.map(conjunto);
+    DOMINIO.split(' ').forEach(function (w) { dominio[singular(w)] = 1; });
+    function sugerir(consulta) {
+      if (!tokens(consulta, true).some(function (w) { return dominio[w]; })) return [];
+      /* Para sugerir, a correção de digitação é mais contida (uma letra), para não inventar assunto. */
+      var ws = conteudo(consulta, false).map(function (w) {
+        if (vocab[w] || genericas[w] || w.length < 6 || !/^[a-z]+$/.test(w)) return w;
+        var i, v; for (i = 0; i < listaVocab.length; i++) { v = listaVocab[i]; if (v.length >= 6 && v.charAt(0) === w.charAt(0) && dl(w, v, 1) <= 1) return v; }
+        return w;
+      }), tipo = tipoDe(consulta);
+      var assunto = ws.filter(function (w) { return !genericas[w] && !/^\d+$/.test(w); });
+      var motor = {}; ultimaOrdem.forEach(function (r) { motor[r.x.it.id] = r.bloqueio && /^ano:/.test(r.bloqueio) ? -1 : r.score; });
+      var lista = [];
+      itens.forEach(function (x) {
+        var id = x.it.id, produto = /^calc-\d/.test(id), s = 0, mesmo = false, intencao = 0;
+        if (motor[id] === -1) return;
+        intencoes.forEach(function (g) {
+          if (ws.some(function (w) { return g[w]; }) && Object.keys(g).some(function (w) { return x.perg[w]; })) intencao += 1;
+        });
+        if (tipo && x.tipos[tipo]) intencao += 0.5;
+        assunto.forEach(function (w) {
+          if (x.forte[w] || (intencao >= 1 && x.perto[w])) { s += idf(w); mesmo = true; }
+          else if (x.tf[w] && x.chave[w]) s += 0.35 * idf(w);
+        });
+        /* Mesmo assunto: a palavra de assunto está na pergunta, no tema ou no gatilho. Pergunta só
+           genérica ("o que muda nos impostos?") leva às respostas gerais com a mesma intenção. */
+        if (assunto.length) { if (!mesmo) return; }
+        else {
+          if (/^calc-/.test(id) || !intencao) return;
+          var perguntaItem = conteudo(x.it.pergunta);
+          if (perguntaItem.some(function (w) { return /^20\d\d$/.test(w) && w !== '2027' && ws.indexOf(w) < 0; })) return;
+          s -= 0.5 * perguntaItem.filter(function (w) { return !genericas[w] && !dominio[w] && !/^\d+$/.test(w); }).length;
+          s += 2; /* mantém a nota positiva para o corte proporcional */
+        }
+        s += intencao + Math.max(0, motor[id] || 0);
+        s *= produto ? 0.8 : (/^calc-/.test(id) ? 0.9 : 1.25);
+        lista.push({ it: x.it, s: s });
+      });
+      lista.sort(function (a, b) { return b.s - a.s; });
+      return lista.filter(function (c) { return c.s >= SUGESTAO.corte * lista[0].s; }).slice(0, SUGESTAO.maximo).map(function (c) { return c.it; });
+    }
     function responder(consulta) {
+      ultimaOrdem = [];
       var r = pontuar(consulta);
       if (r.item || r.motivo === 'vazia') return r;
       var it = porGatilho(consulta);
-      return it ? { item: it, motivo: 'gatilho', candidatos: [{ id: it.id }] } : r;
+      if (it) return { item: it, motivo: 'gatilho', candidatos: [{ id: it.id }] };
+      r.sugestoes = sugerir(consulta);
+      return r;
     }
     function pontuar(consulta) {
       var vazio = { item: null, motivo: 'vazia', candidatos: [] };
@@ -271,6 +335,7 @@
         });
         return { x: x, rel: rel, score: rel * (0.7 + 0.3 * sim), sim: sim, cobertura: cob / denom, coberturaPergunta: cq / denom, falta: falta, bloqueio: bloqueio };
       }).sort(function (a, b) { return b.score - a.score; });
+      ultimaOrdem = res;
       var cand = res.slice(0, 3).map(function (r) { return { id: r.x.it.id, score: +r.score.toFixed(3), cobertura: +r.cobertura.toFixed(3), coberturaPergunta: +r.coberturaPergunta.toFixed(3), bloqueio: r.bloqueio }; });
       var elegiveis = res.filter(function (r) { return !r.bloqueio && r.score > 0 && r.cobertura >= cfg.cobertura && r.coberturaPergunta >= cfg.coberturaPergunta; });
       if (!res[0] || res[0].score <= 0) return { item: null, motivo: 'sem-termos', candidatos: cand };
@@ -284,6 +349,37 @@
       return { item: topo.x.it, motivo: 'ok', score: topo.score, cobertura: topo.cobertura, candidatos: cand };
     }
     return { responder: responder, porId: function (id) { return porId[id] || null; }, tokens: function (q, c) { return conteudo(q, c); }, cfg: cfg, itens: itens.map(function (x) { return x.it; }), tipoDe: tipoDe, normalizar: normalizar };
+  }
+
+  /* Cartão da resposta e lista "Você quis perguntar?": o mesmo HTML na Home e na busca das páginas internas. */
+  function esc(v) { return String(v || '').replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' }[c]; }); }
+  function destino(it) {
+    var slug = it.pagina === '/glossario' ? it.ancora : '';
+    return { rota: it.pagina + (it.ancora && !slug ? '#' + it.ancora : ''), slug: slug,
+      href: slug ? '/glossario?termo=' + encodeURIComponent(slug) : it.pagina + (it.ancora ? '#' + it.ancora : '') };
+  }
+  function botao(it) { return '<button class="site-search-result-title site-search-rel" type="button" data-rel="' + esc(it.id) + '">' + esc(it.pergunta) + '</button>'; }
+  function cartao(it) {
+    var d = destino(it), h = '<div class="site-search-empty site-search-direct" data-resposta="' + esc(it.id) + '">';
+    h += '<span class="site-search-result-title">' + esc(it.pergunta) + '</span>';
+    h += '<span class="site-search-result-desc">' + esc(it.resposta) + '</span>';
+    if (it.tempo && it.tempo.length > 1) h += '<span role="list" aria-label="Linha do tempo">' + it.tempo.map(function (t) { return '<span role="listitem" class="site-search-result-desc"><strong>' + esc(t.quando) + '</strong>: ' + esc(t.texto) + '</span>'; }).join('') + '</span>';
+    h += '<span class="site-search-result-desc">Base legal: ' + esc(it.base) + '.</span>';
+    h += '<a class="site-search-result-meta site-search-ler" href="' + esc(d.href) + '">Ler no site</a>';
+    var rel = (it.relacionadas || []).map(porIdAgora).filter(Boolean).slice(0, 3);
+    if (rel.length) h += '<span class="site-search-result-meta">Perguntas relacionadas</span>' + rel.map(botao).join('');
+    return h + '</div>';
+  }
+  function quis(lista) {
+    if (!lista || !lista.length) return '';
+    estiloQuis();
+    return '<div class="site-search-empty site-search-direct site-search-quis" data-sugestoes="' + lista.length + '"><span class="site-search-result-meta">Você quis perguntar?</span>' + lista.map(botao).join('') + '</div>';
+  }
+  function estiloQuis() {
+    if (typeof document === 'undefined' || document.getElementById('estilo-quis')) return;
+    var s = document.createElement('style'); s.id = 'estilo-quis';
+    s.textContent = '.site-search-quis .site-search-rel{display:block!important;width:100%;min-height:44px;padding:.45rem 0!important;text-align:left}';
+    document.head.appendChild(s);
   }
 
   /* Carregamento sob demanda: o índice só é baixado no primeiro uso. */
@@ -304,5 +400,5 @@
   function responderAgora(consulta) { return estado.motor ? estado.motor.responder(consulta) : null; }
   function porIdAgora(id) { return estado.motor ? estado.motor.porId(id) : null; }
 
-  return { criar: criar, carregar: carregar, responder: responderAgora, porId: porIdAgora, pronto: function () { return !!estado.motor; }, normalizar: normalizar, tipoDe: tipoDe, CFG: CFG, _estado: estado };
+  return { criar: criar, carregar: carregar, responder: responderAgora, porId: porIdAgora, cartao: cartao, sugestoesHtml: quis, destino: destino, pronto: function () { return !!estado.motor; }, normalizar: normalizar, tipoDe: tipoDe, CFG: CFG, _estado: estado };
 });

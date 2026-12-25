@@ -12750,7 +12750,7 @@ function filterQc(btn, eixo){
   var POR_PAGINA=8;
   /* Respostas diretas (v26): índice próprio em /busca-respostas/, carregado só no primeiro uso do campo.
      O que a pessoa digita não sai do navegador. Sem resposta segura, vale a busca de sempre. */
-  var motorPedido=false,ultimaResp=null;
+  var motorPedido=false,ultimaResp=null,ultimasSugestoes=[];
   function carregarMotor(cb){
     if(window.PrazoRespostas){window.PrazoRespostas.carregar(cb);return;}
     if(motorPedido)return;motorPedido=true;
@@ -12759,29 +12759,19 @@ function filterQc(btn, eixo){
       document.head.appendChild(sc);}catch(_){}
   }
   function respostaDireta(q){
-    ultimaResp=null;
+    ultimaResp=null;ultimasSugestoes=[];
     if(!window.PrazoRespostas||!window.PrazoRespostas.pronto()||norm(q).length<4)return null;
-    try{var r=window.PrazoRespostas.responder(q);if(r&&r.item)ultimaResp=r.item;}catch(_){}
+    try{var r=window.PrazoRespostas.responder(q);if(r&&r.item)ultimaResp=r.item;else if(r&&r.sugestoes)ultimasSugestoes=r.sugestoes;}catch(_){}
     return ultimaResp;
   }
   function destinoResposta(it){
     var slug=it.pagina==='/glossario'?it.ancora:'';
     return{rota:it.pagina+(it.ancora&&!slug?'#'+it.ancora:''),slug:slug,href:slug?'/glossario?termo='+encodeURIComponent(slug):it.pagina+(it.ancora?'#'+it.ancora:'')};
   }
-  function cartaoHtml(it){
-    var d=destinoResposta(it),h='<div class="site-search-empty site-search-direct" data-resposta="'+esc(it.id)+'">';
-    h+='<span class="site-search-result-title">'+esc(it.pergunta)+'</span>';
-    h+='<span class="site-search-result-desc">'+esc(it.resposta)+'</span>';
-    if(it.tempo&&it.tempo.length>1)h+='<span role="list" aria-label="Linha do tempo">'+it.tempo.map(function(t){return '<span role="listitem" class="site-search-result-desc"><strong>'+esc(t.quando)+'</strong>: '+esc(t.texto)+'</span>';}).join('')+'</span>';
-    h+='<span class="site-search-result-desc">Base legal: '+esc(it.base)+'.</span>';
-    h+='<a class="site-search-result-meta site-search-ler" href="'+esc(d.href)+'">Ler no site</a>';
-    var rel=(it.relacionadas||[]).map(function(id){return window.PrazoRespostas.porId(id);}).filter(Boolean).slice(0,3);
-    if(rel.length){h+='<span class="site-search-result-meta">Perguntas relacionadas</span>'+rel.map(function(r){return '<button class="site-search-result-title site-search-rel" type="button" data-rel="'+esc(r.id)+'">'+esc(r.pergunta)+'</button>';}).join('');}
-    return h+'</div>';
-  }
+  function cartaoHtml(it){return window.PrazoRespostas.cartao(it);} /* montado em /busca-respostas/motor.js */
   function avisoSemResposta(q){
     if(!window.PrazoRespostas||!window.PrazoRespostas.pronto()||palavras(q).length<2||norm(q).length<4)return '';
-    return '<div class="site-search-empty" data-sem-resposta="1">Não encontrei uma resposta direta. Veja os resultados da busca do site.</div>';
+    return window.PrazoRespostas.sugestoesHtml(ultimasSugestoes)||'<div class="site-search-empty" data-sem-resposta="1">Não encontrei uma resposta direta. Veja os resultados da busca do site.</div>';
   }
 
   function init(){var box=document.getElementById('site-search'),input=document.getElementById('site-search-input'),results=document.getElementById('site-search-results'),clear=document.getElementById('site-search-clear');if(!box||!input||!results)return;
@@ -12793,7 +12783,13 @@ function filterQc(btn, eixo){
       Array.prototype.forEach.call(results.querySelectorAll('.site-search-ler'),function(a){a.addEventListener('click',function(e){
         var it=ultimaResp;if(!it||/^\/(imoveis|guias-praticos\/cnpj-tecnico)/.test(it.pagina))return;/* estas abrem por link comum */e.preventDefault();var d=destinoResposta(it);results.hidden=true;input.blur();openItem({route:d.rota,slug:d.slug});});});
       Array.prototype.forEach.call(results.querySelectorAll('[data-rel]'),function(b){b.addEventListener('click',function(e){e.stopPropagation();
-        var it=window.PrazoRespostas&&window.PrazoRespostas.porId(b.getAttribute('data-rel'));if(it){input.value=it.pergunta;render();var c=results.querySelector('.site-search-ler');if(c)c.focus();}});});
+        var it=window.PrazoRespostas&&window.PrazoRespostas.porId(b.getAttribute('data-rel'));if(it){input.value=it.pergunta;render();mostrarInteiro();var c=results.querySelector('.site-search-ler');if(c)c.focus({preventScroll:true});}});});
+    }
+    /* Ao tocar numa pergunta, a resposta precisa caber inteira: se faltar altura, o campo sobe para o topo. */
+    function mostrarInteiro(){
+      var c=results.querySelector('[data-resposta]');if(!c)return;
+      if(c.offsetHeight>results.clientHeight){var campo=box.querySelector('.site-search-box')||input;window.scrollBy({top:campo.getBoundingClientRect().top-10,behavior:'instant'});posicionarPainel();}
+      results.scrollTop=0;
     }
     function focaveis(){return Array.prototype.slice.call(results.querySelectorAll('a[href],button'));}
     results.setAttribute('role','region');results.setAttribute('aria-label','Resultados da busca');
@@ -12844,7 +12840,7 @@ function filterQc(btn, eixo){
       ligarCartao();arrumarPainel(q,resp);status(items.length,todos.length);
     }
     input.addEventListener('input',render);
-    input.addEventListener('keydown',function(e){if(e.key==='Enter'){if(respostaDireta(input.value)){e.preventDefault();render();results.scrollTop=0;return;}var first=search(input.value)[0];if(first){e.preventDefault();results.hidden=true;openItem(first);}}if(e.key==='Escape'){results.hidden=true;input.blur();}});
+    input.addEventListener('keydown',function(e){if(e.key==='Enter'){render();if(results.querySelector('[data-resposta],[data-sugestoes]')){e.preventDefault();mostrarInteiro();results.scrollTop=0;return;}var first=search(input.value)[0];if(first){e.preventDefault();results.hidden=true;openItem(first);}}if(e.key==='Escape'){results.hidden=true;input.blur();}});
     input.addEventListener('focus',render);
     if(clear)clear.addEventListener('click',function(){input.value='';render();input.focus();});
     document.addEventListener('click',function(e){if(!box.contains(e.target))results.hidden=true;});

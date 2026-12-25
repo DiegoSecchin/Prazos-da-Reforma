@@ -4375,7 +4375,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-14-cst
-pergunta: O que é cst na reforma tributária?
+pergunta: O que é CST na reforma tributária?
 variacoes: Como funciona cst? | CST paga imposto novo? | Explique cst de forma simples | Quanto pago de imposto novo em cst em 2027? | CST imposto novo 2027? | Quanto pago de imposto novo em codigo de situacao tributaria em 2027?
 palavras-chave: cst; cst; codigo de situacao tributaria; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -4390,7 +4390,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-15-cclasstrib
-pergunta: O que é cclasstrib na reforma tributária?
+pergunta: O que é cClassTrib na reforma tributária?
 variacoes: Como funciona cclasstrib? | cClassTrib paga imposto novo? | Explique cclasstrib de forma simples | Quanto pago de imposto novo em cclasstrib em 2027? | cClassTrib imposto novo 2027? | Quanto pago de imposto novo em codigo de classificacao tributaria em 2027?
 palavras-chave: cclasstrib; cclasstrib; codigo de classificacao tributaria; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -4405,7 +4405,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-16-ncm
-pergunta: O que é ncm na reforma tributária?
+pergunta: O que é NCM na reforma tributária?
 variacoes: Como funciona ncm? | NCM paga imposto novo? | Explique ncm de forma simples | Quanto pago de imposto novo em ncm em 2027? | NCM imposto novo 2027? | Quanto pago de imposto novo em codigo do produto em 2027?
 palavras-chave: ncm; ncm; codigo do produto; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -4420,7 +4420,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-17-nbs
-pergunta: O que é nbs na reforma tributária?
+pergunta: O que é NBS na reforma tributária?
 variacoes: Como funciona nbs? | NBS paga imposto novo? | Explique nbs de forma simples | Quanto pago de imposto novo em nbs em 2027? | NBS imposto novo 2027? | Quanto pago de imposto novo em codigo do servico em 2027?
 palavras-chave: nbs; nbs; codigo do servico; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -4495,7 +4495,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-23-comite-gestor-do-ibs
-pergunta: O que é comitê gestor do ibs na reforma tributária?
+pergunta: O que é comitê gestor do IBS na reforma tributária?
 variacoes: Como funciona comitê gestor do ibs? | Comitê Gestor do IBS paga imposto novo? | Explique comitê gestor do ibs de forma simples | Quanto pago de imposto novo em comitê gestor do ibs em 2027? | Comitê Gestor do IBS imposto novo 2027? | Quanto pago de imposto novo em comite gestor em 2027? | Quanto pago de imposto novo em cgibs em 2027?
 palavras-chave: comite gestor do ibs; comite gestor; cgibs; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -4795,7 +4795,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-46-quem-fixa-a-aliquota
-pergunta: O que é quem fixa a alíquota na reforma tributária?
+pergunta: Quem fixa a alíquota na reforma tributária?
 variacoes: Como funciona quem fixa a alíquota? | Quem fixa a alíquota paga imposto novo? | Explique quem fixa a alíquota de forma simples | Quanto pago de imposto novo em quem fixa a alíquota em 2027? | Quem fixa a alíquota imposto novo 2027? | 
 palavras-chave: quem fixa a aliquota; ; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -4810,7 +4810,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-47-para-quem-vai-o-ibs
-pergunta: O que é para quem vai o ibs na reforma tributária?
+pergunta: Para quem vai o IBS na reforma tributária?
 variacoes: Como funciona para quem vai o ibs? | Para quem vai o IBS paga imposto novo? | Explique para quem vai o ibs de forma simples | Quanto pago de imposto novo em para quem vai o ibs em 2027? | Para quem vai o IBS imposto novo 2027? | Quanto pago de imposto novo em quem fica com o ibs em 2027?
 palavras-chave: para quem vai o ibs; para quem vai o ibs; quem fica com o ibs; dinheiro do ibs; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -4825,7 +4825,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-48-para-quem-vai-a-cbs
-pergunta: O que é para quem vai a cbs na reforma tributária?
+pergunta: Para quem vai a CBS na reforma tributária?
 variacoes: Como funciona para quem vai a cbs? | Para quem vai a CBS paga imposto novo? | Explique para quem vai a cbs de forma simples | Quanto pago de imposto novo em para quem vai a cbs em 2027? | Para quem vai a CBS imposto novo 2027? | Quanto pago de imposto novo em quem fica com a cbs em 2027?
 palavras-chave: para quem vai a cbs; para quem vai a cbs; quem fica com a cbs; dinheiro da cbs; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -4855,7 +4855,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-50-quem-emite-nota-fiscal
-pergunta: O que é quem emite nota fiscal na reforma tributária?
+pergunta: Quem emite nota fiscal na reforma tributária?
 variacoes: Como funciona quem emite nota fiscal? | Quem emite nota fiscal paga imposto novo? | Explique quem emite nota fiscal de forma simples | Quanto pago de imposto novo em quem emite nota fiscal em 2027? | Quem emite nota fiscal imposto novo 2027? | Quanto pago de imposto novo em preciso emitir nota em 2027? | Quanto pago de imposto novo em emitir nota fiscal em 2027?
 palavras-chave: quem emite nota fiscal; preciso emitir nota; emitir nota fiscal; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -4915,7 +4915,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-57-uniformidade-do-ibs
-pergunta: O que é uniformidade do ibs na reforma tributária?
+pergunta: O que é uniformidade do IBS na reforma tributária?
 variacoes: Como funciona uniformidade do ibs? | Uniformidade do IBS paga imposto novo? | Explique uniformidade do ibs de forma simples | Quanto pago de imposto novo em uniformidade do ibs em 2027? | Uniformidade do IBS imposto novo 2027? | Quanto pago de imposto novo em aliquota unica para tudo em 2027?
 palavras-chave: uniformidade do ibs; uniformidade do ibs; aliquota unica para tudo; mesma aliquota para tudo; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -4930,7 +4930,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-59-icms-na-reforma
-pergunta: O que é icms na reforma na reforma tributária?
+pergunta: O que é ICMS na reforma tributária?
 variacoes: Como funciona icms na reforma? | ICMS na reforma paga imposto novo? | Explique icms na reforma de forma simples | Quanto pago de imposto novo em icms na reforma em 2027? | ICMS na reforma imposto novo 2027? | Quanto pago de imposto novo em fim do icms em 2027?
 palavras-chave: icms na reforma; fim do icms; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -4945,7 +4945,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-60-iss-na-reforma
-pergunta: O que é iss na reforma na reforma tributária?
+pergunta: O que é ISS na reforma tributária?
 variacoes: Como funciona iss na reforma? | ISS na reforma paga imposto novo? | Explique iss na reforma de forma simples | Quanto pago de imposto novo em iss na reforma em 2027? | ISS na reforma imposto novo 2027? | Quanto pago de imposto novo em fim do iss em 2027?
 palavras-chave: iss na reforma; fim do iss; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -4960,7 +4960,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-61-pis-e-cofins-na-reforma
-pergunta: O que é pis e cofins na reforma na reforma tributária?
+pergunta: O que é PIS e cofins na reforma tributária?
 variacoes: Como funciona pis e cofins na reforma? | PIS e Cofins na reforma paga imposto novo? | Explique pis e cofins na reforma de forma simples | Quanto pago de imposto novo em pis e cofins na reforma em 2027? | PIS e Cofins na reforma imposto novo 2027? | Quanto pago de imposto novo em fim do pis em 2027? | Quanto pago de imposto novo em fim da cofins em 2027?
 palavras-chave: pis e cofins na reforma; fim do pis; fim da cofins; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -4975,7 +4975,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-63-iptu-continua
-pergunta: O que é iptu continua na reforma tributária?
+pergunta: IPTU continua na reforma tributária?
 variacoes: Como funciona iptu continua? | IPTU continua paga imposto novo? | Explique iptu continua de forma simples | Quanto pago de imposto novo em iptu continua em 2027? | IPTU continua imposto novo 2027?
 palavras-chave: iptu continua; ; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -4990,7 +4990,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-64-ipva-continua
-pergunta: O que é ipva continua na reforma tributária?
+pergunta: IPVA continua na reforma tributária?
 variacoes: Como funciona ipva continua? | IPVA continua paga imposto novo? | Explique ipva continua de forma simples | Quanto pago de imposto novo em ipva continua em 2027? | IPVA continua imposto novo 2027?
 palavras-chave: ipva continua; ; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -5005,7 +5005,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-65-itbi-continua
-pergunta: O que é itbi continua na reforma tributária?
+pergunta: ITBI continua na reforma tributária?
 variacoes: Como funciona itbi continua? | ITBI continua paga imposto novo? | Explique itbi continua de forma simples | Quanto pago de imposto novo em itbi continua em 2027? | ITBI continua imposto novo 2027?
 palavras-chave: itbi continua; ; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -5020,7 +5020,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-66-heranca-e-itcmd
-pergunta: O que é herança e itcmd na reforma tributária?
+pergunta: O que é herança e ITCMD na reforma tributária?
 variacoes: Como funciona herança e itcmd? | Herança e ITCMD paga imposto novo? | Explique herança e itcmd de forma simples | Quanto pago de imposto novo em herança e itcmd em 2027? | Herança e ITCMD imposto novo 2027? | Quanto pago de imposto novo em itcmd em 2027?
 palavras-chave: heranca e itcmd; itcmd; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -5035,7 +5035,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-67-imposto-de-renda-continua
-pergunta: O que é imposto de renda continua na reforma tributária?
+pergunta: Imposto de renda continua na reforma tributária?
 variacoes: Como funciona imposto de renda continua? | Imposto de renda continua paga imposto novo? | Explique imposto de renda continua de forma simples | Quanto pago de imposto novo em imposto de renda continua em 2027? | Imposto de renda continua imposto novo 2027?
 palavras-chave: imposto de renda continua; ; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -5050,7 +5050,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-68-inss-e-folha-continuam
-pergunta: O que é inss e folha continuam na reforma tributária?
+pergunta: INSS e folha continuam na reforma tributária?
 variacoes: Como funciona inss e folha continuam? | INSS e folha continuam paga imposto novo? | Explique inss e folha continuam de forma simples | Quanto pago de imposto novo em inss e folha continuam em 2027? | INSS e folha continuam imposto novo 2027?
 palavras-chave: inss e folha continuam; ; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -5065,7 +5065,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-69-fgts-continua
-pergunta: O que é fgts continua na reforma tributária?
+pergunta: FGTS continua na reforma tributária?
 variacoes: Como funciona fgts continua? | FGTS continua paga imposto novo? | Explique fgts continua de forma simples | Quanto pago de imposto novo em fgts continua em 2027? | FGTS continua imposto novo 2027?
 palavras-chave: fgts continua; ; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -5080,7 +5080,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-70-iof-continua
-pergunta: O que é iof continua na reforma tributária?
+pergunta: IOF continua na reforma tributária?
 variacoes: Como funciona iof continua? | IOF continua paga imposto novo? | Explique iof continua de forma simples | Quanto pago de imposto novo em iof continua em 2027? | IOF continua imposto novo 2027?
 palavras-chave: iof continua; ; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -5110,7 +5110,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-73-zona-franca-continua
-pergunta: O que é zona franca continua na reforma tributária?
+pergunta: Zona Franca continua na reforma tributária?
 variacoes: Como funciona zona franca continua? | Zona Franca continua paga imposto novo? | Explique zona franca continua de forma simples | Quanto pago de imposto novo em zona franca continua em 2027? | Zona Franca continua imposto novo 2027?
 palavras-chave: zona franca continua; ; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -5140,7 +5140,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-75-previdencia-fora-desta-reforma
-pergunta: O que é previdência fora desta reforma na reforma tributária?
+pergunta: Previdência fora desta reforma na reforma tributária?
 variacoes: Como funciona previdência fora desta reforma? | Previdência fora desta reforma paga imposto novo? | Explique previdência fora desta reforma de forma simples | Quanto pago de imposto novo em previdência fora desta reforma em 2027? | Previdência fora desta reforma imposto novo 2027?
 palavras-chave: previdencia fora desta reforma; ; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
@@ -5305,7 +5305,7 @@ verificado-em: 2026-12-21
 revisar-em: 2027-03-01
 ---
 id: calc-exp-89-saldo-credor-de-icms
-pergunta: O que é saldo credor de icms na reforma tributária?
+pergunta: O que é saldo credor de ICMS na reforma tributária?
 variacoes: Como funciona saldo credor de icms? | Saldo credor de ICMS paga imposto novo? | Explique saldo credor de icms de forma simples | Quanto pago de imposto novo em saldo credor de icms em 2027? | Saldo credor de ICMS imposto novo 2027? | Quanto pago de imposto novo em icms acumulado em 2027?
 palavras-chave: saldo credor de icms; icms acumulado; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
