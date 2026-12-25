@@ -1,6 +1,6 @@
 {
   "gerado_a_partir_de": "index.html (corpo compartilhado) + TCE/MA + plataforma de questões + Reforma News + Professor Diego Secchin (23/08/2026) + área educacional (livretos, cadernos interativos e páginas de Material para Concursos)",
-  "total": 1176,
+  "total": 1212,
   "itens": [
     {
       "id": "radar-075",
@@ -2920,7 +2920,7 @@
     {
       "id": "marco-2",
       "titulo": "LC 214/2025",
-      "conteudo": "Lei Geral do IBS, CBS e Imposto Seletivo; cria o CGIBS; altera a legislação tributária Data: 16/01/2025 EC 132/2023; CF/88 arts. 156-A e 195 Vigência da lei ≠ vigência dos efeitos. Republicação em 23/01/2025. Arts. 6º-7º: extinção PIS/Cofins em 01/01/2027. Art. 14: alíquotas de referência. Arts. 112-124: cashback (devolução personalizada). Art. 348: fase informativa 2026. Arts. 265-266: CIB. Art. 454: IPI/ZFM. Art. 384: FCBF.",
+      "conteudo": "Lei Geral do IBS, CBS e Imposto Seletivo; cria o CGIBS; altera a legislação tributária Data: 16/01/2025 EC 132/2023; CF/88 arts. 156-A e 195 Vigência da lei ≠ vigência dos efeitos. Republicação em 23/01/2025. Arts. 6º-7º: extinção PIS/Cofins em 01/01/2027, data adiada para 01/03/2027 pelo acordo nas ADIs 8053 e 8071. Art. 14: alíquotas de referência. Arts. 112-124: cashback (devolução personalizada). Art. 348: fase informativa 2026. Arts. 265-266: CIB. Art. 454: IPI/ZFM. Art. 384: FCBF.",
       "secao": "Contador de Prazos",
       "rota": "/contador-de-prazos",
       "ancora": "cdn-2",
@@ -3151,7 +3151,7 @@
     {
       "id": "marco-21",
       "titulo": "LC 214/2025 arts. 6º e 7º c/c EC 132/2023 art. 3º",
-      "conteudo": "Extinção legal do PIS/Pasep e da Cofins; encerramento da EFD-Contribuições; extinção do IOF sobre seguros Data: 01/03/2027 ADCT, art. 126, II; LC 214/2025, arts. 6º e 7º; EC 132/2023, art. 3º; acordo homologado nas ADIs 8053 e 8071 A data original era 01/01/2027. Pelo acordo homologado pelo STF em 21/12/2026 nas ADIs 8053 e 8071, com eficácia imediata e em referendo no Plenário até 22/12/2026, o PIS, a Cofins e o IOF-Seguros seguem em vigor até 28/02/2027. A CBS assume a função das contribuições extintas. A extinção do IOF sobre seguros decorre do art. 3º da EC 132/2023.",
+      "conteudo": "Extinção legal do PIS/Pasep e da Cofins; encerramento da EFD-Contribuições; extinção do IOF sobre seguros Data: 01/03/2027 ADCT, art. 126, II; LC 214/2025, arts. 6º e 7º; EC 132/2023, art. 3º; acordo homologado nas ADIs 8053 e 8071 A data original era 01/01/2027. Pelo acordo homologado pelo STF em 21/12/2026 nas ADIs 8053 e 8071, com eficácia imediata e sujeito a referendo do Plenário, o PIS, a Cofins e o IOF-Seguros seguem em vigor até 28/02/2027. A CBS assume a função das contribuições extintas. A extinção do IOF sobre seguros decorre do art. 3º da EC 132/2023.",
       "secao": "Contador de Prazos",
       "rota": "/contador-de-prazos",
       "ancora": "cdn-21",
@@ -3162,7 +3162,7 @@
     {
       "id": "marco-22",
       "titulo": "CBS: início da cobrança",
-      "conteudo": "Início da cobrança da CBS, que substitui o PIS e a Cofins Data: 01/03/2027 ADCT, art. 126, I; LC 214/2025, art. 348; acordo homologado nas ADIs 8053 e 8071 A data original era 01/01/2027. Em 21/12/2026, o ministro Dias Toffoli homologou nas ADIs 8053 e 8071 o acordo entre a União, o CGIBS e confederações nacionais que adia para 01/03/2027 o início da cobrança da CBS, a aplicação das novas alíquotas do IBS e a implementação do Imposto Seletivo. Em janeiro e fevereiro de 2027 permanece o regime de 2026. A decisão tem eficácia imediata e está em referendo no Plenário, em sessão virtual de 21 a 22/12/2026. A alíquota de referência da CBS para 2027 é de 10,5% (Resolução do Senado Federal nº 61/2026), e a CBS de 2027 fica em 10,4% (ADCT, art. 127, parágrafo único). Os prazos de pagamento seguem o Ato Conjunto RFB/CGIBS nº 15/2026.",
+      "conteudo": "Início da cobrança da CBS, que substitui o PIS e a Cofins Data: 01/03/2027 ADCT, art. 126, I; LC 214/2025, art. 348; acordo homologado nas ADIs 8053 e 8071 A data original era 01/01/2027. Em 21/12/2026, o ministro Dias Toffoli homologou nas ADIs 8053 e 8071 o acordo entre a União, o CGIBS e confederações nacionais que adia para 01/03/2027 o início da cobrança da CBS, a aplicação das novas alíquotas do IBS e a implementação do Imposto Seletivo. Em janeiro e fevereiro de 2027 permanece o regime de 2026. A decisão tem eficácia imediata e está sujeita a referendo do Plenário. A alíquota de referência da CBS para 2027 é de 10,5% (Resolução do Senado Federal nº 61/2026), e a CBS de 2027 fica em 10,4% (ADCT, art. 127, parágrafo único). Os prazos de pagamento seguem o Ato Conjunto RFB/CGIBS nº 15/2026.",
       "secao": "Contador de Prazos",
       "rota": "/contador-de-prazos",
       "ancora": "cdn-22",
@@ -3173,7 +3173,7 @@
     {
       "id": "marco-23",
       "titulo": "Imposto Seletivo: início da cobrança",
-      "conteudo": "Imposto Seletivo entra em cobrança efetiva para bens e serviços prejudiciais à saúde ou ao meio ambiente Data: 01/03/2027 Lei nº 15.588/2026, Capítulo IV e art. 40, III; ADCT, art. 126-A; acordo homologado nas ADIs 8053 e 8071 A Lei nº 15.588/2026 fixou os efeitos do capítulo do Imposto Seletivo a partir de 02/02/2027 (art. 40, III). Pelo acordo homologado pelo STF em 21/12/2026 nas ADIs 8053 e 8071, com eficácia imediata e em referendo no Plenário até 22/12/2026, a implementação do Imposto Seletivo passa a 01/03/2027. Incide sobre bens e serviços prejudiciais à saúde ou ao meio ambiente e não integra a base de cálculo do IBS e da CBS.",
+      "conteudo": "Imposto Seletivo entra em cobrança efetiva para bens e serviços prejudiciais à saúde ou ao meio ambiente Data: 01/03/2027 Lei nº 15.588/2026, Capítulo IV e art. 40, III; ADCT, art. 126-A; acordo homologado nas ADIs 8053 e 8071 A Lei nº 15.588/2026 fixou os efeitos do capítulo do Imposto Seletivo a partir de 02/02/2027 (art. 40, III). Pelo acordo homologado pelo STF em 21/12/2026 nas ADIs 8053 e 8071, com eficácia imediata e sujeito a referendo do Plenário, a implementação do Imposto Seletivo passa a 01/03/2027. Incide sobre bens e serviços prejudiciais à saúde ou ao meio ambiente e não integra a base de cálculo do IBS e da CBS.",
       "secao": "Contador de Prazos",
       "rota": "/contador-de-prazos",
       "ancora": "cdn-23",
@@ -3184,7 +3184,7 @@
     {
       "id": "marco-24",
       "titulo": "IPI: alíquotas reduzidas a zero",
-      "conteudo": "Alíquotas do IPI reduzidas a zero, exceto para produtos com industrialização incentivada na Zona Franca de Manaus e bens abrangidos pelo Imposto Seletivo Data: 01/03/2027 ADCT, arts. 126, III, \"a\" e \"b\", e 126-A, II; LC 214/2025, art. 454; acordo homologado nas ADIs 8053 e 8071 A data original era 01/01/2027. Pelo acordo homologado pelo STF em 21/12/2026 nas ADIs 8053 e 8071, com eficácia imediata e em referendo no Plenário até 22/12/2026, o IPI segue em vigor até 28/02/2027. Para os bens abrangidos pelo Imposto Seletivo, o IPI cessa quando produzirem efeitos as alíquotas do IS. A redução preserva o diferencial competitivo da Zona Franca de Manaus.",
+      "conteudo": "Alíquotas do IPI reduzidas a zero, exceto para produtos com industrialização incentivada na Zona Franca de Manaus e bens abrangidos pelo Imposto Seletivo Data: 01/03/2027 ADCT, arts. 126, III, \"a\" e \"b\", e 126-A, II; LC 214/2025, art. 454; acordo homologado nas ADIs 8053 e 8071 A data original era 01/01/2027. Pelo acordo homologado pelo STF em 21/12/2026 nas ADIs 8053 e 8071, com eficácia imediata e sujeito a referendo do Plenário, o IPI segue em vigor até 28/02/2027. Para os bens abrangidos pelo Imposto Seletivo, o IPI cessa quando produzirem efeitos as alíquotas do IS. A redução preserva o diferencial competitivo da Zona Franca de Manaus.",
       "secao": "Contador de Prazos",
       "rota": "/contador-de-prazos",
       "ancora": "cdn-24",
@@ -3195,7 +3195,7 @@
     {
       "id": "marco-25",
       "titulo": "Cashback CadÚnico (CBS e IBS)",
-      "conteudo": "Devolução de CBS (01/01/2027) e IBS (01/01/2029) para famílias inscritas no CadÚnico Data: 01/01/2027 LC 214/2025 arts. 112-124; Decreto 12.955/2026 arts. 492-509 CBS: efeito material imediato em 01/01/2027. IBS: efeito material a partir de 01/01/2029 (transição federativa). Devolução proporcional ao consumo de bens essenciais pelas famílias cadastradas.",
+      "conteudo": "Devolução de CBS (compras a partir de março de 2027) e IBS (01/01/2029) para famílias inscritas no CadÚnico Data: 01/03/2027 LC 214/2025 arts. 112-124; Decreto 12.955/2026 arts. 492-509; comunicado conjunto RFB/CGIBS de 23/12/2026 CBS: a data original era 01/01/2027. Pelo comunicado conjunto RFB/CGIBS de 23/12/2026, o direito alcança compras e serviços realizados a partir de março de 2027. IBS: efeito material a partir de 01/01/2029 (transição federativa). Devolução proporcional ao consumo de bens essenciais pelas famílias cadastradas.",
       "secao": "Contador de Prazos",
       "rota": "/contador-de-prazos",
       "ancora": "cdn-25",
@@ -11906,7 +11906,7 @@
     {
       "id": "marco-2101",
       "titulo": "Ato Conjunto RFB/CGIBS nº 15/2026, art. 4º",
-      "conteudo": "CBS de março de 2027: recolhimento do saldo estimado, ou do saldo integral com dispensa do estimado Data: 30/04/2027 Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, arts. 4º, 6º e 7º Primeira apuração da CBS com pagamento: Pelo acordo homologado pelo STF em 21/12/2026 nas ADIs 8053 e 8071, com eficácia imediata e em referendo no Plenário até 22/12/2026, janeiro e fevereiro de 2027 seguem o regime de 2026. Para cada período de apuração até outubro de 2027, o saldo estimado vence no último dia útil do mês seguinte e é a diferença positiva entre os débitos e os créditos do período, inclusive ajustes e crédito presumido. Quem paga o saldo a recolher integral até esta data fica dispensado do saldo estimado (art. 4º, § 8º). Data que não seja dia útil antecipa o pagamento (art. 6º). O regime não se aplica à importação de bens materiais (art. 7º).",
+      "conteudo": "CBS de março de 2027: recolhimento do saldo estimado, ou do saldo integral com dispensa do estimado Data: 30/04/2027 Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, arts. 4º, 6º e 7º Primeira apuração da CBS com pagamento: Pelo acordo homologado pelo STF em 21/12/2026 nas ADIs 8053 e 8071, com eficácia imediata e sujeito a referendo do Plenário, janeiro e fevereiro de 2027 seguem o regime de 2026. Para cada período de apuração até outubro de 2027, o saldo estimado vence no último dia útil do mês seguinte e é a diferença positiva entre os débitos e os créditos do período, inclusive ajustes e crédito presumido. Quem paga o saldo a recolher integral até esta data fica dispensado do saldo estimado (art. 4º, § 8º). Data que não seja dia útil antecipa o pagamento (art. 6º). O regime não se aplica à importação de bens materiais (art. 7º).",
       "secao": "Contador de Prazos",
       "rota": "/contador-de-prazos",
       "ancora": "cdn-2101",
@@ -11928,7 +11928,7 @@
     {
       "id": "marco-2103",
       "titulo": "Ato Conjunto RFB/CGIBS nº 15/2026, art. 2º",
-      "conteudo": "IBS de janeiro a março de 2027: prazo para pagar o saldo a recolher Data: 30/04/2027 Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, art. 2º O saldo a recolher do IBS dos períodos de apuração de janeiro, fevereiro e março de 2027 pode ser pago até o último dia útil de abril de 2027. Pelo acordo homologado pelo STF em 21/12/2026 nas ADIs 8053 e 8071, com eficácia imediata e em referendo no Plenário até 22/12/2026, janeiro e fevereiro de 2027 seguem o regime de 2026, e as novas alíquotas do IBS valem a partir de 01/03/2027.",
+      "conteudo": "IBS de janeiro a março de 2027: prazo para pagar o saldo a recolher Data: 30/04/2027 Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, art. 2º O saldo a recolher do IBS dos períodos de apuração de janeiro, fevereiro e março de 2027 pode ser pago até o último dia útil de abril de 2027. Pelo acordo homologado pelo STF em 21/12/2026 nas ADIs 8053 e 8071, com eficácia imediata e sujeito a referendo do Plenário, janeiro e fevereiro de 2027 seguem o regime de 2026, e as novas alíquotas do IBS valem a partir de 01/03/2027.",
       "secao": "Contador de Prazos",
       "rota": "/contador-de-prazos",
       "ancora": "cdn-2103",
@@ -12332,7 +12332,7 @@
     {
       "id": "marco-2108",
       "titulo": "ADCT, art. 127",
-      "conteudo": "IBS: início das alíquotas de 0,05% estadual e 0,05% municipal de 2027 e 2028 Data: 01/03/2027 ADCT, art. 127; acordo homologado nas ADIs 8053 e 8071 A data original era 01/01/2027. Pelo acordo homologado pelo STF em 21/12/2026 nas ADIs 8053 e 8071, com eficácia imediata e em referendo no Plenário até 22/12/2026, a aplicação das novas alíquotas do IBS começa em 01/03/2027. Em 2027 e 2028, a CBS é reduzida em 0,1 ponto percentual (ADCT, art. 127, parágrafo único).",
+      "conteudo": "IBS: início das alíquotas de 0,05% estadual e 0,05% municipal de 2027 e 2028 Data: 01/03/2027 ADCT, art. 127; acordo homologado nas ADIs 8053 e 8071 A data original era 01/01/2027. Pelo acordo homologado pelo STF em 21/12/2026 nas ADIs 8053 e 8071, com eficácia imediata e sujeito a referendo do Plenário, a aplicação das novas alíquotas do IBS começa em 01/03/2027. Em 2027 e 2028, a CBS é reduzida em 0,1 ponto percentual (ADCT, art. 127, parágrafo único).",
       "secao": "Contador de Prazos",
       "rota": "/contador-de-prazos",
       "ancora": "cdn-2108",
@@ -12402,6 +12402,402 @@
       "secao": "Contador de Prazos",
       "rota": "/contador-de-prazos",
       "ancora": "cdn-2128",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-1202",
+      "titulo": "NT NF-e/NFC-e 2026.004 v.1.01",
+      "conteudo": "Entrada em produção do CNPJ alfanumérico no schema da NF-e e da NFC-e Data: 01/07/2026 NT NF-e/NFC-e 2026.004 v.1.01; NT Conjunta DFe 2025.001; Portal Nacional da NF-e Data de produção mantida inalterada pela versão 1.01, que só adiou o início da homologação (de 01/06 para 15/06/2026). Altera o tipo de dado dos campos de CNPJ e da chave de acesso, de numérico para alfanumérico.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1202",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-1302",
+      "titulo": "Ato Conjunto RFB/CGIBS 4/2026, art. 1º (2ª etapa)",
+      "conteudo": "NFS-e dos demais serviços do ISS, NFCom e DIR: início do cronograma de outubro Data: 01/10/2026 Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, inciso III \"d\", inciso X, inciso XV e inciso XVII \"a\" Alcança a NFS-e dos serviços sujeitos ao ISS não enquadrados nas alíneas a, b e c do art. 1º, III; a NFCom (modelo 62) e a DIR. A abertura da recepção dos eventos de tabela da DeRE está identificada em marco próprio, sem vencimento da entrega em 01/10.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1302",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-1303",
+      "titulo": "Ato Conjunto RFB/CGIBS 4/2026, art. 1º, XVII \"b\" e § 5º",
+      "conteudo": "DeRE: primeira entrega mensal, referente a novembro de 2026 Data: 15/12/2026 Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, inciso XVII, alínea \"b\", e § 5º, com a redação do Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026 Compreende D-1101 Balancete Mensal, D-1106 Identificação de Aplicações Financeiras, D-2101 Débito em Operações com Títulos de Dívida com Oferta Pública, D-1198 Reabertura de Período de Apuração e D-1199 Fechamento Mensal. O Ato Conjunto RFB/CGIBS nº 7/2026 adiou esta primeira entrega de 15/11/2026 para 15/12/2026 e transferiu o D-1121 para a entrega de 15/02/2027. A entrega é até o dia 15 do mês seguinte ao período de apuração; a primeira remessa contém as informações contábeis e fiscais de novembro de 2026. Os cadastros D-1001 e D-1011 devem ser processados antes dos eventos mensais. Conforme o esclarecimento oficial do CGIBS, o dia 15 não é prorrogado por fim de semana ou feriado.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1303",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-1304",
+      "titulo": "Ato Conjunto RFB/CGIBS 4/2026, art. 1º, § 4º",
+      "conteudo": "Obrigatoriedade da NF-e com IBS e CBS para o sujeito passivo não contribuinte do ICMS Data: 01/12/2026 Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, § 4º, não alterado pelo Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026 Vale para o sujeito passivo do IBS e da CBS não contribuinte do ICMS que realizar fornecimentos sujeitos ao IBS e à CBS, movimentações de bens materiais ou devoluções de operações. As demais hipóteses que estavam nesta data (NFS-e das alíneas a a c e e a h do inciso III, BP-e semiurbano, metropolitano e aéreo, NFGas, NFAg e NF-e ABI) passaram a 01/01/2027 ou a 01/03/2027 pelo Ato Conjunto RFB/CGIBS nº 7/2026.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1304",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-1305",
+      "titulo": "Ato Conjunto RFB/CGIBS 4/2026, art. 1º, XIV, XVII \"d\" e §§ 1º, I, 2º e 3º",
+      "conteudo": "Obrigatoriedade dos DF-e com IBS e CBS: Duimp, eventos transacionais da DeRE e tributação monofásica Data: 01/01/2027 Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, inciso XIV, inciso XVII alínea \"d\", e §§ 1º, I, 2º e 3º, com a redação dos Atos Conjuntos RFB/CGIBS nº 7/2026 e nº 27/2026 Entram a Duimp; os Eventos Periódicos Transacionais da DeRE (onze eventos, de D-2201 a D-4201); e a NF-e que registre fornecimentos sujeitos à tributação monofásica. Para os optantes pelo Simples Nacional fora do regime regular da CBS e do IBS, o Ato Conjunto nº 27/2026 passou a obrigatoriedade para 01/03/2027. Na importação de bens materiais, o § 3º manda aplicar o prazo da Duimp.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1305",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-1312",
+      "titulo": "Ato Conjunto RFB/CGIBS 4/2026, art. 1º, III, \"h\"",
+      "conteudo": "Obrigatoriedade da NFS-e com IBS e CBS: demais fornecimentos de serviços Data: 01/01/2027 Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, inciso III, alínea \"h\", e § 1º, com a redação dos Atos Conjuntos RFB/CGIBS nº 7/2026 e nº 27/2026 Alcança a NFS-e nos fornecimentos de serviços não enquadrados nas alíneas a a g. Bens imateriais, condomínio edilício e locações (alíneas e, f e g) passaram a 01/03/2027 pelo Ato Conjunto RFB/CGIBS nº 27/2026. Para os optantes pelo Simples Nacional fora do regime regular, a data é 01/03/2027.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1312",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-1313",
+      "titulo": "Ato Conjunto RFB/CGIBS 4/2026, art. 1º, XI e XVI",
+      "conteudo": "Obrigatoriedade da NFGas (modelo 76) e da NFAg (modelo 75) com IBS e CBS Data: 01/01/2027 Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, incisos XI e XVI, com a redação do Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026 Nota Fiscal Eletrônica do Gás e Nota Fiscal de Água e Saneamento Eletrônica. A data anterior era 01/12/2026. Pelo § 6º do Ato Conjunto nº 4, esses documentos acobertam todos os fornecimentos objeto das cobranças neles consignadas.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1313",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-1314",
+      "titulo": "Ato Conjunto RFB/CGIBS 4/2026, art. 1º, III, \"a\" a \"c\"",
+      "conteudo": "Obrigatoriedade da NFS-e com IBS e CBS: plataformas digitais e subitens 1.03, 1.05, 1.09 e 16.01 Data: 01/03/2027 Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, inciso III, alíneas \"a\" a \"c\", com a redação do Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026 Alcança a NFS-e nos fornecimentos de serviços promovidos pelas plataformas digitais do art. 22, § 1º, da LC 214/2025 e nos serviços por elas intermediados nas hipóteses dos §§ 12 a 14 do mesmo artigo, e nos serviços também sujeitos ao ISS enquadrados nos subitens 1.03, 1.05, 1.09 e 16.01 da lista da LC 116/2003. A data anterior era 01/12/2026.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1314",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-1315",
+      "titulo": "Ato Conjunto RFB/CGIBS 4/2026, art. 1º, VI, \"a\" e \"b\"",
+      "conteudo": "Obrigatoriedade do BP-e (modelo 63) com IBS e CBS no transporte semiurbano, metropolitano e aéreo de passageiros Data: 01/03/2027 Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, inciso VI, alíneas \"a\" e \"b\", com a redação do Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026 Bilhete de Passagem Eletrônico relativo ao transporte semiurbano ou metropolitano de passageiros e ao transporte aéreo de passageiros. A data anterior era 01/12/2026. O BP-e dos demais transportes segue desde 03/08/2026.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1315",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-1316",
+      "titulo": "Ato Conjunto RFB/CGIBS 4/2026, art. 1º, XVIII",
+      "conteudo": "Obrigatoriedade da NF-e ABI (modelo 77) com IBS e CBS Data: 01/03/2027 Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, inciso XVIII, com a redação do Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026 Nota Fiscal Eletrônica de Alienação de Bens Imóveis. A data anterior era 01/12/2026.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1316",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-1317",
+      "titulo": "Ato Conjunto RFB/CGIBS 4/2026, art. 1º, § 1º",
+      "conteudo": "Obrigatoriedade dos DF-e com IBS e CBS para optantes pelo Simples Nacional fora do regime regular Data: 01/03/2027 Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, § 1º, com a redação do Ato Conjunto RFB/CGIBS nº 27/2026 Para os optantes pelo Simples Nacional não optantes pelo regime regular da CBS e do IBS, a obrigatoriedade de emissão dos documentos começa em 01/03/2027 (Ato Conjunto nº 27/2026).",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1317",
+      "termos": [
+        "simples"
+      ]
+    },
+    {
+      "id": "marco-1321",
+      "titulo": "Ato Conjunto RFB/CGIBS 4/2026, art. 1º, III, \"e\" a \"g\"",
+      "conteudo": "Obrigatoriedade da NFS-e com IBS e CBS: bens imateriais, condomínio edilício e locações Data: 01/03/2027 Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, inciso III, alíneas \"e\" a \"g\", com a redação do Ato Conjunto RFB/CGIBS nº 27/2026 Alcança a NFS-e nos fornecimentos de bens imateriais não enquadrados na lista da LC 116/2003 e não sujeitos ao ICMS; na cobrança de taxas e demais valores condominiais pelo condomínio edilício; e nas locações de bens móveis e nas locações, cessões onerosas e arrendamentos de bens imóveis, ressalvada a alínea d. A data anterior era 01/01/2027.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1321",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-1318",
+      "titulo": "Ato Conjunto RFB/CGIBS 4/2026, art. 1º, XVII \"c\" e § 5º, II",
+      "conteudo": "DeRE: primeira entrega dos eventos D-1121 e D-2102, referente a janeiro de 2027 Data: 15/02/2027 Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, inciso XVII, alínea \"c\", e § 5º, II, com a redação do Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026 Eventos Periódicos Mensais D-1121 Relação de Deduções Utilizadas na Apuração e D-2102 Identificação de Cotistas de Fundos de Investimento. A entrega é até o dia 15 do mês seguinte ao período de apuração; a primeira contém as informações de janeiro de 2027.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1318",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-1319",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 8/2026",
+      "conteudo": "Fim da dispensa temporária de inscrição no CNPJ para o produtor rural pessoa física e o transportador autônomo de carga não contribuintes do IBS e da CBS Data: 31/12/2028 Ato Conjunto RFB/CGIBS nº 8, de 13/11/2026, art. 2º; Decreto nº 12.955/2026, art. 105, § 3º, VI, alíneas \"c\" e \"d\" A dispensa vale de 01/01/2027 a 31/12/2028 para o produtor rural pessoa física de que trata o art. 164 da LC 214/2025 e para o transportador autônomo de carga de que trata o art. 169 da LC 214/2025, que não tenham optado pelo regime regular do IBS e da CBS. O ato não traz valor de receita; a nota do CGIBS de 12/11/2026 informa, para o produtor rural, receita bruta anual inferior a R$ 3,6 milhões.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1319",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-1306",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 5, de 12/08/2026",
+      "conteudo": "Regulamentação do PNCT 2026 para adaptação assistida às obrigações de emissão de documentos fiscais Data: 13/08/2026 Ato Conjunto RFB/CGIBS nº 5/2026; LC 214/2025, arts. 471-A a 471-C Cumpre a determinação do art. 2º do Ato Conjunto nº 4/2026. Define enquadramento e critérios cumulativos de permanência no PNCT em 2026, preserva a espontaneidade nas comunicações de mero monitoramento e não afasta o prazo legal de 60 dias do art. 348, § 3º, quando aplicável.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1306",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-1311",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 5/2026 — PNCT",
+      "conteudo": "Data-limite para retificar inconsistências comunicadas, como um dos requisitos cumulativos de permanência no PNCT 2026 Data: 31/12/2026 Ato Conjunto RFB/CGIBS nº 5/2026 Não é prazo geral de correção para todos os contribuintes: é um dos critérios cumulativos de permanência no programa para quem ainda apresenta inconsistências, nos termos do ato. O comunicado conjunto RFB/CGIBS de 23/12/2026 anuncia que o programa será prorrogado até 28/02/2027. O ato de prorrogação não foi localizado, e esta data segue como publicada.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1311",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-1307",
+      "titulo": "Ato Técnico Conjunto RFB/CGIBS nº 1, de 31/07/2026",
+      "conteudo": "Aprova a documentação técnica dos DF-e adaptados ao IBS e à CBS e desloca as validações que provocariam rejeição Data: 01/08/2026 Ato Técnico Conjunto RFB/CGIBS nº 1, de 31/07/2026, arts. 1º a 3º; Resolução CGIBS nº 17/2026; arts. 112, 126 e 151 do Decreto 12.955/2026 e da Res. CGIBS 6/2026 Publicado no portal do CGIBS em 01/08/2026; as obrigações de agosto seguem o Ato Conjunto nº 4/2026. O ato aprova, para NF-e e NFC-e, as NT 2026.002 v.1.10, 2025.002 v.1.51 e 2026.007 v.1.00 e, para CT-e, CT-e OS, GTV-e, BP-e, NF3e e NFCom, a NT 2026.002 v.1.01; ratifica documentação anterior, inclusive NFGas, NFAg e NFS-e. O deslocamento das regras de validação que rejeitariam o documento pela ausência de informações de IBS e CBS está nas notas técnicas aprovadas. O comunicado conjunto RFB/CGIBS de 06/08/2026 confirma que a obrigatoriedade e o cronograma permanecem; não há nova data de ativação divulgada.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1307",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-1308",
+      "titulo": "NT NF-e 2026.007 v.1.11: produção",
+      "conteudo": "Entrada em produção das regras de emissão de NF-e por contribuinte exclusivo do IBS e da CBS Data: 16/11/2026 Nota Técnica NF-e 2026.007, versão 1.11 (cronograma de implantação); versão 1.00 aprovada pelo Ato Técnico Conjunto RFB/CGIBS nº 1/2026, art. 1º, I, \"c\" A versão 1.11 da nota técnica levou a produção, antes prevista para 03/11/2026, para 16/11/2026. Torna opcional a Inscrição Estadual do emitente na NF-e modelo 55, centraliza a autorização desses documentos na SVRS, restringe os CFOP admitidos e amplia as consultas cadastrais à LCC-RFB e ao CCC. Não se confunde com o marco de 01/12/2026 do Ato Conjunto nº 4, que trata da obrigatoriedade de emissão pelo sujeito passivo de IBS e CBS não contribuinte do ICMS.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1308",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-1401",
+      "titulo": "Ajuste SINIEF nº 20/2026",
+      "conteudo": "Altera o Ajuste SINIEF nº 49/2025: destaque do ICMS quando cabível e identificação do destinatário da NF-e de saída original nos documentos de redução Data: 03/08/2026 Ajuste SINIEF nº 20/2026; Ajuste SINIEF nº 49/2025; publicado no DOU em 09/07/2026 Efeitos a partir de 03/08/2026, coincidindo com o marco de obrigatoriedade dos campos de IBS e CBS. Modifica requisitos de emissão da NF-e de entrada usada para formalizar redução de valores ou quantidades quando não é possível cancelar a NF-e de saída.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1401",
+      "termos": [
+        "icms_iss"
+      ]
+    },
+    {
+      "id": "marco-1402",
+      "titulo": "Ajuste SINIEF nº 27/2026",
+      "conteudo": "Início da obrigatoriedade dos procedimentos previstos no Ajuste SINIEF nº 49/2025 Data: 01/01/2027 Ajuste SINIEF nº 27, de 12/08/2026; Ajuste SINIEF nº 49/2025, cláusula quinta-A O Ajuste nº 49/2025 permanece vigente. A inovação do Ajuste nº 27/2026 é postergar para 01/01/2027 a obrigatoriedade de seguir seus procedimentos.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1402",
+      "termos": [
+        "icms_iss"
+      ]
+    },
+    {
+      "id": "marco-1501",
+      "titulo": "Resolução CGSN nº 191/2026",
+      "conteudo": "Obrigatoriedade do Emissor Nacional da NFS-e para ME e EPP optantes do Simples Nacional Data: 01/11/2026 Resolução CGSN nº 191, de 04/08/2026 Revoga a Resolução CGSN nº 189/2026, que previa 01/09/2026. O marco de 01/11/2026 é documental e não antecipa as regras de IBS/CBS do Simples, que produzem efeitos a partir de 01/01/2027, com a cobrança dos novos tributos a partir de 01/03/2027.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1501",
+      "termos": [
+        "simples"
+      ]
+    },
+    {
+      "id": "marco-1502",
+      "titulo": "Comunicado Siscomex Importação nº 089/2026",
+      "conteudo": "Implantação em produção das adaptações da Duimp para a Reforma Tributária do Consumo Data: 27/09/2026 Comunicado Siscomex Importação nº 089/2026 Marco técnico: local da operação de consumo, outros tributos/direitos e fundamento legal passam a integrar o fluxo; CST e cClassTrib são definidos pelo sistema. Não substitui o marco jurídico geral de 01/01/2027 para obrigatoriedade da Duimp.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1502",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-1503",
+      "titulo": "Ato Técnico Conjunto RFB/CGIBS nº 5, de 22/09/2026",
+      "conteudo": "Aprova a documentação técnica da plataforma pública do split payment de IBS e CBS (integração dos participantes) Data: 24/09/2026 Ato Técnico Conjunto RFB/CGIBS nº 5, de 22/09/2026; LC 214/2025 (split payment) Ato de 22/09/2026, publicado no portal do CGIBS em 24/09/2026. Aprova seis documentos técnicos da plataforma pública do split payment: Manual de Operações (v.1.0.1), Manual de Integração (v.1.1.1), documento OpenAPI (v.1.1.1), Manual de Tempos (v.1.0.1), Manual de Redes (v.1.0.1) e Manual de Segurança (v.1.0.0). Define padrões operacionais, tecnológicos, de comunicação e de segurança para a integração dos participantes. A aprovação da documentação não antecipa a obrigatoriedade do mecanismo: adesão opcional a partir de 2027 e obrigatória a partir de 2028, conforme regulamentação.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1503",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-16",
+      "titulo": "Res. CGSN 194/2026 — opção pelo Simples para 2027",
+      "conteudo": "Prazo final para solicitar ingresso no Simples Nacional com efeitos a partir de 01/01/2027 Data: 15/10/2026 Res. CGSN nº 186/2026, art. 1º, com redação da Res. CGSN nº 194/2026 O pedido de opção iniciado em 01/09/2026 permanece aberto até 15/10/2026. A opção produz efeitos em 01/01/2027.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-16",
+      "termos": [
+        "simples"
+      ]
+    },
+    {
+      "id": "marco-1601",
+      "titulo": "Nota conjunta RFB/CGIBS de 03/12/2026 · cooperativas",
+      "conteudo": "Prazo final para opção pelo regime específico de IBS/CBS e envio da relação de associados pelas sociedades cooperativas, com efeitos em 2027 Data: 15/12/2026 LC 214/2025, art. 271, § 3º; Decreto nº 12.955/2026, art. 393, § 1º; Res. CGIBS nº 6/2026, art. 393, § 1º; nota conjunta RFB e CGIBS de 03/12/2026 Até 15/12/2026, a cooperativa deve formalizar a opção no Portal de Serviços da Receita Federal (Negócios, Regimes de Tributação, Outros Regimes, Enviar Arquivos de Dados) e enviar a relação de associados, com a identificação e a data de admissão de cada um. A nota conjunta informa que a data decorre de decisão judicial e que deve ser considerada mesmo que o sistema exiba 30/11/2026. A opção produz efeitos durante o ano-calendário de 2027. Pelos regulamentos, a opção dos anos seguintes ocorre de 1º de setembro ao último dia de novembro do ano anterior.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1601",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-1701",
+      "titulo": "Res. CGSN 190/2026 — opção pelo regime regular no 2º semestre",
+      "conteudo": "Abertura da janela de opção pelo recolhimento regular de IBS/CBS para o segundo semestre de 2027 Data: 01/03/2027 Res. CGSN nº 190/2026 Janela de 01 a 31/03/2027 para quem não adotou o regime regular de IBS/CBS no primeiro semestre e pretende fazê-lo de julho a dezembro de 2027.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1701",
+      "termos": [
+        "simples"
+      ]
+    },
+    {
+      "id": "marco-1702",
+      "titulo": "Res. CGSN 190/2026 — encerramento da opção do 2º semestre",
+      "conteudo": "Encerramento da janela para opção pelo regime regular de IBS/CBS no segundo semestre de 2027 Data: 31/03/2027 Res. CGSN nº 190/2026 A opção realizada nessa janela produz efeitos de 01/07 a 31/12/2027.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1702",
+      "termos": [
+        "simples"
+      ]
+    },
+    {
+      "id": "marco-1703",
+      "titulo": "Res. CGSN 190/2026 — cancelamento da opção do 2º semestre",
+      "conteudo": "Prazo final para cancelar a opção pelo regime regular de IBS/CBS para o segundo semestre de 2027 Data: 31/05/2027 Res. CGSN nº 190/2026 Cancelamento permitido até 31/05/2027 para a opção com efeitos no segundo semestre.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1703",
+      "termos": [
+        "simples"
+      ]
+    },
+    {
+      "id": "marco-1301",
+      "titulo": "Comunicado Conjunto RFB/CGIBS de 26/06/2026",
+      "conteudo": "Obrigatoriedade de inscrição no CNPJ por pessoas físicas para emissão de documentos fiscais do IBS e da CBS Data: 01/01/2027 Comunicado Conjunto RFB/CGIBS de 26/06/2026; LC 214/2025 Prazo prorrogado do marco anteriormente previsto para 2026. Até 01/01/2027 permanecem válidos os mecanismos atuais de identificação fiscal das pessoas físicas. Sistema simplificado de inscrição, inspirado no modelo do MEI, previsto para novembro de 2026; atos normativos complementares ainda a publicar. Pelo comunicado conjunto RFB/CGIBS de 23/12/2026, a cobrança começa em 01/03/2027, e os contribuintes podem se regularizar até 28/02/2027, evitando penalidades. A obrigatoriedade continua em 01/01/2027.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1301",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-1310",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 4/2026 · DeRE",
+      "conteudo": "DeRE: abertura da recepção dos eventos de tabela D-1001 e D-1011 Data: 01/10/2026 Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, XVII, a; esclarecimento CGIBS de 26/08/2026 A recepção dos eventos D-1001 (Informações do Contribuinte) e D-1011 (Plano Geral de Contas Comentado, PGCC) começa em 01/10/2026. Essa é a abertura do ambiente e o início da validade cadastral, não o vencimento da entrega. Os eventos de tabela precisam estar processados com sucesso antes dos eventos periódicos. A primeira entrega mensal, referente a novembro de 2026, vence em 15/12/2026, conforme o Ato Conjunto RFB/CGIBS nº 7/2026; as seguintes, no dia 15 do mês posterior à competência.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1310",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-1320",
+      "titulo": "SE/CGNFS-e · orientação de 07/08/2026",
+      "conteudo": "NFS-e nacional: fim do período de não rejeição pela ausência dos campos IBS/CBS Data: 31/12/2026 Orientação SE/CGNFS-e de 07/08/2026, item 3; Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, III A orientação da SE/CGNFS-e mantém, até 31/12/2026, a não rejeição da NFS-e nacional por ausência dos campos de IBS/CBS. A obrigação de preenchimento continua exigível conforme o enquadramento. Essa regra não deve ser generalizada a todos os documentos fiscais nem tratada como dispensa de obrigação ou de penalidades.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-1320",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-2001",
+      "titulo": "Decreto nº 13.194/2026 e Resolução CGIBS nº 23/2026",
+      "conteudo": "Segunda versão dos regulamentos da CBS e do IBS entra em vigor Data: 02/12/2026 Decreto nº 13.194/2026, art. 3º, II; Resolução CGIBS nº 23/2026, art. 3º O Decreto nº 13.194/2026 alterou 68 artigos e incluiu 13 no Regulamento da CBS (Decreto nº 12.955/2026), com vigência na publicação, em 02/12/2026. A Resolução CGIBS nº 23/2026, da mesma data, fez as alterações correspondentes no Regulamento do IBS (Resolução CGIBS nº 6/2026). Na mesma edição do Diário Oficial, o Decreto nº 12.955/2026 foi retificado em 21 pontos. As alterações dos arts. 528 e 536 do Regulamento da CBS produzem efeitos em 01/01/2027.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-2001",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-2002",
+      "titulo": "Decreto nº 13.194/2026, art. 3º, I · ZFM e ALC",
+      "conteudo": "Efeitos das novas regras de importação com suspensão da CBS na ZFM e nas ALC Data: 01/01/2027 Decreto nº 12.955/2026, arts. 528 e 536, com a redação do Decreto nº 13.194/2026; Decreto nº 13.194/2026, art. 3º, I A partir de 01/01/2027 deixa de existir o prazo de 48 meses para consumo ou incorporação dos bens importados com suspensão em processo produtivo na ZFM e nas ALC. A declaração da CBS suspensa, com acréscimos legais, passa a alcançar expressamente a remessa para fora da área por revenda, transferência, locação, comodato, doação, arrendamento ou outra forma de alienação ou cessão, além da não conversão em isenção e do uso ou consumo pessoal antes da conversão. O contribuinte do regime regular pode apropriar crédito sobre o valor efetivamente pago, exceto acréscimos legais e bens de uso ou consumo pessoal. As demais mudanças de ZFM e ALC (arts. 435 e 438) valem desde 02/12/2026. No Regulamento do IBS, a Resolução CGIBS nº 23/2026 fixa 01/01/2027 para os arts. 515, 525 e 526.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-2002",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-2003",
+      "titulo": "Decreto nº 12.955/2026, art. 375, § 4º-A e § 12 · imóveis",
+      "conteudo": "Parcelamento do solo com obras em 31/12/2026 entra na regra dos imóveis em construção Data: 31/12/2026 Decreto nº 12.955/2026, art. 375, §§ 4º-A, 11 e 12, e art. 375-A, com a redação do Decreto nº 13.194/2026 O redutor de ajuste dos imóveis em construção em 31/12/2026 passa a alcançar o parcelamento do solo em fase de execução de obras nessa data. A composição do redutor do empreendimento se torna definitiva na primeira alienação de unidade ocorrida a partir de 01/01/2027. Quando houver valor estimado de contrapartidas ou de terreno pago em percentual das vendas, a CBS deve ser recalculada até o último dia útil do mês seguinte ao da conclusão da obra e, para o terreno, anualmente até o último dia útil de dezembro, nos termos de ato conjunto da RFB e do CGIBS.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-2003",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-2004",
+      "titulo": "Decreto nº 12.955/2026, arts. 605 e 606 · estoque de abertura",
+      "conteudo": "Estoque de abertura: inventário em 31/12/2026 para o crédito presumido da CBS Data: 31/12/2026 Decreto nº 12.955/2026, art. 606, caput e §§ 1º a 4º, com a redação do Decreto nº 13.194/2026 nos §§ 3º e 4º O estoque de abertura existente em 01/01/2027 é verificado e valorado por inventário, com as mercadorias, produtos acabados e em processo, matérias-primas e materiais de embalagem que a pessoa jurídica possui em 31/12/2026, exceto os de terceiros. O contribuinte deve manter memória de cálculo individualizada por item, com a documentação comprobatória, pelo prazo mínimo de cinco anos contado do primeiro período de utilização do crédito presumido.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-2004",
+      "termos": [
+        "ibs_cbs"
+      ]
+    },
+    {
+      "id": "marco-2005",
+      "titulo": "Decreto nº 12.955/2026, art. 518, § 2º-A · regime automotivo",
+      "conteudo": "Regime automotivo: início da produção de veículos elétricos ou das peças correspondentes Data: 01/01/2028 Decreto nº 12.955/2026, art. 518, §§ 2º e 2º-A, com a redação do Decreto nº 13.194/2026; LC 214/2025, art. 309, § 2º O titular de projeto de veículos com motor de combustão interna a biocombustíveis deve iniciar, no estabelecimento incentivado, a produção de veículos com motor elétrico até 01/01/2028. O titular de projeto de partes e peças para esses veículos deve iniciar, no mesmo prazo, a produção de partes e peças para os veículos com motor elétrico.",
+      "secao": "Contador de Prazos",
+      "rota": "/contador-de-prazos",
+      "ancora": "cdn-2005",
       "termos": [
         "ibs_cbs"
       ]
