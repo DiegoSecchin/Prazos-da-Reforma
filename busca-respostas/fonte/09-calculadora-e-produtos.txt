@@ -5171,8 +5171,8 @@ revisar-em: 2027-03-01
 ---
 id: calc-exp-77-janeiro-e-fevereiro-de-2027
 pergunta: O que é janeiro e fevereiro de 2027 na reforma tributária?
-variacoes: Como funciona janeiro e fevereiro de 2027? | Janeiro e fevereiro de 2027 paga imposto novo? | Explique janeiro e fevereiro de 2027 de forma simples | Quanto pago de imposto novo em janeiro e fevereiro de 2027 em 2027? | Janeiro e fevereiro de 2027 imposto novo 2027? | Quanto pago de imposto novo em comeco de 2027 em 2027? | Quanto pago de imposto novo em inicio de 2027 em 2027?
-palavras-chave: janeiro e fevereiro de 2027; comeco de 2027; inicio de 2027; reforma tributária; ibs; cbs; explicação
+variacoes: Como funciona janeiro e fevereiro de 2027? | Janeiro e fevereiro de 2027 paga imposto novo? | Explique janeiro e fevereiro de 2027 de forma simples | Quanto pago de imposto novo em janeiro e fevereiro de 2027 em 2027? | Janeiro e fevereiro de 2027 imposto novo 2027?
+palavras-chave: janeiro e fevereiro de 2027; ; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
 categoria: calculadora-e-produtos
 tema: Janeiro e fevereiro de 2027

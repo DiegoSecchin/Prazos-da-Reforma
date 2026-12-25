@@ -3,7 +3,7 @@
 id: df-001
 pergunta: O que muda na nota fiscal com a reforma tributária?
 variacoes: Como fica a NF-e com a reforma? | O que muda na nota fiscal eletrônica com IBS e CBS? | Quais campos novos a nota fiscal passa a ter? | A nota fiscal vai ter IBS e CBS? | NF-e na reforma tributária | Preciso emitir nota fiscal diferente? | vou ter que emitir nota diferente | a nota fiscal muda para mim?
-palavras-chave: nota fiscal; nf-e; documento fiscal; campos; ibs; cbs; imposto seletivo; cclasstrib; cst; apuração
+palavras-chave: nota fiscal; nf-e; documento fiscal; campos; ibs; cbs; imposto seletivo; cclasstrib; cst; apuração; minha nota; emissor; atualizar; sistema
 siglas: NF-e; IBS; CBS; IS
 categoria: documentos-fiscais
 tema: NF-e

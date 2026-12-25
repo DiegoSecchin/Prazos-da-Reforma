@@ -52,3 +52,15 @@ aluguel = locacao de imovel | arrendamento de imovel
 plano de saude = assistencia a saude | convenio medico
 agro = agropecuario | agricultura | produtor rural
 mercado = supermercado | compra de mercado
+
+# Linguagem do dia a dia (lote piloto de dezembro de 2026)
+caro = cara | caros | caras | encarecer | encarece | encarecem | subir | sobe | sobem | aumentar | aumenta | aumento
+barato = barata | baratos | baratas | baratear | baratear
+mei = microempreendedor individual | microempreendedor
+autonomo = autonoma | freelancer | freela | conta propria
+aluguel = inquilino | inquilina | alugo | alugar | alugado | alugada
+faculdade = universidade
+calculadora = simulador | simular | calcular
+muda = mudar | mudam | novidade | novidades
+iva = imposto sobre valor agregado
+medico = hospital | clinica

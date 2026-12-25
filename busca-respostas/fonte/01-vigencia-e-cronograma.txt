@@ -2,7 +2,7 @@
 
 id: vig-001
 pergunta: Quando o IBS entra em vigor?
-variacoes: Quando começa o IBS? | Quando o IBS passa a valer? | Desde quando o IBS é cobrado? | Qual a data de início do IBS? | Quando o IBS começa a substituir o ICMS?
+variacoes: Quando começa o IBS? | Quando o IBS passa a valer? | Desde quando o IBS é cobrado? | Qual a data de início do IBS? | Quando o IBS começa a substituir o ICMS? | Desde quando se paga o IBS?
 palavras-chave: ibs; vigência; início; transição; cronograma; 2026; 2029; 2033; imposto sobre bens e serviços
 siglas: IBS
 categoria: vigencia-e-cronograma
@@ -105,7 +105,7 @@ relacionadas: vig-001; vig-002
 id: vig-007
 pergunta: Quando acabam o PIS e a Cofins?
 variacoes: Quando o PIS e a Cofins deixam de existir? | Quando são extintos o PIS e a Cofins? | Até quando existe a Cofins? | Em que ano acaba o PIS? | Quando o PIS e a Cofins terminam? | PIS e Cofins acabam quando? | quando o pis e cofins vao acabar | fim do pis e da cofins
-palavras-chave: pis; cofins; extinção; fim; 2027; cbs; efd-contribuições
+palavras-chave: pis; cofins; extinção; fim; 2027; cbs; efd-contribuições; pagar pis; mês
 siglas: PIS; COFINS; CBS
 categoria: vigencia-e-cronograma
 tema: PIS e Cofins

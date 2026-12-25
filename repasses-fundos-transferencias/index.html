@@ -12666,7 +12666,7 @@ function filterQc(btn, eixo){
     function status(n,total){var st=document.getElementById('site-search-status');if(!st)return;if(norm(input.value).length<2){st.textContent='';return;}st.textContent=(ultimaResp?'Resposta direta disponível. ':'')+(total?(total+(total===1?' resultado':' resultados')+(n<total?', '+n+' exibidos':'')):'Nenhum resultado direto');}
     function ligarCartao(){
       Array.prototype.forEach.call(results.querySelectorAll('.site-search-ler'),function(a){a.addEventListener('click',function(e){
-        var it=ultimaResp;if(!it)return;e.preventDefault();var d=destinoResposta(it);results.hidden=true;input.blur();openItem({route:d.rota,slug:d.slug});});});
+        var it=ultimaResp;if(!it||/^\/(imoveis|guias-praticos\/cnpj-tecnico)/.test(it.pagina))return;/* estas abrem por link comum */e.preventDefault();var d=destinoResposta(it);results.hidden=true;input.blur();openItem({route:d.rota,slug:d.slug});});});
       Array.prototype.forEach.call(results.querySelectorAll('[data-rel]'),function(b){b.addEventListener('click',function(e){e.stopPropagation();
         var it=window.PrazoRespostas&&window.PrazoRespostas.porId(b.getAttribute('data-rel'));if(it){input.value=it.pergunta;render();var c=results.querySelector('.site-search-ler');if(c)c.focus();}});});
     }

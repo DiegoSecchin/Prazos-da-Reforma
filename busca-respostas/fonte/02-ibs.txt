@@ -51,11 +51,11 @@ relacionadas: ibs-006; vig-006
 id: ibs-004
 pergunta: O que é o cashback e quem tem direito?
 variacoes: O que é cashback? | Como funciona o cashback da reforma tributária? | O que é o cashback do IBS? | Quem recebe o cashback? | Quem tem direito ao cashback? | Cashback da CBS e do IBS | devolução de imposto para baixa renda | quem ganha o dinheiro de volta do imposto?
-palavras-chave: cashback; cash back; devolução; dinheiro de volta; cadúnico; cadastro único; baixa renda; meio salário mínimo; 2027; 2029
+palavras-chave: cashback; cash back; devolução; dinheiro de volta; cadúnico; cadastro único; baixa renda; meio salário mínimo; 2027; 2029; mais pobres; recebe dinheiro; devolver
 siglas: IBS; CBS
 categoria: ibs
 tema: cashback
-resposta-curta: Cashback é a devolução de parte do IBS e da CBS, os novos impostos sobre o consumo, a famílias inscritas no CadÚnico (Cadastro Único) com renda de até meio salário mínimo por pessoa. Volta 100% da CBS no botijão de gás e nas contas de luz, água, esgoto, gás encanado e telefone, e 20% nas demais compras. Começa nas compras a partir de março de 2027.
+resposta-curta: Cashback é a devolução, pelo governo, de parte do IBS (Imposto sobre Bens e Serviços) e da CBS (Contribuição sobre Bens e Serviços) a famílias inscritas no CadÚnico (Cadastro Único) com renda de até meio salário mínimo por pessoa. Volta 100% da CBS no botijão de gás e nas contas de luz, água, esgoto, gás encanado e telefone, e 20% nas demais compras. Começa nas compras a partir de março de 2027.
 base-legal: CF, art. 156-A, § 5º, VIII; LC 214/2025, arts. 112, 113 e 118; comunicado conjunto RFB/CGIBS de 23/12/2026
 pagina: /glossario
 ancora: cashback-do-ibs
