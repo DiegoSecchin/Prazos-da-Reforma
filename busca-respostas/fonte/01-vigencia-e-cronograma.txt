@@ -118,3 +118,21 @@ verificado-em: 2026-12-25
 revisar-em: 2027-01-15
 relacionadas: vig-002; cbs-001
 gatilhos: pis cofins + fim deixo deixa somem recolher pagar somem mes ? ate @quando
+
+---
+
+id: vig-008
+pergunta: A reforma tributária foi adiada?
+variacoes: Para quando a reforma tributária foi adiada? | Adiamento da reforma tributária | O STF adiou a reforma tributária? | Adiamento do IBS e da CBS | A cobrança da CBS foi adiada? | O imposto novo foi adiado? | Reforma tributária março de 2027 | Qual a nova data da reforma tributária?
+palavras-chave: adiada; adiado; adiamento; adiou; prorrogação; prorrogada; 1º de março de 2027; março; stf; acordo; referendo; plenário; cbs; ibs; imposto seletivo; nova data
+siglas: IBS; CBS; STF
+categoria: vigencia-e-cronograma
+tema: adiamento da reforma
+resposta-curta: Sim. A cobrança da CBS (Contribuição sobre Bens e Serviços), do IBS (Imposto sobre Bens e Serviços) e do Imposto Seletivo passou de 1º de janeiro para 1º de março de 2027, por acordo homologado no Supremo Tribunal Federal (STF) em 21 de dezembro de 2026. A decisão já vale e falta a confirmação do Plenário. Em janeiro e fevereiro seguem as regras de 2026.
+base-legal: acordo homologado nas ADIs 8053 e 8071; comunicado conjunto RFB/CGIBS de 23/12/2026
+pagina: /reforma-tributaria-adiada/
+ancora: o-que-vale
+estado: confirmado
+verificado-em: 2026-12-25
+revisar-em: 2027-01-15
+relacionadas: dia-31; vig-002; sp-002

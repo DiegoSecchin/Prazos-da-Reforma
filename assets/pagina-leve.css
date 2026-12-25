@@ -1,0 +1,36 @@
+/* Páginas de leitura no modelo leve da calculadora: cabeçalho com voltar e título, texto corrido e tabela.
+   Carregar depois de /assets/cores.css, /assets/fontes/fontes-topo.css e /classificacao-tributaria/estilo.css.
+   Nenhuma cor própria: só as variáveis de /assets/cores.css. */
+.topo .faixa-compacta{max-width:800px;flex-wrap:nowrap;padding-top:9px;padding-bottom:13px}
+.topo-pilha{display:flex;flex-direction:column;gap:5px;min-width:0}
+.topo-esquerda{display:flex;align-items:center;gap:9px}
+.seta-voltar{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border:1px solid color-mix(in srgb,var(--pr-cab-texto) 55%,transparent);border-radius:50%;color:var(--pr-cab-texto);font-size:17px;line-height:1;text-decoration:none}
+.seta-voltar:hover{color:var(--pr-cab-texto);background:color-mix(in srgb,var(--pr-cab-texto) 12%,transparent)}
+.marca-reforma{color:var(--pr-cab-texto);font-family:var(--serif);font-size:16px;font-weight:700;text-decoration:none;white-space:nowrap}
+.marca-reforma:hover{color:var(--pr-cab-texto);text-decoration:underline}
+.titulo-topo{font-size:clamp(24px,4vw,34px);line-height:1.18;margin:0;text-wrap:balance}
+
+.leitura{max-width:800px;padding-top:24px;padding-bottom:44px}
+.leitura p{margin:0 0 10px}
+.leitura .abre{font-size:18px;line-height:1.6;margin-bottom:22px}
+.leitura h2{margin:34px 0 8px;scroll-margin-top:12px;text-wrap:balance}
+.leitura .base{font-size:14px;line-height:1.5;color:var(--pr-suave)}
+.leitura .base a{color:inherit}
+.leitura .base a:hover{color:var(--pr-link-hover)}
+
+.quadro{width:100%;border-collapse:separate;border-spacing:0;background:var(--pr-fundo);border:1px solid var(--pr-borda);border-radius:14px;overflow:hidden}
+.quadro caption{text-align:left}
+.quadro th,.quadro td{text-align:left;vertical-align:top;padding:13px 16px;border-bottom:1px solid var(--pr-borda);line-height:1.5}
+.quadro thead th{padding-top:9px;padding-bottom:9px;background:var(--pr-superficie);font-size:14px;color:var(--pr-suave)}
+.quadro tbody th{width:178px;font-weight:700;color:var(--pr-titulo)}
+.quadro tbody tr:last-child>*{border-bottom:0}
+.quadro .base{display:block;margin-top:4px}
+@media (max-width:560px){
+  .quadro th,.quadro td{padding:11px 12px}
+  .quadro tbody th{width:106px;font-size:15px}
+}
+
+.caminhos{list-style:none;margin:34px 0 0;padding:18px 0 0;border-top:1px solid var(--pr-borda);display:flex;flex-wrap:wrap;gap:8px 24px}
+@media (max-width:560px){.caminhos{flex-direction:column}}
+.leitura .fim{margin:22px 0 0;font-size:15px}
+.rodape .in{max-width:800px;justify-content:flex-start}

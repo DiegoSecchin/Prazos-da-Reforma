@@ -298,8 +298,8 @@
         if (!document.body) return;
         /* Pagina que so redireciona nao ganha barra nem rodape. */
         if (document.querySelector('meta[http-equiv="refresh" i]')) return;
-        /* Calculadora: topo enxuto aprovado, sem empilhar barra e rodape unicos. */
-        if (/^\/calculadora-ibs-cbs\//.test(location.pathname)) return;
+        /* Calculadora e paginas de leitura no mesmo modelo: topo enxuto aprovado, sem empilhar barra e rodape unicos. */
+        if (/^\/(calculadora-ibs-cbs|reforma-tributaria-adiada|documentos-fiscais\/erros-nfs-e)(\/|$)/.test(location.pathname)) return;
         if (document.querySelector('.pdr-barra')) return;
 
         var estilo = document.createElement('style');

@@ -1,7 +1,29 @@
 {
   "gerado_a_partir_de": "index.html (corpo compartilhado) + TCE/MA + plataforma de questões + Reforma News + Professor Diego Secchin (23/08/2026) + área educacional (livretos, cadernos interativos e páginas de Material para Concursos)",
-  "total": 1213,
+  "total": 1214,
   "itens": [
+    {
+      "id": "pagina-adiamento-marco-2027",
+      "titulo": "Reforma tributária adiada para 1º de março de 2027",
+      "conteudo": "A cobrança da CBS, do IBS e do Imposto Seletivo passou de 1º de janeiro para 1º de março de 2027, por acordo homologado no STF em 21 de dezembro de 2026. O que vale em janeiro e fevereiro, a nota fiscal, o Simples Nacional, o split payment e o que falta no Plenário.",
+      "secao": "Seções do site",
+      "rota": "/reforma-tributaria-adiada/",
+      "ancora": "",
+      "termos": [
+        "adiada",
+        "adiado",
+        "adiamento",
+        "prorrogação",
+        "nova data",
+        "março de 2027",
+        "CBS",
+        "IBS",
+        "Imposto Seletivo",
+        "STF",
+        "referendo"
+      ],
+      "externo": true
+    },
     {
       "id": "radar-075",
       "titulo": "Toffoli homologa acordo que adia para 1º de março de 2027 a cobrança da CBS, do IBS e do Imposto Seletivo",
@@ -4433,7 +4455,7 @@
     {
       "id": "guia-obrigacoes-acessorias",
       "titulo": "NFS-e e DeRE: obrigações e calendário",
-      "conteudo": "Reforma Tributária · Guia 18 · Preenchimento do documento, cadastros e entregas mensais em percursos distintos. · NFS-e · DeRE · Cronograma 2026–2027 · Calendário do Ato Conjunto RFB/CGIBS nº 4/2026 · Verificar a data da NFS-e · Desde 1º/10/2026, o preenchimento de IBS e CBS na NFS-e é exigido nos serviços sujeitos ao ISS fora das alíneas a, b e c do art. 1º, III (alínea d). Em 1º/01/2027 entram os demais fornecimentos de serviços (alínea h). Em 1º/03/2027 entram as plataformas digitais e os subitens 1.03, 1.05, 1.09 e 16.01 da lista da LC 116/2003 (alíneas a, b e c), os bens imateriais, as receitas de condomínio e as locações (alíneas e, f e g) e os optantes pelo Simples Nacional fora do regime regular (§ 1º). · Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, III e § 1º (redação dos Atos Conjuntos nº 7/2026 e nº 27/2026) · Distinguir validação de obrigação · A orientação da SE/CGNFS-e mantém, até 31/12/2026, a não rejeição da NFS-e nacional por ausência dos campos de IBS/CBS. A obrigação de preenchimento continua exigível conforme o enquadramento. Essa regra não deve ser generalizada a todos os documentos fiscais nem tratada como dispensa de obrigação ou de penalidades. · SE/CGNFS-e, orientação de 07/08/2026, item 3 · Preparar os cadastros da DeRE · A recepção dos eventos D-1001 (Informações do Contribuinte) e D-1011 (Plano Geral de Contas Comentado, PGCC) começou em 01/10/2026. Essa é a abertura do ambiente e o início da validade cadastral, não o vencimento da entrega. Os eventos de tabela precisam estar processados com sucesso antes dos eventos periódicos. A primeira entrega mensal, referente a novembro de 2026, venceu em 15/12/2026; as seguintes vencem no dia 15 do mês posterior à competência. O prazo do dia 15 não é prorrogado quando cai em sábado, domingo ou feriado…",
+      "conteudo": "Reforma Tributária · Guia 18 · Preenchimento do documento, cadastros e entregas mensais em percursos distintos. · NFS-e · DeRE · Cronograma 2026–2027 · Calendário do Ato Conjunto RFB/CGIBS nº 4/2026 · Verificar a data da NFS-e · Desde 1º/10/2026, o preenchimento de IBS e CBS na NFS-e é exigido nos serviços sujeitos ao ISS fora das alíneas a, b e c do art. 1º, III (alínea d). Em 1º/01/2027 entram os demais fornecimentos de serviços (alínea h). Em 1º/03/2027 entram as plataformas digitais e os subitens 1.03, 1.05, 1.09 e 16.01 da lista da LC 116/2003 (alíneas a, b e c), os bens imateriais, as receitas de condomínio e as locações (alíneas e, f e g) e os optantes pelo Simples Nacional fora do regime regular (§ 1º). Para o que vale até lá, veja Reforma tributária adiada para 1º de março de 2027. · Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, III e § 1º (redação dos Atos Conjuntos nº 7/2026 e nº 27/2026) · Distinguir validação de obrigação · A orientação da SE/CGNFS-e mantém, até 31/12/2026, a não rejeição da NFS-e nacional por ausência dos campos de IBS/CBS. A obrigação de preenchimento continua exigível conforme o enquadramento. Essa regra não deve ser generalizada a todos os documentos fiscais nem tratada como dispensa de obrigação ou de penalidades. · SE/CGNFS-e, orientação de 07/08/2026, item 3 · Preparar os cadastros da DeRE · A recepção dos eventos D-1001 (Informações do Contribuinte) e D-1011 (Plano Geral de Contas Comentado, PGCC) começou em 01/10/2026. Essa é a abertura do ambiente e o início da validade cadastral, não o vencimento da entrega. Os eventos de tabela precisam estar processados com sucesso antes dos eventos periódicos. A primeira entrega mensal, referente a novembro de 2026, venceu em 15/12/2026; as seguintes vencem no dia 15 do mês posterior à…",
       "secao": "Guias Práticos",
       "rota": "/guias-praticos/obrigacoes-acessorias/",
       "ancora": "",
