@@ -2713,6 +2713,9 @@ body.prazo-em-gaveta .prazo-volta-bar {
 .site-search-result:focus-visible,.site-search-more:focus-visible,.site-search-direct a:focus-visible,.site-search-rel:focus-visible,#site-search-input:focus-visible{outline:2px solid var(--pr-link);outline-offset:-2px}
 @media(max-width:980px){.visit-wrap{gap:.58rem;padding:.62rem .82rem}.visit-label{max-width:215px!important;min-width:178px!important}.site-search{max-width:250px;flex-basis:250px}}
 @media(max-width:760px){.visit-wrap .site-search{order:5;flex-basis:100%;max-width:none}.site-search-results{position:static;min-width:0;margin-top:.5rem}}
+/* Painel sempre dentro da tela, com rolagem propria; posicao calculada em posicionarPainel(). */
+.site-search-results{box-sizing:border-box;max-height:70vh;overflow-y:auto!important;overflow-x:hidden!important;overscroll-behavior:contain}
+.site-search .site-search-results a,.site-search .site-search-results a:visited{color:var(--pr-link)!important;text-decoration:underline}
 </style>
 
 <style id="air2-institucional">
@@ -12688,7 +12691,7 @@ function filterQc(btn, eixo){
     function ligarCartao(){
       Array.prototype.forEach.call(results.querySelectorAll('.site-search-ler'),function(a){a.addEventListener('click',function(e){
         var it=ultimaResp;if(!it)return;e.preventDefault();var d=destinoResposta(it);results.hidden=true;input.blur();openItem({route:d.rota,slug:d.slug});});});
-      Array.prototype.forEach.call(results.querySelectorAll('[data-rel]'),function(b){b.addEventListener('click',function(){
+      Array.prototype.forEach.call(results.querySelectorAll('[data-rel]'),function(b){b.addEventListener('click',function(e){e.stopPropagation();
         var it=window.PrazoRespostas&&window.PrazoRespostas.porId(b.getAttribute('data-rel'));if(it){input.value=it.pergunta;render();var c=results.querySelector('.site-search-ler');if(c)c.focus();}});});
     }
     function focaveis(){return Array.prototype.slice.call(results.querySelectorAll('a[href],button'));}
@@ -12702,19 +12705,42 @@ function filterQc(btn, eixo){
       else if(e.key==='End'&&f.length){e.preventDefault();f[f.length-1].focus();}
       else if(e.key==='Escape'){input.focus();results.hidden=true;}
     });
+    var chaveRolagem='';
+    function posicionarPainel(){
+      if(results.hidden)return;
+      var campo=box.querySelector('.site-search-box')||input,vv=window.visualViewport,st=results.style;
+      var topoVista=vv?vv.offsetTop:0,altVista=vv?vv.height:window.innerHeight,largVista=document.documentElement.clientWidth;
+      var c=campo.getBoundingClientRect(),b=box.getBoundingClientRect();
+      var abaixo=topoVista+altVista-c.bottom-14,acima=c.top-topoVista-14,paraCima=abaixo<260&&acima>abaixo;
+      var larg=Math.min(largVista-16,Math.max(Math.round(b.width),360)),esq=Math.max(8,Math.min(b.left,largVista-8-larg));
+      function p(n,v){st.setProperty(n,v,'important');}
+      p('position','absolute');p('margin-top','0');p('min-width','0');p('right','auto');
+      p('top',paraCima?'auto':Math.round(c.bottom-b.top+6)+'px');
+      p('bottom',paraCima?Math.round(b.bottom-c.top+6)+'px':'auto');
+      p('left',Math.round(esq-b.left)+'px');p('width',larg+'px');
+      p('max-height',Math.max(140,Math.floor(paraCima?acima:abaixo))+'px');
+    }
+    function arrumarPainel(q,resp){
+      var chave=q+'|'+(resp?resp.id:'');
+      posicionarPainel();
+      if(chave!==chaveRolagem){chaveRolagem=chave;results.scrollTop=0;}
+    }
+    window.addEventListener('resize',posicionarPainel);
+    window.addEventListener('scroll',posicionarPainel,{passive:true});
+    if(window.visualViewport)window.visualViewport.addEventListener('resize',posicionarPainel);
     function render(){
       var q=input.value||'';if(q!==ultimaQ){mostrando=POR_PAGINA;ultimaQ=q;}
       box.classList.toggle('has-value',!!q);input.setAttribute('aria-expanded',norm(q).length>=2?'true':'false');
       var todos=search(q),resp=respostaDireta(q),cartao=resp?cartaoHtml(resp):avisoSemResposta(q);
       if(norm(q).length<2&&!/\d/.test(q)){results.hidden=true;results.innerHTML='';status(0,0);return;}
       results.hidden=false;
-      if(!todos.length){results.innerHTML=cartao+'<div class="site-search-empty">Nenhum resultado. Tente uma palavra só, como “anterioridade”, “imunidade” ou “IBS”, ou consulte o <a href="/glossario">Glossário</a>.</div>';ligarCartao();status(0,0);return;}
+      if(!todos.length){results.innerHTML=cartao+(resp?'':'<div class="site-search-empty">Nenhum resultado. Tente uma palavra só, como “anterioridade”, “imunidade” ou “IBS”, ou consulte o <a href="/glossario">Glossário</a>.</div>');ligarCartao();arrumarPainel(q,resp);status(0,0);return;}
       var items=todos.slice(0,mostrando),resto=todos.length-items.length;
       results.innerHTML=cartao+((ultimaAprox&&!resp)?'<div class="site-search-empty">Sem resultado com todas as palavras. Resultados mais próximos:</div>':'')+items.map(function(it,i){return '<button class="site-search-result" type="button" data-i="'+i+'"><span class="site-search-result-title">'+esc(it.title)+'</span><span class="site-search-result-meta">'+esc(it.type)+'</span><span class="site-search-result-desc">'+esc(corte(it.desc,155))+'</span></button>';}).join('')+(resto>0?'<button class="site-search-more" type="button">Mostrar mais '+Math.min(resto,POR_PAGINA)+' (restam '+resto+')</button>':'');
       Array.prototype.forEach.call(results.querySelectorAll('.site-search-result[data-i]'),function(btn){btn.addEventListener('click',function(){var i=+btn.getAttribute('data-i'),item=items[i];results.hidden=true;input.blur();if(item)openItem(item);});});
       var mais=results.querySelector('.site-search-more');
       if(mais)mais.addEventListener('click',function(e){e.stopPropagation();var foco=mostrando;mostrando+=POR_PAGINA;render();var alvo=results.querySelectorAll('.site-search-result[data-i]')[foco];if(alvo)alvo.focus();});
-      ligarCartao();status(items.length,todos.length);
+      ligarCartao();arrumarPainel(q,resp);status(items.length,todos.length);
     }
     input.addEventListener('input',render);
     input.addEventListener('keydown',function(e){if(e.key==='Enter'){var first=search(input.value)[0];if(first){e.preventDefault();results.hidden=true;openItem(first);}}if(e.key==='Escape'){results.hidden=true;input.blur();}});
