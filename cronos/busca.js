@@ -3,6 +3,8 @@
    Fuse.js (fuzzy) + sinônimos editáveis + destaque de trecho +
    sugestões + agrupamento por seção. Sem IA generativa; zero chamada
    externa além do CDN do Fuse.js. Índice e sinônimos em /cronos/.
+   A resposta direta e o "Você quis perguntar?" vêm do mesmo motor da Home
+   (/busca-respostas/motor.js).
    Carregamento preguiçoso: nada é baixado antes da primeira abertura.
    ═══════════════════════════════════════════════════════════════════ */
 (function(){
@@ -153,6 +155,55 @@ function montarSugestoes(){
     (it.termos||[]).forEach(function(t){add(t,null);});
   });
   gruposSin.forEach(function(g){g.forEach(function(t){add(t,g);});});
+}
+
+/* ── respostas diretas (mesmo motor e mesmo cartão da Home) ──────── */
+var URL_MOTOR='/busca-respostas/motor.js';
+var motorPedido=false, respostaAtual=null;
+function carregarMotor(){
+  function indice(){
+    window.PrazoRespostas.carregar(function(){if(aberto&&input&&input.value)executar(input.value);});
+  }
+  if(window.PrazoRespostas){indice();return;}
+  if(motorPedido)return;
+  motorPedido=true;
+  var s=document.createElement('script');
+  s.src=URL_MOTOR;s.async=true;
+  s.onload=function(){if(window.PrazoRespostas)indice();};
+  s.onerror=function(){motorPedido=false;}; /* sem o motor, fica a busca comum */
+  document.head.appendChild(s);
+}
+function blocoResposta(q){
+  respostaAtual=null;
+  var m=window.PrazoRespostas,n=normalizar(q).trim();
+  if(!m||!m.pronto()||n.length<4)return '';
+  var r=null;
+  try{r=m.responder(q);}catch(_){}
+  if(r&&r.item){respostaAtual=r.item;return m.cartao(r.item);}
+  var sugestoes=r&&m.sugestoesHtml(r.sugestoes);
+  if(sugestoes)return sugestoes;
+  return palavrasDe(q).length<2?'':'<div class="site-search-empty" data-sem-resposta="1">Não encontrei uma resposta direta. Veja os resultados da busca do site.</div>';
+}
+function ligarResposta(){
+  overlay.classList.toggle('com-resposta',!!respostaAtual);
+  Array.prototype.forEach.call(elRes.querySelectorAll('[data-rel]'),function(b){
+    b.addEventListener('click',function(){
+      var it=window.PrazoRespostas.porId(b.getAttribute('data-rel'));
+      if(!it)return;
+      input.value=it.pergunta;executar(it.pergunta);elRes.scrollTop=0;
+      var ler=elRes.querySelector('.site-search-ler');
+      if(ler)ler.focus({preventScroll:true});
+    });
+  });
+  var ler=elRes.querySelector('.site-search-ler');
+  if(ler)ler.addEventListener('click',function(e){
+    var it=respostaAtual;
+    if(!it)return;
+    if(/^\/(imoveis|guias-praticos\/cnpj-tecnico)/.test(it.pagina)){fechar();return;} /* abrem por link comum */
+    e.preventDefault();
+    var d=window.PrazoRespostas.destino(it);
+    irPara({rota:d.rota,ancora:d.slug?'gloss:'+d.slug:it.ancora,titulo:it.pergunta});
+  });
 }
 
 /* ── expansão por sinônimos ──────────────────────────────────────── */
@@ -470,7 +521,7 @@ function css(){
   s.textContent=
 '#busca-nav-btn{display:inline-flex;align-items:center;gap:6px;background:none;border:0;cursor:pointer;font:inherit;color:inherit}'+
 '#busca-nav-btn svg{width:14px;height:14px;flex:none}'+
-'#busca-overlay{position:fixed;inset:0;z-index:9000;background:rgba(6,13,22,.72);backdrop-filter:blur(3px);display:flex;align-items:flex-start;justify-content:center;padding:9vh 16px 16px}'+
+'#busca-overlay{position:fixed;inset:0;z-index:10000;background:rgba(6,13,22,.72);backdrop-filter:blur(3px);display:flex;align-items:flex-start;justify-content:center;padding:9vh 16px 16px}'+
 '#busca-overlay[hidden]{display:none}'+
 '.busca-caixa{width:100%;max-width:720px;background:var(--bg2,#12233a);border:1px solid var(--bd2,rgba(245,240,232,.2));border-radius:var(--rl,11px);box-shadow:0 24px 64px rgba(0,0,0,.55);overflow:hidden;display:flex;flex-direction:column;max-height:82vh}'+
 '.busca-campo{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--bd,rgba(245,240,232,.1))}'+
@@ -501,7 +552,14 @@ function css(){
 '.busca-vazio{padding:22px 4px;color:var(--tx2,#a8b4c0);font:400 .92rem/1.6 var(--font-body,sans-serif)}'+
 '.busca-vazio-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}'+
 '.busca-flash{outline:2px solid var(--gold,#c9a84c);outline-offset:3px;transition:outline-color 1.2s ease}'+
-'@media(max-width:560px){#busca-overlay{padding:4vh 8px 8px}.busca-campo{padding:12px}}';
+'#busca-resultados .site-search-direct{display:flex;flex-direction:column;gap:.3rem;margin:4px 0 8px;padding:.75rem .92rem;background:var(--pr-fundo,#fff);border:2px solid var(--pr-cab,#142843);text-align:left}'+
+'#busca-resultados div.site-search-empty:not(.site-search-direct){padding:4px 0 8px;color:var(--tx2,#a8b4c0)!important;font:400 .84rem/1.5 var(--font-body,sans-serif)}'+
+'#busca-overlay.com-resposta{padding-top:8px;padding-bottom:8px}'+
+'#busca-overlay.com-resposta .busca-caixa{max-height:calc(100vh - 16px);max-height:calc(100dvh - 16px)}'+
+'#busca-overlay.com-resposta #busca-sugestoes{display:none}'+
+'.pdr-barra .pdr-barra-buscar{order:9;margin-left:auto;display:inline-flex;align-items:center;gap:6px;flex:0 0 auto;border:1px solid #fdf8ec;border-radius:999px;background:#fdf8ec;color:#14365e;font:inherit;padding:.2rem .8rem;cursor:pointer}'+
+'.pdr-barra .pdr-barra-buscar svg{width:13px;height:13px;flex:none}'+
+'@media(max-width:640px){#busca-overlay{padding:4vh 8px 8px}.busca-campo{padding:12px}.pdr-barra .pdr-barra-buscar{order:0;margin-left:0;padding:.14rem .6rem}}';
   document.head.appendChild(s);
 }
 function svgLupa(){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>';}
@@ -517,6 +575,28 @@ function montarBotao(){
   btn.innerHTML=svgLupa()+'<span class="site-nav-full">Buscar</span>';
   btn.addEventListener('click',abrir);
   nav.appendChild(sep);nav.appendChild(btn);
+}
+/* A barra do topo das páginas internas é criada depois; o botão entra quando ela aparece.
+   Na Home não entra nada: a busca dela fica no topo da página. */
+function montarBotaoBarra(){
+  var barra=document.querySelector('.pdr-barra');
+  if(!barra)return false;
+  if(location.pathname==='/'||barra.querySelector('.pdr-barra-buscar'))return true;
+  var campo=barra.querySelector('input[type=search]');
+  if(campo){ /* barra que já tem campo: ele abre esta busca */
+    var usar=function(e){e.preventDefault();e.stopImmediatePropagation();var v=campo.value.trim();abrir();if(v){input.value=v;executar(v);}campo.value='';};
+    campo.addEventListener('click',usar);
+    campo.form.addEventListener('submit',usar,true);
+    return true;
+  }
+  var btn=document.createElement('button');
+  btn.type='button';btn.className='pdr-barra-buscar';
+  btn.setAttribute('aria-label','Buscar no site (atalho: Ctrl+K ou /)');
+  btn.innerHTML=svgLupa()+'<span>Buscar</span>';
+  btn.addEventListener('click',abrir);
+  var nome=barra.querySelector('.pdr-barra-nome');
+  barra.insertBefore(btn,nome?nome.nextSibling:barra.firstChild);
+  return true;
 }
 function montarOverlay(){
   if(document.getElementById('busca-overlay'))return;
@@ -570,6 +650,7 @@ function abrir(){
   montarOverlay();
   overlay.hidden=false;aberto=true;
   input.focus();input.select();
+  carregarMotor();
   if(!fuse){
     elStatus.textContent='Carregando o índice de busca…';
     carregarDados().then(function(){
@@ -634,8 +715,9 @@ function executar(q){
   gruposExpandidos={};
   sugIndice=-1;
   if(!fuse){return;}
+  elRes.scrollTop=0;
   if(q.length<2){
-    sugAtivas=[];elSug.innerHTML='';elStatus.textContent='';elRes.innerHTML='';
+    sugAtivas=[];elSug.innerHTML='';elStatus.textContent='';elRes.innerHTML='';overlay.classList.remove('com-resposta');
     return;
   }
   sugAtivas=calcularSugestoes(q);
@@ -657,9 +739,10 @@ function executar(q){
   }
 }
 function pintarResultados(q,r){
+  var topo=blocoResposta(q);
   if(!r.resultados.length){
     elStatus.textContent='Nenhum resultado para \u201c'+q+'\u201d';
-    elRes.innerHTML=
+    elRes.innerHTML=respostaAtual?topo:topo+
       '<div class="busca-vazio">Nenhum resultado para &ldquo;<b>'+esc(q)+'</b>&rdquo;. Tente uma palavra só, como anterioridade, imunidade ou IBS.'+
       '<div class="busca-vazio-links">'+
         [['Material para Concursos','/material-para-concursos-publicos/'],['Glossário','/glossario'],['Contador de Prazos','/contador-de-prazos'],['Guias Práticos','/guias-praticos']].map(function(l){
@@ -669,6 +752,7 @@ function pintarResultados(q,r){
     Array.prototype.forEach.call(elRes.querySelectorAll('[data-rota]'),function(b){
       b.addEventListener('click',function(){fechar();ativarSecao(this.getAttribute('data-rota'));});
     });
+    ligarResposta();
     return;
   }
   var st=r.resultados.length+(r.resultados.length===1?' resultado':' resultados')+' para \u201c'+q+'\u201d';
@@ -700,7 +784,8 @@ function pintarResultados(q,r){
     }
     html+='</div>';
   });
-  elRes.innerHTML=html;
+  elRes.innerHTML=topo+html;
+  ligarResposta();
   var porId={};
   r.resultados.forEach(function(e){porId[e.item.id]=e.item;});
   Array.prototype.forEach.call(elRes.querySelectorAll('.busca-item'),function(b){
@@ -728,6 +813,7 @@ function atalhos(e){
 function iniciar(){
   css();
   montarBotao();
+  tentar(montarBotaoBarra,25,200);
   document.addEventListener('keydown',atalhos);
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',iniciar);
