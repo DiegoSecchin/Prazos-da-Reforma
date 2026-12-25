@@ -92,7 +92,7 @@
   /* Sinais de que a pergunta trata de tributos; sem nenhum deles, nada é sugerido. */
   var DOMINIO = ('imposto tributo tributacao tributaria reforma taxa taxado taxada cobranca pagar paga pago preco caro barato valor desconto ' +
     'isencao isento nota nfe cnpj mei simples aliquota ibs cbs is icm icms iss ipi pis cofim cofins split cashback transicao prazo ' +
-    'empresa vender venda vendo credito contador iptu ipva itcmd heranca calcular calculadora devolucao volta cesta aluguel cartao pix');
+    'empresa vender venda vendo credito contador iptu ipva itcmd heranca calcular calculadora devolucao volta cesta aluguel cartao pix itbi itr iof ii ir inss fgts');
   /* Palavras que não definem o assunto. */
   var GENERICAS = ('reforma tributaria tributacao tributo novo nova pagar paga pago vai vou ficar muda preciso precisa fazer ter tem caro barato preco ' +
     'valor aumento afinal perdido esse essa tal negocio coisa cobranca inicio fim acontece com ate desconto transicao empresa toda hoje ano 2027 ' +
