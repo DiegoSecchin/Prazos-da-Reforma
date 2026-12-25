@@ -16,7 +16,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-05; dia-04; dia-02
-gatilhos: entender resumo explicar explica explique mudaram trata ? tributaria palavra pouca funciona dessa nos dos impostos
+gatilhos: entender resumo explicar explica explique mudaram trata ? tributaria palavra pouca funciona dessa nos dos impostos ; muda mudaram mudou + pouca palavra resumindo resumo ? tributaria
 ---
 id: dia-02
 pergunta: O que muda no meu bolso com a reforma?
@@ -117,7 +117,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-08; dia-10
-gatilhos: mei + muda fazer pagar paga recolher preocupar ? abri abrir individual causa continua ibs cbs
+gatilhos: mei + muda fazer pagar paga recolher preocupar ? precisa abri abrir individual causa continua ibs cbs
 ---
 id: dia-08
 pergunta: Sou do Simples Nacional, o que muda?
@@ -194,7 +194,7 @@ palavras-chave: cnpj técnico; quem precisa; obrigado; inscrição; pessoa físi
 siglas: CNPJ
 categoria: documentos-fiscais
 tema: CNPJ técnico
-resposta-curta: Precisa a pessoa física que paga o IBS (Imposto sobre Bens e Serviços) e a CBS (Contribuição sobre Bens e Serviços): em geral, quem trabalha por conta própria com habitualidade, quem aluga ou vende imóveis acima de certos limites e o titular de cartório. Fica dispensado o nanoempreendedor, que fatura menos da metade do limite do MEI (Microempreendedor Individual). A regra vale desde 1º de janeiro de 2027.
+resposta-curta: Precisa a pessoa física que paga o IBS (Imposto sobre Bens e Serviços) e a CBS (Contribuição sobre Bens e Serviços): em geral, quem trabalha por conta própria com habitualidade, quem aluga ou vende imóveis acima de certos limites e o titular de cartório. Fica dispensado o nanoempreendedor, que fatura menos da metade do limite do MEI (Microempreendedor Individual). A regra vale a partir de 1º de janeiro de 2027.
 base-legal: LC 214/2025, arts. 21, 26 e 59; Decreto nº 12.955/2026, art. 105, § 4º-A; Ato Conjunto RFB/CGIBS nº 6/2026
 pagina: /guias-praticos/cnpj-pessoa-fisica/leitura-completa/
 ancora: quem-deve-se-inscrever
@@ -202,7 +202,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: dia-11; dia-10; dia-20
-gatilhos: cnpj + inscricao obrigado sendo atende autonomo ? tecnico fisica pessoa fazer psicologo dentista medico advogado @quem
+gatilhos: cnpj + inscricao obrigado sendo atende autonomo ? precisa psicologo tecnico fisica pessoa fazer psicologo dentista medico advogado @quem
 ---
 id: dia-14
 pergunta: Cerveja e refrigerante vão ficar mais caros?
@@ -219,7 +219,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: is-002; is-003; dia-15
-gatilhos: cerveja refrigerante refri breja bebida + caro preco barato ? seletivo pecado
+gatilhos: cerveja refrigerante refri breja bebida + caro preco barato ? is seletivo pecado
 ---
 id: dia-15
 pergunta: Carro vai ficar mais caro?
@@ -236,7 +236,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: is-002; is-005; dia-14
-gatilhos: carro veiculo + caro preco barato ? comprar sair zero
+gatilhos: carro veiculo veiculos automoveis + caro preco barato ? comprar sair zero
 ---
 id: dia-16
 pergunta: O que é a cesta básica com alíquota zero?
@@ -279,7 +279,7 @@ palavras-chave: plano de saúde; consulta médica; médico; saúde; desconto; re
 siglas: IBS; CBS
 categoria: cbs
 tema: saúde
-resposta-curta: Sim. Serviços de saúde, como os atendimentos médicos, e planos de saúde têm redução de 60% no IBS (Imposto sobre Bens e Serviços) e na CBS (Contribuição sobre Bens e Serviços): pagam 40% da alíquota cheia. O plano de saúde tem regras próprias de cálculo. O desconto é sobre o imposto, e isso não garante a mesma queda no preço.
+resposta-curta: Em imposto, pagam menos. Serviços de saúde, como os atendimentos médicos, e planos de saúde têm redução de 60% no IBS (Imposto sobre Bens e Serviços) e na CBS (Contribuição sobre Bens e Serviços): pagam 40% da alíquota cheia. O plano de saúde tem regras próprias de cálculo. O desconto é sobre o imposto, e isso não garante a mesma queda no preço.
 base-legal: LC 214/2025, art. 130 e Anexo III; arts. 234 e 237
 pagina: /area-educacional/regimes-especificos-e-diferenciados/
 ancora: card-saude
@@ -296,7 +296,7 @@ palavras-chave: escola; faculdade; mensalidade; educação; ensino; desconto; re
 siglas: IBS; CBS
 categoria: cbs
 tema: educação
-resposta-curta: Sim. Os serviços de ensino listados na lei, da educação infantil à faculdade e à pós-graduação, têm redução de 60% no IBS (Imposto sobre Bens e Serviços) e na CBS (Contribuição sobre Bens e Serviços): pagam 40% da alíquota cheia. O desconto é sobre o imposto, e isso não garante a mesma queda na mensalidade.
+resposta-curta: Em imposto, pagam menos. Os serviços de ensino listados na lei, da educação infantil à faculdade e à pós-graduação, têm redução de 60% no IBS (Imposto sobre Bens e Serviços) e na CBS (Contribuição sobre Bens e Serviços): pagam 40% da alíquota cheia. O desconto é sobre o imposto, e isso não garante a mesma queda na mensalidade.
 base-legal: LC 214/2025, arts. 128, I, e 129 e Anexo II
 pagina: /area-educacional/regimes-especificos-e-diferenciados/
 ancora: anexos
@@ -364,7 +364,7 @@ palavras-chave: ipi; imposto sobre produtos industrializados; zona franca de man
 siglas: IPI
 categoria: vigencia-e-cronograma
 tema: IPI
-resposta-curta: Quase por completo. A partir de 1º de março de 2027, o IPI (Imposto sobre Produtos Industrializados) vai a zero para a maior parte dos produtos. Continua para produtos que têm industrialização incentivada na Zona Franca de Manaus, para preservar a vantagem da região. Nos itens do Imposto Seletivo, o IPI para de ser cobrado quando o novo imposto começa.
+resposta-curta: A partir de 1º de março de 2027, o IPI (Imposto sobre Produtos Industrializados) vai a zero para a maior parte dos produtos. Continua para produtos que têm industrialização incentivada na Zona Franca de Manaus, para preservar a vantagem da região. Nos itens do Imposto Seletivo, o IPI para de ser cobrado quando o novo imposto começa.
 base-legal: ADCT, arts. 126, III, e 126-A; LC 214/2025, art. 454; acordo homologado nas ADIs 8053 e 8071
 pagina: /contador-de-prazos
 ancora: sec-contador
@@ -406,7 +406,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-02-15
 relacionadas: sp-001; sp-002
-gatilhos: split dividido retido + recebo receber menos cai retido ? pagamento cliente pix cartao venda governo conta caixa quando
+gatilhos: split dividido retido + recebo receber menos cai retido ? @quando pagamento cliente pix cartao venda governo conta caixa quando
 ---
 id: dia-29
 pergunta: O que muda para quem vende pela internet?

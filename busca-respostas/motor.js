@@ -114,7 +114,7 @@
     var escritas = {};
     function juntar(txt) { brutas(txt).forEach(function (w) { escritas[w] = 1; }); }
     (indice.itens || []).forEach(function (it) {
-      [it.pergunta, (it.variacoes || []).join(' '), (it.chaves || []).join(' '), (it.siglas || []).join(' '), it.tema].forEach(juntar);
+      [it.pergunta, (it.variacoes || []).join(' '), (it.chaves || []).join(' '), (it.siglas || []).join(' '), it.tema, it.gatilhos].forEach(juntar);
     });
     (indice.sinonimos || []).forEach(function (g) { g.forEach(juntar); });
     var listaEscritas = Object.keys(escritas);

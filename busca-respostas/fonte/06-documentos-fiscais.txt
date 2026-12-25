@@ -15,7 +15,7 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-02-15
 relacionadas: df-002; df-003; df-004; df-005
-gatilhos: nota + diferente informacao aparece ? fiscal loja campo
+gatilhos: nota nfe + diferente informacao aparece ? fiscal loja campo
 ---
 id: df-002
 pergunta: Quando os campos de IBS e CBS passam a ser obrigatórios nos documentos fiscais?
