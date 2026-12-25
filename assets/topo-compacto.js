@@ -65,7 +65,7 @@
     card.className = 'atl-card';
     card.href = '/guias-praticos/cnpj-tecnico/';
     card.setAttribute('aria-label', 'CNPJ técnico: qual escolher? Guia prático por profissão e faturamento');
-    card.innerHTML = '<img class="atl-foto" src="/assets/atualizacoes/cnpj-tecnico.svg" width="1170" height="700" alt="Mãos sobre documentos, calculadora e laptop em uma mesa de trabalho" loading="lazy" decoding="async"/><span class="atl-texto"><span class="atl-meta"><span class="atl-data">22·12 <small>2026</small></span><span class="atl-rotulo">Reforma News · Guia prático</span></span><span class="atl-titulo">CNPJ técnico: qual escolher?</span><span class="atl-desc">Compare pessoa física, empresa e regimes por profissão e faturamento</span></span>';
+    card.innerHTML = '<img class="atl-foto" src="/assets/atualizacoes/cnpj-tecnico.svg" width="1170" height="700" alt="Mãos sobre documentos, calculadora e laptop em uma mesa de trabalho" loading="lazy" decoding="async"/><span class="atl-texto"><span class="atl-meta"><span class="atl-data">22·12 <small>2026</small></span></span><span class="atl-titulo">CNPJ técnico: qual escolher?</span><span class="atl-desc">Compare pessoa física, empresa e regimes por profissão e faturamento</span></span>';
     trilho.insertBefore(card, trilho.firstChild);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ajustar);
