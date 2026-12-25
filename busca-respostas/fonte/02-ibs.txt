@@ -39,29 +39,29 @@ palavras-chave: ibs; alíquota; percentual; alíquota-padrão; 0,1%; estado; mun
 siglas: IBS
 categoria: ibs
 tema: IBS
-resposta-curta: Em 2026, a alíquota-teste do IBS é de 0,1%. A alíquota-padrão é a soma das alíquotas fixadas pelo Estado e pelo Município de destino e, sem lei específica do ente, aplica-se a alíquota de referência do sistema de transição.
+resposta-curta: A alíquota do Imposto sobre Bens e Serviços (IBS) é de 0,1% em 2026, como teste, e continua em 0,1% em 2027 e 2028, com cobrança a partir de 1º de março de 2027. No sistema completo, a alíquota-padrão soma a do Estado e a do Município de destino; sem lei própria, vale a alíquota de referência.
 base-legal: CF, art. 156-A; LC 214/2025; Resolução CGIBS nº 6/2026, arts. 467 a 472
 pagina: /glossario
 ancora: aliquota-padrao-do-ibs
 estado: confirmado
-verificado-em: 2026-11-17
+verificado-em: 2026-12-25
 revisar-em: 2027-02-15
 relacionadas: ibs-006; vig-006
 ---
 id: ibs-004
-pergunta: O que é o cashback do IBS?
-variacoes: O que é cashback? | Como funciona o cashback da reforma tributária? | O que é a devolução personalizada do IBS? | Quem recebe o cashback? | Cashback da CBS e do IBS
-palavras-chave: cashback; devolução; cadúnico; baixa renda; essenciais; 2027; 2029
+pergunta: O que é o cashback e quem tem direito?
+variacoes: O que é cashback? | Como funciona o cashback da reforma tributária? | O que é o cashback do IBS? | Quem recebe o cashback? | Quem tem direito ao cashback? | Cashback da CBS e do IBS | devolução de imposto para baixa renda | quem ganha o dinheiro de volta do imposto?
+palavras-chave: cashback; cash back; devolução; dinheiro de volta; cadúnico; cadastro único; baixa renda; meio salário mínimo; 2027; 2029
 siglas: IBS; CBS
 categoria: ibs
 tema: cashback
-resposta-curta: O cashback é a devolução de parte do IBS e da CBS a famílias de baixa renda inscritas no CadÚnico, com devolução maior em itens essenciais. Ele opera depois da compra, e não por isenção na origem. O efeito da CBS é imediato em 1º de janeiro de 2027 e o do IBS vem a partir de 1º de janeiro de 2029.
-base-legal: CF, art. 156-A, § 5º, VIII (EC 132/2023); LC 214/2025, arts. 112 a 124
+resposta-curta: Cashback é a devolução de parte do IBS e da CBS, os novos impostos sobre o consumo, a famílias inscritas no CadÚnico (Cadastro Único) com renda de até meio salário mínimo por pessoa. Volta 100% da CBS no botijão de gás e nas contas de luz, água, esgoto, gás encanado e telefone, e 20% nas demais compras. Começa nas compras a partir de março de 2027.
+base-legal: CF, art. 156-A, § 5º, VIII; LC 214/2025, arts. 112, 113 e 118; comunicado conjunto RFB/CGIBS de 23/12/2026
 pagina: /glossario
 ancora: cashback-do-ibs
 estado: confirmado
-verificado-em: 2026-11-17
-revisar-em: 2027-02-15
+verificado-em: 2026-12-25
+revisar-em: 2027-03-31
 relacionadas: ibs-001; cbs-001
 ---
 id: ibs-005

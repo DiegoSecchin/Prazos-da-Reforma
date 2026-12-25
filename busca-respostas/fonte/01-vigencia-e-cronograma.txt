@@ -7,16 +7,16 @@ palavras-chave: ibs; vigência; início; transição; cronograma; 2026; 2029; 20
 siglas: IBS
 categoria: vigencia-e-cronograma
 tema: IBS
-resposta-curta: O IBS tem fase de teste em 2026, com alíquota de 0,1%. De 2029 a 2032, o ICMS e o ISS caem gradualmente enquanto o IBS sobe na mesma proporção, e a extinção plena dos tributos antigos ocorre em 2033.
-resposta-completa: O ano-teste de 2026 usa alíquotas simbólicas de 0,1% de IBS e 0,9% de CBS. Em 2027 e 2028, o IBS fica em 0,05% estadual e 0,05% municipal; pelo acordo homologado pelo STF em 21 de dezembro de 2026, em referendo no Plenário até 22 de dezembro, essas alíquotas passam a valer em 1º de março de 2027. De 2029 a 2032, o ICMS e o ISS ficam em 90%, 80%, 70% e 60% das alíquotas atuais e o IBS ocupa o restante. Em 2033, o regime permanente passa a vigorar.
+resposta-curta: O Imposto sobre Bens e Serviços (IBS) está em fase de teste em 2026, com alíquota de 0,1%, e a cobrança começa em 1º de março de 2027, ainda em 0,1%. De 2029 a 2032, o ICMS e o ISS caem aos poucos enquanto o IBS sobe, e em 2033 os dois impostos antigos são extintos.
+resposta-completa: O ano-teste de 2026 usa alíquotas simbólicas de 0,1% de IBS e 0,9% de CBS. Em 2027 e 2028, o IBS fica em 0,05% estadual e 0,05% municipal; pelo acordo homologado pelo STF em 21 de dezembro de 2026, sujeito a referendo do Plenário, essas alíquotas passam a valer em 1º de março de 2027. De 2029 a 2032, o ICMS e o ISS ficam em 90%, 80%, 70% e 60% das alíquotas atuais e o IBS ocupa o restante. Em 2033, o regime permanente passa a vigorar.
 base-legal: EC 132/2023, ADCT, arts. 128 e 129; LC 214/2025, art. 348
 pagina: /glossario
 ancora: periodo-de-transicao
 estado: confirmado
-verificado-em: 2026-12-21
-revisar-em: 2027-02-15
+verificado-em: 2026-12-25
+revisar-em: 2027-01-15
 relacionadas: vig-003; vig-005; vig-006; ibs-003
-linha-do-tempo: 2026: ano-teste, IBS a 0,1% e CBS a 0,9% | 2027 e 2028: o IBS segue em 0,1% | 2029 a 2032: ICMS e ISS caem e o IBS sobe | 2033: regime permanente
+linha-do-tempo: 2026: ano-teste, IBS a 0,1% e CBS a 0,9% | 1º de março de 2027 a 2028: cobrança do IBS a 0,1% | 2029 a 2032: ICMS e ISS caem e o IBS sobe | 2033: regime permanente
 ---
 id: vig-002
 pergunta: Quando começa a CBS?
@@ -25,13 +25,13 @@ palavras-chave: cbs; início; vigência; 2026; 2027; cobrança; pis; cofins; al�
 siglas: CBS
 categoria: vigencia-e-cronograma
 tema: CBS
-resposta-curta: A CBS tem fase de teste em 2026, com alíquota de 0,9% e dispensa de recolhimento para quem cumpre as obrigações acessórias. O recolhimento efetivo começa em 1º de março de 2027, pelo acordo homologado pelo STF em 21 de dezembro de 2026, em referendo no Plenário até 22 de dezembro. Em janeiro e fevereiro de 2027, o PIS e a Cofins seguem em vigor.
+resposta-curta: A CBS tem fase de teste em 2026, com alíquota de 0,9% e dispensa de recolhimento para quem cumpre as obrigações acessórias. O recolhimento efetivo começa em 1º de março de 2027, pelo acordo homologado pelo STF em 21 de dezembro de 2026, sujeito a referendo do Plenário. Em janeiro e fevereiro de 2027, o PIS e a Cofins seguem em vigor.
 base-legal: ADCT, art. 126, I; LC 214/2025, arts. 6º e 7º e art. 348; acordo homologado nas ADIs 8053 e 8071
 pagina: /radar-da-reforma
 ancora: radar-075
 estado: confirmado
-verificado-em: 2026-12-21
-revisar-em: 2027-02-15
+verificado-em: 2026-12-25
+revisar-em: 2027-01-15
 relacionadas: cbs-001; cbs-002; vig-006; vig-007
 linha-do-tempo: 2026: alíquota-teste de 0,9%, sem recolhimento para quem cumpre as obrigações acessórias | janeiro e fevereiro de 2027: testes, com PIS e Cofins em vigor | 1º de março de 2027: recolhimento efetivo da CBS e fim de PIS e Cofins
 ---
@@ -109,11 +109,11 @@ palavras-chave: pis; cofins; extinção; fim; 2027; cbs; efd-contribuições
 siglas: PIS; COFINS; CBS
 categoria: vigencia-e-cronograma
 tema: PIS e Cofins
-resposta-curta: O PIS e a Cofins são extintos em 1º de março de 2027, pelo acordo homologado pelo STF em 21 de dezembro de 2026, em referendo no Plenário até 22 de dezembro. A CBS assume a função dessas contribuições.
+resposta-curta: O PIS e a Cofins são extintos em 1º de março de 2027, pelo acordo homologado pelo STF em 21 de dezembro de 2026, sujeito a referendo do Plenário. A CBS assume a função dessas contribuições.
 base-legal: ADCT, art. 126, II; LC 214/2025, arts. 6º e 7º; EC 132/2023, art. 3º; acordo homologado nas ADIs 8053 e 8071
 pagina: /contador-de-prazos
 ancora: sec-contador
 estado: confirmado
-verificado-em: 2026-12-21
-revisar-em: 2027-02-15
+verificado-em: 2026-12-25
+revisar-em: 2027-01-15
 relacionadas: vig-002; cbs-001

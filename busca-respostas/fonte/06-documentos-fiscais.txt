@@ -19,19 +19,19 @@ relacionadas: df-002; df-003; df-004; df-005
 id: df-002
 pergunta: Quando os campos de IBS e CBS passam a ser obrigatórios nos documentos fiscais?
 variacoes: Qual o cronograma dos documentos fiscais eletrônicos? | Quando a nota fiscal precisa ter IBS e CBS? | Quais as etapas do Ato Conjunto 4 para os DF-e? | Quando começa a obrigatoriedade do IBS e da CBS na NF-e? | Quando a NFS-e passa a ter IBS e CBS?
-palavras-chave: documentos fiscais; df-e; nf-e; nfs-e; obrigatoriedade; campos; ato conjunto 4; ato conjunto 7; etapas; 03/08/2026; 01/10/2026; 01/12/2026; 01/01/2027; 01/03/2027
+palavras-chave: documentos fiscais; df-e; nf-e; nfs-e; obrigatoriedade; campos; ato conjunto 4; ato conjunto 7; ato conjunto 27; etapas; 03/08/2026; 01/10/2026; 01/12/2026; 01/01/2027; 01/03/2027
 siglas: DF-e; NF-e; NFS-e; IBS; CBS
 categoria: documentos-fiscais
 tema: DF-e
-resposta-curta: O Ato Conjunto RFB/CGIBS nº 4/2026, alterado pelo Ato Conjunto nº 7/2026, fixa um cronograma escalonado: 3 de agosto de 2026 (NF-e, NFC-e, CT-e e outros), 1º de outubro de 2026, 1º de dezembro de 2026 (NF-e do não contribuinte do ICMS), 1º de janeiro de 2027 e 1º de março de 2027. Cada documento fiscal tem a sua etapa.
-base-legal: Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, com a redação do Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026
+resposta-curta: O cronograma tem datas por tipo de documento, de agosto de 2026 a março de 2027. Em 1º de março de 2027 entram locações, condomínios, bens imateriais, plataformas digitais, a venda de imóveis e o Simples Nacional fora do regime regular. Até 28 de fevereiro de 2027, o destaque dos novos tributos é só teste, sem cobrança.
+base-legal: Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, com a redação dos Atos Conjuntos nº 7/2026 e nº 27/2026; comunicado conjunto RFB/CGIBS de 23/12/2026
 pagina: /documentos-fiscais
 ancora: sec-documentos
 estado: confirmado
-verificado-em: 2026-11-23
-revisar-em: 2026-12-23
+verificado-em: 2026-12-25
+revisar-em: 2027-02-15
 relacionadas: df-001; df-005
-linha-do-tempo: 3 de agosto de 2026: NF-e, NFC-e, CT-e e outros | 1º de outubro de 2026: NFS-e dos serviços do ISS da alínea d | 1º de dezembro de 2026: NF-e do não contribuinte do ICMS | 1º de janeiro de 2027: NFS-e das alíneas e a h, NFGas, NFAg e Duimp | 1º de março de 2027: NFS-e de plataformas digitais e dos subitens 1.03, 1.05, 1.09 e 16.01, BP-e semiurbano, metropolitano e aéreo e NF-e ABI
+linha-do-tempo: 3 de agosto de 2026: NF-e, NFC-e, CT-e e outros | 1º de outubro de 2026: serviços em geral sujeitos ao ISS | 1º de dezembro de 2026: NF-e do não contribuinte do ICMS | 1º de janeiro de 2027: demais serviços, gás canalizado, água e importação | 1º de março de 2027: locações, condomínios, bens imateriais, plataformas digitais, imóveis e Simples Nacional fora do regime regular
 ---
 id: df-003
 pergunta: O que é o CST-IBS/CBS?
