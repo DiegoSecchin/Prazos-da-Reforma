@@ -1,0 +1,37 @@
+/* Base das páginas próprias do portal, com o HTML pronto e sem a casca da página inicial:
+   split payment, obrigações acessórias, contencioso e contador de prazos.
+   Repete, já resolvidos, os estilos gerais da casca, para estas páginas ficarem iguais às outras.
+   Carregar depois de /assets/cores.css. Nenhuma cor nova. */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  /* usadas pela janela de busca (/cronos/busca.js) */
+  --bg2:var(--pr-cab);--bg3:var(--pr-cab);--tx:var(--pr-cab-texto);--tx2:var(--pr-cab-suave);--tx3:var(--pr-suave);
+  --bd:color-mix(in srgb,var(--pr-borda) 16%,transparent);--bd2:color-mix(in srgb,var(--pr-borda) 30%,transparent);
+  --gold:var(--pr-escuro-destaque);--r:0;--rl:0;
+  --font-body:var(--pr-fonte-texto);--font-mono:var(--pr-fonte-mono);
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--pr-fonte-texto);font-size:16px;line-height:1.5;letter-spacing:.01em;color:var(--pr-texto);min-height:100vh}
+::selection{background:color-mix(in srgb,var(--pr-alerta) 32%,transparent);color:var(--pr-cab-texto)}
+.wrap{max-width:1120px;margin:20px auto 0;padding:0 24px 56px}
+.skip-link{position:absolute;left:-9999px;top:0;z-index:2000;background:var(--pr-cab);color:var(--pr-cab-texto);padding:.6rem 1.1rem;border-radius:0 0 8px 0;font-family:var(--pr-fonte-texto);font-size:14px;font-weight:600;text-decoration:none}
+.skip-link:focus{left:0;outline:3px solid var(--pr-foco-realce);outline-offset:0}
+
+a{color:var(--pr-link)}
+a:not([class]){color:var(--pr-link)!important;text-decoration:underline!important;text-underline-offset:.15em}
+a:not([class]):visited{color:var(--pr-link-visitado)!important}
+a:not([class]):hover{color:var(--pr-link-hover)!important;text-decoration-thickness:2px!important}
+a:focus,button:focus,input:focus{outline:3px solid var(--pr-foco-realce)!important;outline-offset:0!important;box-shadow:0 -2px var(--pr-foco-realce),0 4px #0b0c0c!important}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--pr-foco)!important;outline-offset:2px!important}
+
+/* Resposta direta dentro da janela de busca */
+.site-search-result-title{display:block;font-size:13px;font-weight:700;line-height:1.25;color:var(--pr-link)!important;text-decoration:underline!important}
+.site-search-result-meta{display:block;margin-top:.2rem;font-family:var(--pr-fonte-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--pr-suave)!important;opacity:.9}
+.site-search-result-desc{display:block;margin-top:.25rem;font-size:12px;line-height:1.42;color:var(--pr-suave)!important}
+.site-search-empty{padding:.75rem .92rem;font-size:12px;color:var(--pr-suave)!important;font-family:var(--pr-fonte-texto)}
+.site-search-direct{display:flex;flex-direction:column;gap:.3rem;border-bottom:1px solid color-mix(in srgb,var(--pr-selo-fundo) 12%,transparent)}
+.site-search-rel{display:block;text-align:left;border:0;background:transparent;font-family:var(--pr-fonte-texto);cursor:pointer;padding:.1rem 0}
+.site-search-direct a:focus-visible,.site-search-rel:focus-visible{outline:2px solid var(--pr-link);outline-offset:-2px}
+
+@media(max-width:700px){.wrap{padding:0 16px 40px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

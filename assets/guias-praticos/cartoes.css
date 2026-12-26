@@ -45,8 +45,8 @@
 
 /* Conteúdo dos cartões */
 .gc-cartao .gc-rotulo{display:block;margin:0 0 .5rem;font:700 .78rem/1.2 var(--gc-ui);letter-spacing:.05em;text-transform:uppercase;color:var(--gc-suave)}
-.gc-cartao h2,.gc-cartao h3{font-family:var(--gc-serifa);color:var(--gc-marinho);letter-spacing:-.01em;text-wrap:balance;margin:0 0 .6rem}
-.gc-cartao h2{font-size:clamp(1.6rem,5.2vw,2.3rem);line-height:1.12;font-weight:600}
+.gc-cartao h1,.gc-cartao h2,.gc-cartao h3{font-family:var(--gc-serifa);color:var(--gc-marinho);letter-spacing:-.01em;text-wrap:balance;margin:0 0 .6rem}
+.gc-cartao h1,.gc-cartao h2{font-size:clamp(1.6rem,5.2vw,2.3rem);line-height:1.12;font-weight:600}
 .gc-cartao h3{font-size:clamp(1.3rem,4.4vw,1.75rem);line-height:1.18;font-weight:600}
 .gc-cartao .gd-money{color:var(--gc-terracota)}
 .gc-cartao p{margin:.2rem 0 .8rem;line-height:1.55;font-size:1.02rem}
@@ -72,7 +72,7 @@
 @media (max-width:640px){
   .gc-capa-img{aspect-ratio:16/6}
   .gc-cartao{padding:1.05rem 1rem}
-  .gc-cartao h2{font-size:1.55rem}
+  .gc-cartao h1,.gc-cartao h2{font-size:1.55rem}
   .gc-tabela thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   .gc-tabela,.gc-tabela tbody,.gc-tabela tr,.gc-tabela td{display:block;width:100%}
   .gc-tabela tr{padding:.55rem 0;border-bottom:1px solid var(--gc-linha)}

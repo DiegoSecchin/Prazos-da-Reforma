@@ -1,20 +1,22 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://prazosdareforma.com.br/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://prazosdareforma.com.br/radar-da-reforma/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://prazosdareforma.com.br/contador-de-prazos/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://prazosdareforma.com.br/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://prazosdareforma.com.br/reforma-tributaria-adiada/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://prazosdareforma.com.br/radar-da-reforma/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://prazosdareforma.com.br/contador-de-prazos/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://prazosdareforma.com.br/projetos-de-lei/</loc><lastmod>2026-07-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://prazosdareforma.com.br/delegacoes-normativas/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://prazosdareforma.com.br/atualizacoes/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://prazosdareforma.com.br/documentos-fiscais/</loc><lastmod>2026-07-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://prazosdareforma.com.br/documentos-fiscais/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://prazosdareforma.com.br/documentos-fiscais/erros-nfs-e/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://prazosdareforma.com.br/cgibs/</loc><lastmod>2026-07-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://prazosdareforma.com.br/contencioso-tributario/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://prazosdareforma.com.br/inovacoes-normativas/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://prazosdareforma.com.br/contencioso-tributario/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://prazosdareforma.com.br/inovacoes-normativas/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://prazosdareforma.com.br/glossario/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://prazosdareforma.com.br/guias-praticos/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://prazosdareforma.com.br/guias-praticos/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://prazosdareforma.com.br/tabelas-fiscais/</loc><lastmod>2026-07-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://prazosdareforma.com.br/repasses-fundos-transferencias/</loc><lastmod>2026-07-17</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prazosdareforma.com.br/imoveis/</loc><lastmod>2026-07-17</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prazosdareforma.com.br/imoveis/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prazosdareforma.com.br/guias-praticos/fcbf-relatorio/</loc><lastmod>2026-07-17</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://prazosdareforma.com.br/guias-praticos/elisao-e-evasao/</loc><lastmod>2026-07-17</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://prazosdareforma.com.br/guias-praticos/compras-governamentais/</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -22,10 +24,10 @@
 <url><loc>https://prazosdareforma.com.br/area-educacional/maquina-do-ibs-tres-mapas/</loc><lastmod>2026-11-30</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
 <url><loc>https://prazosdareforma.com.br/area-educacional/lc-227-arts-25-a-53/</loc><lastmod>2026-11-30</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>  <url><loc>https://prazosdareforma.com.br/area-educacional/acervo-ibs-cbs/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://prazosdareforma.com.br/area-educacional/lc-236-ctn/</loc><lastmod>2026-11-21</lastmod></url>
-<url><loc>https://prazosdareforma.com.br/guias-praticos/obrigacoes-acessorias/</loc><lastmod>2026-10-03</lastmod></url>
+<url><loc>https://prazosdareforma.com.br/guias-praticos/obrigacoes-acessorias/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://prazosdareforma.com.br/area-educacional/</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prazosdareforma.com.br/area-educacional/curso-em-video-reforma-tributaria/</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://prazosdareforma.com.br/guias-praticos/split-payment/</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://prazosdareforma.com.br/guias-praticos/split-payment/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://prazosdareforma.com.br/guias-praticos/regulamentos-cbs-ibs-versao-2/</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://prazosdareforma.com.br/guias-praticos/regulamentos-cbs-ibs-versao-2/leitura-completa/</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://prazosdareforma.com.br/guias-praticos/cnpj-pessoa-fisica/</loc><lastmod>2026-12-21</lastmod></url>

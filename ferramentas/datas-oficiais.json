@@ -1,0 +1,237 @@
+{
+  "leia-me": "Datas fixadas em ato oficial. conferir_site.py compara estas datas com os guias, o Contador, busca-respostas e as páginas vigiadas. Quando um ato mudar uma data, troque primeiro aqui e depois no site. Datas em AAAA-MM-DD. 'contador' lista os números (id) dos prazos em contador-de-prazos/prazos.js. 'guias' traz a expressão que identifica a linha no quadro de prazos e quantas linhas devem existir. 'respostas' lista os itens de busca-respostas/fonte que precisam citar a data. Em 'trechos-vencidos', 'exceto-em' libera o trecho dentro de um vetor que guarda registro do dia, como as notícias.",
+  "obrigacoes": [
+    {
+      "id": "cobranca-cbs",
+      "nome": "Início da cobrança da CBS e fim do PIS, da Cofins e do IOF sobre seguros",
+      "data": "2027-03-01",
+      "base": "Acordo homologado em 21/12/2026 nas ADIs 8053 e 8071; comunicado conjunto RFB/CGIBS de 23/12/2026",
+      "fonte": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+      "contador": [21, 22],
+      "guias": {"linha": "CBS plena|Extin[çc]ão (de )?PIS/Cofins", "quantas": 6},
+      "respostas": ["vig-002", "vig-007", "vig-008", "cbs-002", "dia-05", "dia-06", "sp-002"],
+      "paginas": ["reforma-tributaria-adiada/index.html"]
+    },
+    {
+      "id": "aliquotas-ibs",
+      "nome": "Início das alíquotas do IBS de 2027 e 2028",
+      "data": "2027-03-01",
+      "base": "ADCT, art. 127; acordo homologado em 21/12/2026 nas ADIs 8053 e 8071",
+      "fonte": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+      "contador": [2108],
+      "respostas": ["vig-001", "ibs-003"]
+    },
+    {
+      "id": "imposto-seletivo",
+      "nome": "Início da cobrança do Imposto Seletivo",
+      "data": "2027-03-01",
+      "base": "Acordo homologado em 21/12/2026 nas ADIs 8053 e 8071; comunicado conjunto RFB/CGIBS de 23/12/2026",
+      "fonte": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+      "contador": [23],
+      "guias": {"linha": "Início da cobrança do IS|incidência cumulativa IS|Início do IS", "quantas": 3},
+      "respostas": ["is-002", "is-003", "dia-14", "dia-15"]
+    },
+    {
+      "id": "ipi-zero",
+      "nome": "IPI reduzido a zero, com as exceções da Zona Franca de Manaus",
+      "data": "2027-03-01",
+      "base": "ADCT, art. 126, III; acordo homologado em 21/12/2026 nas ADIs 8053 e 8071",
+      "fonte": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+      "contador": [24],
+      "respostas": ["dia-26"]
+    },
+    {
+      "id": "saldo-pis-cofins",
+      "nome": "Última competência do saldo de PIS e Cofins na EFD-Contribuições",
+      "data": "2027-02-28",
+      "base": "LC 214/2025, art. 378; comunicado conjunto RFB/CGIBS de 23/12/2026",
+      "fonte": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+      "guias": {"linha": "Escrituração do saldo na EFD", "quantas": 1}
+    },
+    {
+      "id": "nfse-alinea-d",
+      "nome": "NFS-e com IBS e CBS: serviços do ISS fora das alíneas a, b e c",
+      "data": "2026-10-01",
+      "base": "Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, III, d",
+      "fonte": "https://www.cgibs.gov.br/upload/arquivos/202607/31091735-20260730-16h30-ato-conjunto-rfb-cgibs-na-c2-ba-4-260731-090909.pdf",
+      "contador": [1302],
+      "guias": {"linha": "^NFS-e: serviços do ISS", "quantas": 2}
+    },
+    {
+      "id": "nfse-alinea-h",
+      "nome": "NFS-e com IBS e CBS: demais fornecimentos de serviços",
+      "data": "2027-01-01",
+      "base": "Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, III, h, com a redação do Ato Conjunto nº 7/2026",
+      "fonte": "https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf",
+      "contador": [1312],
+      "guias": {"linha": "^NFS-e: demais fornecimentos", "quantas": 2}
+    },
+    {
+      "id": "nfse-alineas-abc",
+      "nome": "NFS-e com IBS e CBS: plataformas digitais e subitens 1.03, 1.05, 1.09 e 16.01",
+      "data": "2027-03-01",
+      "base": "Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, III, a, b e c, com a redação do Ato Conjunto nº 7/2026",
+      "fonte": "https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf",
+      "contador": [1314],
+      "guias": {"linha": "^NFS-e: plataformas digitais", "quantas": 2},
+      "respostas": ["df-002"]
+    },
+    {
+      "id": "nfse-alineas-efg",
+      "nome": "NFS-e com IBS e CBS: bens imateriais, condomínios e locações",
+      "data": "2027-03-01",
+      "base": "Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, III, e, f e g, com a redação do Ato Conjunto nº 27/2026",
+      "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf",
+      "contador": [1321],
+      "guias": {"linha": "^NFS-e: bens imateriais|^NFS-e obrigatória para locação", "quantas": 3},
+      "paginas": ["reforma-tributaria-adiada/index.html", "documentos-fiscais/erros-nfs-e/index.html"]
+    },
+    {
+      "id": "nfse-nao-rejeicao",
+      "nome": "NFS-e nacional: último dia sem recusa pela falta dos campos de IBS e CBS",
+      "data": "2026-12-31",
+      "base": "SE/CGNFS-e, orientação de 07/08/2026, item 3; Guia do Emissor Público Nacional Web, versão 1.5, item 4.1.1",
+      "fonte": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual",
+      "contador": [1320],
+      "guias": {"linha": "não rejeição", "quantas": 2},
+      "respostas": ["pz-002"],
+      "paginas": ["documentos-fiscais/erros-nfs-e/index.html"]
+    },
+    {
+      "id": "simples-documentos",
+      "nome": "Documentos fiscais com IBS e CBS no Simples Nacional fora do regime regular",
+      "data": "2027-03-01",
+      "base": "Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, § 1º, com a redação do Ato Conjunto nº 27/2026",
+      "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf",
+      "contador": [1317],
+      "guias": {"linha": "Simples( Nacional)?/MEI|IBS/CBS para o Simples Nacional", "quantas": 5},
+      "respostas": ["df-001", "df-002"],
+      "paginas": ["reforma-tributaria-adiada/index.html", "documentos-fiscais/erros-nfs-e/index.html"]
+    },
+    {
+      "id": "simples-emissor-nacional",
+      "nome": "NFS-e pelo emissor nacional obrigatória para ME e EPP do Simples Nacional",
+      "data": "2026-11-01",
+      "base": "Resolução CGSN nº 191/2026",
+      "fonte": "https://www.gov.br/nfse/pt-br/noticias/nfs-e-informa-diretrizes-sobre-a-obrigatoriedade-da-emissao-da-nfs-e-nacional-para-optantes-do-simples-nacional",
+      "contador": [1501],
+      "guias": {"linha": "^NFS-e nacional obrigatória para ME/EPP", "quantas": 1},
+      "paginas": ["documentos-fiscais/erros-nfs-e/index.html"]
+    },
+    {
+      "id": "nfe-abi",
+      "nome": "NF-e ABI, na alienação de imóveis",
+      "data": "2027-03-01",
+      "base": "Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, XVIII, com a redação do Ato Conjunto nº 7/2026",
+      "fonte": "https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf",
+      "contador": [1316],
+      "guias": {"linha": "^NF-e ABI", "quantas": 1}
+    },
+    {
+      "id": "dere-tabelas",
+      "nome": "DeRE: recepção dos eventos de tabela D-1001 e D-1011",
+      "data": "2026-10-01",
+      "base": "Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, XVII",
+      "fonte": "https://www.cgibs.gov.br/upload/arquivos/202607/31091735-20260730-16h30-ato-conjunto-rfb-cgibs-na-c2-ba-4-260731-090909.pdf",
+      "contador": [1310],
+      "guias": {"linha": "^DeRE: abertura", "quantas": 1}
+    },
+    {
+      "id": "dere-mensal",
+      "nome": "DeRE: primeira entrega mensal, referente a novembro de 2026",
+      "data": "2026-12-15",
+      "base": "Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, XVII, b, e § 5º, com a redação do Ato Conjunto nº 7/2026",
+      "fonte": "https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf",
+      "contador": [1303],
+      "guias": {"linha": "^DeRE: primeira entrega mensal", "quantas": 2}
+    },
+    {
+      "id": "dere-transacionais",
+      "nome": "DeRE: início dos eventos periódicos transacionais",
+      "data": "2027-01-01",
+      "base": "Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, XVII, d, com a redação do Ato Conjunto nº 7/2026",
+      "fonte": "https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf",
+      "contador": [1305, 2124],
+      "guias": {"linha": "^DeRE: início dos eventos periódicos transacionais", "quantas": 1}
+    },
+    {
+      "id": "dere-d1121-d2102",
+      "nome": "DeRE: primeira entrega dos eventos D-1121 e D-2102, referente a janeiro de 2027",
+      "data": "2027-02-15",
+      "base": "Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, XVII, c, e § 5º, com a redação do Ato Conjunto nº 7/2026",
+      "fonte": "https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf",
+      "contador": [1318],
+      "guias": {"linha": "^DeRE: primeira entrega dos eventos D-1121", "quantas": 1}
+    }
+  ],
+  "paginas-vigiadas": {
+    "leia-me": "Nestas páginas, toda data a partir de 01/10/2026 precisa estar em 'obrigacoes' ou na lista abaixo, com o motivo.",
+    "reforma-tributaria-adiada/index.html": {
+      "2026-10-15": "início dos testes de integração do split payment",
+      "2026-12-21": "homologação do acordo no STF e início da votação virtual",
+      "2026-12-23": "comunicado conjunto RFB/CGIBS",
+      "2027-01-01": "data anterior ao adiamento e início do destaque com 10,4% e 0,1%"
+    },
+    "documentos-fiscais/erros-nfs-e/index.html": {
+      "2026-10-19": "comunicado da Prefeitura de São Paulo",
+      "2026-10-29": "orientação do portal da NFS-e",
+      "2026-10-31": "último dia do Simples no sistema da Prefeitura de São Paulo",
+      "2026-12-23": "emissor web com os códigos do item 99",
+      "2027-01-01": "início da conferência do preenchimento pelo sistema nacional"
+    }
+  },
+  "trechos-vencidos": [
+    "\"NF-e (Simples Nacional/MEI)\",\"01/01/2027\"",
+    "\"Extinção PIS/Cofins; CBS plena\",\"01/01/2027\"",
+    "\"CBS plena; extinção PIS/Cofins\",\"01/01/2027\"",
+    "\"CBS plena; extinção de PIS/Cofins\",\"01/01/2027\"",
+    "\"Extinção de PIS/Cofins\",\"01/01/2027\"",
+    "\"Destaque pleno de IBS/CBS; CBS plena\",\"01/01/2027\"",
+    "\"Campos IBS/CBS na NF-e (Simples/MEI)\",\"01/01/2027\"",
+    "\"Campos IBS/CBS (CRT=1/2/4, Simples/MEI)\",\"01/01/2027\"",
+    "\"Início da cobrança do IS\",\"01/01/2027\"",
+    "\"Fim da incidência cumulativa IS × IPI\",\"01/01/2027\"",
+    "\"Início do IS sobre bebidas açucaradas/alcoólicas\",\"01/01/2027\"",
+    "\"NFS-e: marco de IBS/CBS para o Simples Nacional\",\"01/01/2027\"",
+    "\"NFS-e: plataformas e demais hipóteses legais\",\"01/12/2026\"",
+    "\"DeRE: entrega mensal da competência outubro\",\"15/11/2026\"",
+    "\"Escrituração do saldo na EFD-Contribuições\",\"até 31/12/2026\"",
+    "A partir de 2027, recolha o saldo devedor até o último dia útil",
+    "aplica-se plenamente a partir de 2027.",
+    "Simples/MEI 01/01/2027",
+    "Simples/MEI 04/01/2027",
+    "tem etapas em 01/10/2026, 01/12/2026 e 01/01/2027",
+    {"texto": "as demais hipóteses das alíneas e a h seguem em 01/12/2026", "exceto-em": "RADAR_DATA", "motivo": "Registro das notícias de 01/10/2026 (radar-049 e radar-050), anteriores ao Ato Conjunto nº 7"},
+    {"texto": "aplica-se o marco de 01/01/2027, nos termos do § 1º", "exceto-em": "RADAR_DATA", "motivo": "Registro das notícias de 01/10/2026 (radar-049 e radar-050), anteriores ao Ato Conjunto nº 7"},
+    "é diferente do marco de IBS/CBS em 01/01/2027",
+    "A partir de 1º/01/2027 · em 2026, identificação e preparação",
+    "a partir de 1º/01/2027 o IS e o IPI não incidem cumulativamente",
+    "Apure e escriture (a partir de 2027)",
+    "Apure o IS por competência a partir de 1º/01/2027",
+    "nos prazos que o regulamento fixar, a partir de 1º/01/2027",
+    "CBS plena em 2027 · IBS de 2029 a 2032",
+    "em 2027 a CBS é plena e o PIS/Cofins se extingue",
+    "Extinção de PIS/Cofins em 1º/01/2027",
+    "Concilie e regularize até 31/12/2026",
+    "consolidando o saldo final na última competência (dezembro de 2026)",
+    "Conciliar e regularizar na EFD-Contribuições até 31/12/2026",
+    "efeito pleno na carga a partir de 2027",
+    "bebidas açucaradas e alcoólicas têm IS a partir de 2027",
+    {"texto": "A primeira entrega mensal, referente a outubro, vence em 15/11/2026", "exceto-em": "RADAR_DATA", "motivo": "Registro das notícias de 01/10/2026 (radar-049 e radar-050), anteriores ao Ato Conjunto nº 7"},
+    "Enviar a competência de outubro",
+    "A primeira competência é outubro de 2026, com prazo em 15/11/2026",
+    "1º/1/2027: início dos efeitos práticos da CBS e dos redutores imobiliários",
+    "NF-ABI no cronograma divulgado para 2026",
+    "o cronograma oficial indicou 1º/12/2026 para alienação de bens imóveis",
+    "aplicáveis ao Simples produzem efeitos a partir de <strong>01/01/2027</strong>",
+    "<td>15/11/2026</td><td>Eventos periódicos mensais da DeRE</td>",
+    "<td>01/01/2027</td><td>Simples Nacional, operações monofásicas e Duimp</td>",
+    "O ato de prorrogação não foi localizado",
+    "referendo no Plenário em sessão virtual de 21 a 22/12/2026",
+    "O Plenário analisa a homologação em sessão virtual extraordinária de 21 a 22/12/2026",
+    "das 18h de 21 de dezembro às 18h de 22 de dezembro de 2026",
+    "Acordo homologado; referendo do Plenário até 22/12",
+    "O ano de 2028 aparece como cenário anunciado para o uso obrigatório",
+    "Etapa 1 no 2º semestre de 2027"
+  ]
+}

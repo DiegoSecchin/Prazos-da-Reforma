@@ -18,18 +18,18 @@ relacionadas: sp-002; sp-004; sp-005
 ---
 id: sp-002
 pergunta: Quando o split payment passa a ser obrigatório?
-variacoes: Quando começa o split payment? | Quando o split payment vira obrigatório? | Qual a data do split payment? | O split payment já é obrigatório? | Quando entra em vigor o split payment? | Split payment 2028
-palavras-chave: split payment; obrigatório; obrigatoriedade; data; 2028; b2b; ato conjunto; gradual
+variacoes: Quando começa o split payment? | Quando o split payment vira obrigatório? | Qual a data do split payment? | O split payment já é obrigatório? | Quando entra em vigor o split payment? | Split payment 2028 | O split payment foi adiado? | O split payment foi adiado para 2028?
+palavras-chave: split payment; obrigatório; obrigatoriedade; data; 2028; b2b; ato conjunto; gradual; adiado; adiamento
 siglas: CGIBS; RFB
 categoria: split-payment
 tema: split payment
-resposta-curta: Ainda não há data normativa definitiva. A implantação é gradual e depende de ato conjunto do CGIBS e da Receita Federal. O ano de 2028 aparece como cenário anunciado para o uso obrigatório entre empresas, sem valor de prazo normativo, e em 2026 os campos técnicos do split não são exigidos em produção.
-base-legal: LC 214/2025, arts. 31 a 35
+resposta-curta: Ainda não há data fixada em norma. A implantação é gradual e depende de ato conjunto do CGIBS e da Receita Federal. O ano de 2028 foi anunciado para o uso obrigatório entre empresas, sem valor de prazo normativo. O adiamento da cobrança de IBS e CBS para 1º de março de 2027 não criou data para o split payment.
+base-legal: LC 214/2025, arts. 31 a 35; comunicado conjunto RFB/CGIBS de 23/12/2026
 pagina: /guias-praticos/split-payment/
 ancora: confirmado
 estado: pendente
-verificado-em: 2026-11-17
-revisar-em: 2026-12-23
+verificado-em: 2026-12-25
+revisar-em: 2027-01-31
 relacionadas: sp-001; sp-003
 ---
 id: sp-003
@@ -39,14 +39,14 @@ palavras-chave: split payment; testes; integração; psp; 15 de outubro; 13 de n
 siglas: PSP; RFB; CGIBS
 categoria: split-payment
 tema: split payment
-resposta-curta: Os testes de integração da Plataforma Pública do Split Payment começaram em 15 de outubro de 2026, em ambiente controlado e sem efeito sobre transações reais. Os formulários ficaram disponíveis em 13 de novembro, e os demais prestadores de serviços de pagamento podem pedir participação diretamente a partir de 16 de novembro de 2026.
+resposta-curta: Os testes de integração da Plataforma Pública do Split Payment começaram em 15 de outubro de 2026, em ambiente controlado e sem efeito sobre transações reais. Os formulários ficaram disponíveis em 13 de novembro, e os demais prestadores de serviços de pagamento podem pedir participação diretamente desde 16 de novembro de 2026.
 resposta-completa: O calendário é técnico e não estabelece o início da obrigatoriedade geral do split payment.
 base-legal: Receita Federal, comunicado de 30/09/2026
 pagina: /guias-praticos/split-payment/
 ancora: testes-integracao
 estado: confirmado
-verificado-em: 2026-11-17
-revisar-em: 2026-12-23
+verificado-em: 2026-12-25
+revisar-em: 2027-01-31
 relacionadas: sp-002; sp-001
 linha-do-tempo: 2 de outubro de 2026: indicação das associações para a primeira fase | 15 de outubro de 2026: início dos testes | 13 de novembro de 2026: formulários e orientações | 16 de novembro de 2026: solicitação direta dos demais PSPs
 ---

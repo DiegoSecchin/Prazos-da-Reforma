@@ -199,7 +199,7 @@ function ligarResposta(){
   if(ler)ler.addEventListener('click',function(e){
     var it=respostaAtual;
     if(!it)return;
-    if(/^\/(imoveis|guias-praticos\/cnpj-tecnico)/.test(it.pagina)){fechar();return;} /* abrem por link comum */
+    if(/^\/(imoveis|reforma-tributaria-adiada|guias-praticos\/cnpj-tecnico)/.test(it.pagina)||(PAGINA_PROPRIA.test(it.pagina)&&limpo(it.pagina)!==limpo(location.pathname))){fechar();return;} /* abrem por link comum */
     e.preventDefault();
     var d=window.PrazoRespostas.destino(it);
     irPara({rota:d.rota,ancora:d.slug?'gloss:'+d.slug:it.ancora,titulo:it.pergunta});
@@ -384,6 +384,18 @@ function tentar(fn,vezes,intervalo){
     if(++n<(vezes||25))setTimeout(passo,intervalo||120);
   })();
 }
+/* Páginas com HTML próprio, sem a casca da página inicial. */
+var PAGINA_PROPRIA=/^\/(?:contador-de-prazos|contencioso-tributario|guias-praticos\/(?:split-payment|obrigacoes-acessorias))(?:[\/?#]|$)/;
+function limpo(rota){return String(rota||'').split(/[?#]/)[0].replace(/\/+$/,'')||'/';}
+/* Endereço completo, já com o trecho, quando o resultado não pode ser aberto dentro da página atual. */
+function enderecoDireto(item){
+  var r=String(item.rota||''),a=String(item.ancora||''),p=limpo(r);
+  if(r.charAt(0)!=='/'||r.charAt(1)==='/'||p===limpo(location.pathname))return '';
+  if(typeof window.routeOpenTarget==='function'&&!PAGINA_PROPRIA.test(r))return ''; /* a casca abre a seção */
+  if(a.indexOf('gloss:')===0)return '/glossario/?termo='+encodeURIComponent(a.slice(6));
+  if(a.indexOf(':')>=0)a='';
+  return (p==='/'?'/':p+'/')+(a?'#'+a:'');
+}
 function ativarSecao(rota){
   try{
     /* Mesma abertura da busca do topo: guia pelo endereço do guia, seção pela rota da seção. */
@@ -456,7 +468,11 @@ function irPara(item){
   fechar();
   /* Páginas da área educacional abrem por navegação normal. */
   if(item.externo&&String(item.rota||'').charAt(0)==='/'&&String(item.rota).charAt(1)!=='/'){location.href=item.rota;return;}
+  var direto=enderecoDireto(item);
+  if(direto){location.href=direto;return;}
   var a=String(item.ancora||'');
+  /* Página própria já aberta: o trecho que ainda não está na tela (prazo passado, cartão de guia) é mostrado pela âncora. */
+  if(a&&a.indexOf(':')<0&&PAGINA_PROPRIA.test(location.pathname)&&!document.getElementById(a)){location.hash='#'+a;return;}
   var rota=ativarSecao(item.rota);
   if(a.indexOf('gloss:')===0){
     var slug=a.slice(6);
