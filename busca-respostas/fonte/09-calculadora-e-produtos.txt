@@ -2071,7 +2071,7 @@ palavras-chave: embarcacao ou aeronave; barco; lancha; jet ski; aviao; helicopte
 siglas: IBS; CBS
 categoria: calculadora-e-produtos
 tema: Embarcação ou aeronave
-resposta-curta: Para uma operação de R$ 1.000,00 em março de 2027, CBS e IBS somam R$ 105,00 neste enquadramento. Usei a tributação integral. Não inclui Imposto Seletivo.
+resposta-curta: Para uma operação de R$ 1.000,00 em março de 2027, CBS e IBS somam R$ 105,00 neste enquadramento. Usei a tributação integral. A calculadora apura apenas IBS e CBS. Se houver Imposto Seletivo, inclua-o na base informada.
 resposta-completa: No ano-teste de 2026, para os mesmos R$ 1.000,00, CBS e IBS somam R$ 10,00 neste enquadramento. O valor muda conforme o preço, a data, quem vende, quem compra e o destino: exportação tem imunidade, venda para o poder público pode ter regra própria e produtor rural não contribuinte pode não pagar. Na calculadora, a pessoa pode trocar valor e data sem saber NCM, NBS ou cClassTrib. As tabelas e regras vêm da base V0074 da Calculadora de Tributos da Receita Federal.
 base-legal: LC 214/2025 CF, art. 153, § 6º, IV.
 pagina: /calculadora-ibs-cbs
@@ -4591,12 +4591,12 @@ palavras-chave: regime permanente; regime permanente; sistema definitivo; reform
 siglas: IBS; CBS
 categoria: calculadora-e-produtos
 tema: Regime permanente
-resposta-curta: É o sistema que vale a partir de 2033, quando ICMS, ISS, IPI, PIS e Cofins já terão sido substituídos pelo IBS e pela CBS, com o Imposto Seletivo ao lado.
+resposta-curta: Em 2033, o IBS substitui integralmente o ICMS e o ISS. PIS e Cofins dão lugar à CBS antes disso. A redução do IPI a zero tem exceções.
 base-legal: EC 132/2023, regime permanente a partir de 2033
 pagina: /calculadora-ibs-cbs
 ancora: conteudo
 estado: confirmado
-verificado-em: 2026-12-21
+verificado-em: 2026-12-26
 revisar-em: 2027-03-01
 ---
 id: calc-exp-32-credito-acumulado
@@ -5176,12 +5176,12 @@ palavras-chave: marco de 2027; imposto novo em 2027; reforma tributária; ibs; c
 siglas: IBS; CBS
 categoria: calculadora-e-produtos
 tema: Março de 2027
-resposta-curta: De março de 2027 em diante, os dados atuais usam CBS de 10,4%, IBS estadual de 0,05% e IBS municipal de 0,05%. Para R$ 1.000,00 na tributação integral, são R$ 105,00.
+resposta-curta: Em março de 2027, na regra geral, a CBS é de 10,4% e o IBS soma 0,05% estadual e 0,05% municipal. Sobre uma base de R$ 1.000,00, o total é R$ 105,00. A calculadora apura apenas IBS e CBS. Se houver Imposto Seletivo, inclua-o na base informada.
 base-legal: EC 132/2023, ADCT, transição; LC 214/2025
 pagina: /calculadora-ibs-cbs
 ancora: conteudo
 estado: confirmado
-verificado-em: 2026-12-21
+verificado-em: 2026-12-26
 revisar-em: 2027-03-01
 ---
 id: calc-exp-79-ano-de-2028

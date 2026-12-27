@@ -79,7 +79,7 @@ var V17_ICO={
   data:'<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17"/><path d="M8 3v4M16 3v4"/></svg>'
 };
 function v17Urgencia(diff){
-  if(diff===0)return{k:'hoje',t:'Vence hoje'};
+  if(diff===0)return{k:'hoje',t:'Hoje'};
   if(diff<=30)return{k:'urg',t:'Urgente · até 30 dias'};
   if(diff<=90)return{k:'warn',t:'Atenção · até 90 dias'};
   return{k:'far',t:'Mais adiante'};
@@ -102,8 +102,8 @@ function v17Mes(d){var t=d.toLocaleDateString('pt-BR',{month:'long',year:'numeri
 function v17Num(n){return String(n).split('').map(function(c){return '<span class="v17-dig">'+c+'</span>';}).join('');}
 function v17Frase(m,cd,diff){
   var hm=cd.h+(cd.h===1?' hora':' horas')+' e '+cd.m+(cd.m===1?' minuto':' minutos');
-  if(diff===0)return 'O prazo '+m.ident+' vence hoje, '+fmtDate(m.date)+'. Faltam '+hm+' para o fim do dia.';
-  return 'Faltam '+cd.d+(cd.d===1?' dia, ':' dias, ')+hm+' para o prazo '+m.ident+', em '+fmtDate(m.date)+'.';
+  if(diff===0)return m.ident+' tem data de hoje, '+fmtDate(m.date)+'. Faltam '+hm+' para o fim do dia.';
+  return 'Faltam '+cd.d+(cd.d===1?' dia, ':' dias, ')+hm+' para o fim do dia de '+m.ident+', em '+fmtDate(m.date)+'.';
 }
 /* Leva ao cartão do prazo na lista ("+1 prazo nesta data"). */
 function v17IrPara(ev,id){
@@ -149,7 +149,7 @@ function renderHero(){
   var html=''+
     '<article class="v17-cd-card v17-u-'+v17Urgencia(diff).k+'" aria-labelledby="v17-cd-ident">'+
       '<div class="v17-cd-topo">'+
-        '<span class="v17-cd-eyebrow">Próximo prazo a vencer</span>'+v17Cat(CAT[next.cat])+
+        '<span class="v17-cd-eyebrow">Próxima data do calendário</span>'+v17Cat(CAT[next.cat])+
       '</div>'+
       '<div class="v17-cd-selos">'+v17Chip(diff)+'</div>'+
       '<div class="v17-cd-linha">'+
@@ -201,7 +201,7 @@ function renderList(){
   var list=filterList();
   /* Rodada B: o próximo prazo já está no destaque (hero); não repetir como
      primeiro item da lista de futuros. Só sai da lista nessa posição e
-     nessas abas: dados (105 marcos), métricas, filtros e downloads não
+     nessas abas: dados, métricas, filtros e downloads não
      mudam, e o marco continua nas abas Todos/Passados e acessível por
      link direto (#cdn-…). Se ele for o único item, a lista o mantém. */
   if((st.tab==='proximos'||st.tab==='urgentes')&&list.length>1){

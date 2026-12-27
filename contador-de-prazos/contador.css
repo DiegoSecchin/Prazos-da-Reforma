@@ -202,3 +202,4 @@
 /* Lista escrita no HTML: enquanto o script não a troca, sem as observações e sem os prazos que já passaram. */
 .js #list[data-corte] .card-obs,.js #list-passados{display:none}
 .cd-mini2-n:empty{display:none}
+.cd-nota{font-size:.94rem;line-height:1.5;margin:12px 0 18px}

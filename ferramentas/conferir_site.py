@@ -270,7 +270,7 @@ def conferir_sitemap():
             continue
         tamanho = os.path.getsize(os.path.join(RAIZ, c))
         if tamanho > LIMITE:
-            erro(c, 'HTML com %.2f MB. O limite é 1,8 MB, porque o Google lê até 2 MB por página' % (tamanho / 1e6))
+            erro(c, 'HTML com %.2f MB. O limite é 1,8 MB, margem interna para o limite de leitura do Googlebot por recurso' % (tamanho / 1e6))
         t = ler(c)
         m = re.search(r'(?is)<title>(.*?)</title>', t)
         titulo = visivel(m.group(1)) if m else ''
@@ -286,6 +286,87 @@ def conferir_sitemap():
     return len(enderecos)
 
 
+def conferir_calendario():
+    """Confere consistência editorial e a edição dos arquivos para download."""
+    import datetime
+    import hashlib
+    import zipfile
+    from xml.etree import ElementTree
+
+    fonte = 'contador-de-prazos/prazos.js'
+    itens = lista_prazos.prazos(ler(fonte))
+    por_id = {p['id']: p for p in itens}
+    if len(por_id) != len(itens) or {33, 34}.intersection(por_id):
+        erro(fonte, 'ID repetido ou marco de 2029 já consolidado em 29 ou 30')
+    for k, termos in {
+        21: ['EFD-Contribuições permanece', 'não é prazo geral'],
+        22: ['10,5%', '10,4%', '0,05% estadual', '0,05% municipal'],
+        23: ['IS integra a base de cálculo do IBS e da CBS', '02/02/2027', '01/03/2027'],
+        29: ['90%, 80%, 70% e 60%', 'Senado'],
+        30: ['consumo familiar'],
+        32: ['prazo remanescente', 'demais saldos'],
+    }.items():
+        for termo in termos:
+            if termo not in por_id.get(k, {}).get('obs', ''):
+                erro(fonte, 'rever o marco %d e a regra para "%s"' % (k, termo))
+    pagina = 'contador-de-prazos/index.html'
+    t = ler(pagina)
+    corte = lista_prazos.atual(t)[2]
+    if 'Datas anteriores a ' + '/'.join(reversed(corte.split('-'))) not in t:
+        erro(pagina, 'mostrar o corte de data na lista estática')
+    busca = 'cronos/busca_index.json'
+    marcos = [r for r in json.loads(ler(busca))['itens'] if r['id'].startswith('marco-')]
+    indice = {r['id']: r['conteudo'] for r in marcos}
+    if len(marcos) != len(itens):
+        erro(busca, 'quantidade de marcos diferente do Contador')
+    for p in itens:
+        texto = indice.get('marco-%d' % p['id'], '')
+        if p['ementa'] not in texto or p['obs'] not in texto:
+            erro(busca, 'marco %d diferente do Contador' % p['id'])
+
+    pasta = 'assets/downloads/calendario-prazos-reforma-tributaria'
+    # O resumo identifica o par cadastro/PDF já conferido, sem interpretar o PDF.
+    pdf = pasta + '.pdf'
+    with open(os.path.join(RAIZ, pdf), 'rb') as f:
+        conteudo = f.read()
+    dados = json.dumps(itens, sort_keys=True).encode()
+    if hashlib.sha256(dados + conteudo).hexdigest() != ler('ferramentas/calendario.sha256').strip():
+        erro(pdf, 'rever o PDF com os dados do Contador e atualizar calendario.sha256 após a revisão')
+
+    excel = pasta + '.xlsx'
+    try:
+        with zipfile.ZipFile(os.path.join(RAIZ, excel)) as z:
+            def xml(nome):
+                return ElementTree.fromstring(z.read('xl/' + nome + '.xml'))
+
+            strings = []
+            if 'xl/sharedStrings.xml' in z.namelist():
+                strings = [''.join(s.itertext()) for s in xml('sharedStrings')]
+            def valores(n):
+                resultado = []
+                for linha in xml('worksheets/sheet%d' % n).findall('.//{*}row')[1:]:
+                    celulas = {}
+                    for cel in linha.findall('{*}c'):
+                        valor = cel.findtext('{*}v', '')
+                        if cel.get('t') == 's':
+                            valor = strings[int(valor)]
+                        elif cel.get('t') == 'inlineStr':
+                            valor = ''.join(cel.itertext())
+                        elif cel.get('t') == 'e':
+                            erro(excel, 'erro na aba %d, célula %s' % (n, cel.get('r')))
+                        celulas[cel.get('r').rstrip('0123456789')] = valor
+                    resultado.append((int(float(celulas['A'])), celulas['H'], celulas['I'], celulas['L']))
+                return resultado
+
+            inicio = datetime.date(1899, 12, 30)
+            esperados = sorted(((datetime.date.fromisoformat(p['date']) - inicio).days,
+                                p['ident'], p['ementa'], p['obs']) for p in itens)
+            if sorted(valores(4)) != esperados or sorted(valores(2) + valores(3)) != esperados:
+                erro(excel, 'data, identificação, descrição ou observação diferente do Contador')
+    except (OSError, KeyError, ValueError, IndexError, zipfile.BadZipFile, ElementTree.ParseError) as exc:
+        erro(excel, 'não foi possível conferir as abas: %s' % exc)
+
+
 def main():
     with open(os.path.join(AQUI, 'datas-oficiais.json'), encoding='utf-8') as f:
         oficial = json.load(f)
@@ -296,6 +377,7 @@ def main():
     conferir_datas(oficial, guias)
     copias = conferir_copias(inicial, fora)
     conferir_paginas_proprias(inicial, guias)
+    conferir_calendario()
     paginas = conferir_sitemap()
     if erros:
         print('O site NÃO pode ser publicado assim. Problemas encontrados: %d\n' % len(erros))
