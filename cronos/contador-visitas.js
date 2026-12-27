@@ -298,8 +298,8 @@
         if (!document.body) return;
         /* Pagina que so redireciona nao ganha barra nem rodape. */
         if (document.querySelector('meta[http-equiv="refresh" i]')) return;
-        /* Calculadora: topo enxuto aprovado, sem empilhar barra e rodape unicos. */
-        if (/^\/calculadora-ibs-cbs\//.test(location.pathname)) return;
+        /* Calculadora e paginas de leitura no mesmo modelo: topo enxuto aprovado, sem empilhar barra e rodape unicos. */
+        if (/^\/(calculadora-ibs-cbs|reforma-tributaria-adiada|documentos-fiscais\/erros-nfs-e)(\/|$)/.test(location.pathname)) return;
         if (document.querySelector('.pdr-barra')) return;
 
         var estilo = document.createElement('style');
@@ -314,8 +314,9 @@
           '<div class="pdr-barra-links" role="navigation" aria-label="Seções do site">' + links() + '</div>' +
           '<form role="search"><label><span hidden>Buscar no site</span>' +
           '<input type="search" placeholder="Buscar" autocomplete="off"></label></form>';
-        /* Pagina com busca propria (home/hero): uma busca so, a da pagina. */
-        if (document.getElementById('site-search-input')) {
+        /* Pagina com busca propria (home/hero): uma busca so, a da pagina.
+           Pagina propria com data-busca-janela: o botao Buscar de /cronos/busca.js entra no lugar do campo. */
+        if (document.getElementById('site-search-input') || document.body.hasAttribute('data-busca-janela')) {
           var formBarra = barra.querySelector('form');
           if (formBarra) formBarra.remove();
         }

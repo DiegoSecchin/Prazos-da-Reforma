@@ -1,5 +1,17 @@
 {
  "cobertas": [
+  ["rejeição 1021 NF-e","df-1021"],["1022 NFC-e","df-1022"],
+  ["rejeição 1023","df-1023"],["rejeição 1024","df-1024"],["rejeição 1025 NF-e","df-1025"],
+  ["rejeição: grupo IBSCBS não informado [nItem: 1]","df-1115"],
+  ["rejeição 1085 CT-e","df-1085"],["rejeição 1085 NF-e","df-1085-nfe"],
+  ["rejeição 370 NF3e","df-370"],
+  ["NF-e aceita alíquota de 2026 em janeiro de 2027?","df-aliquotas-teste"],
+  ["quando acaba o IPI","dia-26"],["o que muda para o simples nacional","dia-08"],
+  ["cronograma reforma tributária","pz-005"],["créditos de PIS e Cofins","cbs-006"],
+  ["erro de NFS-e","df-006"],["instruções para correção de erros em NFS-e","df-006"],
+  ["rejeição 1101","df-007"],["rejeição 1170","df-008"],
+  ["rejeição: 1101 – a data de competência do documento fiscal não pode ser superior à data atual","df-009"],
+  ["1101 - a data de competência do documento fiscal não pode ser superior à data atual","df-009"],
   ["quando entra em vigor o IBS","vig-001"],["quando começa a CBS","vig-002"],["qual a alíquota da CBS em 2027","cbs-002"],
   ["o que é split payment","sp-001"],["o que é Imposto Seletivo","is-001"],["quem paga o IBS","ibs-002"],["quando acaba o ICMS","vig-003"],
   ["o que é o Comitê Gestor","cg-001"],["quando o ICMS deixa de existir","vig-003"],["split peyment","sp-001"],["aliquota cbs 2027","cbs-002"],
@@ -22,9 +34,11 @@
   ["quando o pagamento fracionado é obrigatório","sp-002"],["o que são os procedimentos padrão e simplificado do split payment","sp-005"]
  ],
  "sem_cobertura": [
+  "rejeição 1022 CT-e","rejeição 1024 BP-e","1115 NFCom","rejeição 1115 NF3e","erro 1085 BP-e","rejeição 370 CT-e","1021 e 1022",
+  "erro 1170 na NFS-e","rejeição 1101 NF-e","rejeição 9999","erro 1171",
   "o que é o ITBI","qual a alíquota do ICMS","o que é a zona franca de manaus na reforma","quem paga o ITCMD","qual a alíquota da CBS em 2028",
-  "quando acaba o IPI","qual a alíquota do imposto seletivo em 2028","como declarar imposto de renda","quando começa o ITCMD progressivo","o que é o FNDR",
-  "o que é o REF regime especial de fiscalização","quanto é o IOF","o que muda para o simples nacional","quando começa o IBS em 2025","o que é o devedor contumaz"
+  "qual a alíquota do imposto seletivo em 2028","como declarar imposto de renda","quando começa o ITCMD progressivo","o que é o FNDR",
+  "o que é o REF regime especial de fiscalização","quanto é o IOF","quando começa o IBS em 2025","o que é o devedor contumaz"
  ],
  "fora_do_tema": [
   "qual a capital da frança","receita de bolo de cenoura","quanto custa um iphone","previsão do tempo amanhã","quem ganhou a copa do mundo",

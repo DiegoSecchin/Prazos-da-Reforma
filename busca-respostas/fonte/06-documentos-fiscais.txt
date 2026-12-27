@@ -2,7 +2,7 @@
 
 id: df-001
 pergunta: O que muda na nota fiscal com a reforma tributária?
-variacoes: Como fica a NF-e com a reforma? | O que muda na nota fiscal eletrônica com IBS e CBS? | Quais campos novos a nota fiscal passa a ter? | A nota fiscal vai ter IBS e CBS? | NF-e na reforma tributária | Preciso emitir nota fiscal diferente? | vou ter que emitir nota diferente | a nota fiscal muda para mim?
+variacoes: Como fica a NF-e com a reforma? | O que muda na nota fiscal eletrônica com IBS e CBS? | Quais campos novos a nota fiscal passa a ter? | A nota fiscal vai ter IBS e CBS? | NF-e na reforma tributária | Preciso emitir nota fiscal diferente? | O que é a nota fiscal com CBS? | a nota fiscal muda para mim?
 palavras-chave: nota fiscal; nf-e; documento fiscal; campos; ibs; cbs; imposto seletivo; cclasstrib; cst; apuração; minha nota; emissor; atualizar; sistema
 siglas: NF-e; IBS; CBS; IS
 categoria: documentos-fiscais
@@ -68,7 +68,7 @@ relacionadas: df-001; df-003
 ---
 id: df-005
 pergunta: O que é a apuração assistida?
-variacoes: Como funciona a apuração assistida do IBS e da CBS? | O que significa apuração assistida? | A apuração assistida é obrigatória em 2026? | Apuração assistida o que é? | Como o Fisco pré-calcula o IBS e a CBS?
+variacoes: Como funciona a apuração assistida do IBS e da CBS? | O que significa apuração assistida? | A apuração assistida é obrigatória em 2026? | Apuração assistida o que é? | Como o Fisco pré-calcula o IBS e a CBS? | O que é apuração assistida?
 palavras-chave: apuração assistida; pré-calcula; documentos fiscais; escrituração; informativo; 2026; ibs; cbs
 siglas: IBS; CBS
 categoria: documentos-fiscais
@@ -81,3 +81,228 @@ estado: confirmado
 verificado-em: 2026-11-17
 revisar-em: 2027-02-15
 relacionadas: df-001; vig-006
+---
+id: df-006
+pergunta: Como corrigir um erro de NFS-e?
+variacoes: erro de NFS-e | erros NFS-e | como corrigir erros na NFS-e? | instruções para correção de erros em NFS-e | erro no emissor da NFS-e | erro na emissão da NFS-e | erros do emissor da NFS-e
+palavras-chave: erros; avisos; emissor; nota de serviço; nfs-e; dps
+siglas: NFS-e; DPS
+categoria: documentos-fiscais
+tema: erros da NFS-e
+resposta-curta: Identifique o emissor e copie o código ou o texto do aviso. No guia da NFS-e, selecione a mensagem para conferir o campo indicado e o que revisar. O erro 632 tem orientação específica para o emissor de São Paulo.
+base-legal: Guia do Emissor Público Nacional e manual da Prefeitura de São Paulo, conforme o aviso
+pagina: /documentos-fiscais/erros-nfs-e
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-27
+revisar-em: 2027-01-15
+relacionadas: df-001; df-002
+---
+id: df-007
+pergunta: O que significa a rejeição 1101?
+variacoes: rejeição 1101 | erro 1101 | 1101 | rejeição 1101 no CT-e | rejeição 1101 NFCom | rejeição 1101 BP-e | gTribSN obrigatório
+palavras-chave: 1101; gTribSN; simples nacional; regime regular
+siglas: CT-e; BP-e; NFCom
+categoria: documentos-fiscais
+tema: rejeição 1101
+resposta-curta: Confira o documento e a mensagem. No CT-e, BP-e e NFCom, se o motivo for a falta de gTribSN, verifique CRT igual a 1 e ausência de tpRegimeIBSCBS. Nesse caso são exigidos gTribSN, gIBSSN e gCBSSN, com aplicação em produção prevista para 1º de março de 2027. Se o aviso mencionar uma data futura, a regra é outra.
+base-legal: NT 2026.005, versão 1.02, regra 03 do CT-e, BP-e e NFCom
+pagina: /documentos-fiscais/rejeicoes-1101-1170
+ancora: rejeicao-1101
+estado: confirmado
+verificado-em: 2026-12-27
+revisar-em: 2027-01-15
+relacionadas: df-009; df-008
+---
+id: df-008
+pergunta: Como corrigir a rejeição 1170 na NF-e?
+variacoes: rejeição 1170 | erro 1170 | 1170 | grupo de ajuste de competência não informado | rejeição 1170 NF-e
+palavras-chave: 1170; gAjusteCompet; ajuste de competência; cst
+siglas: NF-e; CST
+categoria: documentos-fiscais
+tema: rejeição 1170
+resposta-curta: Na NF-e modelo 55, a rejeição 1170 indica ausência de gAjusteCompet quando o CST do item exige o grupo. Localize o item na mensagem, confira o CST e verifique se o indicador ind_gAjusteCompet é 1. Se o CST estiver correto, confira a geração do grupo no XML.
+base-legal: NT NF-e 2025.002-RTC, versão 1.62, regra UB112-20
+pagina: /documentos-fiscais/rejeicoes-1101-1170
+ancora: rejeicao-1170
+estado: confirmado
+verificado-em: 2026-12-27
+revisar-em: 2027-01-15
+relacionadas: df-007; df-001
+---
+id: df-009
+pergunta: O que conferir quando a competência é superior à data atual?
+variacoes: rejeição: 1101 – a data de competência do documento fiscal não pode ser superior à data atual | 1101 - a data de competência do documento fiscal não pode ser superior à data atual | a data de competência do documento fiscal não pode ser superior à data atual | erro 1101 data de competência | 1101 data futura
+palavras-chave: competência; data atual; superior; data futura; 1101
+siglas: XML
+categoria: documentos-fiscais
+tema: data de competência
+resposta-curta: Confira a data enviada, a competência real da operação e o motivo completo no retorno do autorizador. A regra 1101 sobre o Simples Nacional no CT-e, BP-e e NFCom trata de outro motivo. A associação do número 1101 a essa mensagem de data ainda não foi confirmada em fonte oficial. Se a data estiver correta, confirme a regra com o emissor antes de alterá-la.
+base-legal: NT 2026.005, versão 1.02, regra 03 do CT-e, BP-e e NFCom (distinção de mensagens)
+pagina: /documentos-fiscais/rejeicoes-1101-1170
+ancora: data-competencia
+estado: confirmado
+verificado-em: 2026-12-27
+revisar-em: 2027-01-15
+relacionadas: df-007
+---
+id: df-1021
+pergunta: Como corrigir a rejeição 1021 na NF-e e na NFC-e?
+variacoes: 1021 | rejeição 1021 | erro 1021 | rejeição 1021 NF-e | 1021 NFC-e | Grupo gIBSCBS informado indevidamente
+palavras-chave: 1021; rejeição; gIBSCBS; indevido; CST; ind_gIBSCBS
+siglas: NF-e; NFC-e
+categoria: documentos-fiscais
+tema: rejeição 1021 na NF-e
+resposta-curta: Na NF-e e na NFC-e, o grupo gIBSCBS foi informado com um CST que não o permite. Confira se o CST está correto e se ind_gIBSCBS é 0. Nesse caso, ajuste a geração do subgrupo de cálculo, preservando as demais informações exigidas.
+base-legal: NF-e e NFC-e, NT 2025.002-RTC, versão 1.62, UB13-20, p. 50
+pagina: /documentos-fiscais/rejeicoes-nfe-nfce
+ancora: rejeicao-1021
+estado: confirmado
+verificado-em: 2026-12-27
+revisar-em: 2027-01-04
+relacionadas: df-1022; df-1115
+---
+id: df-1022
+pergunta: Como corrigir a rejeição 1022 na NF-e e na NFC-e?
+variacoes: 1022 | rejeição 1022 | erro 1022 | rejeição 1022 NF-e | 1022 NFC-e | Grupo gIBSCBS não informado | quais as exceções da rejeição 1022?
+palavras-chave: 1022; rejeição; gIBSCBS; ausente; CST; exceções; ind_gIBSCBS
+siglas: NF-e; NFC-e
+categoria: documentos-fiscais
+tema: rejeição 1022 na NF-e
+resposta-curta: Na NF-e e na NFC-e, o grupo gIBSCBS está ausente e o CST exige o preenchimento. Verifique antes as exceções de devolução, crédito por recusa, débito por perda de estoque ou recusa parcial e Simples Nacional com CRT 1 sem tpRegimeIBSCBS.
+base-legal: NF-e e NFC-e, NT 2025.002-RTC, versão 1.62, UB13-30, p. 50
+pagina: /documentos-fiscais/rejeicoes-nfe-nfce
+ancora: rejeicao-1022
+estado: confirmado
+verificado-em: 2026-12-27
+revisar-em: 2027-01-04
+relacionadas: df-1021; df-1115
+---
+id: df-1023
+pergunta: O que significa a rejeição 1023 na NF-e e na NFC-e?
+variacoes: 1023 | rejeição 1023 | erro 1023 | rejeição 1023 NF-e | 1023 NFC-e | Classificação Tributária do IBS/CBS informada inexistente | cClassTrib inexistente
+palavras-chave: 1023; rejeição; cClassTrib; inexistente; classificação tributária
+siglas: NF-e; NFC-e
+categoria: documentos-fiscais
+tema: rejeição 1023 na NF-e
+resposta-curta: Na NF-e e na NFC-e, o cClassTrib informado não existe na tabela. Confira o código do item no XML, os zeros à esquerda e a atualização da tabela do emissor.
+base-legal: NF-e e NFC-e, NT 2025.002-RTC, versão 1.62, UB14-10, p. 51
+pagina: /documentos-fiscais/rejeicoes-nfe-nfce
+ancora: rejeicao-1023
+estado: confirmado
+verificado-em: 2026-12-27
+revisar-em: 2027-01-04
+relacionadas: df-1024; df-1025
+---
+id: df-1024
+pergunta: Como resolver a rejeição 1024 na NF-e e na NFC-e?
+variacoes: 1024 | rejeição 1024 | erro 1024 | rejeição 1024 NF-e | 1024 NFC-e | Classificação Tributária do IBS e da CBS incompatível com o CST informado | cClassTrib incompatível com CST
+palavras-chave: 1024; rejeição; cClassTrib; CST; incompatível; classificação tributária
+siglas: NF-e; NFC-e
+categoria: documentos-fiscais
+tema: rejeição 1024 na NF-e
+resposta-curta: Na NF-e e na NFC-e, o cClassTrib informado não é compatível com o CST. Compare o par de códigos do mesmo item com a tabela e confira qual campo diverge do tratamento tributário da operação.
+base-legal: NF-e e NFC-e, NT 2025.002-RTC, versão 1.62, UB14-20, p. 51
+pagina: /documentos-fiscais/rejeicoes-nfe-nfce
+ancora: rejeicao-1024
+estado: confirmado
+verificado-em: 2026-12-27
+revisar-em: 2027-01-04
+relacionadas: df-1023; df-1025
+---
+id: df-1025
+pergunta: O que causa a rejeição 1025 na NF-e e na NFC-e?
+variacoes: 1025 | rejeição 1025 | erro 1025 | rejeição 1025 NF-e | 1025 NFC-e | cClassTrib do IBS/CBS não permitido neste modelo de DFe | cClassTrib não permitido neste modelo
+palavras-chave: 1025; rejeição; cClassTrib; modelo; indNFe; indNFCe
+siglas: NF-e; NFC-e
+categoria: documentos-fiscais
+tema: rejeição 1025 na NF-e
+resposta-curta: A classificação não permite o modelo usado. Na NF-e, confira o indicador indNFe. Na NFC-e, consulte indNFCe. Se o indicador for 0, revise a classificação e o documento cabível para a operação.
+base-legal: NF-e e NFC-e, NT 2025.002-RTC, versão 1.62, UB14-25, p. 51
+pagina: /documentos-fiscais/rejeicoes-nfe-nfce
+ancora: rejeicao-1025
+estado: confirmado
+verificado-em: 2026-12-27
+revisar-em: 2027-01-04
+relacionadas: df-1023; df-1024
+---
+id: df-1115
+pergunta: A rejeição 1115 já vale em produção na NF-e?
+variacoes: 1115 | rejeição 1115 | erro 1115 | rejeição 1115 NF-e | 1115 NFC-e | Grupo IBSCBS não informado | quando começa a rejeição 1115? | o que é a rejeição 1115 na NFC-e?
+palavras-chave: 1115; rejeição; grupo IBSCBS; UB12-10; homologação; produção
+siglas: NF-e; NFC-e
+categoria: documentos-fiscais
+tema: rejeição 1115 na NF-e
+resposta-curta: Na NF-e e na NFC-e, a regra sobre ausência do grupo IBSCBS tem implantação futura em produção na versão 1.62. Em homologação, confira CRT 3 e emissão a partir de 01/07/2026. Há exceções para certas devoluções, complementares e combustíveis. O prazo de preenchimento segue legislação própria.
+base-legal: NF-e e NFC-e, NT 2025.002-RTC, versão 1.62, UB12-10, p. 50
+pagina: /documentos-fiscais/rejeicoes-nfe-nfce
+ancora: rejeicao-1115
+estado: confirmado
+verificado-em: 2026-12-27
+revisar-em: 2027-01-04
+relacionadas: df-1022; df-001
+---
+id: df-1085
+pergunta: O que significa a rejeição 1085 no CT-e?
+variacoes: 1085 | erro 1085 | rejeição 1085 | CT-e Globalizado não pode ser utilizado | rejeição 1085 CT-e | fim do CT-e globalizado | CTe globalizado | indGlobalizado
+palavras-chave: 1085; rejeição; transporte; CT-e globalizado; indGlobalizado
+siglas: CT-e
+categoria: documentos-fiscais
+tema: rejeição 1085 na CT-e
+resposta-curta: Confira o documento. No CT-e, a rejeição 1085 indica uso do CT-e Globalizado. Revise a geração de indGlobalizado e a forma de documentar as prestações. Na NF-e e na NFC-e, o mesmo número trata da soma do IBS dos itens.
+base-legal: CT-e, NT 2026.004, versão 1.02, seção 9. NF-e, NT 2025.002, versão 1.62, W47-10
+pagina: /documentos-fiscais/rejeicao-1085-cte-globalizado
+ancora: rejeicao-1085
+estado: confirmado
+verificado-em: 2026-12-27
+revisar-em: 2027-01-04
+relacionadas: df-1085-nfe; df-007
+---
+id: df-1085-nfe
+pergunta: O que significa a rejeição 1085 na NF-e?
+variacoes: rejeição 1085 NF-e | 1085 NFC-e | erro 1085 NF-e | Total do IBS difere da soma do vIBS dos itens | rejeição 1085 NFC-e
+palavras-chave: 1085; rejeição; IBS; vIBS; total; itens
+siglas: NF-e; NFC-e
+categoria: documentos-fiscais
+tema: rejeição 1085 na NF-e
+resposta-curta: Na NF-e e na NFC-e, confira se o total do IBS corresponde à soma dos valores de gIBSCBS/vIBS informados nos itens do XML. No CT-e, o código 1085 tem outro significado.
+base-legal: NF-e e NFC-e, NT 2025.002-RTC, versão 1.62, W47-10, p. 89
+pagina: /documentos-fiscais/rejeicoes-nfe-nfce
+ancora: rejeicao-1085
+estado: confirmado
+verificado-em: 2026-12-27
+revisar-em: 2027-01-04
+relacionadas: df-1085; df-1022
+---
+id: df-370
+pergunta: Quando começa a rejeição 370 da NF3e no Paraná?
+variacoes: 370 | rejeição 370 | erro 370 | rejeição 370 NF3e | NF3e Normal com Ajustes descontinuada | NF3e normal com ajustes | rejeição 370 Paraná | fim da NF3e com ajustes
+palavras-chave: 370; rejeição; NF3e; Paraná; SEFAZ PR; energia elétrica; finNF3e; finalidade; ajustes
+siglas: NF3e
+categoria: documentos-fiscais
+tema: rejeição 370 na NF3e
+resposta-curta: Para as autorizações da SEFAZ do Paraná de distribuidoras contribuintes desse estado, a rejeição da NF3e normal com ajustes (finalidade 3) está prevista para 04/01/2027 em produção. A homologação começou em 07/12/2026. Confira se a operação exige nota normal ou substituição.
+base-legal: NF3e, NT 2026.004, versão 1.02, seção 7, pp. 9 e 10
+pagina: /documentos-fiscais/rejeicao-370-nf3e-parana
+ancora: rejeicao-370
+estado: confirmado
+verificado-em: 2026-12-27
+revisar-em: 2027-01-04
+relacionadas: df-001; pz-005
+
+---
+id: df-aliquotas-teste
+pergunta: Por que minha NF-e foi autorizada com a alíquota de 2026 em 2027?
+variacoes: alíquota antiga NF-e janeiro 2027 | NF-e aceita alíquota de 2026 em janeiro de 2027? | posso usar alíquota de 2026 até fevereiro de 2027? | NF-e aceita 0,9% de CBS em 2027? | alíquotas de teste NF-e fevereiro 2027
+palavras-chave: alíquota; NF-e; NFC-e; teste; tolerância; janeiro; fevereiro; CBS; IBS
+siglas: NF-e; NFC-e; CBS; IBS
+categoria: documentos-fiscais
+tema: alíquotas de teste na NF-e
+resposta-curta: A NT 2025.002 v1.62 prevê aceitação técnica das alíquotas de 2026 e de 2027 até 28/02/2027 para testes. O comunicado de 23/12 orienta quem já deve destacar IBS e CBS a informar as alíquotas de 2027 desde janeiro, com os redutores aplicáveis. Os tributos em teste não integram o valor a pagar.
+base-legal: NT NF-e 2025.002, versão 1.62, página 7; Comunicado Conjunto RFB/CGIBS de 23/12/2026
+pagina: /reforma-tributaria-adiada
+ancora: nota-fiscal
+estado: confirmado
+verificado-em: 2026-12-27
+revisar-em: 2027-01-04
+relacionadas: df-001; cbs-002

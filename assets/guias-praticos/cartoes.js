@@ -27,7 +27,8 @@ function marcar(v,i){
   if(a)a.disabled=(i===0);if(p)p.disabled=(i===n-1);
   if(v.getAttribute('data-gc-url')==='1'&&v.offsetWidth>0){
     var h='#'+c[i].id;
-    if(location.hash!==h){try{history.replaceState(history.state,'',location.pathname+location.search+h);}catch(_){}}
+    /* Primeiro cartão aberto sem âncora: o endereço fica limpo e a página não desce sozinha. */
+    if(location.hash!==h&&(i>0||location.hash)){try{history.replaceState(history.state,'',location.pathname+location.search+h);}catch(_){}}
   }
   v.setAttribute('data-gc-i',String(i));
 }

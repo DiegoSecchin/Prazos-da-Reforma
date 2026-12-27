@@ -65,3 +65,19 @@ estado: confirmado
 verificado-em: 2026-12-21
 revisar-em: 2027-02-15
 relacionadas: vig-001
+---
+id: pz-005
+pergunta: Onde ver o cronograma da Reforma Tributária?
+variacoes: cronograma reforma tributária | cronograma da reforma tributária | prazos reforma tributária | prazos da reforma tributária | calendário reforma tributária 2027 | cronograma reforma tributária 2027 | calendário da reforma tributária | prazos da reforma tributária 2027
+palavras-chave: cronograma; calendário; prazos; reforma tributária; pdf; excel; transição
+siglas: IBS; CBS
+categoria: prazos
+tema: cronograma
+resposta-curta: O Contador de Prazos reúne o calendário de 2026 a 2033. Filtre por tema ou pelos próximos 90 dias, confira os prazos já encerrados e baixe a lista em PDF ou Excel.
+base-legal: Contador de Prazos, calendário e fontes de cada marco
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-27
+revisar-em: 2027-01-15
+relacionadas: vig-001; pz-001

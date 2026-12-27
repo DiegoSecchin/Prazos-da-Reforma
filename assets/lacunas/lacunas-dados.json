@@ -573,9 +573,9 @@
     {
       "id": "imposto-seletivo-aliquotas-efetivas",
       "ordem": 28,
-      "situacao": "parcial",
-      "titulo": "Imposto Seletivo: alíquotas efetivas",
-      "dispositivo": "EC 132/2023, art. 153, VIII; art. 153, § 6º, VI e VII · LC 214/2025, arts. 409–438 (art. 409; arts. 419 e 420); Anexo XVII · Decreto 12.955/2026, arts. 454–500 e Anexos",
+      "situacao": "cumprida",
+      "titulo": "Imposto Seletivo em 2027",
+      "dispositivo": "LC 214/2025, arts. 419 a 423. Lei 15.588/2026, arts. 17 a 22 e 40",
       "dispositivos": [
         "EC 132/2023, art. 153, VIII; art. 153, § 6º, VI e VII",
         "LC 214/2025, arts. 409–438 (art. 409; arts. 419 e 420); Anexo XVII",
@@ -586,8 +586,8 @@
         "lc-214",
         "decreto-12955"
       ],
-      "descricao": "O IS está instituído com fatos geradores, base de cálculo e lista NCM (LC 214, arts. 409–438; Decreto 12.955/2026). Falta o elo substantivo: a lei ordinária federal fixando as alíquotas, sem a qual o tributo não é cobrado.",
-      "proximo_passo": null
+      "descricao": "O capítulo IV da Lei 15.588/2026 estabelece as alíquotas do regime gradual. A implementação passa a 01/03/2027 pelo acordo homologado no STF, sujeito a referendo.",
+      "proximo_passo": "Acompanhar o projeto para 2028 em diante, a enviar até 31/05/2027 (art. 31)."
     },
     {
       "id": "instalacao-permanente-do-cgibs-pessoal-e-remuneracao",
@@ -936,7 +936,7 @@
     {
       "id": "aliquota-padrao-da-cbs-lei-da-uniao",
       "ordem": 49,
-      "situacao": "pendente",
+      "situacao": "parcial",
       "titulo": "Alíquota padrão da CBS: lei da União",
       "dispositivo": "EC 132/2023, art. 195, § 15 · LC 214/2025, art. 14, I",
       "dispositivos": [
@@ -947,7 +947,7 @@
         "ec-132",
         "lc-214"
       ],
-      "descricao": "Nenhuma lei federal fixou a alíquota da CBS. Necessária em 2026 para vigência em 2027 (anterioridade anual).",
+      "descricao": "Na ausência de lei específica, aplica-se a referência do Senado (LC 214, art. 14, § 3º). Em 2027, a Resolução 61/2026 fixou 10,5%. Na regra geral, o art. 347 reduz esse percentual para 10,4%, ressalvado o regime específico dos combustíveis.",
       "proximo_passo": null
     },
     {

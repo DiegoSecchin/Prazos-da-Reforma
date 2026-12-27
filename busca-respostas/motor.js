@@ -29,6 +29,7 @@
 
   function normalizar(s) {
     s = String(s == null ? '' : s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+    s = s.replace(/\balicota(s?)\b/g, 'aliquota$1');
     s = s.replace(/(\d)\.(\d{3})(?!\d)/g, '$1$2');      /* 1.399 -> 1399 */
     s = s.replace(/(\d),(\d)/g, '$1_$2');                 /* 11,3 -> 11_3 */
     s = s.replace(/([a-z0-9])-([a-z0-9])/g, '$1$2');     /* nf-e -> nfe */
@@ -281,8 +282,54 @@
       lista.sort(function (a, b) { return b.s - a.s; });
       return lista.filter(function (c) { return c.s >= SUGESTAO.corte * lista[0].s; }).slice(0, SUGESTAO.maximo).map(function (c) { return c.it; });
     }
+    /* Códigos não admitem aproximação. O 632 depende do emissor municipal. */
+    function avisoNfse(consulta) {
+      var q = chaveExata(consulta);
+      var codigos = q.match(/\be\d{4}\b/g);
+      var sp = /\b632\b/.test(q) && /\b(sp|sao paulo)\b/.test(q) && /\bnfse\b/.test(q);
+      if (!codigos && !sp) return null;
+      var codigo = sp ? 'sp-632' : codigos[0];
+      var campo = (indice.camposNfse || {})[codigo];
+      if (!campo || !porId['df-006'] || (codigos && (sp || codigos.length > 1)) ||
+          /\b(nfe|cte|nfcom|bpe|nfce|mdfe)\b/.test(q)) {
+        return { item: null, motivo: 'codigo-nao-confirmado', candidatos: [] };
+      }
+      var item = Object.assign({}, porId['df-006'], {
+        pergunta: sp ? 'Erro 632 na NFS-e de São Paulo' : 'NFS-e · Aviso ' + codigo.toUpperCase(),
+        resposta: 'Confira o campo “' + campo + '”. Abra o aviso para comparar a mensagem completa e ver a orientação antes de alterar a nota.',
+        base: sp ? 'Manual do Web Service de NFS-e da Prefeitura de São Paulo' : 'Anexo I do leiaute da NFS-e, conforme a regra indicada no guia',
+        ancora: codigo
+      });
+      return { item: item, motivo: 'codigo', candidatos: [{ id: item.id }] };
+    }
+    /* Mensagens copiadas do autorizador podem terminar com [nItem: 1].
+       A mesma numeração tem significados diferentes conforme o documento. */
+    function rejeicaoFiscal(consulta) {
+      var q = chaveExata(consulta).replace(/\s+nitem\s+\d+$/, '');
+      var texto = q.replace(/^(?:rejeicao|erro) /, '');
+      var codigos = q.match(/\b(?:102[1-5]|1085|1115|370)\b/g);
+      var literal = exatas[texto];
+      if (!codigos && !(literal && /^df-(?:102[1-5]|1085|1115|370)\b/.test(literal.id))) return null;
+      if (codigos && codigos.length > 1) return { item: null, motivo: 'multiplos-codigos', candidatos: [] };
+      var codigo = codigos ? codigos[0] : literal.id.split('-')[1];
+      var modelos = q.match(/\b(?:nfe|nfce|cte|cteos|nf3e|nfcom|bpe|nfse|mdfe)\b/g) || [];
+      var nfe = /\b(?:nfe|nfce|vibs)\b/.test(q) || /\bsoma (?:do|dos)\b/.test(q);
+      var id = 'df-' + codigo + (codigo === '1085' && nfe ? '-nfe' : '');
+      var permitido = codigo === '370' ? ['nf3e'] : id === 'df-1085' ? ['cte'] : ['nfe', 'nfce'];
+      if (modelos.some(function (m) { return permitido.indexOf(m) < 0; }) ||
+          (nfe && /\b(?:globalizado|indglobalizado)\b/.test(q))) {
+        return { item: null, motivo: 'modelo-divergente', candidatos: [] };
+      }
+      var item = porId[id];
+      if (!item || (!literal && !modelos.length && !/\b(?:rejeicao|erro|cstat|codigo|globalizado|cclasstrib|cst|gibscbs|ibscbs|vibs|finnf3e)\b/.test(q))) return null;
+      return { item: item, motivo: 'codigo', candidatos: [{ id: item.id }] };
+    }
     function responder(consulta) {
       ultimaOrdem = [];
+      var aviso = avisoNfse(consulta);
+      if (aviso) return aviso;
+      var rejeicao = rejeicaoFiscal(consulta);
+      if (rejeicao) return rejeicao;
       var r = pontuar(consulta);
       if (r.item || r.motivo === 'vazia') return r;
       var it = porGatilho(consulta);
@@ -356,7 +403,7 @@
   function destino(it) {
     var slug = it.pagina === '/glossario' ? it.ancora : '';
     return { rota: it.pagina + (it.ancora && !slug ? '#' + it.ancora : ''), slug: slug,
-      href: slug ? '/glossario?termo=' + encodeURIComponent(slug) : it.pagina + (it.ancora ? '#' + it.ancora : '') };
+      href: slug ? '/glossario/?termo=' + encodeURIComponent(slug) : it.pagina.replace(/\/?$/, '/') + (it.ancora ? '#' + it.ancora : '') };
   }
   function botao(it) { return '<button class="site-search-result-title site-search-rel" type="button" data-rel="' + esc(it.id) + '">' + esc(it.pergunta) + '</button>'; }
   function cartao(it) {
@@ -365,7 +412,18 @@
     h += '<span class="site-search-result-desc">' + esc(it.resposta) + '</span>';
     if (it.tempo && it.tempo.length > 1) h += '<span role="list" aria-label="Linha do tempo">' + it.tempo.map(function (t) { return '<span role="listitem" class="site-search-result-desc"><strong>' + esc(t.quando) + '</strong>: ' + esc(t.texto) + '</span>'; }).join('') + '</span>';
     h += '<span class="site-search-result-desc">Base legal: ' + esc(it.base) + '.</span>';
-    h += '<a class="site-search-result-meta site-search-ler" href="' + esc(d.href) + '">Ler no site</a>';
+    var rotulos = {
+      '/documentos-fiscais/rejeicoes-nfe-nfce': 'Abrir a regra da NF-e e NFC-e',
+      '/documentos-fiscais/rejeicao-1085-cte-globalizado': 'Conferir a regra do CT-e',
+      '/documentos-fiscais/rejeicao-370-nf3e-parana': 'Ver a regra da NF3e no Paraná',
+      '/contador-de-prazos': 'Abrir o cronograma',
+      '/guias-praticos/split-payment': 'Abrir o guia de split payment',
+      '/documentos-fiscais/erros-nfs-e': 'Consultar avisos da NFS-e',
+      '/documentos-fiscais/rejeicoes-1101-1170': 'Conferir a mensagem e o documento'
+    };
+    var rotulo = it.id === 'df-006' && it.ancora !== 'conteudo' ? 'Abrir este aviso' :
+      it.id === 'cbs-006' ? 'Conferir a regra dos créditos' : rotulos[it.pagina.replace(/\/$/, '')] || 'Ler no site';
+    h += '<a class="site-search-result-meta site-search-ler" href="' + esc(d.href) + '">' + esc(rotulo) + '</a>';
     var rel = (it.relacionadas || []).map(porIdAgora).filter(Boolean).slice(0, 3);
     if (rel.length) h += '<span class="site-search-result-meta">Perguntas relacionadas</span>' + rel.map(botao).join('');
     return h + '</div>';

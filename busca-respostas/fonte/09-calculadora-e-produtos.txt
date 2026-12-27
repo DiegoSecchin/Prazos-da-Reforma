@@ -263,13 +263,13 @@ palavras-chave: carro; carro; automovel; veiculo; imposto novo; venda; pagar; ib
 siglas: IBS; CBS
 categoria: calculadora-e-produtos
 tema: Carro
-resposta-curta: Para uma operação de R$ 1.000,00 em março de 2027, CBS e IBS somam R$ 105,00 neste enquadramento. Este resultado é só de IBS e CBS. Não inclui Imposto Seletivo.
+resposta-curta: Para uma operação de R$ 1.000,00 em março de 2027, CBS e IBS somam R$ 105,00 neste enquadramento. A calculadora apura apenas IBS e CBS. Se houver Imposto Seletivo, inclua-o na base informada.
 resposta-completa: No ano-teste de 2026, para os mesmos R$ 1.000,00, CBS e IBS somam R$ 10,00 neste enquadramento. O valor muda conforme o preço, a data, quem vende, quem compra e o destino: exportação tem imunidade, venda para o poder público pode ter regra própria e produtor rural não contribuinte pode não pagar. Na calculadora, a pessoa pode trocar valor e data sem saber NCM, NBS ou cClassTrib. As tabelas e regras vêm da base V0074 da Calculadora de Tributos da Receita Federal.
-base-legal: LC 214/2025
+base-legal: LC 214/2025 CF, art. 153, § 6º, IV.
 pagina: /calculadora-ibs-cbs
 ancora: conteudo
 estado: confirmado
-verificado-em: 2026-12-21
+verificado-em: 2026-12-26
 revisar-em: 2027-03-01
 ---
 id: calc-018-cerveja
@@ -279,13 +279,13 @@ palavras-chave: cerveja; cerveja; imposto novo; venda; pagar; ibs; cbs; 2027; ca
 siglas: IBS; CBS
 categoria: calculadora-e-produtos
 tema: Cerveja
-resposta-curta: Para uma operação de R$ 1.000,00 em março de 2027, CBS e IBS somam R$ 105,00 neste enquadramento. Este resultado é só de IBS e CBS. Não inclui Imposto Seletivo.
+resposta-curta: Para uma operação de R$ 1.000,00 em março de 2027, CBS e IBS somam R$ 105,00 neste enquadramento. A calculadora apura apenas IBS e CBS. Se houver Imposto Seletivo, inclua-o na base informada.
 resposta-completa: No ano-teste de 2026, para os mesmos R$ 1.000,00, CBS e IBS somam R$ 10,00 neste enquadramento. O valor muda conforme o preço, a data, quem vende, quem compra e o destino: exportação tem imunidade, venda para o poder público pode ter regra própria e produtor rural não contribuinte pode não pagar. Na calculadora, a pessoa pode trocar valor e data sem saber NCM, NBS ou cClassTrib. As tabelas e regras vêm da base V0074 da Calculadora de Tributos da Receita Federal.
-base-legal: LC 214/2025
+base-legal: LC 214/2025 CF, art. 153, § 6º, IV.
 pagina: /calculadora-ibs-cbs
 ancora: conteudo
 estado: confirmado
-verificado-em: 2026-12-21
+verificado-em: 2026-12-26
 revisar-em: 2027-03-01
 ---
 id: calc-019-vacina-ou-soro
@@ -759,13 +759,13 @@ palavras-chave: motocicleta; moto; motocicleta; imposto novo; venda; pagar; ibs;
 siglas: IBS; CBS
 categoria: calculadora-e-produtos
 tema: Motocicleta
-resposta-curta: Para uma operação de R$ 1.000,00 em março de 2027, CBS e IBS somam R$ 105,00 neste enquadramento. Este resultado é só de IBS e CBS. Não inclui Imposto Seletivo.
+resposta-curta: Para uma operação de R$ 1.000,00 em março de 2027, CBS e IBS somam R$ 105,00 neste enquadramento. A calculadora apura apenas IBS e CBS. Se houver Imposto Seletivo, inclua-o na base informada.
 resposta-completa: No ano-teste de 2026, para os mesmos R$ 1.000,00, CBS e IBS somam R$ 10,00 neste enquadramento. O valor muda conforme o preço, a data, quem vende, quem compra e o destino: exportação tem imunidade, venda para o poder público pode ter regra própria e produtor rural não contribuinte pode não pagar. Na calculadora, a pessoa pode trocar valor e data sem saber NCM, NBS ou cClassTrib. As tabelas e regras vêm da base V0074 da Calculadora de Tributos da Receita Federal.
-base-legal: LC 214/2025
+base-legal: LC 214/2025 CF, art. 153, § 6º, IV.
 pagina: /calculadora-ibs-cbs
 ancora: conteudo
 estado: confirmado
-verificado-em: 2026-12-21
+verificado-em: 2026-12-26
 revisar-em: 2027-03-01
 ---
 id: calc-049-dispositivo-de-acessibilidade
@@ -1159,13 +1159,13 @@ palavras-chave: bebida alcoolica; vinho; whisky; vodca; vodka; gin; rum; licor; 
 siglas: IBS; CBS
 categoria: calculadora-e-produtos
 tema: Bebida alcoólica
-resposta-curta: Para uma operação de R$ 1.000,00 em março de 2027, CBS e IBS somam R$ 105,00 neste enquadramento. Este resultado é só de IBS e CBS. Não inclui Imposto Seletivo.
+resposta-curta: Para uma operação de R$ 1.000,00 em março de 2027, CBS e IBS somam R$ 105,00 neste enquadramento. A calculadora apura apenas IBS e CBS. Se houver Imposto Seletivo, inclua-o na base informada.
 resposta-completa: No ano-teste de 2026, para os mesmos R$ 1.000,00, CBS e IBS somam R$ 10,00 neste enquadramento. O valor muda conforme o preço, a data, quem vende, quem compra e o destino: exportação tem imunidade, venda para o poder público pode ter regra própria e produtor rural não contribuinte pode não pagar. Na calculadora, a pessoa pode trocar valor e data sem saber NCM, NBS ou cClassTrib. As tabelas e regras vêm da base V0074 da Calculadora de Tributos da Receita Federal.
-base-legal: LC 214/2025
+base-legal: LC 214/2025 CF, art. 153, § 6º, IV.
 pagina: /calculadora-ibs-cbs
 ancora: conteudo
 estado: confirmado
-verificado-em: 2026-12-21
+verificado-em: 2026-12-26
 revisar-em: 2027-03-01
 ---
 id: calc-074-cigarro-ou-tabaco
@@ -1175,13 +1175,13 @@ palavras-chave: cigarro ou tabaco; cigarro; tabaco; charuto; vape; cigarro eletr
 siglas: IBS; CBS
 categoria: calculadora-e-produtos
 tema: Cigarro ou tabaco
-resposta-curta: Para uma operação de R$ 1.000,00 em março de 2027, CBS e IBS somam R$ 105,00 neste enquadramento. Este resultado é só de IBS e CBS. Não inclui Imposto Seletivo.
+resposta-curta: Para uma operação de R$ 1.000,00 em março de 2027, CBS e IBS somam R$ 105,00 neste enquadramento. A calculadora apura apenas IBS e CBS. Se houver Imposto Seletivo, inclua-o na base informada.
 resposta-completa: No ano-teste de 2026, para os mesmos R$ 1.000,00, CBS e IBS somam R$ 10,00 neste enquadramento. O valor muda conforme o preço, a data, quem vende, quem compra e o destino: exportação tem imunidade, venda para o poder público pode ter regra própria e produtor rural não contribuinte pode não pagar. Na calculadora, a pessoa pode trocar valor e data sem saber NCM, NBS ou cClassTrib. As tabelas e regras vêm da base V0074 da Calculadora de Tributos da Receita Federal.
-base-legal: LC 214/2025
+base-legal: LC 214/2025 CF, art. 153, § 6º, IV.
 pagina: /calculadora-ibs-cbs
 ancora: conteudo
 estado: confirmado
-verificado-em: 2026-12-21
+verificado-em: 2026-12-26
 revisar-em: 2027-03-01
 ---
 id: calc-075-cosmetico-ou-perfumaria
@@ -1463,13 +1463,13 @@ palavras-chave: veiculo eletrico ou hibrido; carro eletrico; veiculo eletrico; h
 siglas: IBS; CBS
 categoria: calculadora-e-produtos
 tema: Veículo elétrico ou híbrido
-resposta-curta: Para uma operação de R$ 1.000,00 em março de 2027, CBS e IBS somam R$ 105,00 neste enquadramento. Este resultado é só de IBS e CBS. Não inclui Imposto Seletivo nem incentivos específicos.
+resposta-curta: Para uma operação de R$ 1.000,00 em março de 2027, CBS e IBS somam R$ 105,00 neste enquadramento. A calculadora apura apenas IBS e CBS. Se houver Imposto Seletivo, inclua-o na base informada.
 resposta-completa: No ano-teste de 2026, para os mesmos R$ 1.000,00, CBS e IBS somam R$ 10,00 neste enquadramento. O valor muda conforme o preço, a data, quem vende, quem compra e o destino: exportação tem imunidade, venda para o poder público pode ter regra própria e produtor rural não contribuinte pode não pagar. Na calculadora, a pessoa pode trocar valor e data sem saber NCM, NBS ou cClassTrib. As tabelas e regras vêm da base V0074 da Calculadora de Tributos da Receita Federal.
-base-legal: LC 214/2025
+base-legal: LC 214/2025 CF, art. 153, § 6º, IV.
 pagina: /calculadora-ibs-cbs
 ancora: conteudo
 estado: confirmado
-verificado-em: 2026-12-21
+verificado-em: 2026-12-26
 revisar-em: 2027-03-01
 ---
 id: calc-093-automovel-para-pessoa-com-deficiencia
@@ -2071,13 +2071,13 @@ palavras-chave: embarcacao ou aeronave; barco; lancha; jet ski; aviao; helicopte
 siglas: IBS; CBS
 categoria: calculadora-e-produtos
 tema: Embarcação ou aeronave
-resposta-curta: Para uma operação de R$ 1.000,00 em março de 2027, CBS e IBS somam R$ 105,00 neste enquadramento. Usei a tributação integral. Não inclui Imposto Seletivo.
+resposta-curta: Para uma operação de R$ 1.000,00 em março de 2027, CBS e IBS somam R$ 105,00 neste enquadramento. Usei a tributação integral. A calculadora apura apenas IBS e CBS. Se houver Imposto Seletivo, inclua-o na base informada.
 resposta-completa: No ano-teste de 2026, para os mesmos R$ 1.000,00, CBS e IBS somam R$ 10,00 neste enquadramento. O valor muda conforme o preço, a data, quem vende, quem compra e o destino: exportação tem imunidade, venda para o poder público pode ter regra própria e produtor rural não contribuinte pode não pagar. Na calculadora, a pessoa pode trocar valor e data sem saber NCM, NBS ou cClassTrib. As tabelas e regras vêm da base V0074 da Calculadora de Tributos da Receita Federal.
-base-legal: LC 214/2025
+base-legal: LC 214/2025 CF, art. 153, § 6º, IV.
 pagina: /calculadora-ibs-cbs
 ancora: conteudo
 estado: confirmado
-verificado-em: 2026-12-21
+verificado-em: 2026-12-26
 revisar-em: 2027-03-01
 ---
 id: calc-131-passagem-de-transporte-coletivo
@@ -4276,12 +4276,12 @@ palavras-chave: imposto seletivo; imposto seletivo; seletivo; reforma tributári
 siglas: IBS; CBS
 categoria: calculadora-e-produtos
 tema: Imposto Seletivo
-resposta-curta: O Imposto Seletivo é um imposto adicional sobre produtos e serviços considerados prejudiciais à saúde ou ao meio ambiente, como cigarro e bebida alcoólica. Ele é separado do IBS e da CBS e não está incluído nos resultados desta calculadora.
-base-legal: EC 132/2023 e LC 214/2025, Imposto Seletivo
+resposta-curta: O IS integra a base de cálculo do IBS e da CBS. O próprio IS fica fora de sua base. A apuração é mensal. A calculadora apura apenas IBS e CBS. Se houver Imposto Seletivo, inclua-o na base informada.
+base-legal: CF, art. 153, § 6º, III e IV. LC 214/2025, art. 430.
 pagina: /calculadora-ibs-cbs
 ancora: conteudo
 estado: confirmado
-verificado-em: 2026-12-21
+verificado-em: 2026-12-26
 revisar-em: 2027-03-01
 ---
 id: calc-exp-08-diferimento
@@ -4591,12 +4591,12 @@ palavras-chave: regime permanente; regime permanente; sistema definitivo; reform
 siglas: IBS; CBS
 categoria: calculadora-e-produtos
 tema: Regime permanente
-resposta-curta: É o sistema que vale a partir de 2033, quando ICMS, ISS, IPI, PIS e Cofins já terão sido substituídos pelo IBS e pela CBS, com o Imposto Seletivo ao lado.
+resposta-curta: Em 2033, o IBS substitui integralmente o ICMS e o ISS. PIS e Cofins dão lugar à CBS antes disso. A redução do IPI a zero tem exceções.
 base-legal: EC 132/2023, regime permanente a partir de 2033
 pagina: /calculadora-ibs-cbs
 ancora: conteudo
 estado: confirmado
-verificado-em: 2026-12-21
+verificado-em: 2026-12-26
 revisar-em: 2027-03-01
 ---
 id: calc-exp-32-credito-acumulado
@@ -5081,7 +5081,7 @@ revisar-em: 2027-03-01
 ---
 id: calc-exp-70-iof-continua
 pergunta: IOF continua na reforma tributária?
-variacoes: Como funciona iof continua? | IOF continua paga imposto novo? | Explique iof continua de forma simples | Quanto pago de imposto novo em iof continua em 2027? | IOF continua imposto novo 2027?
+variacoes: O IOF vai acabar com a reforma? | O IOF deixa de existir? | O IBS e a CBS substituem o IOF em todas as operações financeiras?
 palavras-chave: iof continua; ; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
 categoria: calculadora-e-produtos
@@ -5176,12 +5176,12 @@ palavras-chave: marco de 2027; imposto novo em 2027; reforma tributária; ibs; c
 siglas: IBS; CBS
 categoria: calculadora-e-produtos
 tema: Março de 2027
-resposta-curta: De março de 2027 em diante, os dados atuais usam CBS de 10,4%, IBS estadual de 0,05% e IBS municipal de 0,05%. Para R$ 1.000,00 na tributação integral, são R$ 105,00.
+resposta-curta: Em março de 2027, na regra geral, a CBS é de 10,4% e o IBS soma 0,05% estadual e 0,05% municipal. Sobre uma base de R$ 1.000,00, o total é R$ 105,00. A calculadora apura apenas IBS e CBS. Se houver Imposto Seletivo, inclua-o na base informada.
 base-legal: EC 132/2023, ADCT, transição; LC 214/2025
 pagina: /calculadora-ibs-cbs
 ancora: conteudo
 estado: confirmado
-verificado-em: 2026-12-21
+verificado-em: 2026-12-26
 revisar-em: 2027-03-01
 ---
 id: calc-exp-79-ano-de-2028

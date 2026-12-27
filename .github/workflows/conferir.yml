@@ -1,0 +1,22 @@
+# Roda ferramentas/conferir_site.py em cada pull request e em cada envio à main.
+# Se aparecer um X vermelho, abra "Conferir datas, cópias e sitemap": a mensagem diz o arquivo e o que corrigir.
+name: Conferir o site
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Conferir datas, cópias e sitemap
+        run: python3 ferramentas/conferir_site.py
