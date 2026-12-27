@@ -23,12 +23,12 @@ palavras-chave: split payment; obrigatório; obrigatoriedade; data; 2028; b2b; a
 siglas: CGIBS; RFB
 categoria: split-payment
 tema: split payment
-resposta-curta: Ainda não há data fixada em norma. A implantação é gradual e depende de ato conjunto do CGIBS e da Receita Federal. O ano de 2028 foi anunciado para o uso obrigatório entre empresas, sem valor de prazo normativo. O adiamento da cobrança de IBS e CBS para 1º de março de 2027 não criou data para o split payment.
-base-legal: LC 214/2025, arts. 31 a 35; comunicado conjunto RFB/CGIBS de 23/12/2026
+resposta-curta: A implementação será gradual, conforme ato conjunto do CGIBS e da Receita Federal. Até 26/12/2026, não foi identificada data normativa geral para a obrigatoriedade entre empresas. O marco de 1º de março de 2027 não fixa data para o split payment.
+base-legal: LC 214/2025, art. 35, § 2º.
 pagina: /guias-praticos/split-payment/
 ancora: confirmado
 estado: pendente
-verificado-em: 2026-12-25
+verificado-em: 2026-12-26
 revisar-em: 2027-01-31
 relacionadas: sp-001; sp-003
 ---

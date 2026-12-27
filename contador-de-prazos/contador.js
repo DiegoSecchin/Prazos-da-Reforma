@@ -299,7 +299,13 @@ function toggleExp(id){if(st.exp[id])delete st.exp[id];else st.exp[id]=true;rend
 /* Endereço com #cdn-<id>: mostra o cartão do prazo, mesmo que ele já tenha passado. */
 function prazoDaAncora(){
   var a=/^#cdn-(\d+)$/.exec(location.hash);if(!a)return;
-  var id=+a[1];if(!M.some(function(m){return m.id===id;}))return;
+  var id=+a[1];
+  // Links salvos antes da consolidação dos marcos de 2029.
+  if(id===33||id===34){
+    id=id===33?29:30;
+    history.replaceState(history.state,'','#cdn-'+id);
+  }
+  if(!M.some(function(m){return m.id===id;}))return;
   if(!document.getElementById('cdn-'+id)){st.tab='todos';st.cat='todos';render();}
   var alvo=document.getElementById('cdn-'+id),card=alvo&&alvo.closest('.card');
   if(card)card.scrollIntoView({behavior:'auto',block:'start'});

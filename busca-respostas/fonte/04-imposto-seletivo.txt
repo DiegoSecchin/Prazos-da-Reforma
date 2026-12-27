@@ -73,11 +73,11 @@ palavras-chave: imposto seletivo; produtos; incidência; paga; pagam; cigarro; b
 siglas: IS; NCM
 categoria: imposto-seletivo
 tema: Imposto Seletivo
-resposta-curta: Pagam Imposto Seletivo (IS): veículos, aeronaves, embarcações de recreio, produtos do fumo, bebidas alcoólicas, bebidas açucaradas, bens minerais extraídos (alíquota zero em 2027) e concursos de prognósticos, como loterias e apostas. Nas mercadorias, o que define é o código NCM (Nomenclatura Comum do Mercosul).
-base-legal: LC 214/2025, art. 409, § 1º, e Anexo XVII; Lei nº 15.588/2026, arts. 19, 22 e 23
+resposta-curta: A lei abrange produtos do fumo, bebidas alcoólicas e açucaradas, determinados veículos, aeronaves e embarcações, bens minerais extraídos e concursos de prognósticos. Confira o enquadramento e as exceções. Para os bens minerais extraídos, a alíquota é zero em 2027.
+base-legal: LC 214/2025, art. 409 e Anexo XVII. Lei 15.588/2026, arts. 17 a 22.
 pagina: /especiais/imposto-seletivo-2027/
 ancora: tabela-xvii
 estado: confirmado
-verificado-em: 2026-12-25
+verificado-em: 2026-12-26
 revisar-em: 2027-03-31
 relacionadas: is-001; is-003

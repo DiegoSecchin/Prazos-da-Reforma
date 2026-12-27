@@ -347,12 +347,12 @@ palavras-chave: icms; iss; fim; substituição; ibs; transição; 2029; 2033; fu
 siglas: ICMS; ISS; IBS
 categoria: vigencia-e-cronograma
 tema: ICMS e ISS
-resposta-curta: Os dois dão lugar ao IBS (Imposto sobre Bens e Serviços), aos poucos. O ICMS (imposto estadual sobre mercadorias) e o ISS (Imposto sobre Serviços), dos municípios, continuam em 2027 e 2028. De 2029 a 2032, caem para 90%, 80%, 70% e 60% das alíquotas, enquanto o IBS sobe. Em 2033, deixam de existir.
-base-legal: EC 132/2023, ADCT, arts. 128 e 129, e art. 22, II
+resposta-curta: O ICMS e o ISS continuam em 2027 e 2028. De 2029 a 2032, as alíquotas de ICMS e ISS passam a 90%, 80%, 70% e 60% das previstas na legislação de cada imposto. O Senado fixa as alíquotas de referência do IBS segundo critérios próprios. Ambos serão extintos em 2033.
+base-legal: ADCT, arts. 127 a 130. LC 214/2025, art. 348. Comunicado RFB/CGIBS de 23/12/2026.
 pagina: /contador-de-prazos
 ancora: sec-contador
 estado: confirmado
-verificado-em: 2026-12-25
+verificado-em: 2026-12-26
 revisar-em: 2027-03-31
 relacionadas: vig-003; vig-004; dia-05
 gatilhos: icms iss + fim lugar vem futuro continua ? estadual municipal

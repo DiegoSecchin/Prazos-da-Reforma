@@ -104,8 +104,8 @@ def trecho(texto_js, corte):
     futuros = [p for p in todos if p['date'] >= corte]
     passados = [p for p in todos if p['date'] < corte]
     return ('%s\n<div class="list" id="list" data-corte="%s">\n%s\n</div>\n<div class="list" id="list-passados">\n'
-            '<h2 class="v17-mes">Prazos que já passaram</h2>\n%s\n</div>\n%s') % (
-        INICIO, corte, lista(futuros, cats), lista(passados, cats), FIM)
+            '<h2 class="v17-mes">Datas anteriores a %s</h2>\n%s\n</div>\n%s') % (
+        INICIO, corte, lista(futuros, cats), "/".join(reversed(corte.split("-"))), lista(passados, cats), FIM)
 
 
 def atual(pagina):

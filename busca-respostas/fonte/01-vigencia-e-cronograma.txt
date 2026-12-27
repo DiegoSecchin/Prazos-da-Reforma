@@ -7,16 +7,16 @@ palavras-chave: ibs; vigência; início; transição; cronograma; 2026; 2029; 20
 siglas: IBS
 categoria: vigencia-e-cronograma
 tema: IBS
-resposta-curta: O Imposto sobre Bens e Serviços (IBS) está em fase de teste em 2026, com alíquota de 0,1%, e a cobrança começa em 1º de março de 2027, ainda em 0,1%. De 2029 a 2032, o ICMS e o ISS caem aos poucos enquanto o IBS sobe, e em 2033 os dois impostos antigos são extintos.
-resposta-completa: O ano-teste de 2026 usa alíquotas simbólicas de 0,1% de IBS e 0,9% de CBS. Em 2027 e 2028, o IBS fica em 0,05% estadual e 0,05% municipal; pelo acordo homologado pelo STF em 21 de dezembro de 2026, sujeito a referendo do Plenário, essas alíquotas passam a valer em 1º de março de 2027. De 2029 a 2032, o ICMS e o ISS ficam em 90%, 80%, 70% e 60% das alíquotas atuais e o IBS ocupa o restante. Em 2033, o regime permanente passa a vigorar.
-base-legal: EC 132/2023, ADCT, arts. 128 e 129; LC 214/2025, art. 348
+resposta-curta: O IBS tem alíquota de teste de 0,1% em 2026. As parcelas de 0,05% estadual e 0,05% municipal passam a valer em 1º de março de 2027, conforme acordo sujeito a referendo do STF.
+resposta-completa: Na regra geral, em 2026, o destaque é de 0,9% de CBS e 0,1% de IBS. Em 2027, a referência da CBS é 10,5%. A redução transitória de 0,1 ponto percentual resulta em 10,4%, ressalvados os combustíveis do regime específico. O IBS soma 0,05% estadual e 0,05% municipal. Aplique os redutores da operação. Até 28/02/2027, o destaque segue o calendário de cada documento, em teste. A cobrança da CBS, as novas alíquotas do IBS e a implementação do Imposto Seletivo passam a valer em 1º de março de 2027. As obrigações documentais seguem calendário próprio, inclusive em janeiro e fevereiro. De 2029 a 2032, as alíquotas de ICMS e ISS passam a 90%, 80%, 70% e 60% das previstas na legislação de cada imposto. O Senado fixa as alíquotas de referência do IBS segundo critérios próprios.
+base-legal: ADCT, arts. 127 a 130. LC 214/2025, art. 348. Comunicado RFB/CGIBS de 23/12/2026.
 pagina: /glossario
 ancora: periodo-de-transicao
 estado: confirmado
-verificado-em: 2026-12-25
+verificado-em: 2026-12-26
 revisar-em: 2027-01-15
 relacionadas: vig-003; vig-005; vig-006; ibs-003
-linha-do-tempo: 2026: ano-teste, IBS a 0,1% e CBS a 0,9% | 1º de março de 2027 a 2028: cobrança do IBS a 0,1% | 2029 a 2032: ICMS e ISS caem e o IBS sobe | 2033: regime permanente
+linha-do-tempo: 2026: teste do IBS a 0,1% | 1º de março de 2027: 0,05% estadual e 0,05% municipal | 2029 a 2032: transição de ICMS e ISS | 2033: extinção de ICMS e ISS
 ---
 id: vig-002
 pergunta: Quando começa a CBS?
@@ -42,15 +42,15 @@ palavras-chave: icms; extinção; fim; 2033; transição; 2029; 2032; adct
 siglas: ICMS
 categoria: vigencia-e-cronograma
 tema: ICMS
-resposta-curta: O ICMS é extinto em 2033. De 2029 a 2032 ele é reduzido gradualmente, a 90% em 2029, 80% em 2030, 70% em 2031 e 60% em 2032, enquanto o IBS cresce na mesma proporção.
-base-legal: EC 132/2023, ADCT, arts. 128 e 129
+resposta-curta: O ICMS será extinto em 2033. De 2029 a 2032, as alíquotas de ICMS e ISS passam a 90%, 80%, 70% e 60% das previstas na legislação de cada imposto. O Senado fixa as alíquotas de referência do IBS segundo critérios próprios.
+base-legal: ADCT, arts. 127 a 130. LC 214/2025, art. 348. Comunicado RFB/CGIBS de 23/12/2026.
 pagina: /contador-de-prazos
 ancora: sec-contador
 estado: confirmado
-verificado-em: 2026-11-17
+verificado-em: 2026-12-26
 revisar-em: 2027-02-15
 relacionadas: vig-001; vig-004; vig-005
-linha-do-tempo: 2029: ICMS a 90% e IBS a 10% | 2030: ICMS a 80% e IBS a 20% | 2031: ICMS a 70% e IBS a 30% | 2032: ICMS a 60% e IBS a 40% | 2033: extinção total do ICMS
+linha-do-tempo: 2029: ICMS a 90% da alíquota prevista na legislação | 2030: ICMS a 80% da alíquota prevista na legislação | 2031: ICMS a 70% da alíquota prevista na legislação | 2032: ICMS a 60% da alíquota prevista na legislação | 2033: extinção do ICMS
 ---
 id: vig-004
 pergunta: Quando acaba o ISS?
@@ -59,15 +59,15 @@ palavras-chave: iss; extinção; fim; 2033; transição; 2029; 2032; adct; lc 11
 siglas: ISS
 categoria: vigencia-e-cronograma
 tema: ISS
-resposta-curta: O ISS é extinto em 2033, junto com o ICMS, pelo mesmo dispositivo do ADCT. De 2029 a 2032 ele é reduzido gradualmente, na mesma proporção em que o IBS aumenta.
-base-legal: EC 132/2023, ADCT, arts. 128 e 129
+resposta-curta: O ISS será extinto em 2033. De 2029 a 2032, as alíquotas de ICMS e ISS passam a 90%, 80%, 70% e 60% das previstas na legislação de cada imposto. O Senado fixa as alíquotas de referência do IBS segundo critérios próprios.
+base-legal: ADCT, arts. 127 a 130. LC 214/2025, art. 348. Comunicado RFB/CGIBS de 23/12/2026.
 pagina: /contador-de-prazos
 ancora: sec-contador
 estado: confirmado
-verificado-em: 2026-11-17
+verificado-em: 2026-12-26
 revisar-em: 2027-02-15
 relacionadas: vig-001; vig-003; vig-005
-linha-do-tempo: 2029 a 2032: ISS reduzido de 90% a 60% | 2033: extinção total do ISS
+linha-do-tempo: 2029: ISS a 90% da alíquota prevista na legislação | 2030: ISS a 80% da alíquota prevista na legislação | 2031: ISS a 70% da alíquota prevista na legislação | 2032: ISS a 60% da alíquota prevista na legislação | 2033: extinção do ISS
 ---
 id: vig-005
 pergunta: Quando termina a transição da reforma tributária?
@@ -76,15 +76,16 @@ palavras-chave: transição; fim; regime permanente; 2033; 2026; 2032; cronogram
 siglas: IBS; CBS
 categoria: vigencia-e-cronograma
 tema: transição
-resposta-curta: A transição vai de 2026 a 2032, e o regime permanente vigora a partir de 2033, quando IBS e CBS substituem por completo ICMS, ISS, IPI, PIS e Cofins.
-base-legal: EC 132/2023, ADCT, art. 129; LC 214/2025
+resposta-curta: A substituição do ICMS e do ISS pelo IBS termina em 2033. A redução do IPI a zero tem exceções, inclusive para produtos com industrialização incentivada na Zona Franca de Manaus.
+base-legal: ADCT, arts. 127 a 130. LC 214/2025, art. 348. Comunicado RFB/CGIBS de 23/12/2026. EC 143/2026, ADCT, arts. 126 e 126-A.
 pagina: /glossario
 ancora: regime-permanente
 estado: confirmado
-verificado-em: 2026-11-17
+verificado-em: 2026-12-26
 revisar-em: 2027-02-15
 relacionadas: vig-001; vig-003; vig-004
 linha-do-tempo: 2026: ano-teste | 2027: CBS plena e fim de PIS e Cofins | 2029 a 2032: ICMS e ISS caem e o IBS sobe | 2033: regime permanente
+resposta-completa: A cobrança da CBS, as novas alíquotas do IBS e a implementação do Imposto Seletivo passam a valer em 1º de março de 2027. As obrigações documentais seguem calendário próprio, inclusive em janeiro e fevereiro. De 2029 a 2032, as alíquotas de ICMS e ISS passam a 90%, 80%, 70% e 60% das previstas na legislação de cada imposto. O Senado fixa as alíquotas de referência do IBS segundo critérios próprios. A data original era 01/01/2027. Pelo acordo homologado pelo STF em 21/12/2026 nas ADIs 8053 e 8071, com eficácia imediata e sujeito a referendo do Plenário, o IPI segue em vigor até 28/02/2027. Para os bens abrangidos pelo Imposto Seletivo, o IPI cessa quando produzirem efeitos as alíquotas do IS. A redução preserva o diferencial competitivo da Zona Franca de Manaus.
 ---
 id: vig-006
 pergunta: O que muda em 2026 com a reforma tributária?
@@ -128,11 +129,11 @@ palavras-chave: adiada; adiado; adiamento; adiou; prorrogação; prorrogada; 1º
 siglas: IBS; CBS; STF
 categoria: vigencia-e-cronograma
 tema: adiamento da reforma
-resposta-curta: Sim. A cobrança da CBS (Contribuição sobre Bens e Serviços), do IBS (Imposto sobre Bens e Serviços) e do Imposto Seletivo passou de 1º de janeiro para 1º de março de 2027, por acordo homologado no Supremo Tribunal Federal (STF) em 21 de dezembro de 2026. A decisão já vale e falta a confirmação do Plenário. Em janeiro e fevereiro seguem as regras de 2026.
-base-legal: acordo homologado nas ADIs 8053 e 8071; comunicado conjunto RFB/CGIBS de 23/12/2026
+resposta-curta: A cobrança da CBS, as novas alíquotas do IBS e a implementação do Imposto Seletivo passam a valer em 1º de março de 2027. As obrigações documentais seguem calendário próprio, inclusive em janeiro e fevereiro. A decisão de 21/12/2026 produz efeitos imediatos. O pedido de destaque de Flávio Dino interrompeu o referendo do Plenário do STF. O mérito das ADIs 8053 e 8071 segue pendente.
+base-legal: ADIs 8053 e 8071. Nota da PGFN e comunicado RFB/CGIBS de 23/12/2026.
 pagina: /reforma-tributaria-adiada/
 ancora: o-que-vale
 estado: confirmado
-verificado-em: 2026-12-25
+verificado-em: 2026-12-26
 revisar-em: 2027-01-15
 relacionadas: dia-31; vig-002; sp-002
