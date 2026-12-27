@@ -1,6 +1,6 @@
 {
   "gerado_a_partir_de": "index.html (corpo compartilhado) + TCE/MA + plataforma de questões + Reforma News + Professor Diego Secchin (23/08/2026) + área educacional (livretos, cadernos interativos e páginas de Material para Concursos)",
-  "total": 1213,
+  "total": 1214,
   "itens": [
     {
       "id": "pagina-adiamento-marco-2027",
@@ -21,6 +21,29 @@
         "Imposto Seletivo",
         "STF",
         "referendo"
+      ],
+      "externo": true
+    },
+    {
+      "id": "pagina-rejeicoes-1101-1170",
+      "titulo": "Rejeições 1101 e 1170: o que conferir no XML de cada documento",
+      "conteudo": "Identifique a mensagem, o modelo e o ambiente. Confira a regra do Simples Nacional no CT-e, BP-e e NFCom e a de ajuste de competência na NF-e.",
+      "secao": "Seções do site",
+      "rota": "/documentos-fiscais/rejeicoes-1101-1170/",
+      "ancora": "",
+      "termos": [
+        "rejeição",
+        "erro",
+        "1101",
+        "1170",
+        "CT-e",
+        "BP-e",
+        "NFCom",
+        "NF-e",
+        "gTribSN",
+        "gAjusteCompet",
+        "data de competência",
+        "Simples Nacional"
       ],
       "externo": true
     },

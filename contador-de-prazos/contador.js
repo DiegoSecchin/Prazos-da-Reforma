@@ -54,7 +54,7 @@ function getNext(){var up=getUpcoming(1);return up.length?up[0]:null;}
 // Lista dos próximos marcos a vencer, ordenados por data (ascendente).
 // Um prazo continua "a vencer" até 23h59min59s do próprio dia (prazoInfo).
 function getUpcoming(n){
-  var arr=M.filter(function(m){return prazoAberto(m.date);});
+  var arr=filterList().filter(function(m){return prazoAberto(m.date);});
   arr.sort(function(a,b){return a.date-b.date;});
   return (typeof n==='number')?arr.slice(0,n):arr;
 }
@@ -132,8 +132,11 @@ function renderHero(){
   if(!el)return;
   el.className='v17-cd-hero';
   var todos=getUpcoming(),up=todos.slice(0,1);
+  el.hidden=!up.length;
+  el.style.display=up.length?'':'none';
   if(!up.length){
-    el.innerHTML='<div class="cd-empty">Todos os marcos foram concluídos.</div>';
+    window.__prazoHeroId=null;
+    el.innerHTML='';
     return;
   }
   var next=up[0];
@@ -199,6 +202,8 @@ function renderCats(){
 
 function renderList(){
   var list=filterList();
+  var total=document.getElementById('total-prazos');
+  if(total)total.textContent=list.length===1?'1 prazo encontrado':list.length+' prazos encontrados';
   /* Rodada B: o próximo prazo já está no destaque (hero); não repetir como
      primeiro item da lista de futuros. Só sai da lista nessa posição e
      nessas abas: dados, métricas, filtros e downloads não
@@ -253,7 +258,7 @@ function renderList(){
 function tick(){
   var up=getUpcoming(1);
   /* Virada do dia: o prazo de ontem saiu da lista, ou a contagem de dias mudou; o card principal é remontado. */
-  if(up.length&&window.__prazoHeroId!==undefined&&(up[0].id!==window.__prazoHeroId||daysDiff(up[0].date)!==window.__v17HeroDias)){try{var sy=window.scrollY;renderHero();renderList();window.scrollTo(0,sy);}catch(_){}}
+  if(window.__prazoHeroId!==undefined&&((up.length?up[0].id:null)!==window.__prazoHeroId||(up.length&&daysDiff(up[0].date)!==window.__v17HeroDias))){try{var sy=window.scrollY;renderHero();renderList();window.scrollTo(0,sy);}catch(_){}}
   if(up.length){
     // Card principal
     var next=up[0],diff=daysDiff(next.date);

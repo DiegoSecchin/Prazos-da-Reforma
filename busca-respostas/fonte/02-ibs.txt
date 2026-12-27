@@ -34,7 +34,7 @@ relacionadas: ibs-001; cbs-001
 ---
 id: ibs-003
 pergunta: Qual a alíquota do IBS?
-variacoes: Quanto é o IBS? | Qual o percentual do IBS? | Quanto vai ser a alíquota do IBS? | Qual a alíquota-padrão do IBS? | Qual a alíquota do IBS em 2026?
+variacoes: Quanto é o IBS? | Qual o percentual do IBS? | Quanto vai ser a alíquota do IBS? | Qual a alíquota-padrão do IBS? | Qual a alíquota do IBS em 2026? | alíquota IBS
 palavras-chave: ibs; alíquota; percentual; alíquota-padrão; 0,1%; estado; município; referência
 siglas: IBS
 categoria: ibs
@@ -83,7 +83,7 @@ relacionadas: ibs-001; cg-001
 ---
 id: ibs-006
 pergunta: O que é a alíquota de referência?
-variacoes: O que é alíquota de referência do IBS e da CBS? | Quem fixa a alíquota de referência? | Para que serve a alíquota de referência? | O que significa alíquota de referência? | Como funciona a alíquota de referência?
+variacoes: O que é alíquota de referência do IBS e da CBS? | Quem fixa a alíquota de referência? | Para que serve a alíquota de referência? | O que significa alíquota de referência? | Como funciona a alíquota de referência? | O que é alíquota de referência?
 palavras-chave: alíquota de referência; senado; tcu; resolução; piso; ibs; cbs
 siglas: IBS; CBS
 categoria: ibs

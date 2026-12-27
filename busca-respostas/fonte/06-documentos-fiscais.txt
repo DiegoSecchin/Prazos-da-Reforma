@@ -2,7 +2,7 @@
 
 id: df-001
 pergunta: O que muda na nota fiscal com a reforma tributária?
-variacoes: Como fica a NF-e com a reforma? | O que muda na nota fiscal eletrônica com IBS e CBS? | Quais campos novos a nota fiscal passa a ter? | A nota fiscal vai ter IBS e CBS? | NF-e na reforma tributária | Preciso emitir nota fiscal diferente? | vou ter que emitir nota diferente | a nota fiscal muda para mim?
+variacoes: Como fica a NF-e com a reforma? | O que muda na nota fiscal eletrônica com IBS e CBS? | Quais campos novos a nota fiscal passa a ter? | A nota fiscal vai ter IBS e CBS? | NF-e na reforma tributária | Preciso emitir nota fiscal diferente? | O que é a nota fiscal com CBS? | a nota fiscal muda para mim?
 palavras-chave: nota fiscal; nf-e; documento fiscal; campos; ibs; cbs; imposto seletivo; cclasstrib; cst; apuração; minha nota; emissor; atualizar; sistema
 siglas: NF-e; IBS; CBS; IS
 categoria: documentos-fiscais
@@ -68,7 +68,7 @@ relacionadas: df-001; df-003
 ---
 id: df-005
 pergunta: O que é a apuração assistida?
-variacoes: Como funciona a apuração assistida do IBS e da CBS? | O que significa apuração assistida? | A apuração assistida é obrigatória em 2026? | Apuração assistida o que é? | Como o Fisco pré-calcula o IBS e a CBS?
+variacoes: Como funciona a apuração assistida do IBS e da CBS? | O que significa apuração assistida? | A apuração assistida é obrigatória em 2026? | Apuração assistida o que é? | Como o Fisco pré-calcula o IBS e a CBS? | O que é apuração assistida?
 palavras-chave: apuração assistida; pré-calcula; documentos fiscais; escrituração; informativo; 2026; ibs; cbs
 siglas: IBS; CBS
 categoria: documentos-fiscais
@@ -81,3 +81,67 @@ estado: confirmado
 verificado-em: 2026-11-17
 revisar-em: 2027-02-15
 relacionadas: df-001; vig-006
+---
+id: df-006
+pergunta: Como corrigir um erro de NFS-e?
+variacoes: erro de NFS-e | erros NFS-e | como corrigir erros na NFS-e? | instruções para correção de erros em NFS-e | erro no emissor da NFS-e | erro na emissão da NFS-e | erros do emissor da NFS-e
+palavras-chave: erros; avisos; emissor; nota de serviço; nfs-e; dps
+siglas: NFS-e; DPS
+categoria: documentos-fiscais
+tema: erros da NFS-e
+resposta-curta: Identifique o emissor e copie o código ou o texto do aviso. No guia da NFS-e, selecione a mensagem para conferir o campo indicado e o que revisar. O erro 632 tem orientação específica para o emissor de São Paulo.
+base-legal: Guia do Emissor Público Nacional e manual da Prefeitura de São Paulo, conforme o aviso
+pagina: /documentos-fiscais/erros-nfs-e
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-27
+revisar-em: 2027-01-15
+relacionadas: df-001; df-002
+---
+id: df-007
+pergunta: O que significa a rejeição 1101?
+variacoes: rejeição 1101 | erro 1101 | 1101 | rejeição 1101 no CT-e | rejeição 1101 NFCom | rejeição 1101 BP-e | gTribSN obrigatório
+palavras-chave: 1101; gTribSN; simples nacional; regime regular
+siglas: CT-e; BP-e; NFCom
+categoria: documentos-fiscais
+tema: rejeição 1101
+resposta-curta: Confira o documento e a mensagem. No CT-e, BP-e e NFCom, se o motivo for a falta de gTribSN, verifique CRT igual a 1 e ausência de tpRegimeIBSCBS. Nesse caso são exigidos gTribSN, gIBSSN e gCBSSN, com aplicação em produção prevista para 1º de março de 2027. Se o aviso mencionar uma data futura, a regra é outra.
+base-legal: NT 2026.005, versão 1.02, regra 03 do CT-e, BP-e e NFCom
+pagina: /documentos-fiscais/rejeicoes-1101-1170
+ancora: rejeicao-1101
+estado: confirmado
+verificado-em: 2026-12-27
+revisar-em: 2027-01-15
+relacionadas: df-009; df-008
+---
+id: df-008
+pergunta: Como corrigir a rejeição 1170 na NF-e?
+variacoes: rejeição 1170 | erro 1170 | 1170 | grupo de ajuste de competência não informado | rejeição 1170 NF-e
+palavras-chave: 1170; gAjusteCompet; ajuste de competência; cst
+siglas: NF-e; CST
+categoria: documentos-fiscais
+tema: rejeição 1170
+resposta-curta: Na NF-e modelo 55, a rejeição 1170 indica ausência de gAjusteCompet quando o CST do item exige o grupo. Localize o item na mensagem, confira o CST e verifique se o indicador ind_gAjusteCompet é 1. Se o CST estiver correto, confira a geração do grupo no XML.
+base-legal: NT NF-e 2025.002-RTC, versão 1.62, regra UB112-20
+pagina: /documentos-fiscais/rejeicoes-1101-1170
+ancora: rejeicao-1170
+estado: confirmado
+verificado-em: 2026-12-27
+revisar-em: 2027-01-15
+relacionadas: df-007; df-001
+---
+id: df-009
+pergunta: O que conferir quando a competência é superior à data atual?
+variacoes: rejeição: 1101 – a data de competência do documento fiscal não pode ser superior à data atual | 1101 - a data de competência do documento fiscal não pode ser superior à data atual | a data de competência do documento fiscal não pode ser superior à data atual | erro 1101 data de competência | 1101 data futura
+palavras-chave: competência; data atual; superior; data futura; 1101
+siglas: XML
+categoria: documentos-fiscais
+tema: data de competência
+resposta-curta: Confira a data enviada, a competência real da operação e o motivo completo no retorno do autorizador. A regra 1101 sobre o Simples Nacional nos documentos CT-e, BP-e e NFCom não explica esse aviso. Se a data estiver correta, confirme a regra com o emissor antes de alterá-la.
+base-legal: NT 2026.005, versão 1.02, regra 03 do CT-e, BP-e e NFCom (distinção de mensagens)
+pagina: /documentos-fiscais/rejeicoes-1101-1170
+ancora: data-competencia
+estado: confirmado
+verificado-em: 2026-12-27
+revisar-em: 2027-01-15
+relacionadas: df-007

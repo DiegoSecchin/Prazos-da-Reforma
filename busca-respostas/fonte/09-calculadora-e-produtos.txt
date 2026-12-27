@@ -5081,7 +5081,7 @@ revisar-em: 2027-03-01
 ---
 id: calc-exp-70-iof-continua
 pergunta: IOF continua na reforma tributária?
-variacoes: Como funciona iof continua? | IOF continua paga imposto novo? | Explique iof continua de forma simples | Quanto pago de imposto novo em iof continua em 2027? | IOF continua imposto novo 2027?
+variacoes: O IOF vai acabar com a reforma? | O IOF deixa de existir? | O IBS e a CBS substituem o IOF em todas as operações financeiras?
 palavras-chave: iof continua; ; reforma tributária; ibs; cbs; explicação
 siglas: IBS; CBS
 categoria: calculadora-e-produtos

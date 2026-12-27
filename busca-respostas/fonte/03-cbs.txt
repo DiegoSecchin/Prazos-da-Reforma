@@ -18,7 +18,7 @@ relacionadas: vig-002; cbs-002; ibs-001
 ---
 id: cbs-002
 pergunta: Qual a alíquota da CBS em 2027?
-variacoes: Qual a alíquota da CBS? | Quanto é a CBS em 2027? | Qual o percentual da CBS em 2027? | Quanto vai ser a alíquota da CBS? | Qual a alíquota de referência da CBS em 2027? | Alíquota CBS 2027
+variacoes: Qual a alíquota da CBS? | Quanto é a CBS em 2027? | Qual o percentual da CBS em 2027? | Quanto vai ser a alíquota da CBS? | Qual a alíquota de referência da CBS em 2027? | Alíquota CBS 2027 | alíquota da CBS em 2027
 palavras-chave: cbs; alíquota; 2027; referência; 10,5%; 10,4%; senado; resolução 61; tcu; 11,3%
 siglas: CBS; TCU
 categoria: cbs
@@ -80,3 +80,19 @@ estado: confirmado
 verificado-em: 2026-12-25
 revisar-em: 2027-03-31
 relacionadas: cbs-002; cbs-003
+---
+id: cbs-006
+pergunta: O que acontece com os créditos de PIS e Cofins?
+variacoes: Créditos de PIS e Cofins | créditos PIS Cofins | saldo credor de PIS e Cofins | posso compensar créditos de PIS e Cofins com a CBS? | como ficam os créditos de PIS e Cofins na reforma tributária? | perco os créditos de PIS e Cofins?
+palavras-chave: créditos; pis; cofins; compensação; saldo credor; cbs
+siglas: PIS; COFINS; CBS
+categoria: cbs
+tema: créditos de PIS e Cofins
+resposta-curta: Os créditos de PIS/Pasep e Cofins, inclusive os presumidos, ainda não apropriados ou não utilizados na extinção das contribuições continuam válidos. Devem estar devidamente escriturados e podem ser compensados com a CBS devida. O prazo para usar cada crédito continua correndo.
+base-legal: LC 214/2025, art. 378, I a III
+pagina: /reforma-tributaria-adiada
+ancora: creditos-pis-cofins
+estado: confirmado
+verificado-em: 2026-12-27
+revisar-em: 2027-01-15
+relacionadas: cbs-001
