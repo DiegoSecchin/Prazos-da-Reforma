@@ -1,6 +1,6 @@
 {
   "gerado_a_partir_de": "index.html (corpo compartilhado) + TCE/MA + plataforma de questões + Reforma News + Professor Diego Secchin (23/08/2026) + área educacional (livretos, cadernos interativos e páginas de Material para Concursos)",
-  "total": 1214,
+  "total": 1217,
   "itens": [
     {
       "id": "pagina-adiamento-marco-2027",
@@ -21,6 +21,83 @@
         "Imposto Seletivo",
         "STF",
         "referendo"
+      ],
+      "externo": true
+    },
+    {
+      "id": "pagina-rejeicoes-nfe-nfce",
+      "titulo": "Rejeições da NF-e e NFC-e: 1021 a 1025 e 1115 no IBS e na CBS",
+      "conteudo": "Confira o CST, o cClassTrib e os grupos IBSCBS e gIBSCBS no XML do item. Veja as exceções da rejeição 1022 e a situação da 1115 em produção.",
+      "secao": "Seções do site",
+      "rota": "/documentos-fiscais/rejeicoes-nfe-nfce/",
+      "ancora": "",
+      "termos": [
+        "erro",
+        "rejeição",
+        "NF-e",
+        "NFC-e",
+        "1021",
+        "1022",
+        "1023",
+        "1024",
+        "1025",
+        "1115",
+        "1085",
+        "CST",
+        "cClassTrib",
+        "ind_gIBSCBS",
+        "gIBSCBS",
+        "IBSCBS",
+        "classificação",
+        "tributária",
+        "grupo",
+        "não",
+        "informado"
+      ],
+      "externo": true
+    },
+    {
+      "id": "pagina-rejeicao-1085-cte-globalizado",
+      "titulo": "Rejeição 1085 no CT-e: o que fazer com o CT-e Globalizado",
+      "conteudo": "Entenda por que o CT-e Globalizado é rejeitado, onde localizar indGlobalizado e como distinguir a mensagem da rejeição 1085 da NF-e.",
+      "secao": "Seções do site",
+      "rota": "/documentos-fiscais/rejeicao-1085-cte-globalizado/",
+      "ancora": "",
+      "termos": [
+        "erro",
+        "rejeição",
+        "CT-e",
+        "CTe",
+        "1085",
+        "indGlobalizado",
+        "globalizado",
+        "transporte",
+        "frete"
+      ],
+      "externo": true
+    },
+    {
+      "id": "pagina-rejeicao-370-nf3e-parana",
+      "titulo": "Rejeição 370 da NF3e no Paraná: fim da nota normal com ajustes",
+      "conteudo": "Confira a mudança para distribuidoras de energia do Paraná em 04/01/2027, a finalidade da NF3e e a diferença entre homologação e produção.",
+      "secao": "Seções do site",
+      "rota": "/documentos-fiscais/rejeicao-370-nf3e-parana/",
+      "ancora": "",
+      "termos": [
+        "erro",
+        "rejeição",
+        "NF3e",
+        "NF3-e",
+        "370",
+        "Paraná",
+        "SEFAZ",
+        "PR",
+        "energia",
+        "elétrica",
+        "finNF3e",
+        "normal",
+        "ajustes",
+        "substituição"
       ],
       "externo": true
     },

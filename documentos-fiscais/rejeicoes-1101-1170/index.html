@@ -36,7 +36,7 @@
 <p class="abre">Recebeu uma rejeição? Confira primeiro o modelo do documento, o código (<code>cStat</code>) e o motivo completo (<code>xMotivo</code>) no retorno do autorizador. Um mesmo número pode indicar problemas diferentes em sistemas distintos.</p>
 <nav class="codigos" aria-label="Localize a mensagem"><a href="#data-competencia">Data superior à atual</a><a href="#rejeicao-1101">1101 · Simples Nacional</a><a href="#rejeicao-1170">1170 · NF-e</a></nav>
 <h2 id="data-competencia">“A data de competência do documento fiscal não pode ser superior à data atual”</h2>
-<p>Se o emissor mostra essa mensagem junto do código 1101, confira qual data o sistema enviou e compare com a competência real da operação. Verifique também se o aviso veio do próprio emissor ou da autorização do documento.</p>
+<p>Não foi possível confirmar qual regra oficial associa esse texto ao número 1101. Se o emissor mostra essa mensagem junto do código 1101, confira qual data o sistema enviou e compare com a competência real da operação. Verifique também se o aviso veio do próprio emissor ou da autorização do documento.</p>
 <p>As notas técnicas de CT-e, BP-e e NFCom citadas abaixo tratam de outro motivo para o 1101. Se a data estiver correta, peça ao suporte do emissor a identificação da regra e do campo rejeitado antes de alterar a nota. Não antecipe a competência para forçar a emissão.</p>
 <h2 id="rejeicao-1101">Rejeição 1101 no CT-e, BP-e e NFCom · Falta o grupo do Simples Nacional</h2>
 <p>Quando o motivo mencionar <strong>grupo de tributação do Simples Nacional obrigatório para optante sem regime regular</strong>, confira o regime do emitente e o ambiente de emissão.</p>
@@ -45,7 +45,9 @@
 <li>Se esses dados correspondem ao enquadramento do emitente, confira se o sistema gerou <code>gTribSN</code> com os dois subgrupos obrigatórios, <code>gIBSSN</code> e <code>gCBSSN</code>.</li>
 <li>Confira a versão do leiaute com o fornecedor do emissor. A versão 1.02 indica a regra já implantada em homologação e prevê a aplicação em produção a partir de <strong>1º de março de 2027</strong>.</li>
 </ol>
-<p class="base">Notas técnicas 2026.005 do Simples Nacional, versão 1.02, regra 03, página 6 de cada PDF. Consulte <a href="https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?sistema=CTE&amp;tipoArquivo=3&amp;nomeArquivo=CTe_Nota_Tecnica_2026_005_SN_v1.02.pdf#page=6">CT-e</a>, <a href="https://dfe-portal.svrs.rs.gov.br/BPE/DownloadArquivoEstatico/?sistema=BPE&amp;tipoArquivo=3&amp;nomeArquivo=BPe_Nota_Tecnica_2026_005_SN_v1.02.pdf#page=6">BP-e</a> e <a href="https://dfe-portal.svrs.rs.gov.br/NFCOM/DownloadArquivoEstatico/?sistema=NFCOM&amp;tipoArquivo=3&amp;nomeArquivo=NFCom_Nota_Tecnica_2026_005_SN_v1.02.pdf#page=6">NFCom</a>.</p>
+<p><strong>E se o CRT for 2?</strong> No excesso de sublimite sem regime regular, com <code>tpRegimeIBSCBS</code> ausente, o preenchimento muda. Dentro de <code>gTribSN</code>, informe <code>gCBSSN</code> sem <code>gIBSSN</code>. Se o CST exigir <code>gIBSCBS</code>, esse grupo inclui <code>gIBSUF</code>, <code>gIBSMun</code> e <code>gCBS</code> com alíquota da CBS zerada. Consulte as regras 07 e 08, relativas aos códigos 1103 e 1104.</p>
+<p>Para CRT 1 ou 2 com opção pelo regime regular, as notas orientam informar <code>tpRegimeIBSCBS</code> igual a 1 e omitir <code>gTribSN</code>. O preenchimento de <code>gIBSCBS</code> depende do CST. Para opção pendente ou MEI, confira o quadro específico da página 4 antes de ajustar o XML.</p>
+<p class="base">Notas técnicas 2026.005 do Simples Nacional, versão 1.02, quadro da página 4 e regras 03, 04, 07 e 08, páginas 6 a 8 de cada PDF. Consulte <a href="https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?sistema=CTE&amp;tipoArquivo=3&amp;nomeArquivo=CTe_Nota_Tecnica_2026_005_SN_v1.02.pdf#page=6">CT-e</a>, <a href="https://dfe-portal.svrs.rs.gov.br/BPE/DownloadArquivoEstatico/?sistema=BPE&amp;tipoArquivo=3&amp;nomeArquivo=BPe_Nota_Tecnica_2026_005_SN_v1.02.pdf#page=6">BP-e</a> e <a href="https://dfe-portal.svrs.rs.gov.br/NFCOM/DownloadArquivoEstatico/?sistema=NFCOM&amp;tipoArquivo=3&amp;nomeArquivo=NFCom_Nota_Tecnica_2026_005_SN_v1.02.pdf#page=6">NFCom</a>.</p>
 <h2 id="rejeicao-1170">Rejeição 1170 na NF-e · Grupo de ajuste de competência não informado</h2>
 <p>Na NF-e, modelo 55, o motivo indica que falta o grupo <code>gAjusteCompet</code> em um item cujo Código de Situação Tributária (CST) exige esse preenchimento.</p>
 <ol>
@@ -54,6 +56,8 @@
 <li>Se o CST corresponde à operação e o indicador é <strong>1</strong>, confira com o responsável pela emissão os dados do ajuste e a geração do grupo <code>gAjusteCompet</code> no XML desse item.</li>
 </ol>
 <p class="base"><a href="https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=jSbrC2dPO8M%3D#page=79">NF-e, Nota Técnica 2025.002-RTC, versão 1.62, regra UB112-20, página 79 (PDF)</a>.</p>
+<h2>Outros códigos por documento</h2>
+<ul><li><a href="/documentos-fiscais/rejeicoes-nfe-nfce/">NF-e e NFC-e · Rejeições 1021 a 1025 e 1115</a></li><li><a href="/documentos-fiscais/rejeicao-1085-cte-globalizado/">CT-e · Rejeição 1085 do CT-e Globalizado</a></li><li><a href="/documentos-fiscais/rejeicao-370-nf3e-parana/">NF3e · Rejeição 370 no Paraná</a></li></ul>
 <h2>Está emitindo uma nota de serviço?</h2>
 <p>Confira os <a href="/documentos-fiscais/erros-nfs-e/">avisos do emissor da NFS-e</a> ou volte ao <a href="/guias-praticos/obrigacoes-acessorias/">guia de obrigações acessórias</a>.</p>
 <p class="base">Conferido em 27/12/2026.</p>

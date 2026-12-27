@@ -199,7 +199,7 @@ function ligarResposta(){
   if(ler)ler.addEventListener('click',function(e){
     var it=respostaAtual;
     if(!it)return;
-    if(/^\/(imoveis|reforma-tributaria-adiada|documentos-fiscais\/(?:erros-nfs-e|rejeicoes-1101-1170)|guias-praticos\/cnpj-tecnico)/.test(it.pagina)||(PAGINA_PROPRIA.test(it.pagina)&&limpo(it.pagina)!==limpo(location.pathname))){fechar();return;} /* abrem por link comum */
+    if(/^\/(imoveis|reforma-tributaria-adiada|documentos-fiscais\/(?:erros-nfs-e|rejeicoes-1101-1170|rejeicoes-nfe-nfce|rejeicao-1085-cte-globalizado|rejeicao-370-nf3e-parana)|guias-praticos\/cnpj-tecnico)/.test(it.pagina)||(PAGINA_PROPRIA.test(it.pagina)&&limpo(it.pagina)!==limpo(location.pathname))){fechar();return;} /* abrem por link comum */
     e.preventDefault();
     var d=window.PrazoRespostas.destino(it);
     irPara({rota:d.rota,ancora:d.slug?'gloss:'+d.slug:it.ancora,titulo:it.pergunta});

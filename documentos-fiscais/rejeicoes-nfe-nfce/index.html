@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rejeições da NF-e e NFC-e: 1021 a 1025 e 1115 no IBS e na CBS</title>
+<meta name="description" content="Confira o CST, o cClassTrib e os grupos IBSCBS e gIBSCBS no XML do item. Veja as exceções da rejeição 1022 e a situação da 1115 em produção.">
+<link rel="canonical" href="https://prazosdareforma.com.br/documentos-fiscais/rejeicoes-nfe-nfce/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Diego Secchin">
+<meta name="theme-color" content="#142843">
+<link rel="icon" type="image/webp" href="/assets/ptj-logo.webp">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Prazos da Reforma Tributária">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Rejeições da NF-e e NFC-e: 1021 a 1025 e 1115 no IBS e na CBS">
+<meta property="og:description" content="Confira o CST, o cClassTrib e os grupos IBSCBS e gIBSCBS no XML do item. Veja as exceções da rejeição 1022 e a situação da 1115 em produção.">
+<meta property="og:url" content="https://prazosdareforma.com.br/documentos-fiscais/rejeicoes-nfe-nfce/">
+<meta property="og:image" content="https://prazosdareforma.com.br/assets/og-prazos-reforma.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/cores.css">
+<link rel="stylesheet" href="/assets/fontes/fontes-topo.css">
+<link rel="stylesheet" href="/classificacao-tributaria/estilo.css">
+<link rel="stylesheet" href="/assets/pagina-leve.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","@id":"https://prazosdareforma.com.br/documentos-fiscais/rejeicoes-nfe-nfce/#artigo","headline":"Rejeições da NF-e e NFC-e: 1021 a 1025 e 1115 no IBS e na CBS","description":"Confira o CST, o cClassTrib e os grupos IBSCBS e gIBSCBS no XML do item. Veja as exceções da rejeição 1022 e a situação da 1115 em produção.","inLanguage":"pt-BR","dateModified":"2026-12-27","author":{"@type":"Person","@id":"https://prazosdareforma.com.br/#person","name":"Diego Secchin","jobTitle":"Auditor Fiscal","url":"https://prazosdareforma.com.br/","sameAs":["https://instagram.com/diegosecchin"]},"publisher":{"@id":"https://prazosdareforma.com.br/#person"},"isPartOf":{"@id":"https://prazosdareforma.com.br/#website"},"image":"https://prazosdareforma.com.br/assets/og-prazos-reforma.png","mainEntityOfPage":"https://prazosdareforma.com.br/documentos-fiscais/rejeicoes-nfe-nfce/"}</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+<div class="faixa faixa-compacta">
+<div class="topo-pilha"><div class="topo-esquerda"><a class="seta-voltar" href="/documentos-fiscais/" aria-label="Voltar para Documentos fiscais" title="Voltar">←</a><a class="marca-reforma" href="/">Prazos da Reforma</a></div>
+<h1 class="titulo-topo">Rejeições da NF-e e NFC-e: 1021 a 1025 e 1115 no IBS e na CBS</h1></div>
+</div>
+</header>
+<main id="conteudo" class="leitura">
+<p class="abre">Na NF-e (modelo 55) e na NFC-e (modelo 65), comece pelo item indicado em <code>nItem</code> no retorno do autorizador. Compare o código e o motivo da rejeição com o XML enviado. Se a nota tiver vários itens, a correção pode se limitar a um deles.</p>
+<nav class="codigos" aria-label="Ir para a rejeição"><a href="#rejeicao-1021">1021</a><a href="#rejeicao-1022">1022</a><a href="#rejeicao-1023">1023</a><a href="#rejeicao-1024">1024</a><a href="#rejeicao-1025">1025</a><a href="#rejeicao-1115">1115</a><a href="#rejeicao-1085">1085</a></nav>
+<p>O grupo <code>IBSCBS</code> do item reúne os dados de IBS e CBS. Dentro dele ficam o Código de Situação Tributária (CST), a classificação tributária (<code>cClassTrib</code>) e, quando exigido, o grupo de cálculo <code>gIBSCBS</code>. A diferença entre os nomes ajuda a localizar o problema.</p>
+<h2 id="rejeicao-1021">1021 · Grupo gIBSCBS informado indevidamente</h2>
+<p>O CST informado tem o indicador <code>ind_gIBSCBS</code> igual a 0. Mesmo assim, o emissor gerou o grupo de cálculo <code>gIBSCBS</code>.</p>
+<p>Confira o enquadramento tributário do item. Se o CST estiver correto, ajuste a geração do XML para omitir apenas o subgrupo de cálculo vedado. Preserve as demais informações exigidas para a operação.</p>
+<p class="base"><a href="https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=jSbrC2dPO8M%3D#page=50">NT 2025.002, versão 1.62, regra UB13-20, p. 50</a>.</p>
+<h2 id="rejeicao-1022">1022 · Grupo gIBSCBS não informado</h2>
+<p>O CST tem <code>ind_gIBSCBS</code> igual a 1 e o grupo de cálculo está ausente. Verifique se alguma das exceções da regra UB13-30 se aplica ao documento.</p>
+<ul>
+<li>Devolução de mercadoria (<code>finNFe</code> igual a 4).</li>
+<li>Nota de crédito por retorno decorrente de recusa total ou parcial (<code>tpNFCredito</code> igual a 03 ou 06).</li>
+<li>Nota de débito por perda em estoque ou retorno por recusa parcial (<code>tpNFDebito</code> igual a 07 ou 09).</li>
+<li>Emitente do Simples Nacional com <code>CRT</code> igual a 1 e <code>tpRegimeIBSCBS</code> ausente.</li>
+</ul>
+<p>Se a operação não estiver nas exceções e o CST for o adequado, confira a geração de <code>gIBSCBS</code> no item. Se uma exceção se aplicar, confira os campos de finalidade, tipo de nota e regime que o sistema efetivamente enviou.</p>
+<p class="base"><a href="https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=jSbrC2dPO8M%3D#page=50">NT 2025.002, versão 1.62, regra UB13-30, p. 50</a>.</p>
+<h2 id="rejeicao-1023">1023 · Classificação tributária inexistente</h2>
+<p>O código <code>cClassTrib</code> enviado não consta da tabela. Compare o valor do XML com a <a href="/classificacao-tributaria/">consulta de classificação tributária</a> e confira se a tabela do emissor está atualizada. Verifique se o cadastro preservou os zeros à esquerda.</p>
+<h2 id="rejeicao-1024">1024 · Classificação incompatível com o CST</h2>
+<p>O código pode existir e pertencer a outro CST. Compare o par CST e <code>cClassTrib</code> do mesmo item na tabela oficial. Identifique qual dos dois campos diverge do tratamento tributário da operação antes de ajustar o cadastro.</p>
+<h2 id="rejeicao-1025">1025 · Classificação não permitida no modelo de documento</h2>
+<p>Confira o modelo da nota e os indicadores da classificação. Na NF-e, o impedimento aparece quando <code>indNFe</code> é 0. Na NFC-e, quando <code>indNFCe</code> é 0. Um código compatível com o CST pode ser vedado para o modelo usado. Confirme a operação, a classificação e o documento cabível antes de reenviar.</p>
+<p class="base"><a href="https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=jSbrC2dPO8M%3D#page=51">NT 2025.002, versão 1.62, regras UB14-10, UB14-20 e UB14-25, p. 51</a>.</p>
+<h2 id="rejeicao-1115">1115 · Grupo IBSCBS não informado</h2>
+<p><strong>A regra UB12-10 está prevista para implantação futura em produção na versão 1.62.</strong> Em homologação, a nota técnica indica emissão a partir de 01/07/2026 e emitente com CRT 3 (regime normal). Confira o ambiente do retorno. O cronograma da validação é distinto do <a href="/guias-praticos/obrigacoes-acessorias/">prazo de preenchimento do documento</a>.</p>
+<p>Na mensagem sobre grupo ausente, procure <code>det/imposto/IBSCBS</code> no item. A 1115 trata do grupo inteiro. A <a href="#rejeicao-1022">1022</a> trata do subgrupo de cálculo. A nota técnica indica duas exceções à 1115.</p>
+<ol>
+<li>NF-e de devolução de mercadoria ou complementar que referencia NF-e emitida antes de 2027. Na devolução, confira a referência no cabeçalho ou no item.</li>
+<li>Item com <code>cProdANP</code> informado e produto presente na tabela de combustíveis sujeitos à tributação monofásica.</li>
+</ol>
+<p>Se o grupo estiver ausente e a regra se aplicar, revise a geração do XML com o fornecedor do sistema. Em outros documentos, o código 1115 pode ter significado diferente.</p>
+<p class="base"><a href="https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=jSbrC2dPO8M%3D#page=50">NT 2025.002, versão 1.62, regra UB12-10, p. 50</a>.</p>
+<h2 id="rejeicao-1085">1085 · Total do IBS diferente da soma dos itens</h2>
+<p>Na NF-e e na NFC-e, compare o total do IBS com a soma de <code>gIBSCBS/vIBS</code> dos itens no XML. Se o motivo mencionar transporte globalizado, veja a <a href="/documentos-fiscais/rejeicao-1085-cte-globalizado/">1085 do CT-e</a>.</p>
+<p class="base"><a href="https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=jSbrC2dPO8M%3D#page=89">NT 2025.002, versão 1.62, regra W47-10, p. 89</a>.</p>
+<h2>Outras mensagens do emissor</h2>
+<ul><li><a href="/documentos-fiscais/rejeicoes-1101-1170/">CT-e, BP-e, NFCom e NF-e · Rejeições 1101 e 1170</a></li><li><a href="/documentos-fiscais/erros-nfs-e/">NFS-e · Avisos e códigos do emissor de serviços</a></li><li><a href="/documentos-fiscais/rejeicao-370-nf3e-parana/">NF3e · Rejeição 370 no Paraná</a></li></ul>
+<p class="base">Revisado em 27/12/2026. Consulte também o <a href="/guias-praticos/obrigacoes-acessorias/">guia de obrigações acessórias</a>.</p>
+</main>
+<footer class="rodape">
+<nav class="in" aria-label="Seções do site">
+<a href="/calculadora-ibs-cbs/">Calculadora</a>
+<a href="/guias-praticos/">Guias práticos</a>
+<a href="/contador-de-prazos/">Contador de prazos</a>
+<a href="/classificacao-tributaria/">Classificação tributária</a>
+<a href="/tabelas-fiscais/">Tabelas fiscais</a>
+<a href="/area-educacional/">Educacional</a>
+</nav>
+</footer>
+<script src="/cronos/contador-visitas.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rejeição 1085 no CT-e: o que fazer com o CT-e Globalizado</title>
+<meta name="description" content="Entenda por que o CT-e Globalizado é rejeitado, onde localizar indGlobalizado e como distinguir a mensagem da rejeição 1085 da NF-e.">
+<link rel="canonical" href="https://prazosdareforma.com.br/documentos-fiscais/rejeicao-1085-cte-globalizado/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Diego Secchin">
+<meta name="theme-color" content="#142843">
+<link rel="icon" type="image/webp" href="/assets/ptj-logo.webp">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Prazos da Reforma Tributária">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Rejeição 1085 no CT-e: o que fazer com o CT-e Globalizado">
+<meta property="og:description" content="Entenda por que o CT-e Globalizado é rejeitado, onde localizar indGlobalizado e como distinguir a mensagem da rejeição 1085 da NF-e.">
+<meta property="og:url" content="https://prazosdareforma.com.br/documentos-fiscais/rejeicao-1085-cte-globalizado/">
+<meta property="og:image" content="https://prazosdareforma.com.br/assets/og-prazos-reforma.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/cores.css">
+<link rel="stylesheet" href="/assets/fontes/fontes-topo.css">
+<link rel="stylesheet" href="/classificacao-tributaria/estilo.css">
+<link rel="stylesheet" href="/assets/pagina-leve.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","@id":"https://prazosdareforma.com.br/documentos-fiscais/rejeicao-1085-cte-globalizado/#artigo","headline":"Rejeição 1085 no CT-e: o que fazer com o CT-e Globalizado","description":"Entenda por que o CT-e Globalizado é rejeitado, onde localizar indGlobalizado e como distinguir a mensagem da rejeição 1085 da NF-e.","inLanguage":"pt-BR","dateModified":"2026-12-27","author":{"@type":"Person","@id":"https://prazosdareforma.com.br/#person","name":"Diego Secchin","jobTitle":"Auditor Fiscal","url":"https://prazosdareforma.com.br/","sameAs":["https://instagram.com/diegosecchin"]},"publisher":{"@id":"https://prazosdareforma.com.br/#person"},"isPartOf":{"@id":"https://prazosdareforma.com.br/#website"},"image":"https://prazosdareforma.com.br/assets/og-prazos-reforma.png","mainEntityOfPage":"https://prazosdareforma.com.br/documentos-fiscais/rejeicao-1085-cte-globalizado/"}</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+<div class="faixa faixa-compacta">
+<div class="topo-pilha"><div class="topo-esquerda"><a class="seta-voltar" href="/documentos-fiscais/" aria-label="Voltar para Documentos fiscais" title="Voltar">←</a><a class="marca-reforma" href="/">Prazos da Reforma</a></div>
+<h1 class="titulo-topo">Rejeição 1085 no CT-e: o que fazer com o CT-e Globalizado</h1></div>
+</div>
+</header>
+<main id="conteudo" class="leitura">
+<p class="abre" id="rejeicao-1085">Se a rejeição 1085 informa que o CT-e Globalizado não pode ser utilizado, procure o indicador <code>indGlobalizado</code> no XML enviado. A presença desse campo aciona a regra de rejeição.</p>
+<h2>O que mudou em 14/12/2026?</h2>
+<p>A Nota Técnica 2026.004 do CT-e, versão 1.02, indica essa data para implantação em produção. A seção 9 veda o uso do CT-e Globalizado. As antigas validações G197 a G208 aparecem riscadas no documento.</p>
+<h2>Como revisar a emissão</h2>
+<ol>
+<li>Confira se o retorno é do CT-e e se o motivo menciona o uso de CT-e Globalizado.</li>
+<li>Localize <code>indGlobalizado</code> no arquivo transmitido. Confira se um perfil antigo de emissão continua gerando esse indicador.</li>
+<li>Revise com o responsável fiscal como documentar as prestações abrangidas. Ajuste o emissor para a modalidade aplicável, sem gerar o indicador vedado. Trocar o valor por zero pode manter a tag presente.</li>
+<li>Gere o XML novamente e confira os dados das prestações antes de transmitir. A rejeição, por si só, não define quantos documentos emitir.</li>
+</ol>
+<h2>Recebeu o código 1085 em uma NF-e?</h2>
+<p>Se a mensagem mencionar a soma do IBS dos itens, consulte a <a href="/documentos-fiscais/rejeicoes-nfe-nfce/#rejeicao-1085">regra 1085 da NF-e e da NFC-e</a>. O número é o mesmo e os campos são diferentes.</p>
+<p class="base">Fonte oficial · CT-e, NT 2026.004, versão 1.02. Veja o <a href="https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?sistema=CTE&amp;tipoArquivo=3&amp;nomeArquivo=CTe_Nota_Tecnica_2026_004_v1.02.pdf#page=3">cronograma na página 3</a> e a <a href="https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?sistema=CTE&amp;tipoArquivo=3&amp;nomeArquivo=CTe_Nota_Tecnica_2026_004_v1.02.pdf#page=15">regra 1085 na página 15</a>.</p>
+<h2>Outras mensagens do emissor</h2>
+<ul><li><a href="/documentos-fiscais/rejeicoes-nfe-nfce/">NF-e e NFC-e · CST, cClassTrib e grupos de IBS e CBS</a></li><li><a href="/documentos-fiscais/rejeicoes-1101-1170/">CT-e, BP-e, NFCom e NF-e · Rejeições 1101 e 1170</a></li></ul>
+<p class="base">Revisado em 27/12/2026. Consulte também o <a href="/guias-praticos/obrigacoes-acessorias/">guia de obrigações acessórias</a>.</p>
+</main>
+<footer class="rodape">
+<nav class="in" aria-label="Seções do site">
+<a href="/calculadora-ibs-cbs/">Calculadora</a>
+<a href="/guias-praticos/">Guias práticos</a>
+<a href="/contador-de-prazos/">Contador de prazos</a>
+<a href="/classificacao-tributaria/">Classificação tributária</a>
+<a href="/tabelas-fiscais/">Tabelas fiscais</a>
+<a href="/area-educacional/">Educacional</a>
+</nav>
+</footer>
+<script src="/cronos/contador-visitas.js" defer></script>
+</body>
+</html>
