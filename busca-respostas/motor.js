@@ -198,8 +198,14 @@
       porId[x.it.id] = x.it;
       [x.it.pergunta].concat(x.it.variacoes || []).forEach(function (q) { exatas[chaveExata(q)] = x.it; });
     });
-    var N = itens.length, tamMedio = 0, df = {}, vocab = {};
-    itens.forEach(function (x) { tamMedio += x.tam; Object.keys(x.tf).forEach(function (w) { df[w] = (df[w] || 0) + 1; }); Object.keys(x.chave).forEach(function (w) { vocab[w] = 1; }); });
+    /* Os verbetes do glossário (id glo-) não entram nas estatísticas: o peso das palavras nas respostas
+       escritas à mão continua o mesmo quando o glossário cresce. As palavras deles entram no vocabulário. */
+    var N = 0, tamMedio = 0, df = {}, vocab = {};
+    itens.forEach(function (x) {
+      Object.keys(x.chave).forEach(function (w) { vocab[w] = 1; });
+      if (/^glo-/.test(x.it.id)) return;
+      N++; tamMedio += x.tam; Object.keys(x.tf).forEach(function (w) { df[w] = (df[w] || 0) + 1; });
+    });
     tamMedio = N ? tamMedio / N : 1;
     function idf(w) { var n = df[w] || 0; return Math.log(1 + (N - n + 0.5) / (n + 0.5)); }
     var idfMax = Math.log(1 + (N + 0.5) / 0.5);

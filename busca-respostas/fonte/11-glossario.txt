@@ -1,0 +1,2267 @@
+# GERADO por ferramentas/gerar_perguntas_glossario.py a partir do glossario do site.
+# Nao editar: o que for escrito aqui se perde na proxima geracao.
+
+id: glo-base-de-calculo-do-ibs-e-da-cbs
+pergunta: O que é base de cálculo do IBS e da CBS?
+variacoes: O que significa base de cálculo do IBS e da CBS? | Explique base de cálculo do IBS e da CBS | base de cálculo do IBS e da CBS o que é | O que quer dizer base de cálculo do IBS e da CBS?
+palavras-chave: base de cálculo do ibs e da cbs; glossário
+siglas: CBS; IBS
+categoria: ibs
+tema: base de cálculo do IBS e da CBS
+resposta-curta: É o valor sobre o qual se aplicam as alíquotas do IBS e da CBS, em regra, o valor integral da operação com o bem ou serviço, incluindo o Imposto Seletivo quando incidente e excluídos os próprios IBS e CBS. Descontos incondicionais não entram; valores acessórios cobrados do adquirente, sim. Por incidirem "por fora" e compartilharem a mesma base, IBS e CBS tornam o cálculo mais transparente do que o atual sistema com tributos "por dentro".
+base-legal: CF, art. 149-B (EC 132/2023); LC 214/2025, arts. 12 e 13.
+pagina: /glossario
+ancora: base-de-calculo-do-ibs-e-da-cbs
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-beneficios-fiscais-em-extincao
+pergunta: O que é benefícios fiscais em extinção?
+variacoes: O que significa benefícios fiscais em extinção? | Explique benefícios fiscais em extinção | benefícios fiscais em extinção o que é | O que quer dizer benefícios fiscais em extinção?
+palavras-chave: benefícios fiscais em extinção; glossário
+siglas: 
+categoria: ibs
+tema: benefícios fiscais em extinção
+resposta-curta: São os incentivos de ICMS e de ISS concedidos no modelo antigo, sobretudo os onerosos da chamada guerra fiscal, que perdem eficácia ao longo da transição, à medida que esses tributos são reduzidos até a extinção em 2033. Benefícios onerosos regularmente concedidos podem ser compensados, durante a transição, pelo Fundo de Compensação de Benefícios Fiscais. A compensação, quando cabível, depende de habilitação prévia do titular.
+base-legal: EC 132/2023, art. 12; ADCT, art. 128; LC 214/2025, arts. 384 a 405; Portaria RFB nº 635/2025.
+pagina: /glossario
+ancora: beneficios-fiscais-em-extincao
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-cib-cadastro-imobiliario-brasileiro
+pergunta: O que é CIB?
+variacoes: O que significa CIB? | Explique CIB | CIB o que é | O que quer dizer CIB?
+palavras-chave: cib; glossário
+siglas: 
+categoria: ibs
+tema: CIB
+resposta-curta: É o cadastro nacional unificado de imóveis, que dá a cada imóvel um identificador único e integra as informações cadastrais dos municípios em um padrão comum. Serve de base para a tributação de operações imobiliárias no IBS e na CBS e para a partilha de receita entre os entes. Municípios com cadastro defasado correm risco de perda na repartição; por isso os prazos de inscrição são um marco crítico da transição. Tem sido chamado de “CPF dos imóveis”, como tem sido noticiado.
+base-legal: LC 214/2025, arts. 265 e 266; IN RFB nº 2.275/2025.
+pagina: /glossario
+ancora: cib-cadastro-imobiliario-brasileiro
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-contencioso-administrativo-do-ibs
+pergunta: O que é contencioso administrativo do IBS?
+variacoes: O que significa contencioso administrativo do IBS? | Explique contencioso administrativo do IBS | contencioso administrativo do IBS o que é | O que quer dizer contencioso administrativo do IBS?
+palavras-chave: contencioso administrativo do ibs; glossário
+siglas: IBS
+categoria: ibs
+tema: contencioso administrativo do IBS
+resposta-curta: É o processo de julgamento das disputas sobre o IBS na esfera administrativa, decidido dentro da estrutura do CGIBS em instâncias: julgamento da impugnação ao lançamento, recursos e uniformização de entendimento. É paritário (servidores de carreira dos entes e, a partir da fase recursal, também representantes dos contribuintes) e tramita de forma eletrônica. É onde o contribuinte discute a cobrança do IBS antes de eventual discussão no Judiciário.
+base-legal: LC 227/2026, arts. 54 a 102 (Título II, processo administrativo e contencioso do IBS); especialmente arts. 67 (instauração pela impugnação, prazo de 20 dias e provas), 74 (provimentos vinculantes) e 88 a 102 (instâncias de julgamento).
+pagina: /glossario
+ancora: contencioso-administrativo-do-ibs
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-credito-presumido
+pergunta: O que é crédito presumido?
+variacoes: O que significa crédito presumido? | Explique crédito presumido | crédito presumido o que é | O que quer dizer crédito presumido?
+palavras-chave: crédito presumido; glossário
+siglas: 
+categoria: ibs
+tema: crédito presumido
+resposta-curta: É um crédito de IBS/CBS concedido por presunção legal, em percentual fixado em norma, a setores ou operações específicos, no lugar do crédito calculado sobre o tributo efetivamente pago na etapa anterior. Serve para corrigir distorções de cadeias em que o crédito normal seria insuficiente (por exemplo, aquisições de quem não destaca o tributo). Os regulamentos detalham os percentuais aplicáveis a cada hipótese.
+base-legal: LC 214/2025, arts. 168 a 171 (crédito presumido de produtor rural, transportador autônomo de carga, resíduos e bens móveis usados); operacionalização nos arts. 245 a 258 da Res. CGIBS nº 6/2026 e do Decreto nº 12.955/2026; percentuais no Livro II, Res. CGIBS nº 6/2026, arts. 483 e 484 (IBS), e Decreto nº 12.955/2026, arts. 485 e 486 (CBS). Os regimes de Zona Franca de Manaus, Áreas de Livre Comércio, automotivo e transição da CBS possuem dispositivos próprios. Portarias Conjuntas MF/CGIBS nº 16/2026 e nº 17/2026 (percentuais de 2027).
+pagina: /glossario
+ancora: credito-presumido
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-devolucao-do-ibs-e-da-cbs-ao-turista-estrangeiro-tax-free
+pergunta: O que é devolução do IBS e da CBS ao turista estrangeiro?
+variacoes: O que significa devolução do IBS e da CBS ao turista estrangeiro? | Explique devolução do IBS e da CBS ao turista estrangeiro | devolução do IBS e da CBS ao turista estrangeiro o que é | O que quer dizer devolução do IBS e da CBS ao turista estrangeiro?
+palavras-chave: devolução do ibs e da cbs ao turista estrangeiro; glossário
+siglas: CBS; IBS
+categoria: ibs
+tema: devolução do IBS e da CBS ao turista estrangeiro
+resposta-curta: É o regime que permite ao turista estrangeiro reaver o IBS e a CBS pagos em compras feitas no Brasil e levadas para fora do país, nos moldes dos sistemas "tax free" internacionais. Aproxima o tratamento ao das exportações: como o consumo final ocorre no exterior, o tributo é devolvido ao visitante. Os regulamentos detalham requisitos, limites e a habilitação dos estabelecimentos.
+base-legal: LC 214/2025, art. 471; Res. CGIBS nº 6/2026, art. 513 (IBS); Decreto nº 12.955/2026, art. 516 (CBS).
+pagina: /glossario
+ancora: devolucao-do-ibs-e-da-cbs-ao-turista-estrangeiro-tax-free
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-df-e-documentos-fiscais-eletronicos
+pergunta: O que é DF-e?
+variacoes: O que significa DF-e? | Explique DF-e | DF-e o que é | O que quer dizer DF-e?
+palavras-chave: df-e; glossário
+siglas: 
+categoria: documentos-fiscais
+tema: DF-e
+resposta-curta: É o conjunto dos documentos fiscais eletrônicos, NF-e, NFC-e, NFS-e, CT-e e outros, que passam a carregar os campos de IBS, CBS e Imposto Seletivo no novo modelo. São a fonte primária da apuração assistida: é a partir deles que o sistema do Fisco pré-calcula os tributos. A correção dos seus campos (NCM, cClassTrib, CST) deixa de ser detalhe técnico e passa a determinar a apuração de cada operação.
+base-legal: Ato Conjunto RFB/CGIBS 4/2026, alterado pelos Atos 7 e 27. NF-e e NFC-e conforme NT 2025.002 v. 1.62 e NT 2026.013.
+pagina: /glossario
+ancora: df-e-documentos-fiscais-eletronicos
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-disposicoes-comuns-ao-ibs-e-a-cbs
+pergunta: O que é disposições comuns ao IBS e à CBS?
+variacoes: O que significa disposições comuns ao IBS e à CBS? | Explique disposições comuns ao IBS e à CBS | disposições comuns ao IBS e à CBS o que é | O que quer dizer disposições comuns ao IBS e à CBS?
+palavras-chave: disposições comuns ao ibs e à cbs; glossário
+siglas: CBS; IBS
+categoria: ibs
+tema: disposições comuns ao IBS e à CBS
+resposta-curta: É o conjunto de regras idênticas (ou espelhadas) que valem ao mesmo tempo para o IBS e para a CBS, incidência, imunidades, base de cálculo, créditos, local da operação, split payment, entre outras, reunidas no Livro I de cada regulamento. Como o IBS é gerido pelo CGIBS e a CBS pela Receita Federal, foi preciso um ato que formalizasse que essas partes comuns têm o mesmo conteúdo nos dois textos. É o que garante ao contribuinte uma só regra material para os dois tributos.
+base-legal: Decreto nº 12.955/2026 e Res. CGIBS nº 6/2026, Livro I (disposições comuns ao IBS e à CBS); Portaria Conjunta MF/CGIBS nº 7/2026.
+pagina: /glossario
+ancora: disposicoes-comuns-ao-ibs-e-a-cbs
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-fato-gerador-do-ibs-e-da-cbs
+pergunta: O que é fato gerador do IBS e da CBS?
+variacoes: O que significa fato gerador do IBS e da CBS? | Explique fato gerador do IBS e da CBS | fato gerador do IBS e da CBS o que é | O que quer dizer fato gerador do IBS e da CBS?
+palavras-chave: fato gerador do ibs e da cbs; glossário
+siglas: CBS; IBS
+categoria: ibs
+tema: fato gerador do IBS e da CBS
+resposta-curta: É o evento que faz nascer a obrigação de pagar IBS e CBS: o fornecimento de um bem ou serviço, entrega, prestação, cessão, licenciamento ou disponibilização, ainda que de execução continuada ou fracionada. Considera-se ocorrido no momento desse fornecimento, com regras próprias para importação. A definição é ampla e funcional, pensada para alcançar bens materiais, imateriais, direitos e serviços sob uma mesma lógica.
+base-legal: LC 214/2025, arts. 4º a 7º (hipóteses de incidência) e art. 10 (momento de ocorrência).
+pagina: /glossario
+ancora: fato-gerador-do-ibs-e-da-cbs
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-fcbf-fundo-de-compensacao-de-beneficios-fiscais
+pergunta: O que é FCBF?
+variacoes: O que significa FCBF? | Explique FCBF | FCBF o que é | O que quer dizer FCBF?
+palavras-chave: fcbf; glossário
+siglas: 
+categoria: ibs
+tema: FCBF
+resposta-curta: É o fundo, com recursos da União, que compensa empresas pela perda de benefícios onerosos de ICMS regularmente concedidos e que se extinguem com a reforma. Tem caráter temporário e prazo final de habilitação, feita pelo beneficiário. Quem tinha incentivo oneroso e não se habilita no prazo perde o direito à compensação, ainda que o benefício original fosse legítimo.
+base-legal: EC 132/2023, art. 12; ADCT, art. 128; LC 214/2025, arts. 384 a 405 (com ajuste posterior pela LC 227/2026).
+pagina: /glossario
+ancora: fcbf-fundo-de-compensacao-de-beneficios-fiscais
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-fndr-fundo-nacional-de-desenvolvimento-regional
+pergunta: O que é FNDR?
+variacoes: O que significa FNDR? | Explique FNDR | FNDR o que é | O que quer dizer FNDR?
+palavras-chave: fndr; glossário
+siglas: 
+categoria: ibs
+tema: FNDR
+resposta-curta: É o fundo federal criado para reduzir desigualdades regionais e sociais, repassando recursos da União a estados e ao DF para infraestrutura, fomento produtivo e ciência, tecnologia e inovação. Seus recursos vêm do orçamento da União, não da arrecadação de IBS ou CBS, e seguem um cronograma crescente, corrigido pelo IPCA. É a contrapartida federativa à perda da guerra fiscal: substitui o incentivo tributário predatório por investimento dirigido.
+base-legal: CF, art. 159-A (EC 132/2023); LC 214/2025.
+pagina: /glossario
+ancora: fndr-fundo-nacional-de-desenvolvimento-regional
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-local-da-operacao
+pergunta: O que é local da operação?
+variacoes: O que significa local da operação? | Explique local da operação | local da operação o que é | O que quer dizer local da operação?
+palavras-chave: local da operação; glossário
+siglas: 
+categoria: ibs
+tema: local da operação
+resposta-curta: É o critério que define onde se considera ocorrida a operação, para saber a qual ente pertence o IBS e a CBS, ou seja, é a regra que concretiza o princípio do destino caso a caso. A lei fixa o local conforme a natureza do fornecimento: para bem móvel material, o local da entrega ou disponibilização; para imóvel, o local do imóvel; para serviço prestado fisicamente, o local da prestação; e há uma regra residual para os demais casos.
+base-legal: LC 214/2025, art. 11 (local da operação); regras de casos especiais com ajustes da LC 227/2026.
+pagina: /glossario
+ancora: local-da-operacao
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-modalidades-de-extincao-dos-debitos
+pergunta: O que é modalidades de extinção dos débitos?
+variacoes: O que significa modalidades de extinção dos débitos? | Explique modalidades de extinção dos débitos | modalidades de extinção dos débitos o que é | O que quer dizer modalidades de extinção dos débitos?
+palavras-chave: modalidades de extinção dos débitos; glossário
+siglas: 
+categoria: ibs
+tema: modalidades de extinção dos débitos
+resposta-curta: São as formas pelas quais um débito de IBS ou de CBS deixa de existir: compensação com créditos, pagamento direto pelo contribuinte, recolhimento na liquidação financeira (split payment), recolhimento pelo adquirente e pagamento por responsável. O split payment é uma dessas modalidades. Sua função vai além da fiscalização. Saber em qual modalidade a operação se enquadra define quem recolhe e em que momento o débito se considera quitado.
+base-legal: LC 214/2025, art. 27 (modalidades de extinção dos débitos) e arts. 31 a 35 (split payment).
+pagina: /glossario
+ancora: modalidades-de-extincao-dos-debitos
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-nf-e-no-regime-pos-reforma
+pergunta: O que é NF-e no regime pós-reforma?
+variacoes: O que significa NF-e no regime pós-reforma? | Explique NF-e no regime pós-reforma | NF-e no regime pós-reforma o que é | O que quer dizer NF-e no regime pós-reforma?
+palavras-chave: nf-e no regime pós-reforma; glossário
+siglas: NF-e
+categoria: documentos-fiscais
+tema: NF-e no regime pós-reforma
+resposta-curta: É a Nota Fiscal Eletrônica adaptada ao novo sistema, com grupos de campos próprios para IBS, CBS e Imposto Seletivo, além dos novos códigos de classificação e situação tributária. As mudanças foram introduzidas por nota técnica e já aparecem nos documentos a partir da fase de testes. Para o emitente, a NF-e deixa de apenas registrar a operação e passa a ser o insumo direto da apuração dos novos tributos.
+base-legal: Ato Conjunto RFB/CGIBS 4/2026, alterado pelos Atos 7 e 27. NF-e e NFC-e conforme NT 2025.002 v. 1.62 e NT 2026.013.
+pagina: /glossario
+ancora: nf-e-no-regime-pos-reforma
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-nfs-e-nacional-padronizada
+pergunta: O que é NFS-e nacional padronizada?
+variacoes: O que significa NFS-e nacional padronizada? | Explique NFS-e nacional padronizada | NFS-e nacional padronizada o que é | O que quer dizer NFS-e nacional padronizada?
+palavras-chave: nfs-e nacional padronizada; glossário
+siglas: NFS-e
+categoria: documentos-fiscais
+tema: NFS-e nacional padronizada
+resposta-curta: É o padrão nacional único da Nota Fiscal de Serviços eletrônica, que substitui os layouts e códigos próprios de cada município por um modelo comum, com os campos de IBS e CBS. Os antigos códigos municipais de serviço passam a ser correlacionados a códigos nacionais (NBS e cClassTrib) no Ambiente Nacional de Dados da NFS-e. Para o prestador, significa uma única regra de emissão válida em todo o país, no lugar de milhares de regras locais.
+base-legal: Nota Técnica SE/CGNFS-e nº 004, versão 2.0, de 10/12/2025 (padrão nacional da NFS-e; agrupamentos e campos de IBS/CBS, com ressalva de versões posteriores); LC 214/2025.
+pagina: /glossario
+ancora: nfs-e-nacional-padronizada
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-ordem-de-aplicacao-dos-beneficios-fiscais
+pergunta: O que é ordem de aplicação dos benefícios fiscais?
+variacoes: O que significa ordem de aplicação dos benefícios fiscais? | Explique ordem de aplicação dos benefícios fiscais | ordem de aplicação dos benefícios fiscais o que é | O que quer dizer ordem de aplicação dos benefícios fiscais?
+palavras-chave: ordem de aplicação dos benefícios fiscais; glossário
+siglas: 
+categoria: ibs
+tema: ordem de aplicação dos benefícios fiscais
+resposta-curta: É a regra de prevalência que se aplica quando uma mesma operação poderia receber mais de um benefício de IBS/CBS ao mesmo tempo. A lei fixa uma sequência: primeiro a redução a zero da alíquota; depois a suspensão com conversão em alíquota zero; em seguida a isenção; o diferimento; e, por último, a redução parcial de alíquota. Havendo mais de uma redução cabível, elas só se acumulam se houver previsão expressa; sem previsão, prevalece a maior redução.
+base-legal: LC 214/2025, art. 7º-A (incluído pela LC 227/2026).
+pagina: /glossario
+ancora: ordem-de-aplicacao-dos-beneficios-fiscais
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-partes-relacionadas
+pergunta: O que é partes relacionadas?
+variacoes: O que significa partes relacionadas? | Explique partes relacionadas | partes relacionadas o que é | O que quer dizer partes relacionadas?
+palavras-chave: partes relacionadas; glossário
+siglas: 
+categoria: ibs
+tema: partes relacionadas
+resposta-curta: É o conjunto de situações em que pessoas físicas ou jurídicas são tratadas como ligadas entre si para fins de IBS e CBS: por controle, coligação, participação societária relevante, controle comum ou laços familiares próximos. O enquadramento importa porque operações entre partes relacionadas por valor abaixo do mercado podem ser tributadas pelo valor de mercado, e não pelo preço efetivamente praticado.
+base-legal: LC 214/2025, art. 5º, caput, IV, e §§ 2º a 7º (incidência sobre fornecimentos não onerosos ou abaixo do valor de mercado a partes relacionadas; conceito de parte relacionada, hipóteses societárias, controle, coligação e valor de mercado).
+pagina: /glossario
+ancora: partes-relacionadas
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-principio-da-neutralidade
+pergunta: O que é princípio da neutralidade?
+variacoes: O que significa princípio da neutralidade? | Explique princípio da neutralidade | princípio da neutralidade o que é | O que quer dizer princípio da neutralidade?
+palavras-chave: princípio da neutralidade; glossário
+siglas: 
+categoria: ibs
+tema: princípio da neutralidade
+resposta-curta: É o princípio que orienta o IBS e a CBS a não distorcer as decisões de consumo nem a forma como as empresas se organizam; o tributo deve ser, tanto quanto possível, "invisível" às escolhas econômicas. Concretiza-se sobretudo pela não-cumulatividade plena (crédito amplo) e pela cobrança "por fora", de modo que a carga não se acumule ao longo da cadeia nem dependa da estrutura societária adotada. O princípio orienta as demais regras do sistema.
+base-legal: LC 214/2025, art. 2º (princípio da neutralidade); CF, art. 156-A (EC 132/2023).
+pagina: /glossario
+ancora: principio-da-neutralidade
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-principio-do-destino
+pergunta: O que é princípio do destino?
+variacoes: O que significa princípio do destino? | Explique princípio do destino | princípio do destino o que é | O que quer dizer princípio do destino?
+palavras-chave: princípio do destino; glossário
+siglas: 
+categoria: ibs
+tema: princípio do destino
+resposta-curta: É a regra pela qual o IBS e a CBS pertencem ao ente onde o bem ou serviço é consumido, e não onde é produzido. Encerra a lógica de origem do ICMS, que alimentava a guerra fiscal entre estados. Na prática, define para qual estado e município vai a receita de cada operação, o que torna o local da operação um dado central da nota fiscal.
+base-legal: CF, art. 156-A (EC 132/2023); LC 214/2025, art. 11 (local da operação).
+pagina: /glossario
+ancora: principio-do-destino
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-programas-de-incentivo-a-cidadania-fiscal
+pergunta: O que é programas de incentivo à cidadania fiscal?
+variacoes: O que significa programas de incentivo à cidadania fiscal? | Explique programas de incentivo à cidadania fiscal | programas de incentivo à cidadania fiscal o que é | O que quer dizer programas de incentivo à cidadania fiscal?
+palavras-chave: programas de incentivo à cidadania fiscal; glossário
+siglas: 
+categoria: ibs
+tema: programas de incentivo à cidadania fiscal
+resposta-curta: São programas que estimulam o consumidor a exigir o documento fiscal e a participar da fiscalização, podendo conceder vantagens (sorteios, créditos, abatimentos) a quem pede a nota com seus dados. Reforçam a arrecadação correta ao colocar o cidadão como aliado do Fisco, em consonância com a tributação no destino, em que o consumidor suporta o tributo. Os regulamentos disciplinam como esses programas operam no IBS e na CBS.
+base-legal: LC 214/2025, art. 61; Res. CGIBS nº 6/2026, art. 512 (IBS); Decreto nº 12.955/2026, art. 515 (CBS).
+pagina: /glossario
+ancora: programas-de-incentivo-a-cidadania-fiscal
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-regimes-diferenciados
+pergunta: O que é regimes diferenciados?
+variacoes: O que significa regimes diferenciados? | Explique regimes diferenciados | regimes diferenciados o que é | O que quer dizer regimes diferenciados?
+palavras-chave: regimes diferenciados; glossário
+siglas: 
+categoria: ibs
+tema: regimes diferenciados
+resposta-curta: São tratamentos mais brandos concedidos a setores e produtos específicos por meio de redução de alíquota, em geral de 60% ou de 30%, ou de alíquota zero, como em saúde, educação, transporte público e itens da cesta básica. Em alguns casos, em vez de redução, há crédito presumido. São a forma como a reforma acomoda escolhas sociais com aplicação nacional, já que vêm fixados em lei nacional.
+base-legal: LC 214/2025, arts. 126 a 171 (regimes diferenciados do IBS e da CBS); regimes diferenciados próprios da CBS nos arts. 308 a 316.
+pagina: /glossario
+ancora: regimes-diferenciados
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-regimes-especificos
+pergunta: O que é regimes específicos?
+variacoes: O que significa regimes específicos? | Explique regimes específicos | regimes específicos o que é | O que quer dizer regimes específicos?
+palavras-chave: regimes específicos; glossário
+siglas: 
+categoria: ibs
+tema: regimes específicos
+resposta-curta: São conjuntos de regras próprias de apuração para setores cuja operação não se encaixa bem na regra geral: combustíveis, serviços financeiros, planos de saúde, seguros, operações com bens imóveis, entre outros. Diferentemente dos regimes diferenciados (que alteram a alíquota), os específicos alteram a mecânica de incidência, base ou crédito. Existem porque a base ampla do IVA exige adaptações para realidades econômicas singulares.
+base-legal: LC 214/2025, Título V, arts. 172 a 307 (regimes específicos, combustíveis, serviços financeiros, planos de assistência à saúde, operações com bens imóveis e demais setores). Não confundir com os regimes diferenciados do IBS/CBS (arts. 126 a 171) nem com os regimes diferenciados próprios da CBS (arts. 308 a 316).
+pagina: /glossario
+ancora: regimes-especificos
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-responsavel-tributario
+pergunta: O que é responsável tributário?
+variacoes: O que significa responsável tributário? | Explique responsável tributário | responsável tributário o que é | O que quer dizer responsável tributário?
+palavras-chave: responsável tributário; glossário
+siglas: 
+categoria: ibs
+tema: responsável tributário
+resposta-curta: É quem a lei coloca para recolher o IBS ou a CBS no lugar do contribuinte original, ainda que não tenha realizado a operação, como plataformas digitais em relação a vendedores que nelas operam. A responsabilidade pode ser solidária ou exclusiva, conforme o caso e o grau de controle sobre a operação. É um instrumento para garantir o recolhimento em cadeias onde cobrar diretamente o contribuinte seria difícil.
+base-legal: LC 214/2025, arts. 21 a 26 (Da Sujeição Passiva), incluídas as regras de responsabilidade de plataformas digitais.
+pagina: /glossario
+ancora: responsavel-tributario
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-restituicao-e-ressarcimento-do-ibs-e-da-cbs
+pergunta: O que é restituição e ressarcimento do IBS e da CBS?
+variacoes: O que significa restituição e ressarcimento do IBS e da CBS? | Explique restituição e ressarcimento do IBS e da CBS | restituição e ressarcimento do IBS e da CBS o que é | O que quer dizer restituição e ressarcimento do IBS e da CBS?
+palavras-chave: restituição e ressarcimento do ibs e da cbs; glossário
+siglas: CBS; IBS
+categoria: ibs
+tema: restituição e ressarcimento do IBS e da CBS
+resposta-curta: São as vias para reaver valores de IBS/CBS: a restituição devolve o que foi pago indevidamente ou a maior, e o ressarcimento devolve, em dinheiro, créditos acumulados que não puderam ser compensados. A lei impõe condições à restituição, por exemplo, quando a operação não gerou crédito para o adquirente, e os regulamentos fixam prazos e o procedimento de ressarcimento.
+base-legal: LC 214/2025, art. 38 (restituição de pagamento indevido ou a maior); ressarcimento nos arts. 39 e 40 da Res. CGIBS nº 6/2026 e do Decreto nº 12.955/2026.
+pagina: /glossario
+ancora: restituicao-e-ressarcimento-do-ibs-e-da-cbs
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-sinter-sistema-nacional-de-gestao-de-informacoes-territoriais
+pergunta: O que é SINTER?
+variacoes: O que significa SINTER? | Explique SINTER | SINTER o que é | O que quer dizer SINTER?
+palavras-chave: sinter; glossário
+siglas: 
+categoria: ibs
+tema: SINTER
+resposta-curta: É o sistema que integra, em base nacional, as informações de imóveis dos cartórios de registro e das prefeituras, dando suporte ao Cadastro Imobiliário Brasileiro. Foi a estrutura escolhida para padronizar e compartilhar os dados territoriais usados na tributação imobiliária do IBS e da CBS. É a infraestrutura de dados sem a qual a tributação de imóveis no novo modelo não se sustenta.
+base-legal: Decreto nº 8.764/2016 (institui o SINTER); IN RFB nº 2.275/2025 (integração para fins do CIB); LC 214/2025, arts. 265 e 266.
+pagina: /glossario
+ancora: sinter-sistema-nacional-de-gestao-de-informacoes-territoriais
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-sujeito-passivo
+pergunta: O que é sujeito passivo?
+variacoes: O que significa sujeito passivo? | Explique sujeito passivo | sujeito passivo o que é | O que quer dizer sujeito passivo?
+palavras-chave: sujeito passivo; glossário
+siglas: 
+categoria: ibs
+tema: sujeito passivo
+resposta-curta: É o termo que reúne todos os obrigados ao IBS e à CBS perante o Fisco, tanto o contribuinte, que realiza a operação, quanto o responsável, que recolhe por conta de terceiro. É a categoria que define "de quem o Fisco pode cobrar". Saber em qual condição alguém figura, contribuinte ou responsável, determina suas obrigações de apurar, declarar e recolher.
+base-legal: LC 214/2025, arts. 21 a 26 (Da Sujeição Passiva).
+pagina: /glossario
+ancora: sujeito-passivo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-trava-de-referencia
+pergunta: O que é trava de referência?
+variacoes: O que significa trava de referência? | Explique trava de referência | trava de referência o que é | O que quer dizer trava de referência?
+palavras-chave: trava de referência; glossário
+siglas: 
+categoria: ibs
+tema: trava de referência
+resposta-curta: É o mecanismo de avaliação quinquenal e calibragem que impede o aumento descontrolado da carga total do consumo: as alíquotas de referência são calibradas para repor, sem ultrapassar, a arrecadação dos tributos extintos.
+base-legal: LC 214/2025, art. 475, especialmente §§ 9º a 12 (avaliação quinquenal, calibragem e teto de 26,5%); EC 132/2023 (ADCT, avaliação).
+pagina: /glossario
+ancora: trava-de-referencia
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-aliquota
+pergunta: O que é alíquota?
+variacoes: O que significa alíquota? | Explique alíquota | alíquota o que é | O que quer dizer alíquota?
+palavras-chave: alíquota; glossário
+siglas: 
+categoria: ibs
+tema: alíquota
+resposta-curta: É o percentual, ou, em alguns casos, o valor fixo, que se aplica sobre a base de cálculo para apurar quanto de tributo é devido. Só pode ser fixada ou alterada por lei, salvo as exceções previstas na Constituição. Na reforma, cada ente define a sua alíquota de IBS e a União a de CBS, somando-se as parcelas no destino: é o número que se combina com a base de cálculo para chegar ao valor a recolher.
+base-legal: CTN, art. 97, IV (reserva legal); CF, art. 156-A, §1º (alíquotas do IBS por ente, EC 132/2023); LC 214/2025.
+pagina: /glossario
+ancora: aliquota
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-anistia
+pergunta: O que é anistia?
+variacoes: O que significa anistia? | Explique anistia | anistia o que é | O que quer dizer anistia?
+palavras-chave: anistia; glossário
+siglas: 
+categoria: ibs
+tema: anistia
+resposta-curta: É o perdão legal das penalidades (multas) referentes a infrações cometidas antes da lei que a concede; alcança a multa, não o tributo em si. Depende sempre de lei específica do ente competente. No desenho da transição, eventuais anistias de ICMS e ISS interferem na apuração das perdas a serem compensadas pelos fundos da reforma.
+base-legal: CTN, arts. 175, II, e 180 a 182.
+pagina: /glossario
+ancora: anistia
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-anterioridade-tributaria
+pergunta: O que é anterioridade Tributária?
+variacoes: O que significa anterioridade Tributária? | Explique anterioridade Tributária | anterioridade Tributária o que é | O que quer dizer anterioridade Tributária?
+palavras-chave: anterioridade tributária; glossário
+siglas: 
+categoria: ibs
+tema: anterioridade Tributária
+resposta-curta: É a garantia de que um tributo novo ou majorado só pode ser cobrado depois de decorrido certo prazo, no exercício seguinte e/ou após noventa dias, dando previsibilidade ao contribuinte. Comporta exceções expressas na Constituição. O cronograma de entrada do IBS, da CBS e do Imposto Seletivo segue regras próprias de transição que dialogam com a anterioridade, acompanhadas data a data no Contador de Prazos.
+base-legal: CF, art. 150, III, "b" (anterioridade de exercício) e "c" (noventena).
+pagina: /glossario
+ancora: anterioridade-tributaria
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-base-de-calculo
+pergunta: O que é base de Cálculo?
+variacoes: O que significa base de Cálculo? | Explique base de Cálculo | base de Cálculo o que é | O que quer dizer base de Cálculo?
+palavras-chave: base de cálculo; glossário
+siglas: 
+categoria: ibs
+tema: base de Cálculo
+resposta-curta: É a grandeza econômica sobre a qual se aplica a alíquota para calcular o tributo devido, em regra, o valor que mede a intensidade do fato gerador. Só a lei pode defini-la, e é ela que dá conteúdo quantitativo à obrigação. Este verbete trata do conceito geral; para o desenho específico da reforma, o que entra e o que sai da base, calculada "por fora" —, ver "Base de cálculo do IBS e da CBS".
+base-legal: CTN, art. 97, IV (reserva legal da base de cálculo); definição própria de cada tributo na respectiva lei.
+pagina: /glossario
+ancora: base-de-calculo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-capacidade-contributiva
+pergunta: O que é capacidade Contributiva?
+variacoes: O que significa capacidade Contributiva? | Explique capacidade Contributiva | capacidade Contributiva o que é | O que quer dizer capacidade Contributiva?
+palavras-chave: capacidade contributiva; glossário
+siglas: 
+categoria: ibs
+tema: capacidade Contributiva
+resposta-curta: É o princípio segundo o qual quem detém mais riqueza deve contribuir mais, graduando-se a tributação conforme a capacidade econômica de cada um. Orienta sobretudo os impostos de caráter pessoal. Como a tributação sobre o consumo é naturalmente regressiva, a reforma busca compensá-la por instrumentos como o cashback e a cesta básica, que devolvem ou desoneram tributo de quem tem menor renda.
+base-legal: CF, art. 145, §1º.
+pagina: /glossario
+ancora: capacidade-contributiva
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-competencia-tributaria
+pergunta: O que é competência Tributária?
+variacoes: O que significa competência Tributária? | Explique competência Tributária | competência Tributária o que é | O que quer dizer competência Tributária?
+palavras-chave: competência tributária; glossário
+siglas: 
+categoria: ibs
+tema: competência Tributária
+resposta-curta: É o poder que a Constituição confere a cada ente, União, Estados, DF e Municípios, para instituir seus próprios tributos; é indelegável, embora a arrecadação e a fiscalização possam ser delegadas. Define quem pode criar cada tributo. A grande inovação da reforma é a competência compartilhada do IBS entre Estados, DF e Municípios, exercida de forma coordenada pelo CGIBS.
+base-legal: CF, arts. 145 a 156; CTN, arts. 6º a 8º; IBS: CF, art. 156-A (EC 132/2023).
+pagina: /glossario
+ancora: competencia-tributaria
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-contribuicao
+pergunta: O que é contribuição?
+variacoes: O que significa contribuição? | Explique contribuição | contribuição o que é | O que quer dizer contribuição?
+palavras-chave: contribuição; glossário
+siglas: 
+categoria: ibs
+tema: contribuição
+resposta-curta: É a espécie de tributo cobrada para custear uma finalidade específica, seguridade social, intervenção no domínio econômico, interesse de categorias, diferindo do imposto, cuja arrecadação não tem destino vinculado. O produto é, em regra, afetado àquela finalidade. A CBS da reforma é exatamente uma contribuição: substitui PIS e Cofins e destina-se ao financiamento da seguridade social.
+base-legal: CF, art. 149 e art. 195; CBS: CF, art. 195, V (EC 132/2023).
+pagina: /glossario
+ancora: contribuicao
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-credito-fiscal
+pergunta: O que é crédito Fiscal?
+variacoes: O que significa crédito Fiscal? | Explique crédito Fiscal | crédito Fiscal o que é | O que quer dizer crédito Fiscal?
+palavras-chave: crédito fiscal; glossário
+siglas: 
+categoria: ibs
+tema: crédito Fiscal
+resposta-curta: É o direito de abater, do tributo a pagar, o valor que já incidiu nas etapas anteriores da cadeia, evitando a cobrança em cascata; é o mecanismo que operacionaliza a não cumulatividade. Não se confunde com o crédito tributário, que é a dívida do contribuinte perante o Fisco. Na reforma esse crédito torna-se amplo (financeiro): em regra, todo IBS e CBS suportado nas aquisições gera crédito, podendo a lei condicioná-lo ao efetivo recolhimento pelo fornecedor.
+base-legal: CF, art. 155, §2º, I, e art. 153, §3º, II; reforma: CF, art. 156-A, §1º, VIII, e §5º, II, "b" (EC 132/2023); LC 214/2025, arts. 47 a 56.
+pagina: /glossario
+ancora: credito-fiscal
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-credito-tributario
+pergunta: O que é crédito Tributário?
+variacoes: O que significa crédito Tributário? | Explique crédito Tributário | crédito Tributário o que é | O que quer dizer crédito Tributário?
+palavras-chave: crédito tributário; glossário
+siglas: 
+categoria: ibs
+tema: crédito Tributário
+resposta-curta: É o valor que o Fisco tem direito de receber do contribuinte depois que a obrigação tributária é formalizada pelo lançamento; nasce da obrigação principal e tem a mesma natureza dela. É o que torna a dívida exigível. Na reforma, o crédito de IBS e CBS pode ser extinto por vias próprias, entre elas o split payment, que separa e recolhe o tributo no momento do pagamento.
+base-legal: CTN, art. 139 (constituído pelo lançamento, art. 142).
+pagina: /glossario
+ancora: credito-tributario
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-decadencia-tributaria
+pergunta: O que é decadência Tributária?
+variacoes: O que significa decadência Tributária? | Explique decadência Tributária | decadência Tributária o que é | O que quer dizer decadência Tributária?
+palavras-chave: decadência tributária; glossário
+siglas: 
+categoria: ibs
+tema: decadência Tributária
+resposta-curta: É a perda do direito de o Fisco constituir o crédito (lançar) por não tê-lo feito dentro de cinco anos; vencido o prazo, o tributo não pode mais ser exigido. Protege o contribuinte contra a cobrança indefinida. Os prazos decadenciais de IBS e CBS passam a correr com os fatos geradores a partir da cobrança efetiva na transição, marcos sinalizados no Contador de Prazos.
+base-legal: CTN, art. 173 (e art. 150, §4º, no lançamento por homologação); fundamento: CF, art. 146, III, "b".
+pagina: /glossario
+ancora: decadencia-tributaria
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-diferimento
+pergunta: O que é diferimento?
+variacoes: O que significa diferimento? | Explique diferimento | diferimento o que é | O que quer dizer diferimento?
+palavras-chave: diferimento; glossário
+siglas: 
+categoria: ibs
+tema: diferimento
+resposta-curta: É a técnica de adiar o pagamento do tributo para uma etapa posterior da cadeia, transferindo o recolhimento a outro contribuinte; muito usada no ICMS para postergar a incidência até a saída seguinte. Não é isenção: o tributo continua devido, apenas mais à frente. A reforma extingue gradualmente os regimes de diferimento do ICMS, e o diferimento reaparece como um dos benefícios na ordem de aplicação do IBS e da CBS.
+base-legal: Legislação estadual do ICMS; transição: EC 132/2023 e LC 214/2025; ordem de aplicação no art. 7º-A da LC 214/2025 (incluído pela LC 227/2026).
+pagina: /glossario
+ancora: diferimento
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-fato-gerador
+pergunta: O que é fato Gerador?
+variacoes: O que significa fato Gerador? | Explique fato Gerador | fato Gerador o que é | O que quer dizer fato Gerador?
+palavras-chave: fato gerador; glossário
+siglas: 
+categoria: ibs
+tema: fato Gerador
+resposta-curta: É a situação definida em lei que, ao ocorrer no mundo real, faz nascer a obrigação tributária, o evento que "dispara" o dever de pagar (ou o dever instrumental). O CTN distingue o fato gerador da obrigação principal do da obrigação acessória. Este verbete trata do conceito geral; para o evento que faz nascer o IBS e a CBS, o fornecimento de bens e serviços —, ver "Fato gerador do IBS e da CBS".
+base-legal: CTN, arts. 114 (obrigação principal) e 115 (obrigação acessória); momento de ocorrência: art. 116.
+pagina: /glossario
+ancora: fato-gerador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-federalismo-fiscal
+pergunta: O que é federalismo Fiscal?
+variacoes: O que significa federalismo Fiscal? | Explique federalismo Fiscal | federalismo Fiscal o que é | O que quer dizer federalismo Fiscal?
+palavras-chave: federalismo fiscal; glossário
+siglas: 
+categoria: ibs
+tema: federalismo Fiscal
+resposta-curta: É o arranjo que reparte entre União, Estados, DF e Municípios o poder de tributar e o produto da arrecadação, buscando assegurar autonomia financeira a cada ente da federação. É a moldura que sustenta toda a divisão de competências e receitas. A reforma redesenha esse equilíbrio ao criar o IBS de competência compartilhada e os fundos de compensação e de desenvolvimento regional. A expressão é da doutrina do direito financeiro e constitucional, não da lei.
+base-legal: CF, arts. 1º, 18 e 157 a 162; cláusula pétrea da forma federativa: CF, art. 60, §4º, I.
+pagina: /glossario
+ancora: federalismo-fiscal
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-guerra-fiscal
+pergunta: O que é guerra Fiscal?
+variacoes: O que significa guerra Fiscal? | Explique guerra Fiscal | guerra Fiscal o que é | O que quer dizer guerra Fiscal?
+palavras-chave: guerra fiscal; glossário
+siglas: 
+categoria: ibs
+tema: guerra Fiscal
+resposta-curta: É a disputa entre Estados (e Municípios) que concedem benefícios de ICMS ou ISS para atrair investimentos, muitas vezes sem o respaldo legal exigido, gerando renúncia de receita e insegurança jurídica. Distorce a concorrência e a federação. Encerrá-la é um dos objetivos centrais da reforma: ao tributar no destino e uniformizar o IBS, retira-se o incentivo à concessão unilateral de benefícios.
+base-legal: LC 24/1975 (convênios de ICMS); contexto da superação: EC 132/2023.
+pagina: /glossario
+ancora: guerra-fiscal
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-imposto
+pergunta: O que é imposto?
+variacoes: O que significa imposto? | Explique imposto | imposto o que é | O que quer dizer imposto?
+palavras-chave: imposto; glossário
+siglas: 
+categoria: ibs
+tema: imposto
+resposta-curta: É a espécie de tributo cuja cobrança não depende de nenhuma contraprestação estatal específica ao contribuinte; incide sobre manifestações de riqueza como renda, patrimônio ou consumo. O valor arrecadado custeia despesas gerais. Na reforma, o IBS é um imposto sobre o consumo de competência compartilhada, enquanto a CBS, embora tributo gêmeo, é juridicamente uma contribuição.
+base-legal: CTN, art. 16; IBS: CF, art. 156-A (EC 132/2023).
+pagina: /glossario
+ancora: imposto
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-imunidade-tributaria
+pergunta: O que é imunidade Tributária?
+variacoes: O que significa imunidade Tributária? | Explique imunidade Tributária | imunidade Tributária o que é | O que quer dizer imunidade Tributária?
+palavras-chave: imunidade tributária; glossário
+siglas: 
+categoria: ibs
+tema: imunidade Tributária
+resposta-curta: É a proteção constitucional que impede a cobrança de tributo sobre certas pessoas, bens ou situações, como templos, livros e entidades sem fins lucrativos, atuando como limite ao próprio poder de tributar. Diferente da isenção, decorre da Constituição, não da lei ordinária. As imunidades do art. 150, VI alcançam expressamente o IBS e a CBS, preservadas no novo modelo.
+base-legal: CF, art. 150, VI; aplicação a IBS/CBS: CF, art. 149-B, parágrafo único (EC 132/2023).
+pagina: /glossario
+ancora: imunidade-tributaria
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-isencao
+pergunta: O que é isenção?
+variacoes: O que significa isenção? | Explique isenção | isenção o que é | O que quer dizer isenção?
+palavras-chave: isenção; glossário
+siglas: 
+categoria: ibs
+tema: isenção
+resposta-curta: É a dispensa legal do pagamento de um tributo que, em tese, seria devido; a obrigação chega a surgir, mas a lei afasta o dever de pagar. Decorre de lei do ente competente e pode ser revogada. Na reforma, as antigas isenções de ICMS, ISS, PIS e Cofins vão se extinguindo, cedendo lugar a regimes diferenciados, alíquotas reduzidas e à cesta básica.
+base-legal: CTN, arts. 175, I, e 176 a 179.
+pagina: /glossario
+ancora: isencao
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-lancamento-tributario
+pergunta: O que é lançamento Tributário?
+variacoes: O que significa lançamento Tributário? | Explique lançamento Tributário | lançamento Tributário o que é | O que quer dizer lançamento Tributário?
+palavras-chave: lançamento tributário; glossário
+siglas: 
+categoria: ibs
+tema: lançamento Tributário
+resposta-curta: É o ato pelo qual a autoridade verifica a ocorrência do fato gerador, calcula o tributo devido e identifica o contribuinte, formalizando o crédito tributário e tornando-o exigível. Pode ser de ofício, por declaração ou por homologação. Na reforma, o modelo caminha para a apuração assistida, em que o próprio sistema pré-calcula IBS e CBS a partir dos documentos fiscais, reduzindo o peso do lançamento tradicional.
+base-legal: CTN, art. 142 (modalidades nos arts. 147 a 150).
+pagina: /glossario
+ancora: lancamento-tributario
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-nao-cumulatividade
+pergunta: O que é não Cumulatividade?
+variacoes: O que significa não Cumulatividade? | Explique não Cumulatividade | não Cumulatividade o que é | O que quer dizer não Cumulatividade?
+palavras-chave: não cumulatividade; glossário
+siglas: 
+categoria: ibs
+tema: não Cumulatividade
+resposta-curta: É a técnica que evita o efeito cascata: em cada etapa abate-se o tributo já cobrado nas anteriores, de modo que a incidência recaia apenas sobre o valor agregado. No ICMS e no IPI ela é restrita, com créditos limitados (crédito físico) e diversas exceções. A reforma adota uma versão ampliada, a não-cumulatividade plena, em que praticamente toda aquisição gera crédito; este verbete cobre o instituto clássico que lhe serve de origem.
+base-legal: CF, art. 153, §3º, II (IPI), e art. 155, §2º, I (ICMS); versão plena: CF, art. 156-A, §1º, VIII, e art. 149-B (EC 132/2023).
+pagina: /glossario
+ancora: nao-cumulatividade
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-obrigacao-tributaria-acessoria
+pergunta: O que é obrigação Tributária Acessória?
+variacoes: O que significa obrigação Tributária Acessória? | Explique obrigação Tributária Acessória | obrigação Tributária Acessória o que é | O que quer dizer obrigação Tributária Acessória?
+palavras-chave: obrigação tributária acessória; glossário
+siglas: 
+categoria: ibs
+tema: obrigação Tributária Acessória
+resposta-curta: É o dever instrumental de fazer ou não fazer algo no interesse da fiscalização, emitir nota, escriturar livros, entregar declarações, independentemente de haver tributo a pagar. Seu descumprimento, por si só, gera multa, convertendo-se em obrigação principal. Em 2026, é justamente o cumprimento das obrigações acessórias de IBS e CBS que permite a dispensa do recolhimento na fase de teste.
+base-legal: CTN, art. 113, §2º e §3º.
+pagina: /glossario
+ancora: obrigacao-tributaria-acessoria
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-obrigacao-tributaria-principal
+pergunta: O que é obrigação Tributária Principal?
+variacoes: O que significa obrigação Tributária Principal? | Explique obrigação Tributária Principal | obrigação Tributária Principal o que é | O que quer dizer obrigação Tributária Principal?
+palavras-chave: obrigação tributária principal; glossário
+siglas: 
+categoria: ibs
+tema: obrigação Tributária Principal
+resposta-curta: É o dever de pagar, o tributo em si ou a penalidade pecuniária, que surge no momento em que ocorre o fato gerador. É a obrigação de conteúdo patrimonial, distinta dos deveres meramente instrumentais. No regime da reforma, a obrigação principal de IBS e CBS nasce das operações com bens e serviços e é liquidada, em boa parte, pelo split payment.
+base-legal: CTN, art. 113, §1º.
+pagina: /glossario
+ancora: obrigacao-tributaria-principal
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-prescricao-tributaria
+pergunta: O que é prescrição Tributária?
+variacoes: O que significa prescrição Tributária? | Explique prescrição Tributária | prescrição Tributária o que é | O que quer dizer prescrição Tributária?
+palavras-chave: prescrição tributária; glossário
+siglas: 
+categoria: ibs
+tema: prescrição Tributária
+resposta-curta: É a perda do direito de o Fisco cobrar judicialmente o crédito já constituído, por não ter ajuizado a execução dentro de cinco anos contados de sua constituição definitiva. Diferente da decadência, atinge a cobrança, não o lançamento. Os prazos prescricionais de IBS e CBS integram a linha do tempo da transição e interessam à defesa do contribuinte.
+base-legal: CTN, art. 174.
+pagina: /glossario
+ancora: prescricao-tributaria
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-principio-da-origem
+pergunta: O que é princípio da Origem?
+variacoes: O que significa princípio da Origem? | Explique princípio da Origem | princípio da Origem o que é | O que quer dizer princípio da Origem?
+palavras-chave: princípio da origem; glossário
+siglas: 
+categoria: ibs
+tema: princípio da Origem
+resposta-curta: É o critério em que o tributo sobre o consumo fica com o ente onde a mercadoria ou o serviço é produzido, e não onde é consumido. Foi a lógica que, no ICMS, alimentou a guerra fiscal entre Estados produtores. A reforma o abandona em favor da tributação no destino, e é esse contraste que explica boa parte da nova engenharia de repasses. É categoria doutrinária da tributação sobre o consumo, contraposta ao princípio do destino.
+base-legal: Construção doutrinária; superação positivada na CF, art. 156-A (tributação no destino, EC 132/2023), e na LC 214/2025, art. 11.
+pagina: /glossario
+ancora: principio-da-origem
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-remissao
+pergunta: O que é remissão?
+variacoes: O que significa remissão? | Explique remissão | remissão o que é | O que quer dizer remissão?
+palavras-chave: remissão; glossário
+siglas: 
+categoria: ibs
+tema: remissão
+resposta-curta: É o perdão legal do próprio tributo já lançado (e, eventualmente, também da multa), que extingue o crédito tributário; não confundir com remição, que é pagamento. Depende de lei específica e de critérios objetivos. Na transição, eventuais remissões de débitos de ICMS e ISS afetam o cálculo das perdas a serem compensadas pelos fundos da reforma.
+base-legal: CTN, art. 172 (causa de extinção: art. 156, IV).
+pagina: /glossario
+ancora: remissao
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-seletividade
+pergunta: O que é seletividade?
+variacoes: O que significa seletividade? | Explique seletividade | seletividade o que é | O que quer dizer seletividade?
+palavras-chave: seletividade; glossário
+siglas: 
+categoria: ibs
+tema: seletividade
+resposta-curta: É o princípio que faz a alíquota variar conforme a essencialidade do bem: produtos supérfluos ou nocivos são mais tributados, os essenciais menos. No IPI é obrigatória; no ICMS, facultativa. Na reforma, a lógica seletiva reaparece concentrada no Imposto Seletivo, que onera bens e serviços prejudiciais à saúde e ao meio ambiente.
+base-legal: CF, art. 153, §3º, II (IPI), e art. 155, §2º, III (ICMS); IS: CF, art. 153, VIII e §6º (EC 132/2023).
+pagina: /glossario
+ancora: seletividade
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-substituicao-tributaria
+pergunta: O que é substituição Tributária?
+variacoes: O que significa substituição Tributária? | Explique substituição Tributária | substituição Tributária o que é | O que quer dizer substituição Tributária?
+palavras-chave: substituição tributária; glossário
+siglas: 
+categoria: ibs
+tema: substituição Tributária
+resposta-curta: É o mecanismo em que a lei atribui a um contribuinte o dever de recolher o tributo devido por outros da cadeia: para frente (antecipando o das etapas seguintes) ou para trás (diferindo o das anteriores). Concentra a arrecadação e facilita a fiscalização. Na reforma, a não-cumulatividade plena e o split payment tendem a reduzir a necessidade da substituição tributária tradicional do ICMS.
+base-legal: CTN, art. 128; substituição progressiva: CF, art. 150, §7º.
+pagina: /glossario
+ancora: substituicao-tributaria
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-sujeito-ativo
+pergunta: O que é sujeito Ativo?
+variacoes: O que significa sujeito Ativo? | Explique sujeito Ativo | sujeito Ativo o que é | O que quer dizer sujeito Ativo?
+palavras-chave: sujeito ativo; glossário
+siglas: 
+categoria: ibs
+tema: sujeito Ativo
+resposta-curta: É quem ocupa o polo credor da relação tributária: a pessoa jurídica de direito público titular do poder de exigir o cumprimento da obrigação. Em regra coincide com o ente que detém a competência. No IBS, a posição de sujeito ativo é exercida de modo coordenado por Estados, DF e Municípios por meio do CGIBS, arranjo sem precedente no sistema brasileiro.
+base-legal: CTN, art. 119; IBS: CF, arts. 156-A e 156-B (EC 132/2023).
+pagina: /glossario
+ancora: sujeito-ativo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-suspensao-da-exigibilidade-do-credito-tributario
+pergunta: O que é suspensão da Exigibilidade do Crédito Tributário?
+variacoes: O que significa suspensão da Exigibilidade do Crédito Tributário? | Explique suspensão da Exigibilidade do Crédito Tributário | suspensão da Exigibilidade do Crédito Tributário o que é | O que quer dizer suspensão da Exigibilidade do Crédito Tributário?
+palavras-chave: suspensão da exigibilidade do crédito tributário; glossário
+siglas: 
+categoria: ibs
+tema: suspensão da Exigibilidade do Crédito Tributário
+resposta-curta: É a situação em que o crédito, embora constituído, não pode ser cobrado por um período, em razão de depósito, liminar, parcelamento ou recurso administrativo, entre outras hipóteses da lei. Garante ao contribuinte discutir a dívida sem sofrer execução. É o instituto que fundamenta as medidas de defesa contra autuações de IBS e CBS, inclusive no contencioso administrativo do imposto.
+base-legal: CTN, art. 151, I a VI.
+pagina: /glossario
+ancora: suspensao-da-exigibilidade-do-credito-tributario
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-tributacao-monofasica
+pergunta: O que é tributação Monofásica?
+variacoes: O que significa tributação Monofásica? | Explique tributação Monofásica | tributação Monofásica o que é | O que quer dizer tributação Monofásica?
+palavras-chave: tributação monofásica; glossário
+siglas: 
+categoria: ibs
+tema: tributação Monofásica
+resposta-curta: É a técnica em que o tributo incide uma única vez na cadeia, concentrado em determinado elo (em geral o fabricante ou o importador), em vez de incidir a cada etapa. Simplifica o controle de setores específicos, como combustíveis. Na reforma, ela estrutura tanto o Imposto Seletivo, que incide uma só vez, quanto regimes específicos de IBS e CBS para certos produtos. A expressão é consolidada na doutrina e na legislação setorial, sem definição geral no CTN.
+base-legal: IS monofásico: CF, art. 153, §6º, II (EC 132/2023); regimes específicos: LC 214/2025, Título V, arts. 172 a 307 (combustíveis e demais setores).
+pagina: /glossario
+ancora: tributacao-monofasica
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-tributo
+pergunta: O que é tributo?
+variacoes: O que significa tributo? | Explique tributo | tributo o que é | O que quer dizer tributo?
+palavras-chave: tributo; glossário
+siglas: 
+categoria: ibs
+tema: tributo
+resposta-curta: É toda prestação em dinheiro, obrigatória, que não constitui sanção por ato ilícito e é cobrada mediante atividade administrativa vinculada, o gênero do qual impostos, taxas e contribuições são espécies. É a categoria-base de todo o sistema. Compreendê-lo é o ponto de partida para situar IBS, CBS e Imposto Seletivo, as novas figuras da reforma do consumo.
+base-legal: CTN, art. 3º.
+pagina: /glossario
+ancora: tributo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-principios-da-reforma-tributaria
+pergunta: O que é princípios da Reforma Tributária?
+variacoes: O que significa princípios da Reforma Tributária? | Explique princípios da Reforma Tributária | princípios da Reforma Tributária o que é | O que quer dizer princípios da Reforma Tributária?
+palavras-chave: princípios da reforma tributária; glossário
+siglas: 
+categoria: ibs
+tema: princípios da Reforma Tributária
+resposta-curta: A EC nº 132/2023 incluiu no art. 145, § 3º, da Constituição cinco princípios que devem orientar todo o Sistema Tributário Nacional: simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente. Eles funcionam como diretrizes para a criação, interpretação e aplicação das regras tributárias, especialmente na Reforma Tributária do Consumo.
+base-legal: CF/88, art. 145, § 3º, incluído pela EC nº 132/2023.
+pagina: /glossario
+ancora: principios-da-reforma-tributaria
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-ipva
+pergunta: O que é IPVA?
+variacoes: O que significa IPVA? | Explique IPVA | IPVA o que é | O que quer dizer IPVA?
+palavras-chave: ipva; glossário
+siglas: 
+categoria: ibs
+tema: IPVA
+resposta-curta: IPVA é o Imposto sobre a Propriedade de Veículos Automotores, de competência dos Estados e do Distrito Federal. Com a EC nº 132/2023, a Constituição passou a deixar claro que o imposto incide sobre veículos automotores terrestres, aquáticos e aéreos, ampliando o campo para embarcações e aeronaves, sem alcançar as exceções constitucionais.
+base-legal: CF/88, art. 155, III e § 6º, com redação dada pela EC nº 132/2023.
+pagina: /glossario
+ancora: ipva
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-itcmd
+pergunta: O que é ITCMD?
+variacoes: O que significa ITCMD? | Explique ITCMD | ITCMD o que é | O que quer dizer ITCMD?
+palavras-chave: itcmd; glossário
+siglas: 
+categoria: ibs
+tema: ITCMD
+resposta-curta: ITCMD é o imposto estadual e distrital que incide sobre a transmissão causa mortis, como heranças e legados, e sobre doações de quaisquer bens ou direitos. A EC nº 132/2023 tornou obrigatória a progressividade do imposto em razão do valor do quinhão, do legado ou da doação. Em termos simples: quanto maior o valor transmitido, maior pode ser a alíquota aplicável, respeitado o limite máximo definido pelo Senado Federal e a lei de cada Estado ou do Distrito Federal.
+base-legal: CF/88, art. 155, I e § 1º, VI, incluído pela EC nº 132/2023; LC nº 227/2026, arts. 146 a 164, especialmente arts. 147, 148, 152 e 156, para normas gerais.
+pagina: /glossario
+ancora: itcmd
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-cosip-cip
+pergunta: O que é COSIP / CIP?
+variacoes: O que significa COSIP / CIP? | Explique COSIP / CIP | COSIP / CIP o que é | O que quer dizer COSIP / CIP?
+palavras-chave: cosip / cip; glossário
+siglas: 
+categoria: ibs
+tema: COSIP / CIP
+resposta-curta: COSIP ou CIP é a contribuição que Municípios e Distrito Federal podem instituir para custear, expandir e melhorar o serviço de iluminação pública. Com a EC nº 132/2023, a Constituição ampliou sua finalidade para também abranger sistemas de monitoramento destinados à segurança e à preservação de logradouros públicos.
+base-legal: CF/88, art. 149-A, com redação dada pela EC nº 132/2023.
+pagina: /glossario
+ancora: cosip-cip
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-regime-de-competencia
+pergunta: O que é regime de competência?
+variacoes: O que significa regime de competência? | Explique regime de competência | regime de competência o que é | O que quer dizer regime de competência?
+palavras-chave: regime de competência; glossário
+siglas: 
+categoria: ibs
+tema: regime de competência
+resposta-curta: É o critério contábil pelo qual receitas, custos e despesas são reconhecidos no período em que ocorrem economicamente, ainda que o pagamento ou recebimento aconteça depois. No Direito Tributário, importa porque a contabilidade pode reconhecer receita por competência, enquanto a incidência do IBS e da CBS depende das regras legais de fato gerador, documento fiscal, fornecimento, pagamento antecipado ou execução continuada.
+base-legal: Lei nº 6.404/1976, arts. 177 e 187, §1º; CPC 00 (R2); CPC 47; LC 214/2025, art. 10.
+pagina: /glossario
+ancora: regime-de-competencia
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-regime-de-caixa
+pergunta: O que é regime de caixa?
+variacoes: O que significa regime de caixa? | Explique regime de caixa | regime de caixa o que é | O que quer dizer regime de caixa?
+palavras-chave: regime de caixa; glossário
+siglas: 
+categoria: ibs
+tema: regime de caixa
+resposta-curta: É o critério que acompanha receitas e despesas pelo efetivo recebimento ou pagamento, e não pelo momento econômico da operação. Na Reforma Tributária, interessa porque split payment, pagamento antecipado, ressarcimento de créditos e liquidação financeira afetam o caixa da empresa, ainda que a apuração tributária não seja, em regra, uma simples contabilidade de caixa.
+base-legal: CPC 00 (R2); LC 214/2025, art. 10, §4º, art. 27 e arts. 31 a 35.
+pagina: /glossario
+ancora: regime-de-caixa
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-escrituracao-contabil
+pergunta: O que é escrituração contábil?
+variacoes: O que significa escrituração contábil? | Explique escrituração contábil | escrituração contábil o que é | O que quer dizer escrituração contábil?
+palavras-chave: escrituração contábil; glossário
+siglas: 
+categoria: ibs
+tema: escrituração contábil
+resposta-curta: É o registro organizado dos fatos patrimoniais da empresa em livros e sistemas contábeis, formando a base das demonstrações financeiras. Para a tributação do consumo, ela não substitui a escrituração fiscal nem define, por si só, o valor devido de IBS/CBS, mas ajuda a conferir receitas, custos, estoques, créditos, provisões e saldos que dialogam com documentos fiscais e obrigações acessórias.
+base-legal: Lei nº 6.404/1976, art. 177; Código Civil, arts. 1.179 e 1.180; Decreto nº 6.022/2007; IN RFB nº 2.003/2021, para ECD.
+pagina: /glossario
+ancora: escrituracao-contabil
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-escrituracao-fiscal
+pergunta: O que é escrituração fiscal?
+variacoes: O que significa escrituração fiscal? | Explique escrituração fiscal | escrituração fiscal o que é | O que quer dizer escrituração fiscal?
+palavras-chave: escrituração fiscal; glossário
+siglas: 
+categoria: ibs
+tema: escrituração fiscal
+resposta-curta: É o registro das operações com relevância tributária em livros, arquivos digitais e declarações exigidos pelo Fisco. Na Reforma Tributária, ganha importância porque os documentos fiscais eletrônicos, os códigos de classificação e os registros digitais serão a matéria-prima da apuração assistida de IBS e CBS.
+base-legal: CTN, art. 113, §§2º e 3º; Decreto nº 6.022/2007; normas específicas de cada módulo SPED; LC 214/2025, art. 348.
+pagina: /glossario
+ancora: escrituracao-fiscal
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-sped-sistema-publico-de-escrituracao-digital
+pergunta: O que é SPED?
+variacoes: O que significa SPED? | Explique SPED | SPED o que é | O que quer dizer SPED?
+palavras-chave: sped; glossário
+siglas: 
+categoria: ibs
+tema: SPED
+resposta-curta: É o Sistema Público de Escrituração Digital, ambiente que padroniza e integra escriturações, documentos fiscais e informações contábeis e fiscais em meio eletrônico. No novo modelo, sua lógica se aproxima ainda mais da apuração tributária em tempo real: documento fiscal, escrituração, crédito e débito precisam conversar para que IBS e CBS sejam calculados corretamente.
+base-legal: Decreto nº 6.022/2007.
+pagina: /glossario
+ancora: sped-sistema-publico-de-escrituracao-digital
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-efd-escrituracao-fiscal-digital
+pergunta: O que é EFD?
+variacoes: O que significa EFD? | Explique EFD | EFD o que é | O que quer dizer EFD?
+palavras-chave: efd; glossário
+siglas: 
+categoria: ibs
+tema: EFD
+resposta-curta: É a Escrituração Fiscal Digital, conjunto de arquivos digitais usados para registrar operações, documentos fiscais, apuração e créditos conforme o módulo aplicável. Para a Reforma Tributária, é relevante porque a apuração assistida dependerá da coerência entre o que foi emitido no documento fiscal e o que foi escriturado pelo contribuinte.
+base-legal: Decreto nº 6.022/2007; Ajuste SINIEF nº 02/2009 para EFD ICMS/IPI; normas da RFB para EFD-Contribuições. A validação operacional deve considerar o módulo vigente.
+pagina: /glossario
+ancora: efd-escrituracao-fiscal-digital
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-ecd-escrituracao-contabil-digital
+pergunta: O que é ECD?
+variacoes: O que significa ECD? | Explique ECD | ECD o que é | O que quer dizer ECD?
+palavras-chave: ecd; glossário
+siglas: 
+categoria: ibs
+tema: ECD
+resposta-curta: É a versão digital dos livros contábeis, como Livro Diário, Livro Razão e seus auxiliares, transmitida no ambiente SPED por pessoas jurídicas obrigadas. Embora seja contábil, ela interessa ao tributário porque ajuda a comprovar registros patrimoniais, receitas, custos, estoques, provisões e conciliações que podem ser cruzados com documentos fiscais e escriturações fiscais.
+base-legal: Decreto nº 6.022/2007; IN RFB nº 2.003/2021.
+pagina: /glossario
+ancora: ecd-escrituracao-contabil-digital
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-receita-bruta
+pergunta: O que é receita bruta?
+variacoes: O que significa receita bruta? | Explique receita bruta | receita bruta o que é | O que quer dizer receita bruta?
+palavras-chave: receita bruta; glossário
+siglas: 
+categoria: ibs
+tema: receita bruta
+resposta-curta: É o valor total das vendas de bens e serviços antes das deduções, abatimentos e tributos incidentes sobre vendas, conforme a lógica de apresentação da DRE. No IBS e na CBS, importa como dado econômico de controle, mas não deve ser automaticamente confundida com base de cálculo, que segue o valor da operação e as inclusões e exclusões próprias da LC 214/2025.
+base-legal: Lei nº 6.404/1976, art. 187, I; CPC 47; LC 214/2025, arts. 12 e 13.
+pagina: /glossario
+ancora: receita-bruta
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-receita-liquida
+pergunta: O que é receita líquida?
+variacoes: O que significa receita líquida? | Explique receita líquida | receita líquida o que é | O que quer dizer receita líquida?
+palavras-chave: receita líquida; glossário
+siglas: 
+categoria: ibs
+tema: receita líquida
+resposta-curta: É a receita resultante da receita bruta após deduções, abatimentos e tributos sobre vendas, antes do confronto com custos para apuração do lucro bruto. É útil para análise econômica e contábil, mas não substitui a base de cálculo do IBS e da CBS, que tem regra própria e exclui os próprios IBS/CBS, além de tratar descontos condicionais e incondicionais de forma específica.
+base-legal: Lei nº 6.404/1976, art. 187, I e II; LC 214/2025, art. 12.
+pagina: /glossario
+ancora: receita-liquida
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-estoque
+pergunta: O que é estoque?
+variacoes: O que significa estoque? | Explique estoque | estoque o que é | O que quer dizer estoque?
+palavras-chave: estoque; glossário
+siglas: 
+categoria: ibs
+tema: estoque
+resposta-curta: É o conjunto de mercadorias, produtos acabados, produtos em elaboração, matérias-primas e outros itens mantidos para venda, produção ou consumo no processo produtivo. Na tributação do consumo, o estoque importa porque conecta compra, crédito, venda, custo, inventário e transição, inclusive nos casos de mercadorias com ICMS-ST existentes no encerramento do sistema antigo.
+base-legal: CPC 16 (R1); LC 227/2026, arts. 142 a 145, para estoque sob substituição tributária na transição.
+pagina: /glossario
+ancora: estoque
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-inventario
+pergunta: O que é inventário?
+variacoes: O que significa inventário? | Explique inventário | inventário o que é | O que quer dizer inventário?
+palavras-chave: inventário; glossário
+siglas: 
+categoria: ibs
+tema: inventário
+resposta-curta: É o levantamento físico e valorado dos bens em estoque, usado para conferir quantidades, custos e saldos ao final de um período ou em situação específica. Na Reforma Tributária, ganha relevância prática na transição do ICMS, especialmente para mercadorias em estoque sujeitas à substituição tributária, cujo valor pode influenciar compensações ou restituições conforme as regras legais.
+base-legal: CPC 16 (R1); LC 227/2026, arts. 142 a 145; regras de escrituração fiscal aplicáveis ao estoque.
+pagina: /glossario
+ancora: inventario
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-custo-de-aquisicao
+pergunta: O que é custo de aquisição?
+variacoes: O que significa custo de aquisição? | Explique custo de aquisição | custo de aquisição o que é | O que quer dizer custo de aquisição?
+palavras-chave: custo de aquisição; glossário
+siglas: 
+categoria: ibs
+tema: custo de aquisição
+resposta-curta: É o valor atribuído ao bem adquirido para fins contábeis, normalmente formado pelo preço de compra e pelos gastos necessários para colocar o item em condição e localização de uso ou venda, observadas as regras contábeis aplicáveis. Na Reforma Tributária, interessa porque tributos recuperáveis, como créditos de IBS/CBS quando admitidos, tendem a não compor o custo econômico final do adquirente.
+base-legal: CPC 16 (R1), para estoques; CPC 27, para ativo imobilizado; LC 214/2025, arts. 47 a 57.
+pagina: /glossario
+ancora: custo-de-aquisicao
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-custo-da-mercadoria-vendida-cmv
+pergunta: O que é custo da mercadoria vendida?
+variacoes: O que significa custo da mercadoria vendida? | Explique custo da mercadoria vendida | custo da mercadoria vendida o que é | O que quer dizer custo da mercadoria vendida? | O que é CMV? | O que significa CMV?
+palavras-chave: custo da mercadoria vendida; cmv; glossário
+siglas: CMV
+categoria: ibs
+tema: custo da mercadoria vendida
+resposta-curta: É o custo contábil das mercadorias efetivamente vendidas no período, usado para apurar o lucro bruto na DRE. No glossário tributário, importa porque ajuda o usuário a entender margem, preço, repasse econômico do tributo e impacto da não cumulatividade, mas não serve como base direta de IBS/CBS, que incidem sobre a operação de fornecimento.
+base-legal: Lei nº 6.404/1976, art. 187, II; CPC 16 (R1).
+pagina: /glossario
+ancora: custo-da-mercadoria-vendida-cmv
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-ativo-imobilizado
+pergunta: O que é ativo imobilizado?
+variacoes: O que significa ativo imobilizado? | Explique ativo imobilizado | ativo imobilizado o que é | O que quer dizer ativo imobilizado?
+palavras-chave: ativo imobilizado; glossário
+siglas: 
+categoria: ibs
+tema: ativo imobilizado
+resposta-curta: É o conjunto de bens corpóreos mantidos para uso na produção, fornecimento de bens ou serviços, aluguel a terceiros ou fins administrativos, com utilização esperada por mais de um período. Na Reforma Tributária, é relevante porque investimentos em máquinas, equipamentos e instalações podem gerar créditos de IBS/CBS quando vinculados à atividade econômica, afetando ressarcimento, saldo credor e fluxo de caixa.
+base-legal: CPC 27; LC 214/2025, arts. 47 a 57; LC 227/2026, arts. 132 a 141, para saldo credor de ICMS na transição.
+pagina: /glossario
+ancora: ativo-imobilizado
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-depreciacao
+pergunta: O que é depreciação?
+variacoes: O que significa depreciação? | Explique depreciação | depreciação o que é | O que quer dizer depreciação?
+palavras-chave: depreciação; glossário
+siglas: 
+categoria: ibs
+tema: depreciação
+resposta-curta: É a alocação contábil do valor depreciável de um ativo imobilizado ao longo de sua vida útil, refletindo o consumo dos benefícios econômicos do bem. Para IBS e CBS, a depreciação ajuda a entender custo e investimento, mas não deve ser tratada automaticamente como critério de creditamento, pois a não cumulatividade do novo modelo segue regras próprias de crédito fiscal.
+base-legal: CPC 27; LC 214/2025, arts. 47 a 57, para créditos de IBS/CBS.
+pagina: /glossario
+ancora: depreciacao
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-bens-de-uso-e-consumo-pessoal
+pergunta: O que é bens de uso e consumo pessoal?
+variacoes: O que significa bens de uso e consumo pessoal? | Explique bens de uso e consumo pessoal | bens de uso e consumo pessoal o que é | O que quer dizer bens de uso e consumo pessoal?
+palavras-chave: bens de uso e consumo pessoal; glossário
+siglas: 
+categoria: ibs
+tema: bens de uso e consumo pessoal
+resposta-curta: São bens ou serviços adquiridos sem relação necessária com a atividade econômica tributada, ou destinados a consumo pessoal, ainda que pagos pela empresa. No IBS e na CBS, o tema é central porque a não cumulatividade é ampla, mas a lei veda créditos em hipóteses de uso e consumo pessoal.
+base-legal: LC 214/2025, art. 57.
+pagina: /glossario
+ancora: bens-de-uso-e-consumo-pessoal
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-apropriacao-de-creditos
+pergunta: O que é apropriação de créditos?
+variacoes: O que significa apropriação de créditos? | Explique apropriação de créditos | apropriação de créditos o que é | O que quer dizer apropriação de créditos?
+palavras-chave: apropriação de créditos; glossário
+siglas: 
+categoria: ibs
+tema: apropriação de créditos
+resposta-curta: É o registro do direito de utilizar créditos fiscais gerados nas aquisições para compensar débitos do tributo devido nas operações seguintes. No IBS e na CBS, é uma das engrenagens da não cumulatividade plena: a empresa precisa vincular documento fiscal, aquisição, uso na atividade econômica e escrituração para que o crédito seja corretamente reconhecido.
+base-legal: LC 214/2025, arts. 47 a 57; regulamentos do IBS e da CBS sobre créditos e ressarcimento.
+pagina: /glossario
+ancora: apropriacao-de-creditos
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-estorno-de-creditos
+pergunta: O que é estorno de créditos?
+variacoes: O que significa estorno de créditos? | Explique estorno de créditos | estorno de créditos o que é | O que quer dizer estorno de créditos?
+palavras-chave: estorno de créditos; glossário
+siglas: 
+categoria: ibs
+tema: estorno de créditos
+resposta-curta: É a reversão de um crédito fiscal anteriormente apropriado quando a lei exige que ele seja cancelado, reduzido ou ajustado. No IBS e na CBS, o tema aparece em situações como operações beneficiadas, hipóteses de vedação ao crédito, devoluções, anulações e ajustes de documentos fiscais.
+base-legal: LC 214/2025, arts. 47 a 57; LC 214/2025, art. 7º-A, quando houver interação com benefícios; regulamentos do IBS e da CBS.
+pagina: /glossario
+ancora: estorno-de-creditos
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-saldo-credor-de-ibs-cbs
+pergunta: O que é saldo credor de IBS/CBS?
+variacoes: O que significa saldo credor de IBS/CBS? | Explique saldo credor de IBS/CBS | saldo credor de IBS/CBS o que é | O que quer dizer saldo credor de IBS/CBS?
+palavras-chave: saldo credor de ibs/cbs; glossário
+siglas: CBS; IBS
+categoria: ibs
+tema: saldo credor de IBS/CBS
+resposta-curta: É a situação em que os créditos de IBS ou CBS superam os débitos apurados no período, gerando valor a compensar ou, quando admitido, a ressarcir. No novo sistema, esse saldo será especialmente relevante para exportadores, empresas em investimento, cadeias desoneradas e contribuintes com créditos acumulados por diferenças temporais entre compras e vendas.
+base-legal: LC 214/2025, arts. 47 a 57; normas de ressarcimento nos regulamentos do IBS e da CBS; LC 227/2026, arts. 132 a 141, apenas para o saldo credor de ICMS de transição.
+pagina: /glossario
+ancora: saldo-credor-de-ibs-cbs
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-conta-grafica
+pergunta: O que é conta gráfica?
+variacoes: O que significa conta gráfica? | Explique conta gráfica | conta gráfica o que é | O que quer dizer conta gráfica?
+palavras-chave: conta gráfica; glossário
+siglas: 
+categoria: ibs
+tema: conta gráfica
+resposta-curta: É a forma de apuração em que débitos e créditos de um tributo são confrontados em determinado período para apurar saldo a recolher, saldo a compensar ou saldo credor. Na Reforma Tributária, continua sendo uma boa imagem pedagógica para explicar a não cumulatividade, embora o novo sistema também incorpore apuração assistida, split payment e modalidades próprias de extinção dos débitos.
+base-legal: LC 214/2025, arts. 27 e 47 a 57.
+pagina: /glossario
+ancora: conta-grafica
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-conciliacao-fiscal-contabil
+pergunta: O que é conciliação fiscal-contábil?
+variacoes: O que significa conciliação fiscal-contábil? | Explique conciliação fiscal-contábil | conciliação fiscal-contábil o que é | O que quer dizer conciliação fiscal-contábil?
+palavras-chave: conciliação fiscal-contábil; glossário
+siglas: 
+categoria: ibs
+tema: conciliação fiscal-contábil
+resposta-curta: É o procedimento de comparar registros contábeis, documentos fiscais, escriturações e apurações tributárias para identificar divergências de valor, data, classificação, crédito, débito ou tratamento fiscal. Na Reforma Tributária, será essencial porque a apuração assistida depende de coerência entre nota fiscal, CST, cClassTrib, escrituração e controles internos da empresa.
+base-legal: Lei nº 6.404/1976, art. 177; CTN, art. 113, §2º; Decreto nº 6.022/2007; LC 214/2025, art. 348; notas técnicas de DF-e aplicáveis.
+pagina: /glossario
+ancora: conciliacao-fiscal-contabil
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-lancamento-contabil
+pergunta: O que é lançamento contábil?
+variacoes: O que significa lançamento contábil? | Explique lançamento contábil | lançamento contábil o que é | O que quer dizer lançamento contábil?
+palavras-chave: lançamento contábil; glossário
+siglas: 
+categoria: ibs
+tema: lançamento contábil
+resposta-curta: É o registro de um fato contábil em contas patrimoniais ou de resultado, normalmente com débito, crédito, data, histórico e valor. No contexto tributário, ele ajuda a demonstrar receitas, custos, créditos, provisões e passivos, mas não constitui crédito tributário nem substitui o lançamento feito pela autoridade fiscal.
+base-legal: Lei nº 6.404/1976, art. 177; Código Civil, arts. 1.179 e 1.180; CTN, art. 142, apenas para distinguir o lançamento tributário.
+pagina: /glossario
+ancora: lancamento-contabil
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-provisao-contabil
+pergunta: O que é provisão contábil?
+variacoes: O que significa provisão contábil? | Explique provisão contábil | provisão contábil o que é | O que quer dizer provisão contábil?
+palavras-chave: provisão contábil; glossário
+siglas: 
+categoria: ibs
+tema: provisão contábil
+resposta-curta: É um passivo reconhecido contabilmente quando há obrigação presente, provável saída de recursos e valor estimável, ainda que o prazo ou o montante não sejam totalmente certos. Em matéria tributária, pode aparecer em autuações, discussões judiciais, riscos fiscais e obrigações ainda não liquidadas, ajudando a retratar o risco econômico no balanço.
+base-legal: CPC 25; CPC 00 (R2).
+pagina: /glossario
+ancora: provisao-contabil
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-contingencia-tributaria
+pergunta: O que é contingência tributária?
+variacoes: O que significa contingência tributária? | Explique contingência tributária | contingência tributária o que é | O que quer dizer contingência tributária?
+palavras-chave: contingência tributária; glossário
+siglas: 
+categoria: ibs
+tema: contingência tributária
+resposta-curta: É o risco fiscal ligado a evento incerto, como autuação, ação judicial, discussão administrativa, interpretação normativa ou recuperação de crédito, cujo desfecho pode gerar perda, ganho ou obrigação futura. No site, ajuda a conectar Reforma Tributária, contencioso, transição e decisões empresariais, especialmente quando há incerteza sobre créditos, benefícios em extinção, regimes específicos ou obrigações acessórias.
+base-legal: CPC 25; CTN, art. 142, quando houver lançamento tributário; LC 227/2026, arts. 54 a 102, para contencioso administrativo do IBS.
+pagina: /glossario
+ancora: contingencia-tributaria
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-passivo-tributario
+pergunta: O que é passivo tributário?
+variacoes: O que significa passivo tributário? | Explique passivo tributário | passivo tributário o que é | O que quer dizer passivo tributário?
+palavras-chave: passivo tributário; glossário
+siglas: 
+categoria: ibs
+tema: passivo tributário
+resposta-curta: É o conjunto de obrigações tributárias reconhecidas ou exigíveis que podem gerar saída de recursos da empresa, como tributos a recolher, parcelamentos, autos de infração, multas e juros. Na Reforma Tributária, o passivo tributário precisa ser analisado junto com a transição, benefícios fiscais em extinção, saldos credores, split payment e novos deveres de escrituração.
+base-legal: CPC 00 (R2); CPC 25, quando houver incerteza; CTN, arts. 113, 139 e 142.
+pagina: /glossario
+ancora: passivo-tributario
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-fluxo-de-caixa-tributario
+pergunta: O que é fluxo de caixa tributário?
+variacoes: O que significa fluxo de caixa tributário? | Explique fluxo de caixa tributário | fluxo de caixa tributário o que é | O que quer dizer fluxo de caixa tributário?
+palavras-chave: fluxo de caixa tributário; glossário
+siglas: 
+categoria: ibs
+tema: fluxo de caixa tributário
+resposta-curta: É a análise de entradas e saídas de dinheiro afetadas por tributos, créditos, ressarcimentos, parcelamentos, retenções e recolhimentos. Na Reforma Tributária, o split payment, o ressarcimento de créditos, o fim de benefícios fiscais e a transição de ICMS/ISS para IBS podem alterar o momento do desembolso, mesmo quando a carga econômica permanecer equivalente.
+base-legal: CPC 00 (R2), como referência contábil geral; LC 214/2025, art. 27 e arts. 31 a 35; regras de ressarcimento nos regulamentos.
+pagina: /glossario
+ancora: fluxo-de-caixa-tributario
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-dre-demonstracao-do-resultado-do-exercicio
+pergunta: O que é DRE?
+variacoes: O que significa DRE? | Explique DRE | DRE o que é | O que quer dizer DRE?
+palavras-chave: dre; glossário
+siglas: 
+categoria: ibs
+tema: DRE
+resposta-curta: É a Demonstração do Resultado do Exercício, peça contábil que organiza receitas, deduções, custos, despesas e resultado do período. Para o glossário tributário, ela é útil porque mostra onde tributos sobre vendas, custos e margens aparecem na leitura econômica da empresa, mas não define sozinha a apuração do IBS e da CBS.
+base-legal: Lei nº 6.404/1976, art. 187; CPC 26, se aplicável à apresentação das demonstrações contábeis.
+pagina: /glossario
+ancora: dre-demonstracao-do-resultado-do-exercicio
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-plano-de-contas
+pergunta: O que é plano de contas?
+variacoes: O que significa plano de contas? | Explique plano de contas | plano de contas o que é | O que quer dizer plano de contas?
+palavras-chave: plano de contas; glossário
+siglas: 
+categoria: ibs
+tema: plano de contas
+resposta-curta: É a estrutura organizada de contas usada pela empresa para registrar seus fatos contábeis de forma padronizada. Na Reforma Tributária, um bom plano de contas facilita separar receitas tributadas, créditos recuperáveis, tributos a recolher, ressarcimentos, provisões e efeitos de regimes específicos, melhorando a conciliação fiscal-contábil.
+base-legal: Lei nº 6.404/1976, art. 177; IN RFB nº 2.003/2021, para ECD; manuais e leiautes do SPED aplicáveis.
+pagina: /glossario
+ancora: plano-de-contas
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-centro-de-custos
+pergunta: O que é centro de custos?
+variacoes: O que significa centro de custos? | Explique centro de custos | centro de custos o que é | O que quer dizer centro de custos?
+palavras-chave: centro de custos; glossário
+siglas: 
+categoria: ibs
+tema: centro de custos
+resposta-curta: É a divisão interna usada para atribuir custos, despesas, receitas ou investimentos a áreas, projetos, produtos, filiais ou atividades. No IBS e na CBS, pode ajudar a identificar onde nascem créditos, quais operações geram saldos credores, quais unidades sofrem mais com split payment e quais atividades exigem ajustes de preço ou fluxo de caixa.
+base-legal: Sem base legal tributária específica; uso gerencial-contábil apoiado na escrituração da entidade.
+pagina: /glossario
+ancora: centro-de-custos
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-ajuste-a-valor-presente
+pergunta: O que é ajuste a valor presente?
+variacoes: O que significa ajuste a valor presente? | Explique ajuste a valor presente | ajuste a valor presente o que é | O que quer dizer ajuste a valor presente?
+palavras-chave: ajuste a valor presente; glossário
+siglas: 
+categoria: ibs
+tema: ajuste a valor presente
+resposta-curta: É o ajuste contábil que traz valores futuros a valor presente quando o efeito financeiro do tempo é relevante, separando componente financeiro de preço econômico da operação. Na tributação do consumo, pode ajudar a entender contratos parcelados e preços financiados, mas não deve ser usado automaticamente para reduzir base de cálculo de IBS/CBS sem previsão tributária específica.
+base-legal: CPC 12 ou CPC 12 (R1), conforme versão vigente; LC 214/2025, arts. 12 e 13, para base de cálculo tributária.
+pagina: /glossario
+ancora: ajuste-a-valor-presente
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-compras-governamentais
+pergunta: O que é compras governamentais?
+variacoes: O que significa compras governamentais? | Explique compras governamentais | compras governamentais o que é | O que quer dizer compras governamentais?
+palavras-chave: compras governamentais; glossário
+siglas: 
+categoria: ibs
+tema: compras governamentais
+resposta-curta: É o regime que rege a incidência do IBS e da CBS nas vendas de bens e serviços à administração pública direta, autarquias e fundações públicas. O fornecedor permanece contribuinte, mas a operação recebe tratamento próprio: as alíquotas são reduzidas a zero e o produto da arrecadação correspondente é destinado ao próprio ente adquirente, mediante redutor calibrado para neutralizar o efeito da carga no preço da contratação.
+base-legal: CF, art. 149-C, §§ 1º e 2º (EC 132/2023); LC 214/2025, arts. 472 a 481 e art. 10, § 2º (momento do fato gerador, remetendo ao art. 473). Resolução do Senado Federal nº 61/2026, art. 2º.
+pagina: /glossario
+ancora: compras-governamentais
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-valor-de-referencia-do-imovel
+pergunta: O que é valor de referência do imóvel?
+variacoes: O que significa valor de referência do imóvel? | Explique valor de referência do imóvel | valor de referência do imóvel o que é | O que quer dizer valor de referência do imóvel?
+palavras-chave: valor de referência do imóvel; glossário
+siglas: 
+categoria: ibs
+tema: valor de referência do imóvel
+resposta-curta: É a estimativa do valor de mercado do bem imóvel apurada pelas administrações tributárias, na forma do regulamento, por metodologia específica e com atualização periódica. Funciona como parâmetro preventivo nas operações imobiliárias sujeitas ao IBS e à CBS, impedindo que preços declarados abaixo do mercado reduzam artificialmente a tributação. Sua operacionalização depende do funcionamento pleno do CIB, que centraliza os dados cadastrais de cada imóvel.
+base-legal: LC 214/2025, art. 256; Res. CGIBS nº 6/2026 e Decreto nº 12.955/2026 (regime das operações com bens imóveis).
+pagina: /glossario
+ancora: valor-de-referencia-do-imovel
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-redutor-de-ajuste-e-redutor-social
+pergunta: O que é redutor de ajuste e redutor social?
+variacoes: O que significa redutor de ajuste e redutor social? | Explique redutor de ajuste e redutor social | redutor de ajuste e redutor social o que é | O que quer dizer redutor de ajuste e redutor social?
+palavras-chave: redutor de ajuste e redutor social; glossário
+siglas: 
+categoria: ibs
+tema: redutor de ajuste e redutor social
+resposta-curta: São os dois mecanismos legais de calibração da base de cálculo do IBS e da CBS nas operações com bens imóveis. O redutor de ajuste é um valor vinculado a cada imóvel de contribuinte do regime regular, a partir de 1º/01/2027, usado exclusivamente para reduzir a base na alienação, em regra, o valor de aquisição ou, por opção, o valor de referência do imóvel, atualizado, acrescido de ITBI, laudêmio e contrapartidas urbanísticas pagas.
+base-legal: LC 214/2025, arts. 257 e 258 (redutor de ajuste, com a composição do valor no art. 258, § 6º) e arts. 259 e 260 (redutor social).
+pagina: /glossario
+ancora: redutor-de-ajuste-e-redutor-social
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-ret-regime-especial-de-tributacao-da-incorporacao
+pergunta: O que é RET?
+variacoes: O que significa RET? | Explique RET | RET o que é | O que quer dizer RET?
+palavras-chave: ret; glossário
+siglas: 
+categoria: ibs
+tema: RET
+resposta-curta: É o regime opcional que a incorporadora pode adotar, mediante afetação do patrimônio do empreendimento, para tributar a incorporação imobiliária. No novo sistema, a incorporação segue o regime de caixa: o IBS e a CBS incidem à medida de cada pagamento recebido do adquirente.
+base-legal: LC 214/2025, art. 262 (regime de caixa da incorporação e do parcelamento de solo) e art. 485 (regime de transição, percentuais de 2,08% e 0,53%); Lei nº 10.931/2004 (afetação patrimonial).
+pagina: /glossario
+ancora: ret-regime-especial-de-tributacao-da-incorporacao
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-nanoempreendedor
+pergunta: O que é nanoempreendedor?
+variacoes: O que significa nanoempreendedor? | Explique nanoempreendedor | nanoempreendedor o que é | O que quer dizer nanoempreendedor?
+palavras-chave: nanoempreendedor; glossário
+siglas: 
+categoria: ibs
+tema: nanoempreendedor
+resposta-curta: É a pessoa física que aufere receita bruta anual inferior a 50% do limite de adesão ao MEI, hoje, R$ 40.500,00, e que não tenha aderido a esse regime. Por expressa previsão legal, o nanoempreendedor não é contribuinte do IBS e da CBS: suas operações não sofrem incidência dos novos tributos, o que aparece nos documentos fiscais sob código próprio de classificação tributária.
+base-legal: LC 214/2025, art. 26, caput, IV, e § 10 (com redação da LC 227/2026).
+pagina: /glossario
+ancora: nanoempreendedor
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-ccredpres-codigo-de-credito-presumido
+pergunta: O que é cCredPres?
+variacoes: O que significa cCredPres? | Explique cCredPres | cCredPres o que é | O que quer dizer cCredPres?
+palavras-chave: ccredpres; glossário
+siglas: 
+categoria: ibs
+tema: cCredPres
+resposta-curta: É o código que identifica, no documento fiscal eletrônico, a hipótese legal de crédito presumido de IBS/CBS aplicável à operação: produtor rural não contribuinte, transportador autônomo, resíduos e materiais recicláveis, bens móveis usados, entre outras. Integra o conjunto de códigos do modelo: o CST informa a situação tributária, o cClassTrib aponta o dispositivo de regência e o cCredPres indica qual crédito presumido está sendo apropriado e sob qual percentual.
+base-legal: Informe Técnico 2025.002, v.1.60, de junho de 2026 (Tabela de Crédito Presumido); LC 214/2025, arts. 168 a 171.
+pagina: /glossario
+ancora: ccredpres-codigo-de-credito-presumido
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-comite-de-harmonizacao-das-administracoes-tributarias
+pergunta: O que é comitê de Harmonização das Administrações Tributárias?
+variacoes: O que significa comitê de Harmonização das Administrações Tributárias? | Explique comitê de Harmonização das Administrações Tributárias | comitê de Harmonização das Administrações Tributárias o que é | O que quer dizer comitê de Harmonização das Administrações Tributárias?
+palavras-chave: comitê de harmonização das administrações tributárias; glossário
+siglas: 
+categoria: comite-gestor
+tema: comitê de Harmonização das Administrações Tributárias
+resposta-curta: É o órgão colegiado permanente, paritário entre Receita Federal e CGIBS, criado para uniformizar a interpretação e a aplicação da legislação comum ao IBS e à CBS. Composto por 8 membros, 4 da RFB e 4 do CGIBS (2 dos Estados/DF e 2 dos Municípios/DF), delibera por unanimidade dos presentes, com quórum de 3/4, e edita atos vinculantes para as administrações.
+base-legal: CF, art. 156-B, §§ 6º e 7º (EC 132/2023); LC 214/2025, arts. 319 a 321; LC 227/2026 (indicação de representantes pelo CGIBS); Res. CGIBS nº 6/2026.
+pagina: /glossario
+ancora: comite-de-harmonizacao-das-administracoes-tributarias
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-camara-nacional-de-integracao-cnica
+pergunta: O que é câmara Nacional de Integração?
+variacoes: O que significa câmara Nacional de Integração? | Explique câmara Nacional de Integração | câmara Nacional de Integração o que é | O que quer dizer câmara Nacional de Integração? | O que é CNICA? | O que significa CNICA?
+palavras-chave: câmara nacional de integração; cnica; glossário
+siglas: CNICA
+categoria: ibs
+tema: câmara Nacional de Integração
+resposta-curta: É a Câmara Nacional de Integração do Contencioso Administrativo do IBS e da CBS, criada pela LC 227/2026 para resolver divergências entre os julgados do CGIBS (IBS) e do CARF (CBS) sobre a legislação comum aos dois tributos. Julga o recurso especial contra decisões que atribuam à legislação comum interpretação divergente da firmada pelo outro órgão, além de incidentes de uniformização em matéria repetitiva.
+base-legal: LC 214/2025, arts. 323-G a 323-I (incluídos pela LC 227/2026).
+pagina: /glossario
+ancora: camara-nacional-de-integracao-cnica
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-ref-regime-especial-de-fiscalizacao
+pergunta: O que é REF?
+variacoes: O que significa REF? | Explique REF | REF o que é | O que quer dizer REF?
+palavras-chave: ref; glossário
+siglas: 
+categoria: ibs
+tema: REF
+resposta-curta: É o regime a que podem ser submetidos contribuintes com histórico qualificado de descumprimento de obrigações do IBS e da CBS, com obrigações diferenciadas e monitoramento intensificado, produzindo efeitos simultâneos perante todos os entes federados. Previsto na LC 214/2025 e delegado expressamente à disciplina do CGIBS pela LC 227/2026, ganhou no Regulamento do IBS critérios objetivos de enquadramento e procedimentos específicos de acompanhamento.
+base-legal: LC 214/2025, art. 325 e seguintes; LC 227/2026, art. 2º, § 1º, IV (delegação); Res. CGIBS nº 6/2026, Livro II, Título XI, Capítulo II, Seção VII.
+pagina: /glossario
+ancora: ref-regime-especial-de-fiscalizacao
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-devedor-contumaz
+pergunta: O que é devedor contumaz?
+variacoes: O que significa devedor contumaz? | Explique devedor contumaz | devedor contumaz o que é | O que quer dizer devedor contumaz?
+palavras-chave: devedor contumaz; glossário
+siglas: 
+categoria: ibs
+tema: devedor contumaz
+resposta-curta: É o contribuinte que faz da inadimplência tributária substancial, reiterada e injustificada um método de operação, distinguindo-se do mero devedor eventual. A LC 225/2026 fixou os critérios de caracterização e as consequências do enquadramento, inclusive restrições de acesso a benefícios, transações e programas de regularização e a vedação, para condutas dolosas, da extinção da punibilidade pelo pagamento integral.
+base-legal: LC 225/2026, art. 11 (caracterização) e arts. 49 a 54 (efeitos penais); LC 227/2026 (coordenação do tratamento de devedores contumazes do IBS no âmbito do CGIBS).
+pagina: /glossario
+ancora: devedor-contumaz
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-pnct-programa-nacional-de-conformidade-tributaria
+pergunta: O que é PNCT?
+variacoes: O que significa PNCT? | Explique PNCT | PNCT o que é | O que quer dizer PNCT?
+palavras-chave: pnct; glossário
+siglas: 
+categoria: ibs
+tema: PNCT
+resposta-curta: É o programa que estrutura a relação de conformidade cooperativa entre os fiscos do IBS e da CBS e os contribuintes, privilegiando orientação, autorregularização e tratamento diferenciado a quem mantém histórico de cumprimento. A participação gera efeitos concretos, como a redução ampliada de multas prevista no Regulamento do IBS e a apreciação mais célere de pedidos de ressarcimento para contribuintes conformes.
+base-legal: LC 214/2025 (redação da LC 227/2026), arts. 471-A a 471-C e art. 348, § 3º; LC 227/2026, art. 2º, § 12; Ato Conjunto RFB/CGIBS nº 5/2026; Res. CGIBS nº 6/2026, arts. 512 e 590, § 1º.
+pagina: /glossario
+ancora: pnct-programa-nacional-de-conformidade-tributaria
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-consulta-fiscal-sobre-ibs-e-cbs
+pergunta: O que é consulta fiscal sobre IBS e CBS?
+variacoes: O que significa consulta fiscal sobre IBS e CBS? | Explique consulta fiscal sobre IBS e CBS | consulta fiscal sobre IBS e CBS o que é | O que quer dizer consulta fiscal sobre IBS e CBS?
+palavras-chave: consulta fiscal sobre ibs e cbs; glossário
+siglas: CBS; IBS
+categoria: ibs
+tema: consulta fiscal sobre IBS e CBS
+resposta-curta: É o instrumento pelo qual o sujeito passivo obtém manifestação oficial da administração tributária sobre a aplicação da legislação comum ao IBS e à CBS a fato determinado de seu interesse. A solução de consulta protege quem age em estrita conformidade com ela enquanto não for revogada; por outro lado, a formulação da consulta não suspende automaticamente o prazo de recolhimento do tributo.
+base-legal: LC 214/2025, arts. 323-D e 323-E (incluídos pela LC 227/2026).
+pagina: /glossario
+ancora: consulta-fiscal-sobre-ibs-e-cbs
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-contencioso-administrativo-da-cbs
+pergunta: O que é contencioso administrativo da CBS?
+variacoes: O que significa contencioso administrativo da CBS? | Explique contencioso administrativo da CBS | contencioso administrativo da CBS o que é | O que quer dizer contencioso administrativo da CBS?
+palavras-chave: contencioso administrativo da cbs; glossário
+siglas: CBS
+categoria: cbs
+tema: contencioso administrativo da CBS
+resposta-curta: É o processo de julgamento das disputas sobre a CBS na esfera administrativa federal, que segue a estrutura tradicional dos tributos da União: as Delegacias de Julgamento (DRJ) decidem em primeira instância, o CARF julga os recursos e a Câmara Superior de Recursos Fiscais (CSRF) uniformiza a jurisprudência interna. Convive em paralelo com o contencioso do IBS, que tramita no CGIBS; os dois tributos têm base material comum, mas processos apartados.
+base-legal: Decreto nº 70.235/1972 (processo administrativo fiscal federal); Lei nº 13.988/2020; LC 214/2025, arts. 323-G a 323-I (integração via CNICA).
+pagina: /glossario
+ancora: contencioso-administrativo-da-cbs
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-cnpj-alfanumerico
+pergunta: O que é CNPJ alfanumérico?
+variacoes: O que significa CNPJ alfanumérico? | Explique CNPJ alfanumérico | CNPJ alfanumérico o que é | O que quer dizer CNPJ alfanumérico?
+palavras-chave: cnpj alfanumérico; glossário
+siglas: CNPJ
+categoria: ibs
+tema: CNPJ alfanumérico
+resposta-curta: É o novo formato do Cadastro Nacional da Pessoa Jurídica, em vigor a partir de julho de 2026, no qual as oito posições da raiz e as quatro da ordem do estabelecimento podem conter letras e números, permanecendo numéricos apenas os dois dígitos verificadores. A mudança responde ao esgotamento da numeração atual e não afeta os CNPJs já existentes, que continuam válidos.
+base-legal: IN RFB nº 2.229/2024 (altera a IN RFB nº 2.119/2022); NT Conjunta 2025.001 (DF-e); NT NF-e 2026.004, v.1.01.
+pagina: /glossario
+ancora: cnpj-alfanumerico
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-zona-franca-de-manaus-na-reforma
+pergunta: O que é zona Franca de Manaus na reforma?
+variacoes: O que significa zona Franca de Manaus na reforma? | Explique zona Franca de Manaus na reforma | zona Franca de Manaus na reforma o que é | O que quer dizer zona Franca de Manaus na reforma?
+palavras-chave: zona franca de manaus na reforma; glossário
+siglas: 
+categoria: ibs
+tema: zona Franca de Manaus na reforma
+resposta-curta: É o conjunto de regras da LC 214/2025 que preserva o diferencial competitivo da ZFM no novo sistema, em cumprimento ao mandamento constitucional da EC 132/2023.
+base-legal: CF, ADCT, arts. 92-A e 92-B (EC 132/2023); LC 214/2025, arts. 439 a 462 (ZFM: arts. 439 a 457, com habilitação no art. 442 e créditos presumidos nos arts. 444, 447, 449 e 450; ALC: art. 458 e seguintes).
+pagina: /glossario
+ancora: zona-franca-de-manaus-na-reforma
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-cadastro-com-identificacao-unica
+pergunta: O que é cadastro com identificação única?
+variacoes: O que significa cadastro com identificação única? | Explique cadastro com identificação única | cadastro com identificação única o que é | O que quer dizer cadastro com identificação única?
+palavras-chave: cadastro com identificação única; glossário
+siglas: 
+categoria: ibs
+tema: cadastro com identificação única
+resposta-curta: É a obrigação legal de que todas as pessoas físicas, jurídicas e entidades sem personalidade jurídica sujeitas ao IBS e à CBS estejam registradas em cadastro com identificação única, integrando três bases: CPF para pessoas físicas, CNPJ para pessoas jurídicas e CIB para imóveis urbanos e rurais.
+base-legal: LC 214/2025, art. 59; LC 227/2026 (disposições de integração cadastral); Res. CGIBS nº 6/2026 e Decreto nº 12.955/2026.
+pagina: /glossario
+ancora: cadastro-com-identificacao-unica
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-dte-domicilio-tributario-eletronico
+pergunta: O que é DTE?
+variacoes: O que significa DTE? | Explique DTE | DTE o que é | O que quer dizer DTE?
+palavras-chave: dte; glossário
+siglas: 
+categoria: ibs
+tema: DTE
+resposta-curta: É o canal eletrônico oficial de comunicação entre o Fisco e o sujeito passivo no âmbito dos tributos da reforma: é por ele que tramitam intimações, notificações e demais atos relativos ao IBS, à CBS e ao Imposto Seletivo. A ciência dos atos pelo DTE produz efeitos jurídicos plenos. Perder uma intimação por domicílio desatualizado ou não monitorado significa perder prazo de defesa ou de regularização.
+base-legal: LC 214/2025, art. 332.
+pagina: /glossario
+ancora: dte-domicilio-tributario-eletronico
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-descontos-incondicionais-e-condicionais
+pergunta: O que é descontos incondicionais e condicionais?
+variacoes: O que significa descontos incondicionais e condicionais? | Explique descontos incondicionais e condicionais | descontos incondicionais e condicionais o que é | O que quer dizer descontos incondicionais e condicionais?
+palavras-chave: descontos incondicionais e condicionais; glossário
+siglas: 
+categoria: ibs
+tema: descontos incondicionais e condicionais
+resposta-curta: São as duas espécies de abatimento de preço com tratamentos opostos na base de cálculo do IBS e da CBS. O desconto incondicional, concedido no próprio documento fiscal, sem depender de evento futuro, não integra a base de cálculo. O desconto condicional, subordinado a condição posterior, como pagamento antecipado ou atingimento de meta, integra a base, pois no momento da operação o abatimento ainda não é certo.
+base-legal: LC 214/2025, arts. 12 e 13 (em especial art. 12, § 2º, III, e § 3º).
+pagina: /glossario
+ancora: descontos-incondicionais-e-condicionais
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-ct-e-bp-e-documentos-de-transporte
+pergunta: O que é CT-e, BP-e e documentos fiscais de transporte na reforma?
+variacoes: O que significa CT-e, BP-e e documentos fiscais de transporte na reforma? | Explique CT-e, BP-e e documentos fiscais de transporte na reforma | CT-e, BP-e e documentos fiscais de transporte na reforma o que é | O que quer dizer CT-e, BP-e e documentos fiscais de transporte na reforma?
+palavras-chave: ct-e, bp-e e documentos fiscais de transporte na reforma; glossário
+siglas: CT-e
+categoria: documentos-fiscais
+tema: CT-e, BP-e e documentos fiscais de transporte na reforma
+resposta-curta: É o conjunto dos documentos fiscais eletrônicos do setor de transporte, CT-e, CT-e OS, GTV-e, BP-e, BP-e TM e BPeTA, adaptado ao novo sistema por nota técnica própria, com os grupos de campos de IBS e CBS, regras de validação e hipóteses específicas como cashback e antecipação de pagamento. Segue cronograma técnico distinto do da NF-e: cada família de documento avança por sua nota técnica, e prazos de uma não se transferem automaticamente à outra.
+base-legal: NT 2026.002, v.1.00 (documentos fiscais eletrônicos de transporte); LC 214/2025.
+pagina: /glossario
+ancora: ct-e-bp-e-documentos-de-transporte
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-itbi
+pergunta: O que é ITBI?
+variacoes: O que significa ITBI? | Explique ITBI | ITBI o que é | O que quer dizer ITBI?
+palavras-chave: itbi; glossário
+siglas: 
+categoria: ibs
+tema: ITBI
+resposta-curta: É o imposto municipal que incide sobre a transmissão onerosa, entre vivos, de bens imóveis e de direitos reais a eles relativos. Permanece fora do IVA dual; a alienação de imóvel pode sofrer, conforme o caso, IBS/CBS na operação do contribuinte do regime regular e ITBI na transmissão, que são incidências distintas, e a própria LC 214/2025 esclarece que a incidência dos novos tributos não altera a base de cálculo do ITBI.
+base-legal: CF, art. 156, II; CTN, arts. 35 a 42; LC 214/2025, art. 4º, § 5º, II (não alteração da base do ITBI); LC 214/2025, art. 258, § 6º (ITBI no redutor de ajuste).
+pagina: /glossario
+ancora: itbi
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-elisao-fiscal
+pergunta: O que é elisão fiscal?
+variacoes: O que significa elisão fiscal? | Explique elisão fiscal | elisão fiscal o que é | O que quer dizer elisão fiscal?
+palavras-chave: elisão fiscal; glossário
+siglas: 
+categoria: ibs
+tema: elisão fiscal
+resposta-curta: É a redução lícita da carga tributária por meio de atos praticados antes do fato gerador e sem violação da lei, a escolha, entre caminhos legítimos, do menos oneroso. É a base do planejamento tributário regular. Seu limite é o abuso: negócios praticados para dissimular a ocorrência do fato gerador podem ser desconsiderados pela autoridade com fundamento na norma geral antielisiva do CTN.
+base-legal: CTN, art. 116, parágrafo único (incluído pela LC 104/2001); doutrina.
+pagina: /glossario
+ancora: elisao-fiscal
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-evasao-fiscal
+pergunta: O que é evasão fiscal?
+variacoes: O que significa evasão fiscal? | Explique evasão fiscal | evasão fiscal o que é | O que quer dizer evasão fiscal?
+palavras-chave: evasão fiscal; glossário
+siglas: 
+categoria: ibs
+tema: evasão fiscal
+resposta-curta: É a supressão ou redução ilícita do tributo devido, em regra por conduta posterior ou simultânea ao fato gerador: omissão de receitas, notas frias, simulação, fraude à fiscalização. Diferencia-se da elisão pelo meio, não pelo resultado, na evasão, o fato gerador ocorre e é escondido ou falseado. Além dos acréscimos e penalidades tributárias, as condutas dolosas configuram crimes contra a ordem tributária.
+base-legal: Lei nº 8.137/1990 (crimes contra a ordem tributária); Lei nº 4.502/1964, arts. 71 a 73 (sonegação, fraude e conluio); CTN.
+pagina: /glossario
+ancora: evasao-fiscal
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-contribuinte-exclusivo-do-ibs-e-da-cbs
+pergunta: O que é contribuinte exclusivo do IBS e da CBS?
+variacoes: O que significa contribuinte exclusivo do IBS e da CBS? | Explique contribuinte exclusivo do IBS e da CBS | contribuinte exclusivo do IBS e da CBS o que é | O que quer dizer contribuinte exclusivo do IBS e da CBS?
+palavras-chave: contribuinte exclusivo do ibs e da cbs; glossário
+siglas: CBS; IBS
+categoria: ibs
+tema: contribuinte exclusivo do IBS e da CBS
+resposta-curta: É o emitente que apura IBS e CBS sem ser contribuinte do ICMS, situação típica de prestadores de serviço antes alcançados apenas pelo ISS e de outras pessoas que, por força da LC 214/2025 e dos regulamentos, passam a documentar operações sujeitas aos novos tributos.
+base-legal: LC 214/2025; Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, § 4º; Ato Técnico Conjunto RFB/CGIBS nº 1, de 31/07/2026, art. 1º, I, "c"; Nota Técnica NF-e 2026.007, versão 1.00.
+pagina: /glossario
+ancora: contribuinte-exclusivo-do-ibs-e-da-cbs
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-administracao-compartilhada-do-ibs
+pergunta: O que é administração compartilhada do IBS?
+variacoes: O que significa administração compartilhada do IBS? | Explique administração compartilhada do IBS | administração compartilhada do IBS o que é | O que quer dizer administração compartilhada do IBS?
+palavras-chave: administração compartilhada do ibs; glossário
+siglas: IBS
+categoria: ibs
+tema: administração compartilhada do IBS
+resposta-curta: É o modelo em que Estados, Distrito Federal e Municípios exercem em conjunto, por meio do CGIBS, as funções nacionais de administração do IBS. A competência tributária continua pertencendo aos entes, mas diretrizes, arrecadação, compensação, distribuição e integração operacional passam por uma estrutura comum.
+base-legal: CF, arts. 156-A e 156-B; LC 227/2026, arts. 1º e 2º.
+pagina: /glossario
+ancora: administracao-compartilhada-do-ibs
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-fiscalizacao-compartilhada-do-ibs
+pergunta: O que é fiscalização compartilhada do IBS?
+variacoes: O que significa fiscalização compartilhada do IBS? | Explique fiscalização compartilhada do IBS | fiscalização compartilhada do IBS o que é | O que quer dizer fiscalização compartilhada do IBS?
+palavras-chave: fiscalização compartilhada do ibs; glossário
+siglas: IBS
+categoria: ibs
+tema: fiscalização compartilhada do IBS
+resposta-curta: É a atuação integrada das administrações tributárias estaduais, distrital e municipais na fiscalização do IBS. A LC 227 preserva as competências dos agentes de cada ente e determina coordenação, compartilhamento de informações e prevenção de duplicidade de procedimentos sobre o mesmo fato.
+base-legal: LC 227/2026, arts. 3º a 6º.
+pagina: /glossario
+ancora: fiscalizacao-compartilhada-do-ibs
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-receita-base-do-ibs
+pergunta: O que é receita-base do IBS?
+variacoes: O que significa receita-base do IBS? | Explique receita-base do IBS | receita-base do IBS o que é | O que quer dizer receita-base do IBS?
+palavras-chave: receita-base do ibs; glossário
+siglas: IBS
+categoria: ibs
+tema: receita-base do IBS
+resposta-curta: É a medida usada para calcular quanto do produto da arrecadação do IBS pertence a cada ente federativo antes das deduções e destinações constitucionais. Sua formação considera débitos e créditos vinculados ao destino das operações e é ajustada pelo efeito da alíquota própria do ente.
+base-legal: LC 227/2026, arts. 104 a 113.
+pagina: /glossario
+ancora: receita-base-do-ibs
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-impugnacao-no-contencioso-do-ibs
+pergunta: O que é impugnação no contencioso do IBS?
+variacoes: O que significa impugnação no contencioso do IBS? | Explique impugnação no contencioso do IBS | impugnação no contencioso do IBS o que é | O que quer dizer impugnação no contencioso do IBS?
+palavras-chave: impugnação no contencioso do ibs; glossário
+siglas: IBS
+categoria: ibs
+tema: impugnação no contencioso do IBS
+resposta-curta: É a defesa apresentada contra o lançamento de ofício do IBS e o ato que instaura o contencioso administrativo. Deve expor os fundamentos de fato e de direito e, como regra, vir acompanhada das provas documentais disponíveis.
+base-legal: LC 227/2026, arts. 67 e 68.
+pagina: /glossario
+ancora: impugnacao-no-contencioso-do-ibs
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-rito-sumario-do-ibs
+pergunta: O que é rito sumário do IBS?
+variacoes: O que significa rito sumário do IBS? | Explique rito sumário do IBS | rito sumário do IBS o que é | O que quer dizer rito sumário do IBS?
+palavras-chave: rito sumário do ibs; glossário
+siglas: IBS
+categoria: ibs
+tema: rito sumário do IBS
+resposta-curta: É o procedimento simplificado do contencioso administrativo do IBS aplicável às controvérsias dentro da alçada legal. Busca decisão mais rápida e reduz etapas recursais para créditos de menor valor.
+base-legal: LC 227/2026, arts. 76 a 79.
+pagina: /glossario
+ancora: rito-sumario-do-ibs
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-provimentos-vinculantes-do-ibs
+pergunta: O que é provimentos vinculantes do IBS?
+variacoes: O que significa provimentos vinculantes do IBS? | Explique provimentos vinculantes do IBS | provimentos vinculantes do IBS o que é | O que quer dizer provimentos vinculantes do IBS?
+palavras-chave: provimentos vinculantes do ibs; glossário
+siglas: IBS
+categoria: ibs
+tema: provimentos vinculantes do IBS
+resposta-curta: São entendimentos que os órgãos do contencioso administrativo do IBS devem observar, salvo quando o caso concreto apresentar fundamento relevante para distinção. Incluem precedentes judiciais qualificados e enunciados administrativos previstos na lei.
+base-legal: LC 227/2026, art. 74.
+pagina: /glossario
+ancora: provimentos-vinculantes-do-ibs
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-incidente-de-uniformizacao-de-materias-repetitivas
+pergunta: O que é incidente de uniformização de matérias repetitivas?
+variacoes: O que significa incidente de uniformização de matérias repetitivas? | Explique incidente de uniformização de matérias repetitivas | incidente de uniformização de matérias repetitivas o que é | O que quer dizer incidente de uniformização de matérias repetitivas?
+palavras-chave: incidente de uniformização de matérias repetitivas; glossário
+siglas: 
+categoria: ibs
+tema: incidente de uniformização de matérias repetitivas
+resposta-curta: É o mecanismo do contencioso do IBS usado para fixar uma tese comum quando muitos processos discutem a mesma questão jurídica. O julgamento cabe à Câmara Superior do IBS e pode resultar em súmula com caráter vinculante após a publicação.
+base-legal: LC 227/2026, arts. 81 a 87.
+pagina: /glossario
+ancora: incidente-de-uniformizacao-de-materias-repetitivas
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-dosimetria-das-penalidades-tributarias
+pergunta: O que é dosimetria das penalidades tributárias?
+variacoes: O que significa dosimetria das penalidades tributárias? | Explique dosimetria das penalidades tributárias | dosimetria das penalidades tributárias o que é | O que quer dizer dosimetria das penalidades tributárias?
+palavras-chave: dosimetria das penalidades tributárias; glossário
+siglas: 
+categoria: ibs
+tema: dosimetria das penalidades tributárias
+resposta-curta: É a definição do valor da penalidade segundo a gravidade concreta da infração, observando razoabilidade e proporcionalidade. A LC 236/2026 passou a prever limites nacionais e critérios de redução, atenuação e agravamento, que precisam ser incorporados pelas legislações dos entes.
+base-legal: CTN, arts. 113-A, 142 e 211-A, com redação da LC 236/2026.
+pagina: /glossario
+ancora: dosimetria-das-penalidades-tributarias
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-denuncia-espontanea-e-multa-de-mora
+pergunta: O que é denúncia espontânea e multa de mora?
+variacoes: O que significa denúncia espontânea e multa de mora? | Explique denúncia espontânea e multa de mora | denúncia espontânea e multa de mora o que é | O que quer dizer denúncia espontânea e multa de mora?
+palavras-chave: denúncia espontânea e multa de mora; glossário
+siglas: 
+categoria: ibs
+tema: denúncia espontânea e multa de mora
+resposta-curta: É a regularização promovida pelo contribuinte antes do início de procedimento fiscal relacionado à infração. Com a LC 236/2026, a exclusão da responsabilidade alcança expressamente também a multa de mora, desde que preenchidos os requisitos do CTN.
+base-legal: CTN, art. 138, com redação da LC 236/2026.
+pagina: /glossario
+ancora: denuncia-espontanea-e-multa-de-mora
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-arbitragem-especial-tributaria-e-aduaneira
+pergunta: O que é arbitragem especial tributária e aduaneira?
+variacoes: O que significa arbitragem especial tributária e aduaneira? | Explique arbitragem especial tributária e aduaneira | arbitragem especial tributária e aduaneira o que é | O que quer dizer arbitragem especial tributária e aduaneira?
+palavras-chave: arbitragem especial tributária e aduaneira; glossário
+siglas: 
+categoria: ibs
+tema: arbitragem especial tributária e aduaneira
+resposta-curta: É método de solução de controvérsias tributárias ou aduaneiras que depende de autorização em lei especial. A sentença arbitral é vinculante e produz os mesmos efeitos de uma decisão judicial.
+base-legal: CTN, art. 171-A, incluído pela LC 236/2026.
+pagina: /glossario
+ancora: arbitragem-especial-tributaria-e-aduaneira
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-mediacao-tributaria-e-aduaneira
+pergunta: O que é mediação tributária e aduaneira?
+variacoes: O que significa mediação tributária e aduaneira? | Explique mediação tributária e aduaneira | mediação tributária e aduaneira o que é | O que quer dizer mediação tributária e aduaneira?
+palavras-chave: mediação tributária e aduaneira; glossário
+siglas: 
+categoria: ibs
+tema: mediação tributária e aduaneira
+resposta-curta: É método consensual em que um terceiro imparcial, escolhido ou aceito pelas partes, ajuda a construir uma solução para a controvérsia sem ter poder de decidir por elas.
+base-legal: CTN, art. 171-B, incluído pela LC 236/2026.
+pagina: /glossario
+ancora: mediacao-tributaria-e-aduaneira
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-transacao-tributaria
+pergunta: O que é transação tributária?
+variacoes: O que significa transação tributária? | Explique transação tributária | transação tributária o que é | O que quer dizer transação tributária?
+palavras-chave: transação tributária; glossário
+siglas: 
+categoria: ibs
+tema: transação tributária
+resposta-curta: É o acordo, autorizado por lei, pelo qual Fisco e sujeito passivo encerram ou evitam um litígio mediante concessões recíprocas e condições objetivas. A LC 236/2026 reforçou sua convivência com mediação e arbitragem no sistema nacional.
+base-legal: CTN, arts. 156, III, 171 e 171-C.
+pagina: /glossario
+ancora: transacao-tributaria
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-autorregularizacao-tributaria
+pergunta: O que é autorregularização tributária?
+variacoes: O que significa autorregularização tributária? | Explique autorregularização tributária | autorregularização tributária o que é | O que quer dizer autorregularização tributária?
+palavras-chave: autorregularização tributária; glossário
+siglas: 
+categoria: ibs
+tema: autorregularização tributária
+resposta-curta: É a correção voluntária de inconsistências pelo contribuinte, estimulada pela administração antes da lavratura do auto de infração. A legislação passa a tratar diálogo, cooperação, transparência, prevenção de litígios e conformidade como vetores da fiscalização.
+base-legal: CTN, art. 194, especialmente §§ 2º e 3º, com redação da LC 236/2026.
+pagina: /glossario
+ancora: autorregularizacao-tributaria
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-processo-administrativo-fiscal-nacional
+pergunta: O que é processo administrativo fiscal nacional?
+variacoes: O que significa processo administrativo fiscal nacional? | Explique processo administrativo fiscal nacional | processo administrativo fiscal nacional o que é | O que quer dizer processo administrativo fiscal nacional?
+palavras-chave: processo administrativo fiscal nacional; glossário
+siglas: 
+categoria: ibs
+tema: processo administrativo fiscal nacional
+resposta-curta: É o conjunto de normas gerais do CTN que estabelece garantias mínimas para os processos fiscais da União, dos Estados, do Distrito Federal e dos Municípios. Abrange devido processo, contraditório, ampla defesa, recursos, fundamentação e publicidade das decisões.
+base-legal: CTN, arts. 208-A a 208-J e 211-B, incluídos pela LC 236/2026.
+pagina: /glossario
+ancora: processo-administrativo-fiscal-nacional
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-duplo-grau-no-processo-administrativo-fiscal
+pergunta: O que é duplo grau no processo administrativo fiscal?
+variacoes: O que significa duplo grau no processo administrativo fiscal? | Explique duplo grau no processo administrativo fiscal | duplo grau no processo administrativo fiscal o que é | O que quer dizer duplo grau no processo administrativo fiscal?
+palavras-chave: duplo grau no processo administrativo fiscal; glossário
+siglas: 
+categoria: ibs
+tema: duplo grau no processo administrativo fiscal
+resposta-curta: É a garantia de reexame da decisão administrativa fiscal por outra instância. A LC 236/2026 determinou que entes com mais de 100 mil habitantes assegurem o duplo grau aos contribuintes, conforme sua legislação específica.
+base-legal: CTN, art. 208-A, §§ 1º e 2º, incluído pela LC 236/2026.
+pagina: /glossario
+ancora: duplo-grau-no-processo-administrativo-fiscal
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-precedentes-vinculantes-na-administracao-tributaria
+pergunta: O que é precedentes vinculantes na administração tributária?
+variacoes: O que significa precedentes vinculantes na administração tributária? | Explique precedentes vinculantes na administração tributária | precedentes vinculantes na administração tributária o que é | O que quer dizer precedentes vinculantes na administração tributária?
+palavras-chave: precedentes vinculantes na administração tributária; glossário
+siglas: 
+categoria: ibs
+tema: precedentes vinculantes na administração tributária
+resposta-curta: São decisões e enunciados qualificados que obrigam a atuação administrativa tributária. A LC 236/2026 vinculou a administração às decisões definitivas do STF e do STJ com efeito vinculante e detalhou, no processo fiscal, outras hipóteses de observância obrigatória.
+base-legal: CTN, arts. 194-A e 208-G, incluídos pela LC 236/2026.
+pagina: /glossario
+ancora: precedentes-vinculantes-na-administracao-tributaria
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-fornecimento-composto
+pergunta: O que é fornecimento composto?
+variacoes: O que significa fornecimento composto? | Explique fornecimento composto | fornecimento composto o que é | O que quer dizer fornecimento composto?
+palavras-chave: fornecimento composto; glossário
+siglas: 
+categoria: ibs
+tema: fornecimento composto
+resposta-curta: É a operação que reúne dois ou mais bens ou serviços ligados entre si. O regulamento determina quando cada fornecimento deve ser segregado e quando existe um elemento principal ao qual os demais são acessórios, evitando que um pacote esconda tratamentos tributários diferentes.
+base-legal: Regulamentos do IBS e da CBS, art. 7º.
+pagina: /glossario
+ancora: fornecimento-composto
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-valor-de-mercado-no-ibs-e-na-cbs
+pergunta: O que é valor de mercado no IBS e na CBS?
+variacoes: O que significa valor de mercado no IBS e na CBS? | Explique valor de mercado no IBS e na CBS | valor de mercado no IBS e na CBS o que é | O que quer dizer valor de mercado no IBS e na CBS?
+palavras-chave: valor de mercado no ibs e na cbs; glossário
+siglas: CBS; IBS
+categoria: ibs
+tema: valor de mercado no IBS e na CBS
+resposta-curta: É o valor praticado em operações comparáveis entre partes não relacionadas, usado como base em hipóteses específicas previstas no regulamento. Serve para operações em que o preço declarado não é referência adequada, como certas permutas, brindes e transferências.
+base-legal: Regulamentos do IBS e da CBS, art. 14.
+pagina: /glossario
+ancora: valor-de-mercado-no-ibs-e-na-cbs
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-regime-regular-do-ibs-e-da-cbs
+pergunta: O que é regime regular do IBS e da CBS?
+variacoes: O que significa regime regular do IBS e da CBS? | Explique regime regular do IBS e da CBS | regime regular do IBS e da CBS o que é | O que quer dizer regime regular do IBS e da CBS?
+palavras-chave: regime regular do ibs e da cbs; glossário
+siglas: CBS; IBS
+categoria: ibs
+tema: regime regular do IBS e da CBS
+resposta-curta: É o conjunto geral de regras de incidência e apuração do IBS e da CBS aplicável a quem não recolhe pelos regimes favorecidos ou opta validamente pelo modelo regular. Ele também abrange as adaptações dos regimes diferenciados e específicos; por isso não é sinônimo de alíquota-padrão.
+base-legal: Regulamentos do IBS e da CBS, art. 41.
+pagina: /glossario
+ancora: regime-regular-do-ibs-e-da-cbs
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-recolhimento-pelo-adquirente
+pergunta: O que é recolhimento pelo adquirente?
+variacoes: O que significa recolhimento pelo adquirente? | Explique recolhimento pelo adquirente | recolhimento pelo adquirente o que é | O que quer dizer recolhimento pelo adquirente?
+palavras-chave: recolhimento pelo adquirente; glossário
+siglas: 
+categoria: ibs
+tema: recolhimento pelo adquirente
+resposta-curta: É modalidade de extinção em que o adquirente, sendo contribuinte no regime regular, recolhe diretamente o IBS e a CBS relativos à operação. O valor recolhido é vinculado ao respectivo fornecimento e permite a extinção do débito nas condições regulamentares.
+base-legal: Regulamentos do IBS e da CBS, art. 36; LC 214/2025, art. 27, IV.
+pagina: /glossario
+ancora: recolhimento-pelo-adquirente
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-consolidacao-da-apuracao-por-contribuinte
+pergunta: O que é consolidação da apuração por contribuinte?
+variacoes: O que significa consolidação da apuração por contribuinte? | Explique consolidação da apuração por contribuinte | consolidação da apuração por contribuinte o que é | O que quer dizer consolidação da apuração por contribuinte?
+palavras-chave: consolidação da apuração por contribuinte; glossário
+siglas: 
+categoria: ibs
+tema: consolidação da apuração por contribuinte
+resposta-curta: É a reunião, em uma única apuração, dos débitos e créditos de todos os estabelecimentos do mesmo contribuinte sujeitos ao regime regular. O pagamento e o pedido de ressarcimento são centralizados, embora as operações continuem documentadas por estabelecimento.
+base-legal: Regulamentos do IBS e da CBS, arts. 41 e 42.
+pagina: /glossario
+ancora: consolidacao-da-apuracao-por-contribuinte
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-manutencao-de-creditos-na-exportacao
+pergunta: O que é manutenção de créditos na exportação?
+variacoes: O que significa manutenção de créditos na exportação? | Explique manutenção de créditos na exportação | manutenção de créditos na exportação o que é | O que quer dizer manutenção de créditos na exportação?
+palavras-chave: manutenção de créditos na exportação; glossário
+siglas: 
+categoria: ibs
+tema: manutenção de créditos na exportação
+resposta-curta: É a preservação dos créditos de IBS e CBS vinculados às aquisições usadas em operações de exportação, embora a saída destinada ao exterior seja imune. Evita que o tributo acumulado nas etapas anteriores vire custo do exportador.
+base-legal: Regulamentos do IBS e da CBS, arts. 90 e 91; LC 214/2025, regras de exportação e não cumulatividade.
+pagina: /glossario
+ancora: manutencao-de-creditos-na-exportacao
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-comercial-exportadora-e-prazo-de-comprovacao
+pergunta: O que é comercial exportadora e prazo de comprovação?
+variacoes: O que significa comercial exportadora e prazo de comprovação? | Explique comercial exportadora e prazo de comprovação | comercial exportadora e prazo de comprovação o que é | O que quer dizer comercial exportadora e prazo de comprovação?
+palavras-chave: comercial exportadora e prazo de comprovação; glossário
+siglas: 
+categoria: ibs
+tema: comercial exportadora e prazo de comprovação
+resposta-curta: É o regime de suspensão aplicável à venda com fim específico de exportação para empresa comercial exportadora habilitada. A exportação deve ser comprovada dentro do prazo regulamentar; se não ocorrer ou se o bem tiver destinação incompatível, surge responsabilidade pelo tributo suspenso.
+base-legal: Regulamentos do IBS e da CBS, arts. 97 a 102.
+pagina: /glossario
+ancora: comercial-exportadora-e-prazo-de-comprovacao
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-regimes-aduaneiros-especiais-no-ibs-e-na-cbs
+pergunta: O que é regimes aduaneiros especiais no IBS e na CBS?
+variacoes: O que significa regimes aduaneiros especiais no IBS e na CBS? | Explique regimes aduaneiros especiais no IBS e na CBS | regimes aduaneiros especiais no IBS e na CBS o que é | O que quer dizer regimes aduaneiros especiais no IBS e na CBS?
+palavras-chave: regimes aduaneiros especiais no ibs e na cbs; glossário
+siglas: CBS; IBS
+categoria: ibs
+tema: regimes aduaneiros especiais no IBS e na CBS
+resposta-curta: São tratamentos aplicáveis a operações de comércio exterior em que o pagamento dos tributos pode ficar suspenso ou condicionado enquanto os bens permanecem sob controle aduaneiro ou cumprem finalidade específica. Incluem, entre outros, trânsito, depósito, admissão temporária, drawback e Repetro.
+base-legal: Regulamentos do IBS e da CBS, arts. 136 a 170.
+pagina: /glossario
+ancora: regimes-aduaneiros-especiais-no-ibs-e-na-cbs
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-reducao-de-30-das-aliquotas-do-ibs-e-da-cbs
+pergunta: O que é redução de 30% das alíquotas do IBS e da CBS?
+variacoes: O que significa redução de 30% das alíquotas do IBS e da CBS? | Explique redução de 30% das alíquotas do IBS e da CBS | redução de 30% das alíquotas do IBS e da CBS o que é | O que quer dizer redução de 30% das alíquotas do IBS e da CBS?
+palavras-chave: redução de 30% das alíquotas do ibs e da cbs; glossário
+siglas: CBS; IBS
+categoria: ibs
+tema: redução de 30% das alíquotas do IBS e da CBS
+resposta-curta: É o tratamento diferenciado que reduz em 30% as alíquotas aplicáveis a serviços prestados por profissões regulamentadas expressamente previstas na lei e no regulamento, quando atendidos os requisitos de habilitação e vínculo profissional.
+base-legal: LC 214/2025, art. 127; Regulamentos do IBS e da CBS, art. 202.
+pagina: /glossario
+ancora: reducao-de-30-das-aliquotas-do-ibs-e-da-cbs
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-reducao-de-60-das-aliquotas-do-ibs-e-da-cbs
+pergunta: O que é redução de 60% das alíquotas do IBS e da CBS?
+variacoes: O que significa redução de 60% das alíquotas do IBS e da CBS? | Explique redução de 60% das alíquotas do IBS e da CBS | redução de 60% das alíquotas do IBS e da CBS o que é | O que quer dizer redução de 60% das alíquotas do IBS e da CBS?
+palavras-chave: redução de 60% das alíquotas do ibs e da cbs; glossário
+siglas: CBS; IBS
+categoria: ibs
+tema: redução de 60% das alíquotas do IBS e da CBS
+resposta-curta: É o tratamento diferenciado atribuído a setores e itens definidos em lei, como determinados serviços de educação e saúde, dispositivos médicos, medicamentos, alimentos e produções culturais, conforme requisitos e anexos específicos.
+base-legal: LC 214/2025, arts. 128 a 144 e anexos correspondentes; Regulamentos do IBS e da CBS, arts. 203 a 218.
+pagina: /glossario
+ancora: reducao-de-60-das-aliquotas-do-ibs-e-da-cbs
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-aliquota-ad-rem
+pergunta: O que é alíquota ad rem?
+variacoes: O que significa alíquota ad rem? | Explique alíquota ad rem | alíquota ad rem o que é | O que quer dizer alíquota ad rem?
+palavras-chave: alíquota ad rem; glossário
+siglas: 
+categoria: ibs
+tema: alíquota ad rem
+resposta-curta: É a alíquota fixada como valor monetário por unidade de medida, e não como percentual do preço. No regime monofásico de combustíveis, o cálculo usa quantidade, como litros ou quilogramas, multiplicada pelo valor específico aplicável.
+base-legal: LC 214/2025, regime específico de combustíveis; Regulamentos do IBS e da CBS, arts. 259 a 262.
+pagina: /glossario
+ancora: aliquota-ad-rem
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-base-liquida-dos-servicos-financeiros
+pergunta: O que é base líquida dos serviços financeiros?
+variacoes: O que significa base líquida dos serviços financeiros? | Explique base líquida dos serviços financeiros | base líquida dos serviços financeiros o que é | O que quer dizer base líquida dos serviços financeiros?
+palavras-chave: base líquida dos serviços financeiros; glossário
+siglas: 
+categoria: ibs
+tema: base líquida dos serviços financeiros
+resposta-curta: É a técnica de cálculo dos regimes específicos financeiros em que a base parte das receitas da atividade e subtrai apenas as deduções expressamente permitidas. Ela substitui, nesses casos, a lógica comum de tributar o valor bruto de cada fornecimento.
+base-legal: LC 214/2025, regime específico de serviços financeiros; Regulamentos do IBS e da CBS, arts. 269 a 329.
+pagina: /glossario
+ancora: base-liquida-dos-servicos-financeiros
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-internamento-e-desinternamento-na-zfm-e-alc
+pergunta: O que é internamento e desinternamento na ZFM e nas ALC?
+variacoes: O que significa internamento e desinternamento na ZFM e nas ALC? | Explique internamento e desinternamento na ZFM e nas ALC | internamento e desinternamento na ZFM e nas ALC o que é | O que quer dizer internamento e desinternamento na ZFM e nas ALC?
+palavras-chave: internamento e desinternamento na zfm e nas alc; glossário
+siglas: 
+categoria: ibs
+tema: internamento e desinternamento na ZFM e nas ALC
+resposta-curta: Internamento é a confirmação eletrônica, pela Suframa, de que o bem ingressou regularmente na Zona Franca de Manaus ou em Área de Livre Comércio. Desinternamento é a saída ou destinação posterior que, nas hipóteses regulamentares, desfaz o pressuposto do benefício e pode exigir estorno de crédito presumido.
+base-legal: Resolução CGIBS nº 6/2026, arts. 532 a 563.
+pagina: /glossario
+ancora: internamento-e-desinternamento-na-zfm-e-alc
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-unidade-padrao-fiscal-dos-tributos-sobre-bens-e-servicos
+pergunta: O que é unidade Padrão Fiscal dos Tributos sobre Bens e Serviços?
+variacoes: O que significa unidade Padrão Fiscal dos Tributos sobre Bens e Serviços? | Explique unidade Padrão Fiscal dos Tributos sobre Bens e Serviços | unidade Padrão Fiscal dos Tributos sobre Bens e Serviços o que é | O que quer dizer unidade Padrão Fiscal dos Tributos sobre Bens e Serviços? | O que é UPF? | O que significa UPF?
+palavras-chave: unidade padrão fiscal dos tributos sobre bens e serviços; upf; glossário
+siglas: UPF
+categoria: ibs
+tema: unidade Padrão Fiscal dos Tributos sobre Bens e Serviços
+resposta-curta: É a unidade monetária de referência usada para expressar valores fixos de penalidades e limites do sistema do IBS e da CBS. O regulamento parte de R$ 200 e prevê atualização anual pelo IPCA, evitando que as multas percam valor real.
+base-legal: Resolução CGIBS nº 6/2026, arts. 587 e 591 a 594; LC 227/2026, art. 76.
+pagina: /glossario
+ancora: unidade-padrao-fiscal-dos-tributos-sobre-bens-e-servicos
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-dere
+pergunta: O que é DeRE: Declaração de Regimes Específicos?
+variacoes: O que significa DeRE: Declaração de Regimes Específicos? | Explique DeRE: Declaração de Regimes Específicos | DeRE: Declaração de Regimes Específicos o que é | O que quer dizer DeRE: Declaração de Regimes Específicos?
+palavras-chave: dere: declaração de regimes específicos; glossário
+siglas: 
+categoria: documentos-fiscais
+tema: DeRE: Declaração de Regimes Específicos
+resposta-curta: Declaração usada na escrituração dos regimes específicos de IBS e CBS, como serviços financeiros, planos de saúde e concursos de prognósticos. Os eventos de tabela identificam o contribuinte e seu plano de contas; os eventos periódicos apresentam informações da competência. A recepção dos eventos D-1001 (Informações do Contribuinte) e D-1011 (Plano Geral de Contas Comentado, PGCC) começa em 01/10/2026.
+base-legal: Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, XVII e § 5º; LC 214/2025, arts. 60, 305 e 480
+pagina: /glossario
+ancora: dere
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-eventos-de-tabela-dere
+pergunta: O que é eventos de tabela D-1001 e D-1011?
+variacoes: O que significa eventos de tabela D-1001 e D-1011? | Explique eventos de tabela D-1001 e D-1011 | eventos de tabela D-1001 e D-1011 o que é | O que quer dizer eventos de tabela D-1001 e D-1011?
+palavras-chave: eventos de tabela d-1001 e d-1011; glossário
+siglas: 
+categoria: ibs
+tema: eventos de tabela D-1001 e D-1011
+resposta-curta: A recepção dos eventos D-1001 (Informações do Contribuinte) e D-1011 (Plano Geral de Contas Comentado, PGCC) começa em 01/10/2026. Essa é a abertura do ambiente e o início da validade cadastral, não o vencimento da entrega. Os eventos de tabela precisam estar processados com sucesso antes dos eventos periódicos.
+base-legal: Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, XVII, a e b, e § 5º; esclarecimento CGIBS de 26/08/2026
+pagina: /glossario
+ancora: eventos-de-tabela-dere
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-saldo-estimado-2027
+pergunta: O que é saldo estimado?
+variacoes: O que significa saldo estimado? | Explique saldo estimado | saldo estimado o que é | O que quer dizer saldo estimado?
+palavras-chave: saldo estimado; glossário
+siglas: 
+categoria: ibs
+tema: saldo estimado
+resposta-curta: Valor que o sujeito passivo recolhe até o último dia útil do mês seguinte a cada período de apuração de janeiro a outubro de 2027, no regime transitório do Ato Conjunto RFB/CGIBS nº 15/2026. Corresponde à diferença positiva entre os débitos do período, inclusive ajustes a débito, e os créditos do mesmo período, inclusive ajustes a crédito e crédito presumido.
+base-legal: Ato Conjunto RFB/CGIBS nº 15/2026, arts. 2º a 4º; Decreto nº 12.955/2026 e Resolução CGIBS nº 6/2026, arts. 44 e 46
+pagina: /glossario
+ancora: saldo-estimado-2027
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-drawback-suspensao
+pergunta: O que é drawback suspensão no IBS e na CBS?
+variacoes: O que significa drawback suspensão no IBS e na CBS? | Explique drawback suspensão no IBS e na CBS | drawback suspensão no IBS e na CBS o que é | O que quer dizer drawback suspensão no IBS e na CBS?
+palavras-chave: drawback suspensão no ibs e na cbs; glossário
+siglas: CBS; IBS
+categoria: ibs
+tema: drawback suspensão no IBS e na CBS
+resposta-curta: Modalidade do regime aduaneiro especial de drawback em que fica suspenso o pagamento da CBS e do IBS. Os regulamentos exigem a habilitação da pessoa jurídica beneficiária. O Ato Conjunto RFB/CGIBS nº 17/2026 dispensou essa habilitação até 30 de junho de 2027; nesse período, a suspensão depende de ato concessório de drawback dentro do prazo de validade, que comprova a condição de beneficiário perante as administrações tributárias.
+base-legal: LC 214/2025, art. 90, § 3º; Decreto nº 12.955/2026 e Resolução CGIBS nº 6/2026, art. 161, §§ 4º e 19, II; Ato Conjunto RFB/CGIBS nº 17/2026, arts. 2º e 3º
+pagina: /glossario
+ancora: drawback-suspensao
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-reporto
+pergunta: O que é reporto no IBS e na CBS?
+variacoes: O que significa reporto no IBS e na CBS? | Explique reporto no IBS e na CBS | reporto no IBS e na CBS o que é | O que quer dizer reporto no IBS e na CBS?
+palavras-chave: reporto no ibs e na cbs; glossário
+siglas: CBS; IBS
+categoria: ibs
+tema: reporto no IBS e na CBS
+resposta-curta: Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutura Portuária, com suspensão do pagamento da CBS e do IBS na importação e na aquisição no mercado interno dos bens alcançados. A transferência de propriedade desses bens antes de cinco anos dos fatos geradores exige o recolhimento prévio dos tributos suspensos, com multa e juros de mora, salvo transferência autorizada a outro beneficiário do Reporto que assuma a responsabilidade pelos tributos.
+base-legal: LC 214/2025, art. 105, § 3º; Decreto nº 12.955/2026 e Resolução CGIBS nº 6/2026, art. 186, § 3º; Ato Conjunto RFB/CGIBS nº 18/2026
+pagina: /glossario
+ancora: reporto
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-retorno-bens-consignacao
+pergunta: O que é retorno de bens exportados em consignação?
+variacoes: O que significa retorno de bens exportados em consignação? | Explique retorno de bens exportados em consignação | retorno de bens exportados em consignação o que é | O que quer dizer retorno de bens exportados em consignação?
+palavras-chave: retorno de bens exportados em consignação; glossário
+siglas: 
+categoria: ibs
+tema: retorno de bens exportados em consignação
+resposta-curta: Bens materiais enviados ao exterior em consignação e não vendidos no prazo autorizado podem retornar ao País sem incidência da CBS e do IBS se o retorno ocorrer no prazo máximo fixado pelo Ato Conjunto RFB/CGIBS nº 16/2026: 360 dias contados do desembaraço aduaneiro da exportação, ou 720 dias, prorrogáveis por igual período, para pedras preciosas ou semipreciosas e joias das posições 71.02, 71.03, 71.13, 71.14 e 71.16 da NCM.
+base-legal: Decreto nº 12.955/2026 e Resolução CGIBS nº 6/2026, art. 76, I e § 2º; Ato Conjunto RFB/CGIBS nº 16/2026, arts. 2º e 3º
+pagina: /glossario
+ancora: retorno-bens-consignacao
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: glo-substituicao-de-documento-fiscal
+pergunta: O que é substituição de documento fiscal?
+variacoes: O que significa substituição de documento fiscal? | Explique substituição de documento fiscal | substituição de documento fiscal o que é | O que quer dizer substituição de documento fiscal?
+palavras-chave: substituição de documento fiscal; glossário
+siglas: 
+categoria: documentos-fiscais
+tema: substituição de documento fiscal
+resposta-curta: Possibilidade de substituir o documento fiscal depois do fornecimento, em virtude de erro no preenchimento ou na emissão, nas hipóteses previstas em ato conjunto da RFB e do CGIBS. A regra foi incluída nos regulamentos da CBS e do IBS pelo Decreto nº 13.194/2026 e pela Resolução CGIBS nº 23/2026. As hipóteses ainda dependem de ato conjunto.
+base-legal: Decreto nº 12.955/2026, art. 61-A (redação do Decreto nº 13.194/2026); Resolução CGIBS nº 6/2026, art. 61-A (redação da Resolução CGIBS nº 23/2026)
+pagina: /glossario
+ancora: substituicao-de-documento-fiscal
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
