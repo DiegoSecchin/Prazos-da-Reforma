@@ -102,11 +102,18 @@
   var INTENCOES = ['caro barato preco', 'muda', 'inicio', 'fim', 'desconto reducao menor isencao', 'volta cashback devolucao', 'calcular calculadora'];
   var SUGESTAO = { corte: 0.55, maximo: 3 };
 
+  /* Textos já separados em palavras, guardados só enquanto o índice é preparado. */
+  var MEMO = null;
+
   /* Itens gerados de dados do site e o lote do Google. */
   var GERADO = /^(glo|cct|cst|ccp|err|cof|prz|goo)-/;
   /* Respostas escritas à mão têm a preferência: os itens gerados só entram quando a pergunta é idêntica
      a uma pergunta deles ou quando as respostas à mão não respondem. */
   function criar(indice, opcoes) {
+    MEMO = {};
+    try { return montar(indice, opcoes); } finally { MEMO = null; }
+  }
+  function montar(indice, opcoes) {
     var tudo = criarMotor(indice, opcoes);
     var aMao = (indice.itens || []).filter(function (it) { return !GERADO.test(it.id); });
     if (aMao.length === (indice.itens || []).length) return tudo;
@@ -165,10 +172,14 @@
       }).join('');
     }
     function tokens(texto, corrigirErros) {
+      var guardar = MEMO && !corrigirErros ? '$' + texto : '';
+      if (guardar && MEMO[guardar]) return MEMO[guardar];
       var n = normalizar(texto);
       if (corrigirErros) n = corrigir(n);
       frases.forEach(function (f) { n = n.replace(f.re, function (m, pre) { return pre + ' ' + f.canon + ' '; }); });
-      return n.split(/[^a-z0-9_]+/).filter(Boolean).map(singular);
+      var saida = n.split(/[^a-z0-9_]+/).filter(Boolean).map(singular);
+      if (guardar) MEMO[guardar] = saida;
+      return saida;
     }
     function conteudo(texto, corrigirErros) { return tokens(texto, corrigirErros).filter(function (w) { return !PARADAS[w] && (w.length > 1 || /\d/.test(w)); }); }
 
