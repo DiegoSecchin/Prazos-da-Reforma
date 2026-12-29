@@ -1,0 +1,2926 @@
+# GERADO por ferramentas/gerar_perguntas_dados.py. Nao editar.
+
+id: cct-000001
+pergunta: cClassTrib 000001
+variacoes: O que é o cClassTrib 000001? | código 000001 | 000001 | classificação tributária 000001 | quando usar o cclasstrib 000001 | para que serve o código 000001 | cclass 000001
+palavras-chave: cclasstrib; 000001; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 000001
+resposta-curta: cClassTrib 000001: Situações tributadas integralmente pelo IBS e CBS. CST 000 Tributação integral. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025
+pagina: /classificacao-tributaria/000001/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-000002
+pergunta: cClassTrib 000002
+variacoes: O que é o cClassTrib 000002? | código 000002 | 000002 | classificação tributária 000002 | quando usar o cclasstrib 000002 | para que serve o código 000002 | cclass 000002
+palavras-chave: cclasstrib; 000002; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 000002
+resposta-curta: cClassTrib 000002: Exploração de via. CST 000 Tributação integral. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 11, VIII
+pagina: /classificacao-tributaria/000002/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-000003
+pergunta: cClassTrib 000003
+variacoes: O que é o cClassTrib 000003? | código 000003 | 000003 | classificação tributária 000003 | quando usar o cclasstrib 000003 | para que serve o código 000003 | cclass 000003
+palavras-chave: cclasstrib; 000003; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 000003
+resposta-curta: cClassTrib 000003: Regime automotivo - projetos incentivados (art. 311). CST 000 Tributação integral. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 311
+pagina: /classificacao-tributaria/000003/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-000004
+pergunta: cClassTrib 000004
+variacoes: O que é o cClassTrib 000004? | código 000004 | 000004 | classificação tributária 000004 | quando usar o cclasstrib 000004 | para que serve o código 000004 | cclass 000004
+palavras-chave: cclasstrib; 000004; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 000004
+resposta-curta: cClassTrib 000004: Regime automotivo - projetos incentivados (art. 312). CST 000 Tributação integral. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 312
+pagina: /classificacao-tributaria/000004/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-000005
+pergunta: cClassTrib 000005
+variacoes: O que é o cClassTrib 000005? | código 000005 | 000005 | classificação tributária 000005 | quando usar o cclasstrib 000005 | para que serve o código 000005 | cclass 000005
+palavras-chave: cclasstrib; 000005; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 000005
+resposta-curta: cClassTrib 000005: Operação com EAC destinado à mistura com gasolina A, mas com saída do biocombustível com destinação diversa. CST 000 Tributação integral. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 179, I
+pagina: /classificacao-tributaria/000005/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-010001
+pergunta: cClassTrib 010001
+variacoes: O que é o cClassTrib 010001? | código 010001 | 010001 | classificação tributária 010001 | quando usar o cclasstrib 010001 | para que serve o código 010001 | cclass 010001
+palavras-chave: cclasstrib; 010001; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 010001
+resposta-curta: cClassTrib 010001: Operações do FGTS não realizadas pela Caixa Econômica Federal. CST 010 Tributação com alíquotas uniformes. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 212
+pagina: /classificacao-tributaria/010001/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-010002
+pergunta: cClassTrib 010002
+variacoes: O que é o cClassTrib 010002? | código 010002 | 010002 | classificação tributária 010002 | quando usar o cclasstrib 010002 | para que serve o código 010002 | cclass 010002
+palavras-chave: cclasstrib; 010002; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 010002
+resposta-curta: cClassTrib 010002: Operações do serviço financeiro. CST 010 Tributação com alíquotas uniformes. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 233
+pagina: /classificacao-tributaria/010002/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-011001
+pergunta: cClassTrib 011001
+variacoes: O que é o cClassTrib 011001? | código 011001 | 011001 | classificação tributária 011001 | quando usar o cclasstrib 011001 | para que serve o código 011001 | cclass 011001
+palavras-chave: cclasstrib; 011001; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 011001
+resposta-curta: cClassTrib 011001: Planos de assistência funerária. CST 011 Tributação com alíquotas uniformes reduzidas. Redução: Redução de 60% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 236
+pagina: /classificacao-tributaria/011001/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-011002
+pergunta: cClassTrib 011002
+variacoes: O que é o cClassTrib 011002? | código 011002 | 011002 | classificação tributária 011002 | quando usar o cclasstrib 011002 | para que serve o código 011002 | cclass 011002
+palavras-chave: cclasstrib; 011002; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 011002
+resposta-curta: cClassTrib 011002: Planos de assistência à saúde. CST 011 Tributação com alíquotas uniformes reduzidas. Redução: Redução de 60% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 237
+pagina: /classificacao-tributaria/011002/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-011003
+pergunta: cClassTrib 011003
+variacoes: O que é o cClassTrib 011003? | código 011003 | 011003 | classificação tributária 011003 | quando usar o cclasstrib 011003 | para que serve o código 011003 | cclass 011003
+palavras-chave: cclasstrib; 011003; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 011003
+resposta-curta: cClassTrib 011003: Intermediação de planos de assistência à saúde. CST 011 Tributação com alíquotas uniformes reduzidas. Redução: Redução de 60% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 240
+pagina: /classificacao-tributaria/011003/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-011004
+pergunta: cClassTrib 011004
+variacoes: O que é o cClassTrib 011004? | código 011004 | 011004 | classificação tributária 011004 | quando usar o cclasstrib 011004 | para que serve o código 011004 | cclass 011004
+palavras-chave: cclasstrib; 011004; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 011004
+resposta-curta: cClassTrib 011004: Concursos e prognósticos. CST 011 Tributação com alíquotas uniformes reduzidas. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 246
+pagina: /classificacao-tributaria/011004/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-011005
+pergunta: cClassTrib 011005
+variacoes: O que é o cClassTrib 011005? | código 011005 | 011005 | classificação tributária 011005 | quando usar o cclasstrib 011005 | para que serve o código 011005 | cclass 011005
+palavras-chave: cclasstrib; 011005; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 011005
+resposta-curta: cClassTrib 011005: Planos de assistência à saúde de animais domésticos. CST 011 Tributação com alíquotas uniformes reduzidas. Redução: Redução de 30% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 243
+pagina: /classificacao-tributaria/011005/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200001
+pergunta: cClassTrib 200001
+variacoes: O que é o cClassTrib 200001? | código 200001 | 200001 | classificação tributária 200001 | quando usar o cclasstrib 200001 | para que serve o código 200001 | cclass 200001
+palavras-chave: cclasstrib; 200001; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200001
+resposta-curta: cClassTrib 200001: Serviços de transporte de bens até as zonas de processamento de exportação e bens exportados a partir das zonas de processamento de exportação. CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 103
+pagina: /classificacao-tributaria/200001/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200002
+pergunta: cClassTrib 200002
+variacoes: O que é o cClassTrib 200002? | código 200002 | 200002 | classificação tributária 200002 | quando usar o cclasstrib 200002 | para que serve o código 200002 | cclass 200002
+palavras-chave: cclasstrib; 200002; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200002
+resposta-curta: cClassTrib 200002: Fornecimento ou importação para produtor rural não contribuinte ou TAC. CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 110
+pagina: /classificacao-tributaria/200002/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200003
+pergunta: cClassTrib 200003
+variacoes: O que é o cClassTrib 200003? | código 200003 | 200003 | classificação tributária 200003 | quando usar o cclasstrib 200003 | para que serve o código 200003 | cclass 200003
+palavras-chave: cclasstrib; 200003; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200003
+resposta-curta: cClassTrib 200003: Vendas de produtos destinados à alimentação humana (Anexo I). CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 125
+pagina: /classificacao-tributaria/200003/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200004
+pergunta: cClassTrib 200004
+variacoes: O que é o cClassTrib 200004? | código 200004 | 200004 | classificação tributária 200004 | quando usar o cclasstrib 200004 | para que serve o código 200004 | cclass 200004
+palavras-chave: cclasstrib; 200004; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200004
+resposta-curta: cClassTrib 200004: Fornecimento de dispositivos médicos (Anexo XII). CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 144, I
+pagina: /classificacao-tributaria/200004/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200005
+pergunta: cClassTrib 200005
+variacoes: O que é o cClassTrib 200005? | código 200005 | 200005 | classificação tributária 200005 | quando usar o cclasstrib 200005 | para que serve o código 200005 | cclass 200005
+palavras-chave: cclasstrib; 200005; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200005
+resposta-curta: cClassTrib 200005: Fornecimento de dispositivos médicos para órgãos da administração pública e entidades de saúde imunes (Anexo IV). CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 144, II
+pagina: /classificacao-tributaria/200005/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200006
+pergunta: cClassTrib 200006
+variacoes: O que é o cClassTrib 200006? | código 200006 | 200006 | classificação tributária 200006 | quando usar o cclasstrib 200006 | para que serve o código 200006 | cclass 200006
+palavras-chave: cclasstrib; 200006; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200006
+resposta-curta: cClassTrib 200006: Situação de emergência de saúde pública reconhecida pelo Poder público. CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 144, § 3º
+pagina: /classificacao-tributaria/200006/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200007
+pergunta: cClassTrib 200007
+variacoes: O que é o cClassTrib 200007? | código 200007 | 200007 | classificação tributária 200007 | quando usar o cclasstrib 200007 | para que serve o código 200007 | cclass 200007
+palavras-chave: cclasstrib; 200007; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200007
+resposta-curta: cClassTrib 200007: Fornecimento dos dispositivos de acessibilidade próprios para pessoas com deficiência (Anexo XIII). CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 145, I
+pagina: /classificacao-tributaria/200007/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200008
+pergunta: cClassTrib 200008
+variacoes: O que é o cClassTrib 200008? | código 200008 | 200008 | classificação tributária 200008 | quando usar o cclasstrib 200008 | para que serve o código 200008 | cclass 200008
+palavras-chave: cclasstrib; 200008; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200008
+resposta-curta: cClassTrib 200008: Fornecimento dos dispositivos de acessibilidade próprios para pessoas com deficiência adquiridos por órgãos da administração pública (Anexo V). CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 145, II
+pagina: /classificacao-tributaria/200008/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200009
+pergunta: cClassTrib 200009
+variacoes: O que é o cClassTrib 200009? | código 200009 | 200009 | classificação tributária 200009 | quando usar o cclasstrib 200009 | para que serve o código 200009 | cclass 200009
+palavras-chave: cclasstrib; 200009; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200009
+resposta-curta: cClassTrib 200009: Fornecimento dos medicamentos registrados na Anvisa. CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 146
+pagina: /classificacao-tributaria/200009/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200010
+pergunta: cClassTrib 200010
+variacoes: O que é o cClassTrib 200010? | código 200010 | 200010 | classificação tributária 200010 | quando usar o cclasstrib 200010 | para que serve o código 200010 | cclass 200010
+palavras-chave: cclasstrib; 200010; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200010
+resposta-curta: cClassTrib 200010: Fornecimento dos medicamentos registrados na Anvisa, adquiridos por órgãos da administração pública. CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 146, § 1º, I e II
+pagina: /classificacao-tributaria/200010/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200011
+pergunta: cClassTrib 200011
+variacoes: O que é o cClassTrib 200011? | código 200011 | 200011 | classificação tributária 200011 | quando usar o cclasstrib 200011 | para que serve o código 200011 | cclass 200011
+palavras-chave: cclasstrib; 200011; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200011
+resposta-curta: cClassTrib 200011: Fornecimento das composições para nutrição enteral e parenteral quando adquiridas por órgãos da administração pública (Anexo VI). CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 146, § 2º
+pagina: /classificacao-tributaria/200011/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200012
+pergunta: cClassTrib 200012
+variacoes: O que é o cClassTrib 200012? | código 200012 | 200012 | classificação tributária 200012 | quando usar o cclasstrib 200012 | para que serve o código 200012 | cclass 200012
+palavras-chave: cclasstrib; 200012; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200012
+resposta-curta: cClassTrib 200012: Situação de emergência de saúde pública reconhecida pelo Poder público. CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 146, § 4º
+pagina: /classificacao-tributaria/200012/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200013
+pergunta: cClassTrib 200013
+variacoes: O que é o cClassTrib 200013? | código 200013 | 200013 | classificação tributária 200013 | quando usar o cclasstrib 200013 | para que serve o código 200013 | cclass 200013
+palavras-chave: cclasstrib; 200013; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200013
+resposta-curta: cClassTrib 200013: Fornecimento de tampões higiênicos, absorventes higiênicos internos ou externos. CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 147
+pagina: /classificacao-tributaria/200013/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200014
+pergunta: cClassTrib 200014
+variacoes: O que é o cClassTrib 200014? | código 200014 | 200014 | classificação tributária 200014 | quando usar o cclasstrib 200014 | para que serve o código 200014 | cclass 200014
+palavras-chave: cclasstrib; 200014; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200014
+resposta-curta: cClassTrib 200014: Fornecimento dos produtos hortícolas, frutas e ovos (Anexo XV). CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 148
+pagina: /classificacao-tributaria/200014/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200015
+pergunta: cClassTrib 200015
+variacoes: O que é o cClassTrib 200015? | código 200015 | 200015 | classificação tributária 200015 | quando usar o cclasstrib 200015 | para que serve o código 200015 | cclass 200015
+palavras-chave: cclasstrib; 200015; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200015
+resposta-curta: cClassTrib 200015: Venda de automóveis de passageiros de fabricação nacional adquiridos por motoristas profissionais ou pessoas com deficiência. CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 149
+pagina: /classificacao-tributaria/200015/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200016
+pergunta: cClassTrib 200016
+variacoes: O que é o cClassTrib 200016? | código 200016 | 200016 | classificação tributária 200016 | quando usar o cclasstrib 200016 | para que serve o código 200016 | cclass 200016
+palavras-chave: cclasstrib; 200016; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200016
+resposta-curta: cClassTrib 200016: Prestação de serviços de pesquisa e desenvolvimento por Instituição Científica, Tecnológica e de Inovação (ICT). CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 156
+pagina: /classificacao-tributaria/200016/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200017
+pergunta: cClassTrib 200017
+variacoes: O que é o cClassTrib 200017? | código 200017 | 200017 | classificação tributária 200017 | quando usar o cclasstrib 200017 | para que serve o código 200017 | cclass 200017
+palavras-chave: cclasstrib; 200017; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200017
+resposta-curta: cClassTrib 200017: Operações relacionadas ao FGTS. CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 212, § 3º, I
+pagina: /classificacao-tributaria/200017/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200018
+pergunta: cClassTrib 200018
+variacoes: O que é o cClassTrib 200018? | código 200018 | 200018 | classificação tributária 200018 | quando usar o cclasstrib 200018 | para que serve o código 200018 | cclass 200018
+palavras-chave: cclasstrib; 200018; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200018
+resposta-curta: cClassTrib 200018: Operações de resseguro e retrocessão. CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 223, § 4º
+pagina: /classificacao-tributaria/200018/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200019
+pergunta: cClassTrib 200019
+variacoes: O que é o cClassTrib 200019? | código 200019 | 200019 | classificação tributária 200019 | quando usar o cclasstrib 200019 | para que serve o código 200019 | cclass 200019
+palavras-chave: cclasstrib; 200019; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200019
+resposta-curta: cClassTrib 200019: Importador dos serviços financeiros contribuinte. CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 231, § 1º, II
+pagina: /classificacao-tributaria/200019/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200020
+pergunta: cClassTrib 200020
+variacoes: O que é o cClassTrib 200020? | código 200020 | 200020 | classificação tributária 200020 | quando usar o cclasstrib 200020 | para que serve o código 200020 | cclass 200020
+palavras-chave: cclasstrib; 200020; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200020
+resposta-curta: cClassTrib 200020: Operação praticada por sociedades cooperativas optantes por regime específico do IBS e CBS. CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 271
+pagina: /classificacao-tributaria/200020/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200021
+pergunta: cClassTrib 200021
+variacoes: O que é o cClassTrib 200021? | código 200021 | 200021 | classificação tributária 200021 | quando usar o cclasstrib 200021 | para que serve o código 200021 | cclass 200021
+palavras-chave: cclasstrib; 200021; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200021
+resposta-curta: cClassTrib 200021: Serviços de transporte público coletivo de passageiros ferroviário e hidroviário. CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 285, I
+pagina: /classificacao-tributaria/200021/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200022
+pergunta: cClassTrib 200022
+variacoes: O que é o cClassTrib 200022? | código 200022 | 200022 | classificação tributária 200022 | quando usar o cclasstrib 200022 | para que serve o código 200022 | cclass 200022
+palavras-chave: cclasstrib; 200022; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200022
+resposta-curta: cClassTrib 200022: Operação originada fora da ZFM que destine bem material industrializado a contribuinte estabelecido na ZFM. CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 445
+pagina: /classificacao-tributaria/200022/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200023
+pergunta: cClassTrib 200023
+variacoes: O que é o cClassTrib 200023? | código 200023 | 200023 | classificação tributária 200023 | quando usar o cclasstrib 200023 | para que serve o código 200023 | cclass 200023
+palavras-chave: cclasstrib; 200023; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200023
+resposta-curta: cClassTrib 200023: Operação realizada por indústria incentivada que destine bem material intermediário para outra indústria incentivada na ZFM. CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 448
+pagina: /classificacao-tributaria/200023/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200024
+pergunta: cClassTrib 200024
+variacoes: O que é o cClassTrib 200024? | código 200024 | 200024 | classificação tributária 200024 | quando usar o cclasstrib 200024 | para que serve o código 200024 | cclass 200024
+palavras-chave: cclasstrib; 200024; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200024
+resposta-curta: cClassTrib 200024: Operação originada fora das Áreas de Livre Comércio destinadas a contribuinte estabelecido nas Áreas de Livre Comércio. CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 463
+pagina: /classificacao-tributaria/200024/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200025
+pergunta: cClassTrib 200025
+variacoes: O que é o cClassTrib 200025? | código 200025 | 200025 | classificação tributária 200025 | quando usar o cclasstrib 200025 | para que serve o código 200025 | cclass 200025
+palavras-chave: cclasstrib; 200025; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200025
+resposta-curta: cClassTrib 200025: Fornecimento dos serviços de educação relacionados ao Programa Universidade para Todos (Prouni). CST 200 Alíquota reduzida. Redução: CBS: 100% IBS estadual: 60% IBS municipal: 60%.
+base-legal: LC 214/2025, art. 308
+pagina: /classificacao-tributaria/200025/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200026
+pergunta: cClassTrib 200026
+variacoes: O que é o cClassTrib 200026? | código 200026 | 200026 | classificação tributária 200026 | quando usar o cclasstrib 200026 | para que serve o código 200026 | cclass 200026
+palavras-chave: cclasstrib; 200026; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200026
+resposta-curta: cClassTrib 200026: Locação de imóveis localizados nas zonas reabilitadas. CST 200 Alíquota reduzida. Redução: Redução de 80% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 158, parágrafo único
+pagina: /classificacao-tributaria/200026/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200027
+pergunta: cClassTrib 200027
+variacoes: O que é o cClassTrib 200027? | código 200027 | 200027 | classificação tributária 200027 | quando usar o cclasstrib 200027 | para que serve o código 200027 | cclass 200027
+palavras-chave: cclasstrib; 200027; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200027
+resposta-curta: cClassTrib 200027: Operações de locação, cessão onerosa e arrendamento de bens imóveis. CST 200 Alíquota reduzida. Redução: Redução de 70% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 261, parágrafo único
+pagina: /classificacao-tributaria/200027/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200028
+pergunta: cClassTrib 200028
+variacoes: O que é o cClassTrib 200028? | código 200028 | 200028 | classificação tributária 200028 | quando usar o cclasstrib 200028 | para que serve o código 200028 | cclass 200028
+palavras-chave: cclasstrib; 200028; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200028
+resposta-curta: cClassTrib 200028: Fornecimento dos serviços de educação (Anexo II). CST 200 Alíquota reduzida. Redução: Redução de 60% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 129
+pagina: /classificacao-tributaria/200028/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200029
+pergunta: cClassTrib 200029
+variacoes: O que é o cClassTrib 200029? | código 200029 | 200029 | classificação tributária 200029 | quando usar o cclasstrib 200029 | para que serve o código 200029 | cclass 200029
+palavras-chave: cclasstrib; 200029; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200029
+resposta-curta: cClassTrib 200029: Fornecimento dos serviços de saúde humana (Anexo III). CST 200 Alíquota reduzida. Redução: Redução de 60% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 130
+pagina: /classificacao-tributaria/200029/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200030
+pergunta: cClassTrib 200030
+variacoes: O que é o cClassTrib 200030? | código 200030 | 200030 | classificação tributária 200030 | quando usar o cclasstrib 200030 | para que serve o código 200030 | cclass 200030
+palavras-chave: cclasstrib; 200030; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200030
+resposta-curta: cClassTrib 200030: Venda dos dispositivos médicos (Anexo IV). CST 200 Alíquota reduzida. Redução: Redução de 60% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 131
+pagina: /classificacao-tributaria/200030/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200031
+pergunta: cClassTrib 200031
+variacoes: O que é o cClassTrib 200031? | código 200031 | 200031 | classificação tributária 200031 | quando usar o cclasstrib 200031 | para que serve o código 200031 | cclass 200031
+palavras-chave: cclasstrib; 200031; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200031
+resposta-curta: cClassTrib 200031: Fornecimento dos dispositivos de acessibilidade próprios para pessoas com deficiência (Anexo V). CST 200 Alíquota reduzida. Redução: Redução de 60% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 132
+pagina: /classificacao-tributaria/200031/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200032
+pergunta: cClassTrib 200032
+variacoes: O que é o cClassTrib 200032? | código 200032 | 200032 | classificação tributária 200032 | quando usar o cclasstrib 200032 | para que serve o código 200032 | cclass 200032
+palavras-chave: cclasstrib; 200032; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200032
+resposta-curta: cClassTrib 200032: Fornecimento dos medicamentos registrados na Anvisa ou produzidos por farmácias de manipulação, ressalvados os medicamentos sujeitos à alíquota zero. CST 200 Alíquota reduzida. Redução: Redução de 60% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 133
+pagina: /classificacao-tributaria/200032/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200033
+pergunta: cClassTrib 200033
+variacoes: O que é o cClassTrib 200033? | código 200033 | 200033 | classificação tributária 200033 | quando usar o cclasstrib 200033 | para que serve o código 200033 | cclass 200033
+palavras-chave: cclasstrib; 200033; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200033
+resposta-curta: cClassTrib 200033: Fornecimento das composições para nutrição enteral e parenteral (Anexo VI). CST 200 Alíquota reduzida. Redução: Redução de 60% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 133, § 1º
+pagina: /classificacao-tributaria/200033/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200034
+pergunta: cClassTrib 200034
+variacoes: O que é o cClassTrib 200034? | código 200034 | 200034 | classificação tributária 200034 | quando usar o cclasstrib 200034 | para que serve o código 200034 | cclass 200034
+palavras-chave: cclasstrib; 200034; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200034
+resposta-curta: cClassTrib 200034: Fornecimento dos alimentos destinados ao consumo humano (Anexo VII). CST 200 Alíquota reduzida. Redução: Redução de 60% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 135
+pagina: /classificacao-tributaria/200034/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200035
+pergunta: cClassTrib 200035
+variacoes: O que é o cClassTrib 200035? | código 200035 | 200035 | classificação tributária 200035 | quando usar o cclasstrib 200035 | para que serve o código 200035 | cclass 200035
+palavras-chave: cclasstrib; 200035; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200035
+resposta-curta: cClassTrib 200035: Fornecimento dos produtos de higiene pessoal e limpeza (Anexo VIII). CST 200 Alíquota reduzida. Redução: Redução de 60% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 136
+pagina: /classificacao-tributaria/200035/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200036
+pergunta: cClassTrib 200036
+variacoes: O que é o cClassTrib 200036? | código 200036 | 200036 | classificação tributária 200036 | quando usar o cclasstrib 200036 | para que serve o código 200036 | cclass 200036
+palavras-chave: cclasstrib; 200036; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200036
+resposta-curta: cClassTrib 200036: Fornecimento de produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura. CST 200 Alíquota reduzida. Redução: Redução de 60% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 137
+pagina: /classificacao-tributaria/200036/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200037
+pergunta: cClassTrib 200037
+variacoes: O que é o cClassTrib 200037? | código 200037 | 200037 | classificação tributária 200037 | quando usar o cclasstrib 200037 | para que serve o código 200037 | cclass 200037
+palavras-chave: cclasstrib; 200037; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200037
+resposta-curta: cClassTrib 200037: Fornecimento de serviços ambientais de conservação ou recuperação da vegetação nativa. CST 200 Alíquota reduzida. Redução: Redução de 60% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 137, § 3º
+pagina: /classificacao-tributaria/200037/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200038
+pergunta: cClassTrib 200038
+variacoes: O que é o cClassTrib 200038? | código 200038 | 200038 | classificação tributária 200038 | quando usar o cclasstrib 200038 | para que serve o código 200038 | cclass 200038
+palavras-chave: cclasstrib; 200038; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200038
+resposta-curta: cClassTrib 200038: Fornecimento dos insumos agropecuários e aquícolas (Anexo IX). CST 200 Alíquota reduzida. Redução: Redução de 60% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 138
+pagina: /classificacao-tributaria/200038/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200039
+pergunta: cClassTrib 200039
+variacoes: O que é o cClassTrib 200039? | código 200039 | 200039 | classificação tributária 200039 | quando usar o cclasstrib 200039 | para que serve o código 200039 | cclass 200039
+palavras-chave: cclasstrib; 200039; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200039
+resposta-curta: cClassTrib 200039: Fornecimento dos bens e serviços relacionados com produções nacionais artísticas, culturais, de eventos, jornalísticas e audiovisuais (Anexo X). CST 200 Alíquota reduzida. Redução: Redução de 60% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 139
+pagina: /classificacao-tributaria/200039/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200040
+pergunta: cClassTrib 200040
+variacoes: O que é o cClassTrib 200040? | código 200040 | 200040 | classificação tributária 200040 | quando usar o cclasstrib 200040 | para que serve o código 200040 | cclass 200040
+palavras-chave: cclasstrib; 200040; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200040
+resposta-curta: cClassTrib 200040: Fornecimento de serviços de comunicação institucional à administração pública. CST 200 Alíquota reduzida. Redução: Redução de 60% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 140
+pagina: /classificacao-tributaria/200040/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200041
+pergunta: cClassTrib 200041
+variacoes: O que é o cClassTrib 200041? | código 200041 | 200041 | classificação tributária 200041 | quando usar o cclasstrib 200041 | para que serve o código 200041 | cclass 200041
+palavras-chave: cclasstrib; 200041; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200041
+resposta-curta: cClassTrib 200041: Fornecimento de serviço de educação desportiva (art. 141, I). CST 200 Alíquota reduzida. Redução: Redução de 60% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 141, I
+pagina: /classificacao-tributaria/200041/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200042
+pergunta: cClassTrib 200042
+variacoes: O que é o cClassTrib 200042? | código 200042 | 200042 | classificação tributária 200042 | quando usar o cclasstrib 200042 | para que serve o código 200042 | cclass 200042
+palavras-chave: cclasstrib; 200042; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200042
+resposta-curta: cClassTrib 200042: Fornecimento de serviço de gestão e exploração do desporto (art. 141, II). CST 200 Alíquota reduzida. Redução: Redução de 60% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 141, II
+pagina: /classificacao-tributaria/200042/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200043
+pergunta: cClassTrib 200043
+variacoes: O que é o cClassTrib 200043? | código 200043 | 200043 | classificação tributária 200043 | quando usar o cclasstrib 200043 | para que serve o código 200043 | cclass 200043
+palavras-chave: cclasstrib; 200043; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200043
+resposta-curta: cClassTrib 200043: Fornecimento à administração pública dos serviços e dos bens relativos à soberania (Anexo XI). CST 200 Alíquota reduzida. Redução: Redução de 60% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 142, I
+pagina: /classificacao-tributaria/200043/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200044
+pergunta: cClassTrib 200044
+variacoes: O que é o cClassTrib 200044? | código 200044 | 200044 | classificação tributária 200044 | quando usar o cclasstrib 200044 | para que serve o código 200044 | cclass 200044
+palavras-chave: cclasstrib; 200044; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200044
+resposta-curta: cClassTrib 200044: Operações e prestações de serviços de segurança da informação e segurança cibernética desenvolvidas por sociedade que tenha sócio brasileiro (Anexo XI). CST 200 Alíquota reduzida. Redução: Redução de 60% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 142, II
+pagina: /classificacao-tributaria/200044/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200045
+pergunta: cClassTrib 200045
+variacoes: O que é o cClassTrib 200045? | código 200045 | 200045 | classificação tributária 200045 | quando usar o cclasstrib 200045 | para que serve o código 200045 | cclass 200045
+palavras-chave: cclasstrib; 200045; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200045
+resposta-curta: cClassTrib 200045: Operações relacionadas a projetos de reabilitação urbana de zonas históricas e de áreas críticas de recuperação e reconversão urbanística. CST 200 Alíquota reduzida. Redução: Redução de 60% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 158
+pagina: /classificacao-tributaria/200045/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200046
+pergunta: cClassTrib 200046
+variacoes: O que é o cClassTrib 200046? | código 200046 | 200046 | classificação tributária 200046 | quando usar o cclasstrib 200046 | para que serve o código 200046 | cclass 200046
+palavras-chave: cclasstrib; 200046; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200046
+resposta-curta: cClassTrib 200046: Operações com bens imóveis. CST 200 Alíquota reduzida. Redução: Redução de 50% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 261
+pagina: /classificacao-tributaria/200046/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200047
+pergunta: cClassTrib 200047
+variacoes: O que é o cClassTrib 200047? | código 200047 | 200047 | classificação tributária 200047 | quando usar o cclasstrib 200047 | para que serve o código 200047 | cclass 200047
+palavras-chave: cclasstrib; 200047; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200047
+resposta-curta: cClassTrib 200047: Bares e Restaurantes. CST 200 Alíquota reduzida. Redução: Redução de 40% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 275
+pagina: /classificacao-tributaria/200047/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200048
+pergunta: cClassTrib 200048
+variacoes: O que é o cClassTrib 200048? | código 200048 | 200048 | classificação tributária 200048 | quando usar o cclasstrib 200048 | para que serve o código 200048 | cclass 200048
+palavras-chave: cclasstrib; 200048; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200048
+resposta-curta: cClassTrib 200048: Hotelaria, Parques de Diversão e Parques Temáticos. CST 200 Alíquota reduzida. Redução: Redução de 40% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 281
+pagina: /classificacao-tributaria/200048/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200049
+pergunta: cClassTrib 200049
+variacoes: O que é o cClassTrib 200049? | código 200049 | 200049 | classificação tributária 200049 | quando usar o cclasstrib 200049 | para que serve o código 200049 | cclass 200049
+palavras-chave: cclasstrib; 200049; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200049
+resposta-curta: cClassTrib 200049: Transporte coletivo de passageiros rodoviário, ferroviário e hidroviário. CST 200 Alíquota reduzida. Redução: Redução de 40% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 286
+pagina: /classificacao-tributaria/200049/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200050
+pergunta: cClassTrib 200050
+variacoes: O que é o cClassTrib 200050? | código 200050 | 200050 | classificação tributária 200050 | quando usar o cclasstrib 200050 | para que serve o código 200050 | cclass 200050
+palavras-chave: cclasstrib; 200050; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200050
+resposta-curta: cClassTrib 200050: Serviços de transporte aéreo regional coletivo de passageiros ou de carga. CST 200 Alíquota reduzida. Redução: Redução de 40% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 287
+pagina: /classificacao-tributaria/200050/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200051
+pergunta: cClassTrib 200051
+variacoes: O que é o cClassTrib 200051? | código 200051 | 200051 | classificação tributária 200051 | quando usar o cclasstrib 200051 | para que serve o código 200051 | cclass 200051
+palavras-chave: cclasstrib; 200051; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200051
+resposta-curta: cClassTrib 200051: Agências de Turismo. CST 200 Alíquota reduzida. Redução: Redução de 40% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 289, II
+pagina: /classificacao-tributaria/200051/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200052
+pergunta: cClassTrib 200052
+variacoes: O que é o cClassTrib 200052? | código 200052 | 200052 | classificação tributária 200052 | quando usar o cclasstrib 200052 | para que serve o código 200052 | cclass 200052
+palavras-chave: cclasstrib; 200052; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200052
+resposta-curta: cClassTrib 200052: Prestação de serviços de profissões intelectuais. CST 200 Alíquota reduzida. Redução: Redução de 30% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 127, I a XVIII
+pagina: /classificacao-tributaria/200052/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200053
+pergunta: cClassTrib 200053
+variacoes: O que é o cClassTrib 200053? | código 200053 | 200053 | classificação tributária 200053 | quando usar o cclasstrib 200053 | para que serve o código 200053 | cclass 200053
+palavras-chave: cclasstrib; 200053; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200053
+resposta-curta: cClassTrib 200053: Fornecimento de medicamentos registrados na Anvisa, quando classificados como soros ou vacinas. CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 146, § 1º, III
+pagina: /classificacao-tributaria/200053/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-200054
+pergunta: cClassTrib 200054
+variacoes: O que é o cClassTrib 200054? | código 200054 | 200054 | classificação tributária 200054 | quando usar o cclasstrib 200054 | para que serve o código 200054 | cclass 200054
+palavras-chave: cclasstrib; 200054; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 200054
+resposta-curta: cClassTrib 200054: Fornecimento de bem material pela cooperativa de produção agropecuária a associado não sujeito ao regime regular do IBS e da CBS. CST 200 Alíquota reduzida. Redução: Redução de 100% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 271, § 1º, II
+pagina: /classificacao-tributaria/200054/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-220001
+pergunta: cClassTrib 220001
+variacoes: O que é o cClassTrib 220001? | código 220001 | 220001 | classificação tributária 220001 | quando usar o cclasstrib 220001 | para que serve o código 220001 | cclass 220001
+palavras-chave: cclasstrib; 220001; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 220001
+resposta-curta: cClassTrib 220001: Incorporação imobiliária submetida ao regime especial de tributação. CST 220 Alíquota fixa. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 485, I
+pagina: /classificacao-tributaria/220001/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-220002
+pergunta: cClassTrib 220002
+variacoes: O que é o cClassTrib 220002? | código 220002 | 220002 | classificação tributária 220002 | quando usar o cclasstrib 220002 | para que serve o código 220002 | cclass 220002
+palavras-chave: cclasstrib; 220002; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 220002
+resposta-curta: cClassTrib 220002: Incorporação imobiliária submetida ao regime especial de tributação. CST 220 Alíquota fixa. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 485, II
+pagina: /classificacao-tributaria/220002/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-220003
+pergunta: cClassTrib 220003
+variacoes: O que é o cClassTrib 220003? | código 220003 | 220003 | classificação tributária 220003 | quando usar o cclasstrib 220003 | para que serve o código 220003 | cclass 220003
+palavras-chave: cclasstrib; 220003; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 220003
+resposta-curta: cClassTrib 220003: Alienação de imóvel decorrente de parcelamento do solo. CST 220 Alíquota fixa. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 486
+pagina: /classificacao-tributaria/220003/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-221001
+pergunta: cClassTrib 221001
+variacoes: O que é o cClassTrib 221001? | código 221001 | 221001 | classificação tributária 221001 | quando usar o cclasstrib 221001 | para que serve o código 221001 | cclass 221001
+palavras-chave: cclasstrib; 221001; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 221001
+resposta-curta: cClassTrib 221001: Locação, cessão onerosa ou arrendamento de bem imóvel com alíquota sobre a receita bruta. CST 221 Alíquota fixa proporcional. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 487, § 2º
+pagina: /classificacao-tributaria/221001/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-221002
+pergunta: cClassTrib 221002
+variacoes: O que é o cClassTrib 221002? | código 221002 | 221002 | classificação tributária 221002 | quando usar o cclasstrib 221002 | para que serve o código 221002 | cclass 221002
+palavras-chave: cclasstrib; 221002; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 221002
+resposta-curta: cClassTrib 221002: Incorporação imobiliária submetida ao regime especial de tributação. CST 221 Alíquota fixa proporcional. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 485, I
+pagina: /classificacao-tributaria/221002/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-221003
+pergunta: cClassTrib 221003
+variacoes: O que é o cClassTrib 221003? | código 221003 | 221003 | classificação tributária 221003 | quando usar o cclasstrib 221003 | para que serve o código 221003 | cclass 221003
+palavras-chave: cclasstrib; 221003; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 221003
+resposta-curta: cClassTrib 221003: Incorporação imobiliária submetida ao regime especial de tributação. CST 221 Alíquota fixa proporcional. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 485, II
+pagina: /classificacao-tributaria/221003/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-221004
+pergunta: cClassTrib 221004
+variacoes: O que é o cClassTrib 221004? | código 221004 | 221004 | classificação tributária 221004 | quando usar o cclasstrib 221004 | para que serve o código 221004 | cclass 221004
+palavras-chave: cclasstrib; 221004; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 221004
+resposta-curta: cClassTrib 221004: Alienação de imóvel decorrente de parcelamento do solo. CST 221 Alíquota fixa proporcional. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 486
+pagina: /classificacao-tributaria/221004/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-222001
+pergunta: cClassTrib 222001
+variacoes: O que é o cClassTrib 222001? | código 222001 | 222001 | classificação tributária 222001 | quando usar o cclasstrib 222001 | para que serve o código 222001 | cclass 222001
+palavras-chave: cclasstrib; 222001; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 222001
+resposta-curta: cClassTrib 222001: Transporte internacional de passageiros, caso os trechos de ida e volta sejam vendidos em conjunto. CST 222 Redução de Base de Cálculo. Redução: de Base de Cálculo Tipo de alíquota: Padrão Redução Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 12 § 8º
+pagina: /classificacao-tributaria/222001/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-400001
+pergunta: cClassTrib 400001
+variacoes: O que é o cClassTrib 400001? | código 400001 | 400001 | classificação tributária 400001 | quando usar o cclasstrib 400001 | para que serve o código 400001 | cclass 400001
+palavras-chave: cclasstrib; 400001; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 400001
+resposta-curta: cClassTrib 400001: Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário. CST 400 Isenção. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 157
+pagina: /classificacao-tributaria/400001/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-400002
+pergunta: cClassTrib 400002
+variacoes: O que é o cClassTrib 400002? | código 400002 | 400002 | classificação tributária 400002 | quando usar o cclasstrib 400002 | para que serve o código 400002 | cclass 400002
+palavras-chave: cclasstrib; 400002; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 400002
+resposta-curta: cClassTrib 400002: Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário com medição por quilômetro rodado. CST 400 Isenção. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 157
+pagina: /classificacao-tributaria/400002/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410001
+pergunta: cClassTrib 410001
+variacoes: O que é o cClassTrib 410001? | código 410001 | 410001 | classificação tributária 410001 | quando usar o cclasstrib 410001 | para que serve o código 410001 | cclass 410001
+palavras-chave: cclasstrib; 410001; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410001
+resposta-curta: cClassTrib 410001: Fornecimento de bonificações quando constem no documento fiscal e que não dependam de evento posterior. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 5º, § 1º, I
+pagina: /classificacao-tributaria/410001/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410002
+pergunta: cClassTrib 410002
+variacoes: O que é o cClassTrib 410002? | código 410002 | 410002 | classificação tributária 410002 | quando usar o cclasstrib 410002 | para que serve o código 410002 | cclass 410002
+palavras-chave: cclasstrib; 410002; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410002
+resposta-curta: cClassTrib 410002: Transferências entre estabelecimentos pertencentes ao mesmo contribuinte. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 6º, II
+pagina: /classificacao-tributaria/410002/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410003
+pergunta: cClassTrib 410003
+variacoes: O que é o cClassTrib 410003? | código 410003 | 410003 | classificação tributária 410003 | quando usar o cclasstrib 410003 | para que serve o código 410003 | cclass 410003
+palavras-chave: cclasstrib; 410003; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410003
+resposta-curta: cClassTrib 410003: Doações sem contraprestação em benefício do doador. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 6º, VIII
+pagina: /classificacao-tributaria/410003/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410004
+pergunta: cClassTrib 410004
+variacoes: O que é o cClassTrib 410004? | código 410004 | 410004 | classificação tributária 410004 | quando usar o cclasstrib 410004 | para que serve o código 410004 | cclass 410004
+palavras-chave: cclasstrib; 410004; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410004
+resposta-curta: cClassTrib 410004: Exportações de bens e serviços. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 8º
+pagina: /classificacao-tributaria/410004/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410005
+pergunta: cClassTrib 410005
+variacoes: O que é o cClassTrib 410005? | código 410005 | 410005 | classificação tributária 410005 | quando usar o cclasstrib 410005 | para que serve o código 410005 | cclass 410005
+palavras-chave: cclasstrib; 410005; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410005
+resposta-curta: cClassTrib 410005: Fornecimentos realizados pela União, pelos Estados, pelo Distrito Federal e pelos Municípios. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 9º, I e § 1º
+pagina: /classificacao-tributaria/410005/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410006
+pergunta: cClassTrib 410006
+variacoes: O que é o cClassTrib 410006? | código 410006 | 410006 | classificação tributária 410006 | quando usar o cclasstrib 410006 | para que serve o código 410006 | cclass 410006
+palavras-chave: cclasstrib; 410006; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410006
+resposta-curta: cClassTrib 410006: Fornecimentos realizados por entidades religiosas e templos de qualquer culto. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 9º, II
+pagina: /classificacao-tributaria/410006/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410007
+pergunta: cClassTrib 410007
+variacoes: O que é o cClassTrib 410007? | código 410007 | 410007 | classificação tributária 410007 | quando usar o cclasstrib 410007 | para que serve o código 410007 | cclass 410007
+palavras-chave: cclasstrib; 410007; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410007
+resposta-curta: cClassTrib 410007: Fornecimentos realizados por partidos políticos, entidades sindicais e instituições de educação e de assistência social. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 9º, III
+pagina: /classificacao-tributaria/410007/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410008
+pergunta: cClassTrib 410008
+variacoes: O que é o cClassTrib 410008? | código 410008 | 410008 | classificação tributária 410008 | quando usar o cclasstrib 410008 | para que serve o código 410008 | cclass 410008
+palavras-chave: cclasstrib; 410008; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410008
+resposta-curta: cClassTrib 410008: Fornecimentos de livros, jornais, periódicos e do papel destinado a sua impressão. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 9º, IV
+pagina: /classificacao-tributaria/410008/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410009
+pergunta: cClassTrib 410009
+variacoes: O que é o cClassTrib 410009? | código 410009 | 410009 | classificação tributária 410009 | quando usar o cclasstrib 410009 | para que serve o código 410009 | cclass 410009
+palavras-chave: cclasstrib; 410009; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410009
+resposta-curta: cClassTrib 410009: Fornecimentos de fonogramas e videofonogramas musicais produzidos no Brasil. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 9º, V
+pagina: /classificacao-tributaria/410009/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410010
+pergunta: cClassTrib 410010
+variacoes: O que é o cClassTrib 410010? | código 410010 | 410010 | classificação tributária 410010 | quando usar o cclasstrib 410010 | para que serve o código 410010 | cclass 410010
+palavras-chave: cclasstrib; 410010; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410010
+resposta-curta: cClassTrib 410010: Fornecimentos de serviço de comunicação nas modalidades de radiodifusão sonora e de sons e imagens de recepção livre e gratuita. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 9º, VI
+pagina: /classificacao-tributaria/410010/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410011
+pergunta: cClassTrib 410011
+variacoes: O que é o cClassTrib 410011? | código 410011 | 410011 | classificação tributária 410011 | quando usar o cclasstrib 410011 | para que serve o código 410011 | cclass 410011
+palavras-chave: cclasstrib; 410011; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410011
+resposta-curta: cClassTrib 410011: Fornecimentos de ouro, quando definido em lei como ativo financeiro ou instrumento cambial. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 9º, VII
+pagina: /classificacao-tributaria/410011/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410012
+pergunta: cClassTrib 410012
+variacoes: O que é o cClassTrib 410012? | código 410012 | 410012 | classificação tributária 410012 | quando usar o cclasstrib 410012 | para que serve o código 410012 | cclass 410012
+palavras-chave: cclasstrib; 410012; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410012
+resposta-curta: cClassTrib 410012: Fornecimento de condomínio edilício não optante pelo regime regular. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 26, § 2º, II
+pagina: /classificacao-tributaria/410012/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410013
+pergunta: cClassTrib 410013
+variacoes: O que é o cClassTrib 410013? | código 410013 | 410013 | classificação tributária 410013 | quando usar o cclasstrib 410013 | para que serve o código 410013 | cclass 410013
+palavras-chave: cclasstrib; 410013; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410013
+resposta-curta: cClassTrib 410013: Exportações de combustíveis. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 98
+pagina: /classificacao-tributaria/410013/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410014
+pergunta: cClassTrib 410014
+variacoes: O que é o cClassTrib 410014? | código 410014 | 410014 | classificação tributária 410014 | quando usar o cclasstrib 410014 | para que serve o código 410014 | cclass 410014
+palavras-chave: cclasstrib; 410014; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410014
+resposta-curta: cClassTrib 410014: Fornecimento de produtor rural não contribuinte. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 164
+pagina: /classificacao-tributaria/410014/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410015
+pergunta: cClassTrib 410015
+variacoes: O que é o cClassTrib 410015? | código 410015 | 410015 | classificação tributária 410015 | quando usar o cclasstrib 410015 | para que serve o código 410015 | cclass 410015
+palavras-chave: cclasstrib; 410015; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410015
+resposta-curta: cClassTrib 410015: Fornecimento por transportador autônomo não contribuinte. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 169
+pagina: /classificacao-tributaria/410015/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410016
+pergunta: cClassTrib 410016
+variacoes: O que é o cClassTrib 410016? | código 410016 | 410016 | classificação tributária 410016 | quando usar o cclasstrib 410016 | para que serve o código 410016 | cclass 410016
+palavras-chave: cclasstrib; 410016; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410016
+resposta-curta: cClassTrib 410016: Fornecimento ou aquisição de resíduos sólidos. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 170
+pagina: /classificacao-tributaria/410016/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410017
+pergunta: cClassTrib 410017
+variacoes: O que é o cClassTrib 410017? | código 410017 | 410017 | classificação tributária 410017 | quando usar o cclasstrib 410017 | para que serve o código 410017 | cclass 410017
+palavras-chave: cclasstrib; 410017; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410017
+resposta-curta: cClassTrib 410017: Aquisição de bem móvel com crédito presumido sob condição de revenda realizada. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 171
+pagina: /classificacao-tributaria/410017/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410018
+pergunta: cClassTrib 410018
+variacoes: O que é o cClassTrib 410018? | código 410018 | 410018 | classificação tributária 410018 | quando usar o cclasstrib 410018 | para que serve o código 410018 | cclass 410018
+palavras-chave: cclasstrib; 410018; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410018
+resposta-curta: cClassTrib 410018: Operações relacionadas aos fundos garantidores e executores de políticas públicas. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 213
+pagina: /classificacao-tributaria/410018/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410019
+pergunta: cClassTrib 410019
+variacoes: O que é o cClassTrib 410019? | código 410019 | 410019 | classificação tributária 410019 | quando usar o cclasstrib 410019 | para que serve o código 410019 | cclass 410019
+palavras-chave: cclasstrib; 410019; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410019
+resposta-curta: cClassTrib 410019: Exclusão da gorjeta na base de cálculo no fornecimento de alimentação. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 274, I
+pagina: /classificacao-tributaria/410019/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410020
+pergunta: cClassTrib 410020
+variacoes: O que é o cClassTrib 410020? | código 410020 | 410020 | classificação tributária 410020 | quando usar o cclasstrib 410020 | para que serve o código 410020 | cclass 410020
+palavras-chave: cclasstrib; 410020; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410020
+resposta-curta: cClassTrib 410020: Exclusão do valor de intermediação na base de cálculo no fornecimento de alimentação. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 274, II
+pagina: /classificacao-tributaria/410020/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410021
+pergunta: cClassTrib 410021
+variacoes: O que é o cClassTrib 410021? | código 410021 | 410021 | classificação tributária 410021 | quando usar o cclasstrib 410021 | para que serve o código 410021 | cclass 410021
+palavras-chave: cclasstrib; 410021; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410021
+resposta-curta: cClassTrib 410021: Contribuição de que trata o art. 149-A da Constituição Federal. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 12 § 2º
+pagina: /classificacao-tributaria/410021/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410022
+pergunta: cClassTrib 410022
+variacoes: O que é o cClassTrib 410022? | código 410022 | 410022 | classificação tributária 410022 | quando usar o cclasstrib 410022 | para que serve o código 410022 | cclass 410022
+palavras-chave: cclasstrib; 410022; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410022
+resposta-curta: cClassTrib 410022: Consolidação da propriedade do bem pelo credor. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 200, I
+pagina: /classificacao-tributaria/410022/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410023
+pergunta: cClassTrib 410023
+variacoes: O que é o cClassTrib 410023? | código 410023 | 410023 | classificação tributária 410023 | quando usar o cclasstrib 410023 | para que serve o código 410023 | cclass 410023
+palavras-chave: cclasstrib; 410023; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410023
+resposta-curta: cClassTrib 410023: Alienação de bens móveis ou imóveis que tenham sido objeto de garantia em que o prestador da garantia não seja contribuinte. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 200, II, a
+pagina: /classificacao-tributaria/410023/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410024
+pergunta: cClassTrib 410024
+variacoes: O que é o cClassTrib 410024? | código 410024 | 410024 | classificação tributária 410024 | quando usar o cclasstrib 410024 | para que serve o código 410024 | cclass 410024
+palavras-chave: cclasstrib; 410024; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410024
+resposta-curta: cClassTrib 410024: Consolidação da propriedade do bem pelo grupo de consórcio. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 204, § 3º, I
+pagina: /classificacao-tributaria/410024/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410025
+pergunta: cClassTrib 410025
+variacoes: O que é o cClassTrib 410025? | código 410025 | 410025 | classificação tributária 410025 | quando usar o cclasstrib 410025 | para que serve o código 410025 | cclass 410025
+palavras-chave: cclasstrib; 410025; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410025
+resposta-curta: cClassTrib 410025: Alienação de bem que tenha sido objeto de garantia em que o prestador da garantia não seja contribuinte. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 204, § 3º, II, a
+pagina: /classificacao-tributaria/410025/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410026
+pergunta: cClassTrib 410026
+variacoes: O que é o cClassTrib 410026? | código 410026 | 410026 | classificação tributária 410026 | quando usar o cclasstrib 410026 | para que serve o código 410026 | cclass 410026
+palavras-chave: cclasstrib; 410026; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410026
+resposta-curta: cClassTrib 410026: Doação com anulação de crédito. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 6º, § 2º, II
+pagina: /classificacao-tributaria/410026/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410027
+pergunta: cClassTrib 410027
+variacoes: O que é o cClassTrib 410027? | código 410027 | 410027 | classificação tributária 410027 | quando usar o cclasstrib 410027 | para que serve o código 410027 | cclass 410027
+palavras-chave: cclasstrib; 410027; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410027
+resposta-curta: cClassTrib 410027: Exportação de serviço ou de bem imaterial. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 80 II
+pagina: /classificacao-tributaria/410027/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410028
+pergunta: cClassTrib 410028
+variacoes: O que é o cClassTrib 410028? | código 410028 | 410028 | classificação tributária 410028 | quando usar o cclasstrib 410028 | para que serve o código 410028 | cclass 410028
+palavras-chave: cclasstrib; 410028; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410028
+resposta-curta: cClassTrib 410028: Operações com bens imóveis realizadas por pessoas físicas não consideradas contribuintes. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 251, § 1º
+pagina: /classificacao-tributaria/410028/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410029
+pergunta: cClassTrib 410029
+variacoes: O que é o cClassTrib 410029? | código 410029 | 410029 | classificação tributária 410029 | quando usar o cclasstrib 410029 | para que serve o código 410029 | cclass 410029
+palavras-chave: cclasstrib; 410029; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410029
+resposta-curta: cClassTrib 410029: Operações acobertadas somente pelo ICMS. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 4º
+pagina: /classificacao-tributaria/410029/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410030
+pergunta: cClassTrib 410030
+variacoes: O que é o cClassTrib 410030? | código 410030 | 410030 | classificação tributária 410030 | quando usar o cclasstrib 410030 | para que serve o código 410030 | cclass 410030
+palavras-chave: cclasstrib; 410030; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410030
+resposta-curta: cClassTrib 410030: Estorno de crédito por perecimento, deteriorização, roubo, furto ou extravio. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 47, § 6º
+pagina: /classificacao-tributaria/410030/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410031
+pergunta: cClassTrib 410031
+variacoes: O que é o cClassTrib 410031? | código 410031 | 410031 | classificação tributária 410031 | quando usar o cclasstrib 410031 | para que serve o código 410031 | cclass 410031
+palavras-chave: cclasstrib; 410031; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410031
+resposta-curta: cClassTrib 410031: Fornecimento em período anterior ao início de vigência de incidências de CBS e IBS. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 544, VI
+pagina: /classificacao-tributaria/410031/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410032
+pergunta: cClassTrib 410032
+variacoes: O que é o cClassTrib 410032? | código 410032 | 410032 | classificação tributária 410032 | quando usar o cclasstrib 410032 | para que serve o código 410032 | cclass 410032
+palavras-chave: cclasstrib; 410032; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410032
+resposta-curta: cClassTrib 410032: Tributos incidentes na operação que não integram a base de cálculo do IBS e da CBS. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 12, §2º V
+pagina: /classificacao-tributaria/410032/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410033
+pergunta: cClassTrib 410033
+variacoes: O que é o cClassTrib 410033? | código 410033 | 410033 | classificação tributária 410033 | quando usar o cclasstrib 410033 | para que serve o código 410033 | cclass 410033
+palavras-chave: cclasstrib; 410033; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410033
+resposta-curta: cClassTrib 410033: Operações de Fundos de Investimento Imobiliário (FII) e Fundos de Investimento nas Cadeias Produtivas do Agronegócio (Fiagro). CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 26, § 5º-A, I e II
+pagina: /classificacao-tributaria/410033/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410034
+pergunta: cClassTrib 410034
+variacoes: O que é o cClassTrib 410034? | código 410034 | 410034 | classificação tributária 410034 | quando usar o cclasstrib 410034 | para que serve o código 410034 | cclass 410034
+palavras-chave: cclasstrib; 410034; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410034
+resposta-curta: cClassTrib 410034: Operações de fundos de investimento. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 26, § 5º-A, III
+pagina: /classificacao-tributaria/410034/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410035
+pergunta: cClassTrib 410035
+variacoes: O que é o cClassTrib 410035? | código 410035 | 410035 | classificação tributária 410035 | quando usar o cclasstrib 410035 | para que serve o código 410035 | cclass 410035
+palavras-chave: cclasstrib; 410035; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410035
+resposta-curta: cClassTrib 410035: Fornecimento realizado por nanoempreendedor. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 26, IV
+pagina: /classificacao-tributaria/410035/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410036
+pergunta: cClassTrib 410036
+variacoes: O que é o cClassTrib 410036? | código 410036 | 410036 | classificação tributária 410036 | quando usar o cclasstrib 410036 | para que serve o código 410036 | cclass 410036
+palavras-chave: cclasstrib; 410036; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410036
+resposta-curta: cClassTrib 410036: Descontos incondicionais. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 12, §2º III
+pagina: /classificacao-tributaria/410036/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410037
+pergunta: cClassTrib 410037
+variacoes: O que é o cClassTrib 410037? | código 410037 | 410037 | classificação tributária 410037 | quando usar o cclasstrib 410037 | para que serve o código 410037 | cclass 410037
+palavras-chave: cclasstrib; 410037; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410037
+resposta-curta: cClassTrib 410037: Importação de bens materiais sem incidência de IBS e CBS. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 66, I,III e VII
+pagina: /classificacao-tributaria/410037/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-410999
+pergunta: cClassTrib 410999
+variacoes: O que é o cClassTrib 410999? | código 410999 | 410999 | classificação tributária 410999 | quando usar o cclasstrib 410999 | para que serve o código 410999 | cclass 410999
+palavras-chave: cclasstrib; 410999; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 410999
+resposta-curta: cClassTrib 410999: Operações não onerosas sem previsão de tributação, não especificadas anteriormente. CST 410 Imunidade e não incidência. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 4º, § 1º
+pagina: /classificacao-tributaria/410999/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-510001
+pergunta: cClassTrib 510001
+variacoes: O que é o cClassTrib 510001? | código 510001 | 510001 | classificação tributária 510001 | quando usar o cclasstrib 510001 | para que serve o código 510001 | cclass 510001
+palavras-chave: cclasstrib; 510001; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 510001
+resposta-curta: cClassTrib 510001: Operações, sujeitas a diferimento, com energia elétrica, relativas à importação, geração, comercialização, distribuição e transmissão. CST 510 Diferimento. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 28, § 1º
+pagina: /classificacao-tributaria/510001/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-515001
+pergunta: cClassTrib 515001
+variacoes: O que é o cClassTrib 515001? | código 515001 | 515001 | classificação tributária 515001 | quando usar o cclasstrib 515001 | para que serve o código 515001 | cclass 515001
+palavras-chave: cclasstrib; 515001; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 515001
+resposta-curta: cClassTrib 515001: Operações, sujeitas a diferimento, com insumos agropecuários e aquícolas (Anexo IX). CST 515 Diferimento com redução de alíquota. Redução: Redução de 60% na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 138, § 2º
+pagina: /classificacao-tributaria/515001/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550001
+pergunta: cClassTrib 550001
+variacoes: O que é o cClassTrib 550001? | código 550001 | 550001 | classificação tributária 550001 | quando usar o cclasstrib 550001 | para que serve o código 550001 | cclass 550001
+palavras-chave: cclasstrib; 550001; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550001
+resposta-curta: cClassTrib 550001: Exportações de bens materiais. CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 82
+pagina: /classificacao-tributaria/550001/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550002
+pergunta: cClassTrib 550002
+variacoes: O que é o cClassTrib 550002? | código 550002 | 550002 | classificação tributária 550002 | quando usar o cclasstrib 550002 | para que serve o código 550002 | cclass 550002
+palavras-chave: cclasstrib; 550002; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550002
+resposta-curta: cClassTrib 550002: Regime de Trânsito. CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 84
+pagina: /classificacao-tributaria/550002/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550003
+pergunta: cClassTrib 550003
+variacoes: O que é o cClassTrib 550003? | código 550003 | 550003 | classificação tributária 550003 | quando usar o cclasstrib 550003 | para que serve o código 550003 | cclass 550003
+palavras-chave: cclasstrib; 550003; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550003
+resposta-curta: cClassTrib 550003: Regimes de Depósito (art. 85). CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 85
+pagina: /classificacao-tributaria/550003/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550004
+pergunta: cClassTrib 550004
+variacoes: O que é o cClassTrib 550004? | código 550004 | 550004 | classificação tributária 550004 | quando usar o cclasstrib 550004 | para que serve o código 550004 | cclass 550004
+palavras-chave: cclasstrib; 550004; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550004
+resposta-curta: cClassTrib 550004: Regimes de Depósito (art. 87). CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 87
+pagina: /classificacao-tributaria/550004/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550005
+pergunta: cClassTrib 550005
+variacoes: O que é o cClassTrib 550005? | código 550005 | 550005 | classificação tributária 550005 | quando usar o cclasstrib 550005 | para que serve o código 550005 | cclass 550005
+palavras-chave: cclasstrib; 550005; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550005
+resposta-curta: cClassTrib 550005: Regimes de Depósito (art. 87, parágrafo único). CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 87, parágrafo único
+pagina: /classificacao-tributaria/550005/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550006
+pergunta: cClassTrib 550006
+variacoes: O que é o cClassTrib 550006? | código 550006 | 550006 | classificação tributária 550006 | quando usar o cclasstrib 550006 | para que serve o código 550006 | cclass 550006
+palavras-chave: cclasstrib; 550006; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550006
+resposta-curta: cClassTrib 550006: Regimes de Permanência Temporária. CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 88
+pagina: /classificacao-tributaria/550006/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550007
+pergunta: cClassTrib 550007
+variacoes: O que é o cClassTrib 550007? | código 550007 | 550007 | classificação tributária 550007 | quando usar o cclasstrib 550007 | para que serve o código 550007 | cclass 550007
+palavras-chave: cclasstrib; 550007; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550007
+resposta-curta: cClassTrib 550007: Regimes de Aperfeiçoamento. CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 90
+pagina: /classificacao-tributaria/550007/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550008
+pergunta: cClassTrib 550008
+variacoes: O que é o cClassTrib 550008? | código 550008 | 550008 | classificação tributária 550008 | quando usar o cclasstrib 550008 | para que serve o código 550008 | cclass 550008
+palavras-chave: cclasstrib; 550008; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550008
+resposta-curta: cClassTrib 550008: Importação de bens para o Regime de Repetro-Temporário. CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 93, I
+pagina: /classificacao-tributaria/550008/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550009
+pergunta: cClassTrib 550009
+variacoes: O que é o cClassTrib 550009? | código 550009 | 550009 | classificação tributária 550009 | quando usar o cclasstrib 550009 | para que serve o código 550009 | cclass 550009
+palavras-chave: cclasstrib; 550009; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550009
+resposta-curta: cClassTrib 550009: GNL-Temporário. CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 93, II
+pagina: /classificacao-tributaria/550009/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550010
+pergunta: cClassTrib 550010
+variacoes: O que é o cClassTrib 550010? | código 550010 | 550010 | classificação tributária 550010 | quando usar o cclasstrib 550010 | para que serve o código 550010 | cclass 550010
+palavras-chave: cclasstrib; 550010; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550010
+resposta-curta: cClassTrib 550010: Repetro-Permanente. CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 93, III
+pagina: /classificacao-tributaria/550010/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550011
+pergunta: cClassTrib 550011
+variacoes: O que é o cClassTrib 550011? | código 550011 | 550011 | classificação tributária 550011 | quando usar o cclasstrib 550011 | para que serve o código 550011 | cclass 550011
+palavras-chave: cclasstrib; 550011; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550011
+resposta-curta: cClassTrib 550011: Repetro-Industrialização. CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 93, IV e Art. 93, § 4º
+pagina: /classificacao-tributaria/550011/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550012
+pergunta: cClassTrib 550012
+variacoes: O que é o cClassTrib 550012? | código 550012 | 550012 | classificação tributária 550012 | quando usar o cclasstrib 550012 | para que serve o código 550012 | cclass 550012
+palavras-chave: cclasstrib; 550012; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550012
+resposta-curta: cClassTrib 550012: Repetro-Nacional. CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 93, V
+pagina: /classificacao-tributaria/550012/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550013
+pergunta: cClassTrib 550013
+variacoes: O que é o cClassTrib 550013? | código 550013 | 550013 | classificação tributária 550013 | quando usar o cclasstrib 550013 | para que serve o código 550013 | cclass 550013
+palavras-chave: cclasstrib; 550013; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550013
+resposta-curta: cClassTrib 550013: Repetro-Entreposto. CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 93, VI
+pagina: /classificacao-tributaria/550013/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550014
+pergunta: cClassTrib 550014
+variacoes: O que é o cClassTrib 550014? | código 550014 | 550014 | classificação tributária 550014 | quando usar o cclasstrib 550014 | para que serve o código 550014 | cclass 550014
+palavras-chave: cclasstrib; 550014; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550014
+resposta-curta: cClassTrib 550014: Zona de Processamento de Exportação. CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, arts. 99 e 100
+pagina: /classificacao-tributaria/550014/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550015
+pergunta: cClassTrib 550015
+variacoes: O que é o cClassTrib 550015? | código 550015 | 550015 | classificação tributária 550015 | quando usar o cclasstrib 550015 | para que serve o código 550015 | cclass 550015
+palavras-chave: cclasstrib; 550015; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550015
+resposta-curta: cClassTrib 550015: Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutura Portuária. CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 105
+pagina: /classificacao-tributaria/550015/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550016
+pergunta: cClassTrib 550016
+variacoes: O que é o cClassTrib 550016? | código 550016 | 550016 | classificação tributária 550016 | quando usar o cclasstrib 550016 | para que serve o código 550016 | cclass 550016
+palavras-chave: cclasstrib; 550016; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550016
+resposta-curta: cClassTrib 550016: Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura. CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 106
+pagina: /classificacao-tributaria/550016/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550017
+pergunta: cClassTrib 550017
+variacoes: O que é o cClassTrib 550017? | código 550017 | 550017 | classificação tributária 550017 | quando usar o cclasstrib 550017 | para que serve o código 550017 | cclass 550017
+palavras-chave: cclasstrib; 550017; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550017
+resposta-curta: cClassTrib 550017: Regime Tributário para Incentivo à Atividade Econômica Naval. CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 107, I
+pagina: /classificacao-tributaria/550017/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550018
+pergunta: cClassTrib 550018
+variacoes: O que é o cClassTrib 550018? | código 550018 | 550018 | classificação tributária 550018 | quando usar o cclasstrib 550018 | para que serve o código 550018 | cclass 550018
+palavras-chave: cclasstrib; 550018; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550018
+resposta-curta: cClassTrib 550018: Desoneração da aquisição de bens de capital. CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 109
+pagina: /classificacao-tributaria/550018/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550019
+pergunta: cClassTrib 550019
+variacoes: O que é o cClassTrib 550019? | código 550019 | 550019 | classificação tributária 550019 | quando usar o cclasstrib 550019 | para que serve o código 550019 | cclass 550019
+palavras-chave: cclasstrib; 550019; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550019
+resposta-curta: cClassTrib 550019: Importação de bem material por indústria incentivada para utilização na ZFM. CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 443
+pagina: /classificacao-tributaria/550019/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550020
+pergunta: cClassTrib 550020
+variacoes: O que é o cClassTrib 550020? | código 550020 | 550020 | classificação tributária 550020 | quando usar o cclasstrib 550020 | para que serve o código 550020 | cclass 550020
+palavras-chave: cclasstrib; 550020; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550020
+resposta-curta: cClassTrib 550020: Áreas de livre comércio. CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 461
+pagina: /classificacao-tributaria/550020/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550021
+pergunta: cClassTrib 550021
+variacoes: O que é o cClassTrib 550021? | código 550021 | 550021 | classificação tributária 550021 | quando usar o cclasstrib 550021 | para que serve o código 550021 | cclass 550021
+palavras-chave: cclasstrib; 550021; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550021
+resposta-curta: cClassTrib 550021: Industrialização destinada a exportações. CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 82, § 11
+pagina: /classificacao-tributaria/550021/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550022
+pergunta: cClassTrib 550022
+variacoes: O que é o cClassTrib 550022? | código 550022 | 550022 | classificação tributária 550022 | quando usar o cclasstrib 550022 | para que serve o código 550022 | cclass 550022
+palavras-chave: cclasstrib; 550022; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550022
+resposta-curta: cClassTrib 550022: Regime Especial de Incentivos para a Produção de Hidrogênio de Baixa Emissão de Carbono (Rehidro). CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 106, § 7º
+pagina: /classificacao-tributaria/550022/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550023
+pergunta: cClassTrib 550023
+variacoes: O que é o cClassTrib 550023? | código 550023 | 550023 | classificação tributária 550023 | quando usar o cclasstrib 550023 | para que serve o código 550023 | cclass 550023
+palavras-chave: cclasstrib; 550023; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550023
+resposta-curta: cClassTrib 550023: Operações com hidrocarbonetos líquidos derivados de petróleo não combustíveis ou de gás natural, inclusive nafta. CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 172, § 2º
+pagina: /classificacao-tributaria/550023/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550024
+pergunta: cClassTrib 550024
+variacoes: O que é o cClassTrib 550024? | código 550024 | 550024 | classificação tributária 550024 | quando usar o cclasstrib 550024 | para que serve o código 550024 | cclass 550024
+palavras-chave: cclasstrib; 550024; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550024
+resposta-curta: cClassTrib 550024: Regime Tributário para Incentivo à Atividade Naval - Renaval (art. 107, II). CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 107, II
+pagina: /classificacao-tributaria/550024/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-550025
+pergunta: cClassTrib 550025
+variacoes: O que é o cClassTrib 550025? | código 550025 | 550025 | classificação tributária 550025 | quando usar o cclasstrib 550025 | para que serve o código 550025 | cclass 550025
+palavras-chave: cclasstrib; 550025; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 550025
+resposta-curta: cClassTrib 550025: Regime Tributário para Incentivo à Atividade Naval - Renaval (art. 107, III). CST 550 Suspensão. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 107, III
+pagina: /classificacao-tributaria/550025/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-620001
+pergunta: cClassTrib 620001
+variacoes: O que é o cClassTrib 620001? | código 620001 | 620001 | classificação tributária 620001 | quando usar o cclasstrib 620001 | para que serve o código 620001 | cclass 620001
+palavras-chave: cclasstrib; 620001; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 620001
+resposta-curta: cClassTrib 620001: Tributação monofásica sobre combustíveis. CST 620 Tributação monofásica. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 172
+pagina: /classificacao-tributaria/620001/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-620002
+pergunta: cClassTrib 620002
+variacoes: O que é o cClassTrib 620002? | código 620002 | 620002 | classificação tributária 620002 | quando usar o cclasstrib 620002 | para que serve o código 620002 | cclass 620002
+palavras-chave: cclasstrib; 620002; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 620002
+resposta-curta: cClassTrib 620002: Tributação monofásica com responsabilidade pela retenção sobre combustíveis. CST 620 Tributação monofásica. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 178
+pagina: /classificacao-tributaria/620002/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-620003
+pergunta: cClassTrib 620003
+variacoes: O que é o cClassTrib 620003? | código 620003 | 620003 | classificação tributária 620003 | quando usar o cclasstrib 620003 | para que serve o código 620003 | cclass 620003
+palavras-chave: cclasstrib; 620003; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 620003
+resposta-curta: cClassTrib 620003: Tributação monofásica com responsabilidade de retenção de tributos por terceiros. CST 620 Tributação monofásica. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 178
+pagina: /classificacao-tributaria/620003/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-620004
+pergunta: cClassTrib 620004
+variacoes: O que é o cClassTrib 620004? | código 620004 | 620004 | classificação tributária 620004 | quando usar o cclasstrib 620004 | para que serve o código 620004 | cclass 620004
+palavras-chave: cclasstrib; 620004; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 620004
+resposta-curta: cClassTrib 620004: Tributação monofásica sobre mistura de EAC com gasolina A em percentual superior ao obrigatório. CST 620 Tributação monofásica. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 179, II, a
+pagina: /classificacao-tributaria/620004/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-620005
+pergunta: cClassTrib 620005
+variacoes: O que é o cClassTrib 620005? | código 620005 | 620005 | classificação tributária 620005 | quando usar o cclasstrib 620005 | para que serve o código 620005 | cclass 620005
+palavras-chave: cclasstrib; 620005; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 620005
+resposta-curta: cClassTrib 620005: Tributação monofásica sobre mistura de EAC com gasolina A em percentual inferior ao obrigatório. CST 620 Tributação monofásica. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 179, II, b
+pagina: /classificacao-tributaria/620005/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-620006
+pergunta: cClassTrib 620006
+variacoes: O que é o cClassTrib 620006? | código 620006 | 620006 | classificação tributária 620006 | quando usar o cclasstrib 620006 | para que serve o código 620006 | cclass 620006
+palavras-chave: cclasstrib; 620006; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 620006
+resposta-curta: cClassTrib 620006: Tributação monofásica sobre combustíveis cobrada anteriormente. CST 620 Tributação monofásica. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 180
+pagina: /classificacao-tributaria/620006/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-620007
+pergunta: cClassTrib 620007
+variacoes: O que é o cClassTrib 620007? | código 620007 | 620007 | classificação tributária 620007 | quando usar o cclasstrib 620007 | para que serve o código 620007 | cclass 620007
+palavras-chave: cclasstrib; 620007; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 620007
+resposta-curta: cClassTrib 620007: Perecimento, deteriorização, roubo, furto ou extravio no regime monofásico. CST 620 Tributação monofásica. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 47, § 6º
+pagina: /classificacao-tributaria/620007/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-800001
+pergunta: cClassTrib 800001
+variacoes: O que é o cClassTrib 800001? | código 800001 | 800001 | classificação tributária 800001 | quando usar o cclasstrib 800001 | para que serve o código 800001 | cclass 800001
+palavras-chave: cclasstrib; 800001; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 800001
+resposta-curta: cClassTrib 800001: Fusão, cisão ou incorporação. CST 800 Transferência de crédito. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 55
+pagina: /classificacao-tributaria/800001/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-800002
+pergunta: cClassTrib 800002
+variacoes: O que é o cClassTrib 800002? | código 800002 | 800002 | classificação tributária 800002 | quando usar o cclasstrib 800002 | para que serve o código 800002 | cclass 800002
+palavras-chave: cclasstrib; 800002; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 800002
+resposta-curta: cClassTrib 800002: Transferência de crédito do associado, inclusive as cooperativas singulares. CST 800 Transferência de crédito. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 272
+pagina: /classificacao-tributaria/800002/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-810001
+pergunta: cClassTrib 810001
+variacoes: O que é o cClassTrib 810001? | código 810001 | 810001 | classificação tributária 810001 | quando usar o cclasstrib 810001 | para que serve o código 810001 | cclass 810001
+palavras-chave: cclasstrib; 810001; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 810001
+resposta-curta: cClassTrib 810001: Crédito presumido sobre o valor apurado nos fornecimentos a partir da ZFM. CST 810 Ajustes de IBS na ZFM. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 450, § 1º
+pagina: /classificacao-tributaria/810001/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-811001
+pergunta: cClassTrib 811001
+variacoes: O que é o cClassTrib 811001? | código 811001 | 811001 | classificação tributária 811001 | quando usar o cclasstrib 811001 | para que serve o código 811001 | cclass 811001
+palavras-chave: cclasstrib; 811001; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 811001
+resposta-curta: cClassTrib 811001: Anulação de Crédito por Saídas Imunes/Isentas. CST 811 Ajustes. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 51
+pagina: /classificacao-tributaria/811001/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-811002
+pergunta: cClassTrib 811002
+variacoes: O que é o cClassTrib 811002? | código 811002 | 811002 | classificação tributária 811002 | quando usar o cclasstrib 811002 | para que serve o código 811002 | cclass 811002
+palavras-chave: cclasstrib; 811002; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 811002
+resposta-curta: cClassTrib 811002: Débitos de notas fiscais não processadas na apuração. CST 811 Ajustes. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 45
+pagina: /classificacao-tributaria/811002/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-811003
+pergunta: cClassTrib 811003
+variacoes: O que é o cClassTrib 811003? | código 811003 | 811003 | classificação tributária 811003 | quando usar o cclasstrib 811003 | para que serve o código 811003 | cclass 811003
+palavras-chave: cclasstrib; 811003; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 811003
+resposta-curta: cClassTrib 811003: Desenquadramento do Simples Nacional. CST 811 Ajustes. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 41
+pagina: /classificacao-tributaria/811003/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-820001
+pergunta: cClassTrib 820001
+variacoes: O que é o cClassTrib 820001? | código 820001 | 820001 | classificação tributária 820001 | quando usar o cclasstrib 820001 | para que serve o código 820001 | cclass 820001
+palavras-chave: cclasstrib; 820001; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 820001
+resposta-curta: cClassTrib 820001: Documento com informações de fornecimento de serviços de planos de assistência à saúde elencados no art. 234 da Lei Complementar nº 214, de 2025. CST 820 Tributação em documento específico. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 234
+pagina: /classificacao-tributaria/820001/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-820002
+pergunta: cClassTrib 820002
+variacoes: O que é o cClassTrib 820002? | código 820002 | 820002 | classificação tributária 820002 | quando usar o cclasstrib 820002 | para que serve o código 820002 | cclass 820002
+palavras-chave: cclasstrib; 820002; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 820002
+resposta-curta: cClassTrib 820002: Documento com informações de fornecimento de serviços de planos de assistência funerária. CST 820 Tributação em documento específico. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 236
+pagina: /classificacao-tributaria/820002/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-820003
+pergunta: cClassTrib 820003
+variacoes: O que é o cClassTrib 820003? | código 820003 | 820003 | classificação tributária 820003 | quando usar o cclasstrib 820003 | para que serve o código 820003 | cclass 820003
+palavras-chave: cclasstrib; 820003; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 820003
+resposta-curta: cClassTrib 820003: Documento com informações de fornecimento de serviços de planos de assistência à saúde de animais domésticos. CST 820 Tributação em documento específico. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 243
+pagina: /classificacao-tributaria/820003/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-820004
+pergunta: cClassTrib 820004
+variacoes: O que é o cClassTrib 820004? | código 820004 | 820004 | classificação tributária 820004 | quando usar o cclasstrib 820004 | para que serve o código 820004 | cclass 820004
+palavras-chave: cclasstrib; 820004; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 820004
+resposta-curta: cClassTrib 820004: Documento com informações de prestação de serviços de concursos de prognósticos. CST 820 Tributação em documento específico. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 248
+pagina: /classificacao-tributaria/820004/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-820005
+pergunta: cClassTrib 820005
+variacoes: O que é o cClassTrib 820005? | código 820005 | 820005 | classificação tributária 820005 | quando usar o cclasstrib 820005 | para que serve o código 820005 | cclass 820005
+palavras-chave: cclasstrib; 820005; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 820005
+resposta-curta: cClassTrib 820005: Documento com informações de alienação de bens imóveis. CST 820 Tributação em documento específico. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 254, § 1º
+pagina: /classificacao-tributaria/820005/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-820006
+pergunta: cClassTrib 820006
+variacoes: O que é o cClassTrib 820006? | código 820006 | 820006 | classificação tributária 820006 | quando usar o cclasstrib 820006 | para que serve o código 820006 | cclass 820006
+palavras-chave: cclasstrib; 820006; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 820006
+resposta-curta: cClassTrib 820006: Documento com informações de fornecimento de serviços de exploração de via. CST 820 Tributação em documento específico. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 11, VIII
+pagina: /classificacao-tributaria/820006/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-820007
+pergunta: cClassTrib 820007
+variacoes: O que é o cClassTrib 820007? | código 820007 | 820007 | classificação tributária 820007 | quando usar o cclasstrib 820007 | para que serve o código 820007 | cclass 820007
+palavras-chave: cclasstrib; 820007; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 820007
+resposta-curta: cClassTrib 820007: Documento com informações de fornecimento de serviços financeiros. CST 820 Tributação em documento específico. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 181
+pagina: /classificacao-tributaria/820007/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-820008
+pergunta: cClassTrib 820008
+variacoes: O que é o cClassTrib 820008? | código 820008 | 820008 | classificação tributária 820008 | quando usar o cclasstrib 820008 | para que serve o código 820008 | cclass 820008
+palavras-chave: cclasstrib; 820008; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 820008
+resposta-curta: cClassTrib 820008: Documento com informações de fornecimento de serviço continuado, mas com tributação realizada em fatura anterior. CST 820 Tributação em documento específico. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 10, § 3º
+pagina: /classificacao-tributaria/820008/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-820009
+pergunta: cClassTrib 820009
+variacoes: O que é o cClassTrib 820009? | código 820009 | 820009 | classificação tributária 820009 | quando usar o cclasstrib 820009 | para que serve o código 820009 | cclass 820009
+palavras-chave: cclasstrib; 820009; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 820009
+resposta-curta: cClassTrib 820009: Cobrança relativa a fornecimentos declarados em outro documento. CST 820 Tributação em documento específico. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 60
+pagina: /classificacao-tributaria/820009/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cct-830001
+pergunta: cClassTrib 830001
+variacoes: O que é o cClassTrib 830001? | código 830001 | 830001 | classificação tributária 830001 | quando usar o cclasstrib 830001 | para que serve o código 830001 | cclass 830001
+palavras-chave: cclasstrib; 830001; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: cClassTrib 830001
+resposta-curta: cClassTrib 830001: Documento com exclusão da BC da CBS e do IBS de energia elétrica fornecida pela distribuidora à UC. CST 830 Exclusão de base de cálculo. Redução: Sem redução na CBS, no IBS estadual e no IBS municipal.
+base-legal: LC 214/2025, art. 28, §§ 3º e 4º
+pagina: /classificacao-tributaria/830001/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cst-000
+pergunta: CST 000
+variacoes: O que é o CST 000? | código de situação tributária 000 | CST IBS CBS 000 | quando usar o CST 000 | o que significa CST 000
+palavras-chave: cst; 000
+siglas: 
+categoria: documentos-fiscais
+tema: CST 000
+resposta-curta: CST 000 do IBS e da CBS: Tributação integral.
+base-legal: Tabela de CST e cClassTrib, IT 2025.002
+pagina: /tabelas-fiscais
+ancora: tf-panel-cst
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cst-010
+pergunta: CST 010
+variacoes: O que é o CST 010? | código de situação tributária 010 | CST IBS CBS 010 | quando usar o CST 010 | o que significa CST 010
+palavras-chave: cst; 010
+siglas: 
+categoria: documentos-fiscais
+tema: CST 010
+resposta-curta: CST 010 do IBS e da CBS: Tributação com alíquotas uniformes.
+base-legal: Tabela de CST e cClassTrib, IT 2025.002
+pagina: /tabelas-fiscais
+ancora: tf-panel-cst
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cst-011
+pergunta: CST 011
+variacoes: O que é o CST 011? | código de situação tributária 011 | CST IBS CBS 011 | quando usar o CST 011 | o que significa CST 011
+palavras-chave: cst; 011
+siglas: 
+categoria: documentos-fiscais
+tema: CST 011
+resposta-curta: CST 011 do IBS e da CBS: Tributação com alíquotas uniformes reduzidas.
+base-legal: Tabela de CST e cClassTrib, IT 2025.002
+pagina: /tabelas-fiscais
+ancora: tf-panel-cst
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cst-200
+pergunta: CST 200
+variacoes: O que é o CST 200? | código de situação tributária 200 | CST IBS CBS 200 | quando usar o CST 200 | o que significa CST 200
+palavras-chave: cst; 200
+siglas: 
+categoria: documentos-fiscais
+tema: CST 200
+resposta-curta: CST 200 do IBS e da CBS: Alíquota reduzida.
+base-legal: Tabela de CST e cClassTrib, IT 2025.002
+pagina: /tabelas-fiscais
+ancora: tf-panel-cst
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cst-220
+pergunta: CST 220
+variacoes: O que é o CST 220? | código de situação tributária 220 | CST IBS CBS 220 | quando usar o CST 220 | o que significa CST 220
+palavras-chave: cst; 220
+siglas: 
+categoria: documentos-fiscais
+tema: CST 220
+resposta-curta: CST 220 do IBS e da CBS: Alíquota fixa.
+base-legal: Tabela de CST e cClassTrib, IT 2025.002
+pagina: /tabelas-fiscais
+ancora: tf-panel-cst
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cst-221
+pergunta: CST 221
+variacoes: O que é o CST 221? | código de situação tributária 221 | CST IBS CBS 221 | quando usar o CST 221 | o que significa CST 221
+palavras-chave: cst; 221
+siglas: 
+categoria: documentos-fiscais
+tema: CST 221
+resposta-curta: CST 221 do IBS e da CBS: Alíquota fixa proporcional.
+base-legal: Tabela de CST e cClassTrib, IT 2025.002
+pagina: /tabelas-fiscais
+ancora: tf-panel-cst
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cst-222
+pergunta: CST 222
+variacoes: O que é o CST 222? | código de situação tributária 222 | CST IBS CBS 222 | quando usar o CST 222 | o que significa CST 222
+palavras-chave: cst; 222
+siglas: 
+categoria: documentos-fiscais
+tema: CST 222
+resposta-curta: CST 222 do IBS e da CBS: Redução de Base de Cálculo.
+base-legal: Tabela de CST e cClassTrib, IT 2025.002
+pagina: /tabelas-fiscais
+ancora: tf-panel-cst
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cst-400
+pergunta: CST 400
+variacoes: O que é o CST 400? | código de situação tributária 400 | CST IBS CBS 400 | quando usar o CST 400 | o que significa CST 400
+palavras-chave: cst; 400
+siglas: 
+categoria: documentos-fiscais
+tema: CST 400
+resposta-curta: CST 400 do IBS e da CBS: Isenção.
+base-legal: Tabela de CST e cClassTrib, IT 2025.002
+pagina: /tabelas-fiscais
+ancora: tf-panel-cst
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cst-410
+pergunta: CST 410
+variacoes: O que é o CST 410? | código de situação tributária 410 | CST IBS CBS 410 | quando usar o CST 410 | o que significa CST 410
+palavras-chave: cst; 410
+siglas: 
+categoria: documentos-fiscais
+tema: CST 410
+resposta-curta: CST 410 do IBS e da CBS: Imunidade e não incidência.
+base-legal: Tabela de CST e cClassTrib, IT 2025.002
+pagina: /tabelas-fiscais
+ancora: tf-panel-cst
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cst-510
+pergunta: CST 510
+variacoes: O que é o CST 510? | código de situação tributária 510 | CST IBS CBS 510 | quando usar o CST 510 | o que significa CST 510
+palavras-chave: cst; 510
+siglas: 
+categoria: documentos-fiscais
+tema: CST 510
+resposta-curta: CST 510 do IBS e da CBS: Diferimento.
+base-legal: Tabela de CST e cClassTrib, IT 2025.002
+pagina: /tabelas-fiscais
+ancora: tf-panel-cst
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cst-515
+pergunta: CST 515
+variacoes: O que é o CST 515? | código de situação tributária 515 | CST IBS CBS 515 | quando usar o CST 515 | o que significa CST 515
+palavras-chave: cst; 515
+siglas: 
+categoria: documentos-fiscais
+tema: CST 515
+resposta-curta: CST 515 do IBS e da CBS: Diferimento com redução de alíquota.
+base-legal: Tabela de CST e cClassTrib, IT 2025.002
+pagina: /tabelas-fiscais
+ancora: tf-panel-cst
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cst-550
+pergunta: CST 550
+variacoes: O que é o CST 550? | código de situação tributária 550 | CST IBS CBS 550 | quando usar o CST 550 | o que significa CST 550
+palavras-chave: cst; 550
+siglas: 
+categoria: documentos-fiscais
+tema: CST 550
+resposta-curta: CST 550 do IBS e da CBS: Suspensão.
+base-legal: Tabela de CST e cClassTrib, IT 2025.002
+pagina: /tabelas-fiscais
+ancora: tf-panel-cst
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cst-620
+pergunta: CST 620
+variacoes: O que é o CST 620? | código de situação tributária 620 | CST IBS CBS 620 | quando usar o CST 620 | o que significa CST 620
+palavras-chave: cst; 620
+siglas: 
+categoria: documentos-fiscais
+tema: CST 620
+resposta-curta: CST 620 do IBS e da CBS: Tributação Monofásica.
+base-legal: Tabela de CST e cClassTrib, IT 2025.002
+pagina: /tabelas-fiscais
+ancora: tf-panel-cst
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cst-800
+pergunta: CST 800
+variacoes: O que é o CST 800? | código de situação tributária 800 | CST IBS CBS 800 | quando usar o CST 800 | o que significa CST 800
+palavras-chave: cst; 800
+siglas: 
+categoria: documentos-fiscais
+tema: CST 800
+resposta-curta: CST 800 do IBS e da CBS: Transferência de crédito.
+base-legal: Tabela de CST e cClassTrib, IT 2025.002
+pagina: /tabelas-fiscais
+ancora: tf-panel-cst
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cst-810
+pergunta: CST 810
+variacoes: O que é o CST 810? | código de situação tributária 810 | CST IBS CBS 810 | quando usar o CST 810 | o que significa CST 810
+palavras-chave: cst; 810
+siglas: 
+categoria: documentos-fiscais
+tema: CST 810
+resposta-curta: CST 810 do IBS e da CBS: Ajuste de IBS na ZFM.
+base-legal: Tabela de CST e cClassTrib, IT 2025.002
+pagina: /tabelas-fiscais
+ancora: tf-panel-cst
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cst-811
+pergunta: CST 811
+variacoes: O que é o CST 811? | código de situação tributária 811 | CST IBS CBS 811 | quando usar o CST 811 | o que significa CST 811
+palavras-chave: cst; 811
+siglas: 
+categoria: documentos-fiscais
+tema: CST 811
+resposta-curta: CST 811 do IBS e da CBS: Ajustes.
+base-legal: Tabela de CST e cClassTrib, IT 2025.002
+pagina: /tabelas-fiscais
+ancora: tf-panel-cst
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cst-820
+pergunta: CST 820
+variacoes: O que é o CST 820? | código de situação tributária 820 | CST IBS CBS 820 | quando usar o CST 820 | o que significa CST 820
+palavras-chave: cst; 820
+siglas: 
+categoria: documentos-fiscais
+tema: CST 820
+resposta-curta: CST 820 do IBS e da CBS: Tributação em documento específico.
+base-legal: Tabela de CST e cClassTrib, IT 2025.002
+pagina: /tabelas-fiscais
+ancora: tf-panel-cst
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cst-830
+pergunta: CST 830
+variacoes: O que é o CST 830? | código de situação tributária 830 | CST IBS CBS 830 | quando usar o CST 830 | o que significa CST 830
+palavras-chave: cst; 830
+siglas: 
+categoria: documentos-fiscais
+tema: CST 830
+resposta-curta: CST 830 do IBS e da CBS: Exclusão da Base de Cálculo.
+base-legal: Tabela de CST e cClassTrib, IT 2025.002
+pagina: /tabelas-fiscais
+ancora: tf-panel-cst
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: ccp-1
+pergunta: cCredPres 1
+variacoes: O que é o cCredPres 1? | código de crédito presumido 1 | crédito presumido código 1 | quando usar o cCredPres 1
+palavras-chave: ccredpres; crédito presumido
+siglas: 
+categoria: documentos-fiscais
+tema: cCredPres 1
+resposta-curta: cCredPres 1: Crédito presumido da aquisição de bens e serviços de produtor rural e produtor rural integrado não contribuinte, observado o art. 168 da Lei Complementar nº 214, de 2025.
+base-legal: art. 168 da LC 214/2025
+pagina: /tabelas-fiscais
+ancora: tf-panel-ccred
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: ccp-2
+pergunta: cCredPres 2
+variacoes: O que é o cCredPres 2? | código de crédito presumido 2 | crédito presumido código 2 | quando usar o cCredPres 2
+palavras-chave: ccredpres; crédito presumido
+siglas: 
+categoria: documentos-fiscais
+tema: cCredPres 2
+resposta-curta: cCredPres 2: Crédito presumido da aquisição de serviço de transportador autônomo de carga pessoa física não contribuinte, observado o art. 169 da Lei Complementar nº 214, de 2025.
+base-legal: art. 169 da LC 214/2025
+pagina: /tabelas-fiscais
+ancora: tf-panel-ccred
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: ccp-3
+pergunta: cCredPres 3
+variacoes: O que é o cCredPres 3? | código de crédito presumido 3 | crédito presumido código 3 | quando usar o cCredPres 3
+palavras-chave: ccredpres; crédito presumido
+siglas: 
+categoria: documentos-fiscais
+tema: cCredPres 3
+resposta-curta: cCredPres 3: Crédito presumido da aquisição de resíduos e demais materiais destinados à reciclagem, reutilização ou logística reversa adquiridos de pessoa física, cooperativa ou outra forma de organização popular, observado o art. 170 da Lei Complementar nº 214, de 2025.
+base-legal: art. 170 da LC 214/2025
+pagina: /tabelas-fiscais
+ancora: tf-panel-ccred
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: ccp-4
+pergunta: cCredPres 4
+variacoes: O que é o cCredPres 4? | código de crédito presumido 4 | crédito presumido código 4 | quando usar o cCredPres 4
+palavras-chave: ccredpres; crédito presumido
+siglas: 
+categoria: documentos-fiscais
+tema: cCredPres 4
+resposta-curta: cCredPres 4: Crédito presumido da aquisição de bens móveis usados de pessoa física não contribuinte para revenda, observado o art. 171 da Lei Complementar nº 214, de 2025.
+base-legal: art. 171 da LC 214/2025
+pagina: /tabelas-fiscais
+ancora: tf-panel-ccred
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: ccp-5
+pergunta: cCredPres 5
+variacoes: O que é o cCredPres 5? | código de crédito presumido 5 | crédito presumido código 5 | quando usar o cCredPres 5
+palavras-chave: ccredpres; crédito presumido
+siglas: 
+categoria: documentos-fiscais
+tema: cCredPres 5
+resposta-curta: cCredPres 5: Crédito presumido no regime automotivo, observado o art. 311 da Lei Complementar nº 214, de 2025.
+base-legal: art. 311 da LC 214/2025
+pagina: /tabelas-fiscais
+ancora: tf-panel-ccred
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: ccp-6
+pergunta: cCredPres 6
+variacoes: O que é o cCredPres 6? | código de crédito presumido 6 | crédito presumido código 6 | quando usar o cCredPres 6
+palavras-chave: ccredpres; crédito presumido
+siglas: 
+categoria: documentos-fiscais
+tema: cCredPres 6
+resposta-curta: cCredPres 6: Crédito presumido no regime automotivo, observado o art. 312 da Lei Complementar nº 214, de 2025.
+base-legal: art. 312 da LC 214/2025
+pagina: /tabelas-fiscais
+ancora: tf-panel-ccred
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: ccp-7
+pergunta: cCredPres 7
+variacoes: O que é o cCredPres 7? | código de crédito presumido 7 | crédito presumido código 7 | quando usar o cCredPres 7
+palavras-chave: ccredpres; crédito presumido
+siglas: 
+categoria: documentos-fiscais
+tema: cCredPres 7
+resposta-curta: cCredPres 7: Crédito presumido na aquisição por contribuinte na Zona Franca de Manaus, observado o art. 444 da Lei Complementar nº 214, de 2025.
+base-legal: art. 444 da LC 214/2025
+pagina: /tabelas-fiscais
+ancora: tf-panel-ccred
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: ccp-8
+pergunta: cCredPres 8
+variacoes: O que é o cCredPres 8? | código de crédito presumido 8 | crédito presumido código 8 | quando usar o cCredPres 8
+palavras-chave: ccredpres; crédito presumido
+siglas: 
+categoria: documentos-fiscais
+tema: cCredPres 8
+resposta-curta: cCredPres 8: Crédito presumido na aquisição por contribuinte na Zona Franca de Manaus, observado o art. 447 da Lei Complementar nº 214, de 2025.
+base-legal: art. 447 da LC 214/2025
+pagina: /tabelas-fiscais
+ancora: tf-panel-ccred
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: ccp-9
+pergunta: cCredPres 9
+variacoes: O que é o cCredPres 9? | código de crédito presumido 9 | crédito presumido código 9 | quando usar o cCredPres 9
+palavras-chave: ccredpres; crédito presumido
+siglas: 
+categoria: documentos-fiscais
+tema: cCredPres 9
+resposta-curta: cCredPres 9: Crédito presumido na aquisição por contribuinte na Zona Franca de Manaus, observado o art. 449 da Lei Complementar nº 214, de 2025.
+base-legal: art. 449 da LC 214/2025
+pagina: /tabelas-fiscais
+ancora: tf-panel-ccred
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: ccp-10
+pergunta: cCredPres 10
+variacoes: O que é o cCredPres 10? | código de crédito presumido 10 | crédito presumido código 10 | quando usar o cCredPres 10
+palavras-chave: ccredpres; crédito presumido
+siglas: 
+categoria: documentos-fiscais
+tema: cCredPres 10
+resposta-curta: cCredPres 10: Crédito presumido na aquisição por contribuinte na Zona Franca de Manaus, observado o art. 450 da Lei Complementar nº 214, de 2025.
+base-legal: art. 450 da LC 214/2025
+pagina: /tabelas-fiscais
+ancora: tf-panel-ccred
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: ccp-11
+pergunta: cCredPres 11
+variacoes: O que é o cCredPres 11? | código de crédito presumido 11 | crédito presumido código 11 | quando usar o cCredPres 11
+palavras-chave: ccredpres; crédito presumido
+siglas: 
+categoria: documentos-fiscais
+tema: cCredPres 11
+resposta-curta: cCredPres 11: Crédito presumido na aquisição por contribuinte na Área de Livre Comércio, observado o art. 462 da Lei Complementar nº 214, de 2025.
+base-legal: art. 462 da LC 214/2025
+pagina: /tabelas-fiscais
+ancora: tf-panel-ccred
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: ccp-12
+pergunta: cCredPres 12
+variacoes: O que é o cCredPres 12? | código de crédito presumido 12 | crédito presumido código 12 | quando usar o cCredPres 12
+palavras-chave: ccredpres; crédito presumido
+siglas: 
+categoria: documentos-fiscais
+tema: cCredPres 12
+resposta-curta: cCredPres 12: Crédito presumido na aquisição por contribuinte na Área de Livre Comércio, observado o art. 465 da Lei Complementar nº 214, de 2025.
+base-legal: art. 465 da LC 214/2025
+pagina: /tabelas-fiscais
+ancora: tf-panel-ccred
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: ccp-13
+pergunta: cCredPres 13
+variacoes: O que é o cCredPres 13? | código de crédito presumido 13 | crédito presumido código 13 | quando usar o cCredPres 13
+palavras-chave: ccredpres; crédito presumido
+siglas: 
+categoria: documentos-fiscais
+tema: cCredPres 13
+resposta-curta: cCredPres 13: Crédito presumido na aquisição pela indústria na Área de Livre Comércio, observado o art. 467 da Lei Complementar nº 214, de 2025.
+base-legal: art. 467 da LC 214/2025
+pagina: /tabelas-fiscais
+ancora: tf-panel-ccred
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31

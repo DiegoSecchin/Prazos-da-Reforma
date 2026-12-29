@@ -1,0 +1,571 @@
+# GERADO por ferramentas/gerar_perguntas_dados.py. Nao editar.
+
+id: cof-ambiente-de-producao-restrita
+pergunta: O que é Ambiente de Produção Restrita na calculadora?
+variacoes: O que é Ambiente de Produção Restrita? | O que significa Ambiente de Produção Restrita? | Explique Ambiente de Produção Restrita | Ambiente de Produção Restrita o que é | O que quer dizer Ambiente de Produção Restrita? | Para que serve Ambiente de Produção Restrita?
+palavras-chave: ambiente de produção restrita; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Ambiente de Produção Restrita
+resposta-curta: Ambiente de Produção Restrita: Ambiente de Produção Restrita é um ambiente controlado de testes. Ele permite simular, validar e ajustar integrações ou documentos sem equivaler necessariamente ao ambiente definitivo de produção fiscal. O cuidado prático é não tratar todo resultado de teste como apuração fiscal oficial final.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-assistente-de-validacao
+pergunta: O que é Assistente de Validação na calculadora?
+variacoes: O que é Assistente de Validação? | O que significa Assistente de Validação? | Explique Assistente de Validação | Assistente de Validação o que é | O que quer dizer Assistente de Validação? | Para que serve Assistente de Validação?
+palavras-chave: assistente de validação; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Assistente de Validação
+resposta-curta: Assistente de Validação: Assistente de Validação é o módulo que verifica se os grupos de tributação de CBS, IBS e IS, ou o documento fiscal completo em XML, atendem às regras esperadas. A verificação abrange a consistência formal e tributária dos dados.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-memoria-oficial
+pergunta: O que é Memória oficial na calculadora?
+variacoes: O que é Memória oficial? | O que significa Memória oficial? | Explique Memória oficial | Memória oficial o que é | O que quer dizer Memória oficial? | Para que serve Memória oficial?
+palavras-chave: memória oficial; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Memória oficial
+resposta-curta: Memória oficial: Memória oficial é a demonstração produzida pela própria calculadora com as etapas do cálculo. Ela permite verificar a base usada, a alíquota aplicada, o enquadramento escolhido e o valor calculado. É diferente de uma explicação pedagógica externa.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-natureza-da-operacao
+pergunta: O que é Natureza da operação na calculadora?
+variacoes: O que é Natureza da operação? | O que significa Natureza da operação? | Explique Natureza da operação | Natureza da operação o que é | O que quer dizer Natureza da operação? | Para que serve Natureza da operação?
+palavras-chave: natureza da operação; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Natureza da operação
+resposta-curta: Natureza da operação: Natureza da operação indica o tipo de transação analisada, como venda, prestação de serviço, importação, devolução ou outra hipótese. Ela influencia o enquadramento e pode alterar campos, base de cálculo e tratamento tributário.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-operacao-de-consumo
+pergunta: O que é Operação de consumo na calculadora?
+variacoes: O que é Operação de consumo? | O que significa Operação de consumo? | Explique Operação de consumo | Operação de consumo o que é | O que quer dizer Operação de consumo? | Para que serve Operação de consumo?
+palavras-chave: operação de consumo; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Operação de consumo
+resposta-curta: Operação de consumo: Operação de consumo é a operação econômica analisada pela calculadora, normalmente envolvendo bem, serviço ou direito. É o ponto de partida para identificar classificação, localidade, base de cálculo, alíquota, créditos e eventual incidência de Imposto Seletivo.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-pedagio
+pergunta: O que é Pedágio na calculadora?
+variacoes: O que é Pedágio? | O que significa Pedágio? | Explique Pedágio | Pedágio o que é | O que quer dizer Pedágio? | Para que serve Pedágio?
+palavras-chave: pedágio; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Pedágio
+resposta-curta: Pedágio: Pedágio aparece como módulo específico da calculadora. Embora seja uma operação de consumo, pode exigir campos e regras próprias. O cuidado prático é não simular pedágio pelo Regime Geral quando a calculadora oferecer fluxo próprio para essa operação.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-regime-geral
+pergunta: O que é Regime Geral na calculadora?
+variacoes: O que é Regime Geral? | O que significa Regime Geral? | Explique Regime Geral | Regime Geral o que é | O que quer dizer Regime Geral? | Para que serve Regime Geral?
+palavras-chave: regime geral; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Regime Geral
+resposta-curta: Regime Geral: Regime Geral é a entrada padrão da Calculadora de Tributos para simular operações de consumo de bens e serviços que não estejam em fluxo próprio, como pedágio ou validação de XML. O cuidado prático é verificar se a operação realmente segue a regra geral ou se está em regime específico, diferenciado ou favorecido.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-regimes-diferenciados-e-especificos
+pergunta: O que é Regimes Diferenciados e Específicos na calculadora?
+variacoes: O que é Regimes Diferenciados e Específicos? | O que significa Regimes Diferenciados e Específicos? | Explique Regimes Diferenciados e Específicos | Regimes Diferenciados e Específicos o que é | O que quer dizer Regimes Diferenciados e Específicos? | Para que serve Regimes Diferenciados e Específicos?
+palavras-chave: regimes diferenciados e específicos; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Regimes Diferenciados e Específicos
+resposta-curta: Regimes Diferenciados e Específicos: Regimes Diferenciados e Específicos é a área da calculadora voltada a operações que não seguem integralmente a regra geral da CBS e do IBS. Pode envolver redução de alíquota, regras próprias de crédito, base de cálculo, apuração ou recolhimento. A seleção correta do enquadramento evita distorções no resultado.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-versao
+pergunta: O que é Versão na calculadora?
+variacoes: O que é Versão? | O que significa Versão? | Explique Versão | Versão o que é | O que quer dizer Versão? | Para que serve Versão?
+palavras-chave: versão; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Versão
+resposta-curta: Versão: Versão é a referência técnica da calculadora ou do motor de cálculo carregado. Em matéria tributária, versão importa porque regras, campos, validações e documentação podem ser atualizados. Ao comparar resultados, registre sempre a versão usada.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-classificacao-tributaria
+pergunta: O que é Classificação tributária na calculadora?
+variacoes: O que é Classificação tributária? | O que significa Classificação tributária? | Explique Classificação tributária | Classificação tributária o que é | O que quer dizer Classificação tributária? | Para que serve Classificação tributária?
+palavras-chave: classificação tributária; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Classificação tributária
+resposta-curta: Classificação tributária: Classificação tributária é o enquadramento do bem, serviço ou operação na regra correta. Ela pode depender de NCM, NBS, CST, cClassTrib, localidade e natureza da operação. Na calculadora, a classificação é o ponto que conecta o fato econômico à consequência tributária.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-nbs
+pergunta: O que é NBS na calculadora?
+variacoes: O que é NBS? | O que significa NBS? | Explique NBS | NBS o que é | O que quer dizer NBS? | Para que serve NBS?
+palavras-chave: nbs; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: NBS
+resposta-curta: NBS: NBS é a Nomenclatura Brasileira de Serviços. Ela ajuda a classificar serviços para fins tributários. Na Reforma, a classificação do serviço pode influenciar enquadramento, alíquota aplicável, redução e forma de cálculo.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-ncm
+pergunta: O que é NCM na calculadora?
+variacoes: O que é NCM? | O que significa NCM? | Explique NCM | NCM o que é | O que quer dizer NCM? | Para que serve NCM?
+palavras-chave: ncm; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: NCM
+resposta-curta: NCM: NCM é a Nomenclatura Comum do Mercosul. Ela identifica mercadorias por código. Na calculadora, pode ser relevante para determinar se o produto está em regra geral, redução, alíquota zero, regime específico ou incidência do Imposto Seletivo.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-aliquota-efetiva
+pergunta: O que é Alíquota efetiva na calculadora?
+variacoes: O que é Alíquota efetiva? | O que significa Alíquota efetiva? | Explique Alíquota efetiva | Alíquota efetiva o que é | O que quer dizer Alíquota efetiva? | Para que serve Alíquota efetiva?
+palavras-chave: alíquota efetiva; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Alíquota efetiva
+resposta-curta: Alíquota efetiva: Alíquota efetiva é a carga que sobra depois de aplicar a regra completa: alíquota nominal, reduções, créditos, suspensões ou regimes específicos. Duas operações com a mesma alíquota nominal podem ter alíquotas efetivas diferentes.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-base-legal
+pergunta: O que é Base legal na calculadora?
+variacoes: O que é Base legal? | O que significa Base legal? | Explique Base legal | Base legal o que é | O que quer dizer Base legal? | Para que serve Base legal?
+palavras-chave: base legal; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Base legal
+resposta-curta: Base legal: Base legal é a referência normativa que sustenta a regra aplicada. Em uma calculadora tributária, ela permite diferenciar texto legal, regulamentação, hipótese de cálculo e simplificação pedagógica.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-credito
+pergunta: O que é Crédito na calculadora?
+variacoes: O que é Crédito? | O que significa Crédito? | Explique Crédito | Crédito o que é | O que quer dizer Crédito? | Para que serve Crédito?
+palavras-chave: crédito; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Crédito
+resposta-curta: Crédito: Crédito é o valor que o contribuinte pode usar para compensar débitos futuros. Na lógica não cumulativa, o tributo cobrado em etapas anteriores pode reduzir o valor devido na etapa seguinte. Na calculadora, o crédito interfere no valor a recolher e na carga efetiva.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-debito
+pergunta: O que é Débito na calculadora?
+variacoes: O que é Débito? | O que significa Débito? | Explique Débito | Débito o que é | O que quer dizer Débito? | Para que serve Débito?
+palavras-chave: débito; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Débito
+resposta-curta: Débito: Débito é o valor de CBS, IBS ou IS calculado sobre a operação. Representa o tributo gerado pela saída ou pela operação analisada. Depois, conforme o caso, esse débito pode ser reduzido por créditos admitidos.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-localidade
+pergunta: O que é Localidade na calculadora?
+variacoes: O que é Localidade? | O que significa Localidade? | Explique Localidade | Localidade o que é | O que quer dizer Localidade? | Para que serve Localidade?
+palavras-chave: localidade; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Localidade
+resposta-curta: Localidade: Localidade é a informação de UF e município relevante para a operação. Na lógica do IBS, ela é especialmente importante porque o imposto se relaciona ao destino e às parcelas estadual e municipal.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-memoria-de-calculo
+pergunta: O que é Memória de cálculo na calculadora?
+variacoes: O que é Memória de cálculo? | O que significa Memória de cálculo? | Explique Memória de cálculo | Memória de cálculo o que é | O que quer dizer Memória de cálculo? | Para que serve Memória de cálculo?
+palavras-chave: memória de cálculo; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Memória de cálculo
+resposta-curta: Memória de cálculo: Memória de cálculo é a explicação do resultado: base, alíquota, regra aplicada, valores e, quando disponível, fundamento normativo. É o elemento que permite conferir se a calculadora chegou ao valor por critério rastreável.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-municipio
+pergunta: O que é Município na calculadora?
+variacoes: O que é Município? | O que significa Município? | Explique Município | Município o que é | O que quer dizer Município? | Para que serve Município?
+palavras-chave: município; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Município
+resposta-curta: Município: Município é a localidade usada para identificar aspectos da tributação no destino, inclusive parcela municipal do IBS. Durante a transição, também pode dialogar com situações antes associadas ao ISS.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-parcela-estadual-do-ibs
+pergunta: O que é Parcela estadual do IBS na calculadora?
+variacoes: O que é Parcela estadual do IBS? | O que significa Parcela estadual do IBS? | Explique Parcela estadual do IBS | Parcela estadual do IBS o que é | O que quer dizer Parcela estadual do IBS? | Para que serve Parcela estadual do IBS?
+palavras-chave: parcela estadual do ibs; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Parcela estadual do IBS
+resposta-curta: Parcela estadual do IBS: Parcela estadual do IBS é o componente do Imposto sobre Bens e Serviços associado aos estados e ao Distrito Federal. Na calculadora, pode aparecer separada da parcela municipal para demonstrar a composição do tributo.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-parcela-municipal-do-ibs
+pergunta: O que é Parcela municipal do IBS na calculadora?
+variacoes: O que é Parcela municipal do IBS? | O que significa Parcela municipal do IBS? | Explique Parcela municipal do IBS | Parcela municipal do IBS o que é | O que quer dizer Parcela municipal do IBS? | Para que serve Parcela municipal do IBS?
+palavras-chave: parcela municipal do ibs; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Parcela municipal do IBS
+resposta-curta: Parcela municipal do IBS: Parcela municipal do IBS é o componente do Imposto sobre Bens e Serviços associado aos municípios. A informação do município é relevante para identificar essa parcela e a composição do cálculo.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-saldo-a-recolher
+pergunta: O que é Saldo a recolher na calculadora?
+variacoes: O que é Saldo a recolher? | O que significa Saldo a recolher? | Explique Saldo a recolher | Saldo a recolher o que é | O que quer dizer Saldo a recolher? | Para que serve Saldo a recolher?
+palavras-chave: saldo a recolher; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Saldo a recolher
+resposta-curta: Saldo a recolher: Saldo a recolher é o resultado positivo depois de comparar débitos e créditos. Se os débitos forem maiores que os créditos, há valor a pagar. Se os créditos forem maiores, pode haver saldo credor, conforme as regras aplicáveis.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-uf
+pergunta: O que é UF na calculadora?
+variacoes: O que é UF? | O que significa UF? | Explique UF | UF o que é | O que quer dizer UF? | Para que serve UF?
+palavras-chave: uf; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: UF
+resposta-curta: UF: UF é a unidade federada relacionada à operação. No IBS, a localidade é relevante porque o imposto possui parcela estadual e municipal, com lógica de destino e repartição própria.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-valor-da-operacao
+pergunta: O que é Valor da operação na calculadora?
+variacoes: O que é Valor da operação? | O que significa Valor da operação? | Explique Valor da operação | Valor da operação o que é | O que quer dizer Valor da operação? | Para que serve Valor da operação?
+palavras-chave: valor da operação; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Valor da operação
+resposta-curta: Valor da operação: Valor da operação é o montante econômico informado como referência do cálculo. Ele pode coincidir ou não com a base de cálculo final, porque a legislação pode prever inclusões, exclusões, reduções ou tratamentos específicos.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-valor-do-tributo
+pergunta: O que é Valor do tributo na calculadora?
+variacoes: O que é Valor do tributo? | O que significa Valor do tributo? | Explique Valor do tributo | Valor do tributo o que é | O que quer dizer Valor do tributo? | Para que serve Valor do tributo?
+palavras-chave: valor do tributo; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Valor do tributo
+resposta-curta: Valor do tributo: Valor do tributo é o resultado monetário da aplicação da regra tributária. Em geral, decorre da combinação entre base de cálculo, alíquota, redução, crédito e tratamento específico aplicável à operação.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-aliquota-zero
+pergunta: O que é Alíquota zero na calculadora?
+variacoes: O que é Alíquota zero? | O que significa Alíquota zero? | Explique Alíquota zero | Alíquota zero o que é | O que quer dizer Alíquota zero? | Para que serve Alíquota zero?
+palavras-chave: alíquota zero; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Alíquota zero
+resposta-curta: Alíquota zero: Alíquota zero significa que a operação continua juridicamente dentro do campo de incidência, mas a alíquota aplicada é 0%. Não é a mesma coisa que imunidade. Dependendo da regra, pode haver consequências distintas para crédito e documentação fiscal.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-imunidade
+pergunta: O que é Imunidade na calculadora?
+variacoes: O que é Imunidade? | O que significa Imunidade? | Explique Imunidade | Imunidade o que é | O que quer dizer Imunidade? | Para que serve Imunidade?
+palavras-chave: imunidade; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Imunidade
+resposta-curta: Imunidade: Imunidade é uma limitação constitucional à competência tributária. Diferentemente da isenção, não nasce de simples opção legal infraconstitucional. A operação imune exige enquadramento constitucional adequado.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-reducao-de-aliquota
+pergunta: O que é Redução de alíquota na calculadora?
+variacoes: O que é Redução de alíquota? | O que significa Redução de alíquota? | Explique Redução de alíquota | Redução de alíquota o que é | O que quer dizer Redução de alíquota? | Para que serve Redução de alíquota?
+palavras-chave: redução de alíquota; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Redução de alíquota
+resposta-curta: Redução de alíquota: Redução de alíquota é um tratamento legal que diminui o percentual aplicável. Na calculadora, deve aparecer associada ao enquadramento correto da operação. O cuidado é não aplicar redução sem verificar CST, cClassTrib e hipótese legal.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-regime-diferenciado
+pergunta: O que é Regime diferenciado na calculadora?
+variacoes: O que é Regime diferenciado? | O que significa Regime diferenciado? | Explique Regime diferenciado | Regime diferenciado o que é | O que quer dizer Regime diferenciado? | Para que serve Regime diferenciado?
+palavras-chave: regime diferenciado; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Regime diferenciado
+resposta-curta: Regime diferenciado: Regime diferenciado é um tratamento favorecido ou adaptado previsto para determinados bens, serviços, setores ou situações. Normalmente envolve redução de alíquota, crédito presumido ou regras próprias. Não deve ser presumido sem classificação correta.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-regime-especifico
+pergunta: O que é Regime específico na calculadora?
+variacoes: O que é Regime específico? | O que significa Regime específico? | Explique Regime específico | Regime específico o que é | O que quer dizer Regime específico? | Para que serve Regime específico?
+palavras-chave: regime específico; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Regime específico
+resposta-curta: Regime específico: Regime específico é um tratamento com regras próprias para certas operações ou setores. Pode envolver base, alíquota, crédito, apuração ou recolhimento diferenciados. Na calculadora, exige enquadramento correto para evitar aplicar indevidamente a regra geral.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-simples-nacional
+pergunta: O que é Simples Nacional na calculadora?
+variacoes: O que é Simples Nacional? | O que significa Simples Nacional? | Explique Simples Nacional | Simples Nacional o que é | O que quer dizer Simples Nacional? | Para que serve Simples Nacional?
+palavras-chave: simples nacional; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Simples Nacional
+resposta-curta: Simples Nacional: Simples Nacional é o regime simplificado de tributação das microempresas e empresas de pequeno porte. Na Reforma, ele não deve ser confundido com o regime geral de CBS e IBS, pois possui regras próprias, inclusive quanto a recolhimento e créditos.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-suspensao
+pergunta: O que é Suspensão na calculadora?
+variacoes: O que é Suspensão? | O que significa Suspensão? | Explique Suspensão | Suspensão o que é | O que quer dizer Suspensão? | Para que serve Suspensão?
+palavras-chave: suspensão; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Suspensão
+resposta-curta: Suspensão: Suspensão é a interrupção temporária da exigência do tributo. A operação pode ocorrer sem pagamento imediato, mas a cobrança pode ser retomada se a condição legal não for cumprida.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-documento-fiscal-eletronico
+pergunta: O que é Documento fiscal eletrônico na calculadora?
+variacoes: O que é Documento fiscal eletrônico? | O que significa Documento fiscal eletrônico? | Explique Documento fiscal eletrônico | Documento fiscal eletrônico o que é | O que quer dizer Documento fiscal eletrônico? | Para que serve Documento fiscal eletrônico?
+palavras-chave: documento fiscal eletrônico; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Documento fiscal eletrônico
+resposta-curta: Documento fiscal eletrônico: Documento fiscal eletrônico é o registro digital da operação. Na Reforma, os documentos fiscais passam a incluir grupos e campos próprios para CBS, IBS e Imposto Seletivo, conforme o tipo de documento e a etapa de implantação.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-grupos-de-tributacao
+pergunta: O que é Grupos de tributação na calculadora?
+variacoes: O que é Grupos de tributação? | O que significa Grupos de tributação? | Explique Grupos de tributação | Grupos de tributação o que é | O que quer dizer Grupos de tributação? | Para que serve Grupos de tributação?
+palavras-chave: grupos de tributação; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Grupos de tributação
+resposta-curta: Grupos de tributação: Grupos de tributação são blocos de informações dentro do documento fiscal eletrônico. Neles ficam registrados dados como CST, cClassTrib, base de cálculo, alíquota, valor do tributo, redução e outras informações exigidas para CBS, IBS e Imposto Seletivo.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-validacao-de-xml
+pergunta: O que é Validação de XML na calculadora?
+variacoes: O que é Validação de XML? | O que significa Validação de XML? | Explique Validação de XML | Validação de XML o que é | O que quer dizer Validação de XML? | Para que serve Validação de XML?
+palavras-chave: validação de xml; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: Validação de XML
+resposta-curta: Validação de XML: Validação de XML é a conferência do arquivo eletrônico do documento fiscal, especialmente dos grupos e campos de tributação de CBS, IBS e IS. Serve para identificar inconsistências de estrutura, preenchimento ou enquadramento antes da emissão ou transmissão definitiva.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-xml
+pergunta: O que é XML na calculadora?
+variacoes: O que é XML? | O que significa XML? | Explique XML | XML o que é | O que quer dizer XML? | Para que serve XML?
+palavras-chave: xml; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: XML
+resposta-curta: XML: XML é o arquivo estruturado que registra os dados do documento fiscal eletrônico. Nele, campos, códigos, valores e grupos de tributação ficam formalmente registrados para validação e transmissão.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-dps
+pergunta: O que é DPS na calculadora?
+variacoes: O que é DPS? | O que significa DPS? | Explique DPS | DPS o que é | O que quer dizer DPS? | Para que serve DPS?
+palavras-chave: dps; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: DPS
+resposta-curta: DPS: DPS é a Declaração de Prestação de Serviço. Com a NT 009/2026, passa a reunir campos e grupos técnicos ligados ao IBS e à CBS na trilha da NFS-e nacional.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: cof-gibscbsajuste
+pergunta: O que é gIBSCBSAjuste na calculadora?
+variacoes: O que é gIBSCBSAjuste? | O que significa gIBSCBSAjuste? | Explique gIBSCBSAjuste | gIBSCBSAjuste o que é | O que quer dizer gIBSCBSAjuste? | Para que serve gIBSCBSAjuste?
+palavras-chave: gibscbsajuste; calculadora
+siglas: 
+categoria: calculadora-e-produtos
+tema: gIBSCBSAjuste
+resposta-curta: gIBSCBSAjuste: gIBSCBSAjuste é grupo técnico da NT 009/2026 para registrar ajustes vinculados ao IBS e à CBS na NFS-e/DPS.
+base-legal: Glossário da Calculadora de Tributos do site
+pagina: /calculadora
+ancora: calc-sec-body
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31

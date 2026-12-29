@@ -1,0 +1,169 @@
+# Escrito a mao a partir dos termos do Search Console de 28/12/2026.
+
+id: goo-cnpj-inscrever
+pergunta: Como inscrever ou atualizar o CNPJ de pessoa física com atividade econômica?
+variacoes: inscrever ou atualizar CNPJ de pessoa física com atividade econômica | como fazer o CNPJ de pessoa física | onde faço a inscrição no CNPJ como pessoa física | inscrever CNPJ pessoa física gov.br | como se inscrever no CNPJ pessoa física | atualizar CNPJ de pessoa física | PFAE como inscrever
+palavras-chave: cnpj; pessoa física; inscrição; gov.br
+siglas: 
+categoria: documentos-fiscais
+tema: CNPJ da pessoa física
+resposta-curta: Pela internet, no serviço "Inscrever ou atualizar CNPJ de Pessoa Física com Atividade Econômica", no portal gov.br, com conta prata ou ouro. O serviço é gratuito. Preencha o formulário, confira as declarações e envie.
+base-legal: Página do serviço no gov.br; Decreto nº 12.955/2026, art. 105
+pagina: /guias-praticos/cnpj-pessoa-fisica/leitura-completa/
+ancora: como-a-inscricao-e-feita
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: goo-cnpj-codigo-4138
+pergunta: O que é a natureza jurídica 413-8?
+variacoes: pessoas físicas contribuintes da CBS e do IBS código 413-8 | pessoas físicas contribuintes da CBS e do IBS | código 413-8 | 413-8 | natureza jurídica das pessoas físicas contribuintes | o que significa 413-8 no CNPJ
+palavras-chave: natureza jurídica; 413-8; cnpj; pessoa física
+siglas: 
+categoria: documentos-fiscais
+tema: natureza jurídica 413-8
+resposta-curta: É a natureza jurídica do CNPJ da pessoa física contribuinte: "Pessoas Físicas Contribuintes da CBS e do IBS". A inscrição tem finalidade só de cadastro e a pessoa continua sendo pessoa física. O produtor rural pessoa física usa a natureza 412-0.
+base-legal: Informação da Receita Federal; Decreto nº 12.955/2026, art. 105, § 4º
+pagina: /guias-praticos/cnpj-pessoa-fisica/leitura-completa/
+ancora: o-que-e-a-inscricao
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: goo-cnpj-custo
+pergunta: Quanto custa o CNPJ de pessoa física?
+variacoes: o CNPJ de pessoa física é pago? | a inscrição no CNPJ pessoa física é gratuita? | tem taxa para tirar o CNPJ de pessoa física | preço da inscrição CNPJ pessoa física
+palavras-chave: cnpj; pessoa física; gratuito; custo
+siglas: 
+categoria: documentos-fiscais
+tema: custo do CNPJ da pessoa física
+resposta-curta: Nada. A inscrição no CNPJ da pessoa física é gratuita e feita pela internet, no portal gov.br, com conta de nível prata ou ouro.
+base-legal: Página do serviço no gov.br
+pagina: /guias-praticos/cnpj-pessoa-fisica/leitura-completa/
+ancora: como-a-inscricao-e-feita
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: goo-cnpj-quando
+pergunta: A partir de quando o CNPJ de pessoa física é obrigatório?
+variacoes: quando começa a obrigação do CNPJ de pessoa física | prazo para inscrição no CNPJ pessoa física | até quando fazer o CNPJ de pessoa física | data de obrigatoriedade do CNPJ pessoa física
+palavras-chave: cnpj; pessoa física; obrigatoriedade; prazo
+siglas: 
+categoria: documentos-fiscais
+tema: início da obrigação do CNPJ
+resposta-curta: A partir de 1º de janeiro de 2027, para a CBS e para o IBS, junto com a obrigação de emitir documento fiscal. Vale para a pessoa física contribuinte que não esteja nas hipóteses de dispensa.
+base-legal: Decreto nº 12.955/2026, art. 105, § 4º-A, e art. 115, § 3º; Resolução CGIBS nº 6/2026, art. 617, IV
+pagina: /guias-praticos/cnpj-pessoa-fisica/leitura-completa/
+ancora: prazos
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: goo-cnpj-multa
+pergunta: Qual a multa para quem não fizer a inscrição no CNPJ?
+variacoes: multa por falta de inscrição no CNPJ pessoa física | o que acontece se não fizer o CNPJ de pessoa física | penalidade por não se inscrever no CNPJ | multa 10 UPF inscrição
+palavras-chave: cnpj; multa; penalidade; upf
+siglas: 
+categoria: documentos-fiscais
+tema: multa por falta de inscrição
+resposta-curta: Deixar de fazer a inscrição no cadastro, no prazo do regulamento, sujeita a multa de 10 UPF (Unidade Padrão Fiscal). Não atualizar o domicílio principal também gera multa de 10 UPF por infração.
+base-legal: LC 214/2025, art. 341-G, I e II
+pagina: /guias-praticos/cnpj-pessoa-fisica/leitura-completa/
+ancora: penalidades
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: goo-cnpj-ir
+pergunta: O CNPJ de pessoa física me transforma em empresa?
+variacoes: com o CNPJ pessoa física viro pessoa jurídica | o CPF deixa de existir com o CNPJ | CNPJ pessoa física altera a natureza jurídica
+palavras-chave: cnpj; pessoa física; imposto de renda; natureza jurídica
+siglas: 
+categoria: documentos-fiscais
+tema: efeitos do CNPJ da pessoa física
+resposta-curta: Não vira empresa. A inscrição tem finalidade só de cadastro e não altera a natureza jurídica: você continua sendo pessoa física e o CPF continua existindo. A obrigação de se inscrever produz efeitos só na legislação do IBS e da CBS.
+base-legal: Decreto nº 12.955/2026, art. 105, § 4º
+pagina: /guias-praticos/cnpj-pessoa-fisica/leitura-completa/
+ancora: o-que-a-inscricao-alcanca
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: goo-pf-nota
+pergunta: Qual nota fiscal a pessoa física contribuinte emite?
+variacoes: que nota a pessoa física vai emitir | pessoa física precisa emitir nota fiscal a partir de quando | documento fiscal da pessoa física contribuinte | autônomo emite NF-e ou NFS-e
+palavras-chave: pessoa física; nota fiscal; nf-e; nfs-e; nfc-e
+siglas: 
+categoria: documentos-fiscais
+tema: documento fiscal da pessoa física
+resposta-curta: Depende da operação: NF-e para bens, NFC-e para venda a consumidor final, NFS-e para serviços, CT-e para transporte de carga e NF-e ABI para venda de imóveis. Para a pessoa física contribuinte, a obrigação começa em 1º de janeiro de 2027.
+base-legal: LC 214/2025, art. 60; Decreto nº 12.955/2026, arts. 113 a 115
+pagina: /guias-praticos/cnpj-pessoa-fisica/leitura-completa/
+ancora: documento-fiscal-e-demais-obrigacoes
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: goo-nfse-destinatario
+pergunta: Preciso informar o destinatário do serviço para apurar IBS e CBS?
+variacoes: destinatário do serviço para apuração do IBS e CBS | destinatário do serviço na NFS-e | quando informar o destinatário na NFS-e | tomador do serviço precisa de CPF ou CNPJ na NFS-e
+palavras-chave: nfs-e; destinatário; tomador; apuração
+siglas: 
+categoria: documentos-fiscais
+tema: destinatário do serviço
+resposta-curta: O tomador e o destinatário devem ser identificados, com CPF ou CNPJ e endereço no Brasil, quando há tributação do IBS e da CBS e a incidência ocorre no município do endereço. Confira os campos na tela Pessoas do emissor.
+base-legal: Anexo I do leiaute da NFS-e, versão 1.02
+pagina: /documentos-fiscais/erros-nfs-e/
+ancora: cliente
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+
+---
+id: goo-prazo-geral
+pergunta: Qual o prazo da reforma tributária?
+variacoes: prazo reforma tributária | reforma tributária prazo | foi prorrogado o prazo da reforma tributária | o prazo da reforma tributária foi adiado | reforma tributária foi prorrogada | quais são os prazos da reforma
+palavras-chave: prazo; prazos; reforma tributária; prorrogado
+siglas: 
+categoria: prazos
+tema: prazos da reforma
+resposta-curta: Depende da obrigação. A cobrança da CBS, do IBS e do Imposto Seletivo foi adiada para 1º de março de 2027 pelo acordo homologado no STF. Outras obrigações têm datas próprias, algumas em 1º de janeiro. Veja cada uma no Contador de Prazos.
+base-legal: Acordo homologado em 21/12/2026 nas ADIs 8053 e 8071; Ato Conjunto RFB/CGIBS nº 4/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+
+---
+id: goo-nfse-preencher
+pergunta: Devo preencher as informações de IBS e CBS na NFS-e?
+variacoes: preencher as informações IBS/CBS | como preencher IBS e CBS na NFS-e nacional | preencher ibs e cbs nfs-e nacional | marco sim ou não em informações IBS/CBS | é obrigatório preencher IBS e CBS na nota de serviço | campo preencher informações IBS CBS no emissor nacional
+palavras-chave: nfs-e; preencher; ibs; cbs; emissor nacional
+siglas: 
+categoria: documentos-fiscais
+tema: preenchimento de IBS e CBS na NFS-e
+resposta-curta: Confira a competência, o regime e a operação no calendário antes de responder. Se já houver obrigação, marque "Sim" na tela Pessoas e preencha os campos. O guia do emissor usa 01/01/2027 como referência para exibir a opção.
+base-legal: Guia do Emissor Nacional Web, versão 1.5, item 4.1.1; Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, III e § 1º
+pagina: /documentos-fiscais/erros-nfs-e/
+ancora: preencher-ibs-cbs
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+
+---
+id: goo-leiaute-2
+pergunta: O que significa o aviso para usar o leiaute 2 a partir de 01/11/2026?
+variacoes: aviso do leiaute 2 a partir de 01/11/2026 | Emissões de Simples Nacional deverão utilizar o leiaute 2 | erro 632 São Paulo leiaute 2 | Simples Nacional leiaute 2 NFS-e | aviso 632 nota de São Paulo
+palavras-chave: leiaute 2; 632; são paulo; simples nacional
+siglas: 
+categoria: documentos-fiscais
+tema: leiaute 2 no Simples
+resposta-curta: Para ME e EPP do Simples Nacional abrangidas pela regra municipal de São Paulo, use o emissor nacional para fatos geradores desde 01/11/2026. Para fatos de ISS até 31/10/2026, a prefeitura mantém a emissão retroativa. Confira o regime e a data.
+base-legal: Aviso 632 do emissor de São Paulo
+pagina: /documentos-fiscais/erros-nfs-e/
+ancora: sp-632
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31

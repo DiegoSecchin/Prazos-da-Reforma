@@ -102,7 +102,27 @@
   var INTENCOES = ['caro barato preco', 'muda', 'inicio', 'fim', 'desconto reducao menor isencao', 'volta cashback devolucao', 'calcular calculadora'];
   var SUGESTAO = { corte: 0.55, maximo: 3 };
 
+  /* Itens gerados de dados do site e o lote do Google. */
+  var GERADO = /^(glo|cct|cst|ccp|err|cof|prz|goo)-/;
+  /* Respostas escritas à mão têm a preferência: os itens gerados só entram quando a pergunta é idêntica
+     a uma pergunta deles ou quando as respostas à mão não respondem. */
   function criar(indice, opcoes) {
+    var tudo = criarMotor(indice, opcoes);
+    var aMao = (indice.itens || []).filter(function (it) { return !GERADO.test(it.id); });
+    if (aMao.length === (indice.itens || []).length) return tudo;
+    var copia = {}; Object.keys(indice).forEach(function (k) { copia[k] = indice[k]; }); copia.itens = aMao;
+    var base = criarMotor(copia, opcoes), motor = {};
+    Object.keys(tudo).forEach(function (k) { motor[k] = tudo[k]; });
+    motor.responder = function (q) {
+      var r = tudo.responder(q);
+      if (r.item && r.motivo === 'exata') return r;
+      var b = base.responder(q);
+      return b.item ? b : r;
+    };
+    return motor;
+  }
+
+  function criarMotor(indice, opcoes) {
     var cfg = {}; var k;
     for (k in CFG) cfg[k] = CFG[k];
     if (opcoes) for (k in opcoes) cfg[k] = opcoes[k];
@@ -198,12 +218,12 @@
       porId[x.it.id] = x.it;
       [x.it.pergunta].concat(x.it.variacoes || []).forEach(function (q) { exatas[chaveExata(q)] = x.it; });
     });
-    /* Os verbetes do glossário (id glo-) não entram nas estatísticas: o peso das palavras nas respostas
-       escritas à mão continua o mesmo quando o glossário cresce. As palavras deles entram no vocabulário. */
+    /* Os itens gerados e o lote do Google (ids glo-, cct-, cst-, ccp-, err-, cof-, prz-, goo-) não entram nas estatísticas: o peso das palavras nas respostas
+       escritas à mão continua o mesmo quando o banco cresce. As palavras deles entram no vocabulário. */
     var N = 0, tamMedio = 0, df = {}, vocab = {};
     itens.forEach(function (x) {
       Object.keys(x.chave).forEach(function (w) { vocab[w] = 1; });
-      if (/^glo-/.test(x.it.id)) return;
+      if (GERADO.test(x.it.id)) return;
       N++; tamMedio += x.tam; Object.keys(x.tf).forEach(function (w) { df[w] = (df[w] || 0) + 1; });
     });
     tamMedio = N ? tamMedio / N : 1;

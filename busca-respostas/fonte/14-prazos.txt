@@ -1,0 +1,991 @@
+# GERADO por ferramentas/gerar_perguntas_dados.py. Nao editar.
+
+id: prz-01
+pergunta: Qual o prazo: Início do ano informativo?
+variacoes: Quando é Início do ano informativo? | prazo Início do ano informativo | data Início do ano informativo | até quando Início do ano informativo | Início do ano informativo prazo
+palavras-chave: início do ano informativo; prazo
+siglas: 
+categoria: prazos
+tema: Início do ano informativo
+resposta-curta: 01/01/2026. Início do ano informativo: Apuração de IBS e CBS em 2026 e condições para a dispensa de recolhimento.
+base-legal: LC 214/2025, art. 348, §§ 1º a 4º. Ato Conjunto RFB/CGIBS 1/2025
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-02
+pergunta: Qual o prazo: Novo CNPJ em produção?
+variacoes: Quando é Novo CNPJ em produção? | prazo Novo CNPJ em produção | data Novo CNPJ em produção | até quando Novo CNPJ em produção | Novo CNPJ em produção prazo
+palavras-chave: novo cnpj em produção; prazo
+siglas: 
+categoria: prazos
+tema: Novo CNPJ em produção
+resposta-curta: 01/07/2026. Novo CNPJ em produção: Entrada em produção do CNPJ alfanumérico no schema da NF-e e da NFC-e.
+base-legal: NT NF-e/NFC-e 2026.004 v.1.01; NT Conjunta DFe 2025.001; Portal Nacional da NF-e
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-03
+pergunta: Qual o prazo: DF-e: 1ª etapa?
+variacoes: Quando é DF-e: 1ª etapa? | prazo DF-e: 1ª etapa | data DF-e: 1ª etapa | até quando DF-e: 1ª etapa | DF-e: 1ª etapa prazo
+palavras-chave: df-e: 1ª etapa; prazo
+siglas: 
+categoria: prazos
+tema: DF-e: 1ª etapa
+resposta-curta: 03/08/2026. DF-e: 1ª etapa: Obrigatoriedade dos DF-e com IBS e CBS: NF-e, NFC-e, CT-e, CT-e OS, MDF-e, GTV-e, NF3e, DC-e, NFS-e Via e BP-e comum.
+base-legal: Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, incisos I, II, IV, V, VI "c", VII, VIII, IX, XII e XIII; art. 112 do Decreto 12.955/2026 e da Res. CGIBS 6/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-04
+pergunta: Qual o prazo: Ajuste SINIEF 20?
+variacoes: Quando é Ajuste SINIEF 20? | prazo Ajuste SINIEF 20 | data Ajuste SINIEF 20 | até quando Ajuste SINIEF 20 | Ajuste SINIEF 20 prazo
+palavras-chave: ajuste sinief 20; prazo
+siglas: 
+categoria: prazos
+tema: Ajuste SINIEF 20
+resposta-curta: 03/08/2026. Ajuste SINIEF 20: Altera o Ajuste SINIEF nº 49/2025: destaque do ICMS quando cabível e identificação do destinatário da NF-e de saída original nos documentos de redução.
+base-legal: Ajuste SINIEF nº 20/2026; Ajuste SINIEF nº 49/2025; publicado no DOU em 09/07/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-05
+pergunta: Qual o prazo: Opções de 2027 abertas?
+variacoes: Quando é Opções de 2027 abertas? | prazo Opções de 2027 abertas | data Opções de 2027 abertas | até quando Opções de 2027 abertas | Opções de 2027 abertas prazo
+palavras-chave: opções de 2027 abertas; prazo
+siglas: 
+categoria: prazos
+tema: Opções de 2027 abertas
+resposta-curta: 01/09/2026. Opções de 2027 abertas: Abertura da janela excepcional para ingresso no Simples em 2027 e para opção pelo regime regular de IBS/CBS no primeiro semestre de 2027.
+base-legal: Res. CGSN nº 186/2026, alterada pela Res. CGSN nº 194/2026; LC 214/2025; LC 123/2006
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-06
+pergunta: Qual o prazo: DF-e: 2ª etapa?
+variacoes: Quando é DF-e: 2ª etapa? | prazo DF-e: 2ª etapa | data DF-e: 2ª etapa | até quando DF-e: 2ª etapa | DF-e: 2ª etapa prazo
+palavras-chave: df-e: 2ª etapa; prazo
+siglas: 
+categoria: prazos
+tema: DF-e: 2ª etapa
+resposta-curta: 01/10/2026. DF-e: 2ª etapa: NFS-e dos demais serviços do ISS, NFCom e DIR: início do cronograma de outubro.
+base-legal: Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, inciso III "d", inciso X, inciso XV e inciso XVII "a"
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-07
+pergunta: Qual o prazo: DeRE: eventos de tabela?
+variacoes: Quando é DeRE: eventos de tabela? | prazo DeRE: eventos de tabela | data DeRE: eventos de tabela | até quando DeRE: eventos de tabela | DeRE: eventos de tabela prazo
+palavras-chave: dere: eventos de tabela; prazo
+siglas: 
+categoria: prazos
+tema: DeRE: eventos de tabela
+resposta-curta: 01/10/2026. DeRE: eventos de tabela: DeRE: abertura da recepção dos eventos de tabela D-1001 e D-1011.
+base-legal: Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, XVII, a; esclarecimento CGIBS de 26/08/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-08
+pergunta: Qual o prazo: Opção pelo Simples?
+variacoes: Quando é Opção pelo Simples? | prazo Opção pelo Simples | data Opção pelo Simples | até quando Opção pelo Simples | Opção pelo Simples prazo
+palavras-chave: opção pelo simples; prazo
+siglas: 
+categoria: prazos
+tema: Opção pelo Simples
+resposta-curta: 15/10/2026. Opção pelo Simples: Prazo final para solicitar ingresso no Simples Nacional com efeitos a partir de 01/01/2027.
+base-legal: Res. CGSN nº 186/2026, art. 1º, com redação da Res. CGSN nº 194/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-09
+pergunta: Qual o prazo: Pendências do Simples?
+variacoes: Quando é Pendências do Simples? | prazo Pendências do Simples | data Pendências do Simples | até quando Pendências do Simples | Pendências do Simples prazo
+palavras-chave: pendências do simples; prazo
+siglas: 
+categoria: prazos
+tema: Pendências do Simples
+resposta-curta: 30/10/2026. Pendências do Simples: Prazo final para regularizar pendências impeditivas ao ingresso no Simples Nacional em caso de indeferimento.
+base-legal: Res. CGSN nº 186/2026, art. 1º, §1º, II, com redação da Res. CGSN nº 194/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-10
+pergunta: Qual o prazo: Fim da opção: 1º sem.?
+variacoes: Quando é Fim da opção: 1º sem.? | prazo Fim da opção: 1º sem. | data Fim da opção: 1º sem. | até quando Fim da opção: 1º sem. | Fim da opção: 1º sem. prazo
+palavras-chave: fim da opção: 1º sem.; prazo
+siglas: 
+categoria: prazos
+tema: Fim da opção: 1º sem.
+resposta-curta: 30/10/2026. Fim da opção: 1º sem.: Prazo final para optar pelo regime regular de IBS e CBS no primeiro semestre de 2027.
+base-legal: Res. CGSN nº 186/2026, art. 2º, com redação da Res. CGSN nº 194/2026; LC 214/2025, art. 41
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-11
+pergunta: Qual o prazo: Emissor da NFS-e?
+variacoes: Quando é Emissor da NFS-e? | prazo Emissor da NFS-e | data Emissor da NFS-e | até quando Emissor da NFS-e | Emissor da NFS-e prazo
+palavras-chave: emissor da nfs-e; prazo
+siglas: 
+categoria: prazos
+tema: Emissor da NFS-e
+resposta-curta: 01/11/2026. Emissor da NFS-e: Obrigatoriedade do Emissor Nacional da NFS-e para ME e EPP optantes do Simples Nacional.
+base-legal: Resolução CGSN nº 191, de 04/08/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-12
+pergunta: Qual o prazo: Cancelar: início?
+variacoes: Quando é Cancelar: início? | prazo Cancelar: início | data Cancelar: início | até quando Cancelar: início | Cancelar: início prazo
+palavras-chave: cancelar: início; prazo
+siglas: 
+categoria: prazos
+tema: Cancelar: início
+resposta-curta: 03/11/2026. Cancelar: início: Início da janela para cancelar as opções de ingresso no Simples e de IBS/CBS pelo regime regular para o primeiro semestre de 2027.
+base-legal: Res. CGSN nº 186/2026, arts. 1º e 2º, com redação da Res. CGSN nº 194/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-13
+pergunta: Qual o prazo: NF-e só IBS e CBS?
+variacoes: Quando é NF-e só IBS e CBS? | prazo NF-e só IBS e CBS | data NF-e só IBS e CBS | até quando NF-e só IBS e CBS | NF-e só IBS e CBS prazo
+palavras-chave: nf-e só ibs e cbs; prazo
+siglas: 
+categoria: prazos
+tema: NF-e só IBS e CBS
+resposta-curta: 16/11/2026. NF-e só IBS e CBS: Entrada em produção das regras de emissão de NF-e por contribuinte exclusivo do IBS e da CBS.
+base-legal: Nota Técnica NF-e 2026.007, versão 1.11 (cronograma de implantação); versão 1.00 aprovada pelo Ato Técnico Conjunto RFB/CGIBS nº 1/2026, art. 1º, I, "c"
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-14
+pergunta: Qual o prazo: NF-e: não contribuinte do ICMS?
+variacoes: Quando é NF-e: não contribuinte do ICMS? | prazo NF-e: não contribuinte do ICMS | data NF-e: não contribuinte do ICMS | até quando NF-e: não contribuinte do ICMS | NF-e: não contribuinte do ICMS prazo
+palavras-chave: nf-e: não contribuinte do icms; prazo
+siglas: 
+categoria: prazos
+tema: NF-e: não contribuinte do ICMS
+resposta-curta: 01/12/2026. NF-e: não contribuinte do ICMS: Obrigatoriedade da NF-e com IBS e CBS para o sujeito passivo não contribuinte do ICMS.
+base-legal: Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, § 4º, não alterado pelo Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-15
+pergunta: Qual o prazo: DeRE: 1ª entrega?
+variacoes: Quando é DeRE: 1ª entrega? | prazo DeRE: 1ª entrega | data DeRE: 1ª entrega | até quando DeRE: 1ª entrega | DeRE: 1ª entrega prazo
+palavras-chave: dere: 1ª entrega; prazo
+siglas: 
+categoria: prazos
+tema: DeRE: 1ª entrega
+resposta-curta: 15/12/2026. DeRE: 1ª entrega: DeRE: primeira entrega mensal, referente a novembro de 2026.
+base-legal: Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, inciso XVII, alínea "b", e § 5º, com a redação do Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-16
+pergunta: Qual o prazo: Opção das cooperativas?
+variacoes: Quando é Opção das cooperativas? | prazo Opção das cooperativas | data Opção das cooperativas | até quando Opção das cooperativas | Opção das cooperativas prazo
+palavras-chave: opção das cooperativas; prazo
+siglas: 
+categoria: prazos
+tema: Opção das cooperativas
+resposta-curta: 15/12/2026. Opção das cooperativas: Prazo final para opção pelo regime específico de IBS/CBS e envio da relação de associados pelas sociedades cooperativas, com efeitos em 2027.
+base-legal: LC 214/2025, art. 271, § 3º; Decreto nº 12.955/2026, art. 393, § 1º; Res. CGIBS nº 6/2026, art. 393, § 1º; nota conjunta RFB e CGIBS de 03/12/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-17
+pergunta: Qual o prazo: Cancelar: fim?
+variacoes: Quando é Cancelar: fim? | prazo Cancelar: fim | data Cancelar: fim | até quando Cancelar: fim | Cancelar: fim prazo
+palavras-chave: cancelar: fim; prazo
+siglas: 
+categoria: prazos
+tema: Cancelar: fim
+resposta-curta: 20/12/2026. Cancelar: fim: Prazo final para cancelar as opções de ingresso no Simples e de IBS/CBS pelo regime regular para o primeiro semestre de 2027.
+base-legal: Res. CGSN nº 186/2026, arts. 1º e 2º, com redação da Res. CGSN nº 194/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-18
+pergunta: Qual o prazo: Retificação no PNCT?
+variacoes: Quando é Retificação no PNCT? | prazo Retificação no PNCT | data Retificação no PNCT | até quando Retificação no PNCT | Retificação no PNCT prazo
+palavras-chave: retificação no pnct; prazo
+siglas: 
+categoria: prazos
+tema: Retificação no PNCT
+resposta-curta: 31/12/2026. Retificação no PNCT: Retificação das inconsistências comunicadas pela administração tributária.
+base-legal: Ato Conjunto RFB/CGIBS 5/2026, art. 2º, § 1º, III
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-19
+pergunta: Qual o prazo: Tolerância na NFS-e?
+variacoes: Quando é Tolerância na NFS-e? | prazo Tolerância na NFS-e | data Tolerância na NFS-e | até quando Tolerância na NFS-e | Tolerância na NFS-e prazo
+palavras-chave: tolerância na nfs-e; prazo
+siglas: 
+categoria: prazos
+tema: Tolerância na NFS-e
+resposta-curta: 31/12/2026. Tolerância na NFS-e: NFS-e nacional: fim do período de não rejeição pela ausência dos campos IBS/CBS.
+base-legal: Orientação SE/CGNFS-e de 07/08/2026, item 3; Ato Conjunto RFB/CGIBS nº 4/2026, art. 1º, III
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-20
+pergunta: Qual o prazo: Imóveis: parcelamento do solo?
+variacoes: Quando é Imóveis: parcelamento do solo? | prazo Imóveis: parcelamento do solo | data Imóveis: parcelamento do solo | até quando Imóveis: parcelamento do solo | Imóveis: parcelamento do solo prazo
+palavras-chave: imóveis: parcelamento do solo; prazo
+siglas: 
+categoria: prazos
+tema: Imóveis: parcelamento do solo
+resposta-curta: 31/12/2026. Imóveis: parcelamento do solo: Parcelamento do solo com obras em 31/12/2026 entra na regra dos imóveis em construção.
+base-legal: Decreto nº 12.955/2026, art. 375, §§ 4º-A, 11 e 12, e art. 375-A, com a redação do Decreto nº 13.194/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-21
+pergunta: Qual o prazo: Estoque de abertura?
+variacoes: Quando é Estoque de abertura? | prazo Estoque de abertura | data Estoque de abertura | até quando Estoque de abertura | Estoque de abertura prazo
+palavras-chave: estoque de abertura; prazo
+siglas: 
+categoria: prazos
+tema: Estoque de abertura
+resposta-curta: 31/12/2026. Estoque de abertura: Estoque de abertura: inventário em 31/12/2026 para o crédito presumido da CBS.
+base-legal: Decreto nº 12.955/2026, art. 606, caput e §§ 1º a 4º, com a redação do Decreto nº 13.194/2026 nos §§ 3º e 4º
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-22
+pergunta: Qual o prazo: DF-e: etapa de janeiro?
+variacoes: Quando é DF-e: etapa de janeiro? | prazo DF-e: etapa de janeiro | data DF-e: etapa de janeiro | até quando DF-e: etapa de janeiro | DF-e: etapa de janeiro prazo
+palavras-chave: df-e: etapa de janeiro; prazo
+siglas: 
+categoria: prazos
+tema: DF-e: etapa de janeiro
+resposta-curta: 01/01/2027. DF-e: etapa de janeiro: Obrigatoriedade dos DF-e com IBS e CBS: Duimp, eventos transacionais da DeRE e tributação monofásica.
+base-legal: Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, inciso XIV, inciso XVII alínea "d", e §§ 1º, I, 2º e 3º, com a redação dos Atos Conjuntos RFB/CGIBS nº 7/2026 e nº 27/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-23
+pergunta: Qual o prazo: NFS-e: demais serviços?
+variacoes: Quando é NFS-e: demais serviços? | prazo NFS-e: demais serviços | data NFS-e: demais serviços | até quando NFS-e: demais serviços | NFS-e: demais serviços prazo
+palavras-chave: nfs-e: demais serviços; prazo
+siglas: 
+categoria: prazos
+tema: NFS-e: demais serviços
+resposta-curta: 01/01/2027. NFS-e: demais serviços: Obrigatoriedade da NFS-e com IBS e CBS: demais fornecimentos de serviços.
+base-legal: Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, inciso III, alínea "h", e § 1º, com a redação dos Atos Conjuntos RFB/CGIBS nº 7/2026 e nº 27/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-24
+pergunta: Qual o prazo: NFGas e NFAg?
+variacoes: Quando é NFGas e NFAg? | prazo NFGas e NFAg | data NFGas e NFAg | até quando NFGas e NFAg | NFGas e NFAg prazo
+palavras-chave: nfgas e nfag; prazo
+siglas: 
+categoria: prazos
+tema: NFGas e NFAg
+resposta-curta: 01/01/2027. NFGas e NFAg: Obrigatoriedade da NFGas (modelo 76) e da NFAg (modelo 75) com IBS e CBS.
+base-legal: Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, incisos XI e XVI, com a redação do Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-25
+pergunta: Qual o prazo: Ajuste SINIEF 27?
+variacoes: Quando é Ajuste SINIEF 27? | prazo Ajuste SINIEF 27 | data Ajuste SINIEF 27 | até quando Ajuste SINIEF 27 | Ajuste SINIEF 27 prazo
+palavras-chave: ajuste sinief 27; prazo
+siglas: 
+categoria: prazos
+tema: Ajuste SINIEF 27
+resposta-curta: 01/01/2027. Ajuste SINIEF 27: Início da obrigatoriedade dos procedimentos previstos no Ajuste SINIEF nº 49/2025.
+base-legal: Ajuste SINIEF nº 27, de 12/08/2026; Ajuste SINIEF nº 49/2025, cláusula quinta-A
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-26
+pergunta: Qual o prazo: CNPJ da pessoa física?
+variacoes: Quando é CNPJ da pessoa física? | prazo CNPJ da pessoa física | data CNPJ da pessoa física | até quando CNPJ da pessoa física | CNPJ da pessoa física prazo
+palavras-chave: cnpj da pessoa física; prazo
+siglas: 
+categoria: prazos
+tema: CNPJ da pessoa física
+resposta-curta: 01/01/2027. CNPJ da pessoa física: Início da inscrição obrigatória para as pessoas físicas abrangidas pela legislação.
+base-legal: Ato Conjunto 8/2026, art. 2º. Comunicado de 23/12/2026. Receita Federal
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-27
+pergunta: Qual o prazo: ZFM e ALC: importação?
+variacoes: Quando é ZFM e ALC: importação? | prazo ZFM e ALC: importação | data ZFM e ALC: importação | até quando ZFM e ALC: importação | ZFM e ALC: importação prazo
+palavras-chave: zfm e alc: importação; prazo
+siglas: 
+categoria: prazos
+tema: ZFM e ALC: importação
+resposta-curta: 01/01/2027. ZFM e ALC: importação: Efeitos das novas regras de importação com suspensão da CBS na ZFM e nas ALC.
+base-legal: Decreto nº 12.955/2026, arts. 528 e 536, com a redação do Decreto nº 13.194/2026; Decreto nº 13.194/2026, art. 3º, I
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-28
+pergunta: Qual o prazo: DeRE de dezembro?
+variacoes: Quando é DeRE de dezembro? | prazo DeRE de dezembro | data DeRE de dezembro | até quando DeRE de dezembro | DeRE de dezembro prazo
+palavras-chave: dere de dezembro; prazo
+siglas: 
+categoria: prazos
+tema: DeRE de dezembro
+resposta-curta: 15/01/2027. DeRE de dezembro: DeRE: entrega mensal referente a dezembro de 2026.
+base-legal: Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, XVII, e § 5º, com a redação do Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-29
+pergunta: Qual o prazo: DeRE: D-1121 e D-2102?
+variacoes: Quando é DeRE: D-1121 e D-2102? | prazo DeRE: D-1121 e D-2102 | data DeRE: D-1121 e D-2102 | até quando DeRE: D-1121 e D-2102 | DeRE: D-1121 e D-2102 prazo
+palavras-chave: dere: d-1121 e d-2102; prazo
+siglas: 
+categoria: prazos
+tema: DeRE: D-1121 e D-2102
+resposta-curta: 15/02/2027. DeRE: D-1121 e D-2102: DeRE: primeira entrega dos eventos D-1121 e D-2102, referente a janeiro de 2027.
+base-legal: Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, inciso XVII, alínea "c", e § 5º, II, com a redação do Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-30
+pergunta: Qual o prazo: NFS-e: plataformas digitais?
+variacoes: Quando é NFS-e: plataformas digitais? | prazo NFS-e: plataformas digitais | data NFS-e: plataformas digitais | até quando NFS-e: plataformas digitais | NFS-e: plataformas digitais prazo
+palavras-chave: nfs-e: plataformas digitais; prazo
+siglas: 
+categoria: prazos
+tema: NFS-e: plataformas digitais
+resposta-curta: 01/03/2027. NFS-e: plataformas digitais: Obrigatoriedade da NFS-e com IBS e CBS: plataformas digitais e subitens 1.03, 1.05, 1.09 e 16.01.
+base-legal: Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, inciso III, alíneas "a" a "c", com a redação do Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-31
+pergunta: Qual o prazo: NFS-e: locações e condomínios?
+variacoes: Quando é NFS-e: locações e condomínios? | prazo NFS-e: locações e condomínios | data NFS-e: locações e condomínios | até quando NFS-e: locações e condomínios | NFS-e: locações e condomínios prazo
+palavras-chave: nfs-e: locações e condomínios; prazo
+siglas: 
+categoria: prazos
+tema: NFS-e: locações e condomínios
+resposta-curta: 01/03/2027. NFS-e: locações e condomínios: Obrigatoriedade da NFS-e com IBS e CBS: bens imateriais, condomínio edilício e locações.
+base-legal: Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, inciso III, alíneas "e" a "g", com a redação do Ato Conjunto RFB/CGIBS nº 27/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-32
+pergunta: Qual o prazo: BP-e: semiurbano e aéreo?
+variacoes: Quando é BP-e: semiurbano e aéreo? | prazo BP-e: semiurbano e aéreo | data BP-e: semiurbano e aéreo | até quando BP-e: semiurbano e aéreo | BP-e: semiurbano e aéreo prazo
+palavras-chave: bp-e: semiurbano e aéreo; prazo
+siglas: 
+categoria: prazos
+tema: BP-e: semiurbano e aéreo
+resposta-curta: 01/03/2027. BP-e: semiurbano e aéreo: Obrigatoriedade do BP-e (modelo 63) com IBS e CBS no transporte semiurbano, metropolitano e aéreo de passageiros.
+base-legal: Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, inciso VI, alíneas "a" e "b", com a redação do Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-33
+pergunta: Qual o prazo: NF-e ABI?
+variacoes: Quando é NF-e ABI? | prazo NF-e ABI | data NF-e ABI | até quando NF-e ABI | NF-e ABI prazo
+palavras-chave: nf-e abi; prazo
+siglas: 
+categoria: prazos
+tema: NF-e ABI
+resposta-curta: 01/03/2027. NF-e ABI: Obrigatoriedade da NF-e ABI (modelo 77) com IBS e CBS.
+base-legal: Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, inciso XVIII, com a redação do Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-34
+pergunta: Qual o prazo: Simples: DF-e?
+variacoes: Quando é Simples: DF-e? | prazo Simples: DF-e | data Simples: DF-e | até quando Simples: DF-e | Simples: DF-e prazo
+palavras-chave: simples: df-e; prazo
+siglas: 
+categoria: prazos
+tema: Simples: DF-e
+resposta-curta: 01/03/2027. Simples: DF-e: Obrigatoriedade dos DF-e com IBS e CBS para optantes pelo Simples Nacional fora do regime regular.
+base-legal: Ato Conjunto RFB/CGIBS nº 4, de 30/07/2026, art. 1º, § 1º, com a redação do Ato Conjunto RFB/CGIBS nº 27/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-35
+pergunta: Qual o prazo: Abre opção: 2º sem.?
+variacoes: Quando é Abre opção: 2º sem.? | prazo Abre opção: 2º sem. | data Abre opção: 2º sem. | até quando Abre opção: 2º sem. | Abre opção: 2º sem. prazo
+palavras-chave: abre opção: 2º sem.; prazo
+siglas: 
+categoria: prazos
+tema: Abre opção: 2º sem.
+resposta-curta: 01/03/2027. Abre opção: 2º sem.: Abertura da janela de opção pelo recolhimento regular de IBS/CBS para o segundo semestre de 2027.
+base-legal: Res. CGSN nº 190/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-36
+pergunta: Qual o prazo: Fim do PIS e da Cofins?
+variacoes: Quando é Fim do PIS e da Cofins? | prazo Fim do PIS e da Cofins | data Fim do PIS e da Cofins | até quando Fim do PIS e da Cofins | Fim do PIS e da Cofins prazo
+palavras-chave: fim do pis e da cofins; prazo
+siglas: 
+categoria: prazos
+tema: Fim do PIS e da Cofins
+resposta-curta: 01/03/2027. Fim do PIS e da Cofins: Fim da cobrança regular de PIS/Pasep, Cofins e IOF sobre seguros.
+base-legal: ADCT, art. 126. EC 143/2026. ADIs 8053 e 8071. NT EFD-Contribuições 013/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-37
+pergunta: Qual o prazo: CBS e novas alíquotas do IBS?
+variacoes: Quando é CBS e novas alíquotas do IBS? | prazo CBS e novas alíquotas do IBS | data CBS e novas alíquotas do IBS | até quando CBS e novas alíquotas do IBS | CBS e novas alíquotas do IBS prazo
+palavras-chave: cbs e novas alíquotas do ibs; prazo
+siglas: 
+categoria: prazos
+tema: CBS e novas alíquotas do IBS
+resposta-curta: 01/03/2027. CBS e novas alíquotas do IBS: Início da cobrança da CBS, em substituição ao PIS e à Cofins.
+base-legal: ADCT, arts. 126 e 127. LC 214, art. 347. Resolução do Senado 61/2026. ADIs 8053 e 8071
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-38
+pergunta: Qual o prazo: Implementação do IS?
+variacoes: Quando é Implementação do IS? | prazo Implementação do IS | data Implementação do IS | até quando Implementação do IS | Implementação do IS prazo
+palavras-chave: implementação do is; prazo
+siglas: 
+categoria: prazos
+tema: Implementação do IS
+resposta-curta: 01/03/2027. Implementação do IS: Início da cobrança do Imposto Seletivo.
+base-legal: CF, art. 153, § 6º, III e IV. ADCT, art. 126-A, I. LC 214, art. 430. Lei 15.588, art. 40, III. ADIs 8053 e 8071
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-39
+pergunta: Qual o prazo: IPI e exceções?
+variacoes: Quando é IPI e exceções? | prazo IPI e exceções | data IPI e exceções | até quando IPI e exceções | IPI e exceções prazo
+palavras-chave: ipi e exceções; prazo
+siglas: 
+categoria: prazos
+tema: IPI e exceções
+resposta-curta: 01/03/2027. IPI e exceções: Alíquotas do IPI reduzidas a zero, exceto para produtos com industrialização incentivada na Zona Franca de Manaus e bens abrangidos pelo Imposto Seletivo.
+base-legal: ADCT, arts. 126, III, e 126-A, II, na redação da EC 143/2026. ADIs 8053 e 8071
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-40
+pergunta: Qual o prazo: Fim da opção: 2º sem.?
+variacoes: Quando é Fim da opção: 2º sem.? | prazo Fim da opção: 2º sem. | data Fim da opção: 2º sem. | até quando Fim da opção: 2º sem. | Fim da opção: 2º sem. prazo
+palavras-chave: fim da opção: 2º sem.; prazo
+siglas: 
+categoria: prazos
+tema: Fim da opção: 2º sem.
+resposta-curta: 31/03/2027. Fim da opção: 2º sem.: Encerramento da janela para opção pelo regime regular de IBS/CBS no segundo semestre de 2027.
+base-legal: Res. CGSN nº 190/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-41
+pergunta: Qual o prazo: CBS mar/2027: saldo estimado?
+variacoes: Quando é CBS mar/2027: saldo estimado? | prazo CBS mar/2027: saldo estimado | data CBS mar/2027: saldo estimado | até quando CBS mar/2027: saldo estimado | CBS mar/2027: saldo estimado prazo
+palavras-chave: cbs mar/2027: saldo estimado; prazo
+siglas: 
+categoria: prazos
+tema: CBS mar/2027: saldo estimado
+resposta-curta: 30/04/2027. CBS mar/2027: saldo estimado: CBS de março de 2027: recolhimento do saldo estimado, ou do saldo integral com dispensa do estimado.
+base-legal: Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, arts. 4º, 6º e 7º
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-42
+pergunta: Qual o prazo: IBS de março?
+variacoes: Quando é IBS de março? | prazo IBS de março | data IBS de março | até quando IBS de março | IBS de março prazo
+palavras-chave: ibs de março; prazo
+siglas: 
+categoria: prazos
+tema: IBS de março
+resposta-curta: 30/04/2027. IBS de março: Vencimento do saldo a recolher do IBS de março.
+base-legal: Ato Conjunto RFB/CGIBS nº 15/2026, arts. 2º e 7º
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-43
+pergunta: Qual o prazo: CBS mar/2027: saldo a recolher?
+variacoes: Quando é CBS mar/2027: saldo a recolher? | prazo CBS mar/2027: saldo a recolher | data CBS mar/2027: saldo a recolher | até quando CBS mar/2027: saldo a recolher | CBS mar/2027: saldo a recolher prazo
+palavras-chave: cbs mar/2027: saldo a recolher; prazo
+siglas: 
+categoria: prazos
+tema: CBS mar/2027: saldo a recolher
+resposta-curta: 31/05/2027. CBS mar/2027: saldo a recolher: CBS de março de 2027: vencimento do saldo a recolher.
+base-legal: Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, art. 3º, I
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-44
+pergunta: Qual o prazo: Cancelar: 2º sem.?
+variacoes: Quando é Cancelar: 2º sem.? | prazo Cancelar: 2º sem. | data Cancelar: 2º sem. | até quando Cancelar: 2º sem. | Cancelar: 2º sem. prazo
+palavras-chave: cancelar: 2º sem.; prazo
+siglas: 
+categoria: prazos
+tema: Cancelar: 2º sem.
+resposta-curta: 31/05/2027. Cancelar: 2º sem.: Prazo final para cancelar a opção pelo regime regular de IBS/CBS para o segundo semestre de 2027.
+base-legal: Res. CGSN nº 190/2026
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-45
+pergunta: Qual o prazo: CBS e IBS abr/2027: saldo estimado?
+variacoes: Quando é CBS e IBS abr/2027: saldo estimado? | prazo CBS e IBS abr/2027: saldo estimado | data CBS e IBS abr/2027: saldo estimado | até quando CBS e IBS abr/2027: saldo estimado | CBS e IBS abr/2027: saldo estimado prazo
+palavras-chave: cbs e ibs abr/2027: saldo estimado; prazo
+siglas: 
+categoria: prazos
+tema: CBS e IBS abr/2027: saldo estimado
+resposta-curta: 31/05/2027. CBS e IBS abr/2027: saldo estimado: CBS e IBS de abril de 2027: recolhimento do saldo estimado, ou do saldo integral com dispensa do estimado.
+base-legal: Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, arts. 4º e 6º
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-46
+pergunta: Qual o prazo: Drawback: fim da dispensa?
+variacoes: Quando é Drawback: fim da dispensa? | prazo Drawback: fim da dispensa | data Drawback: fim da dispensa | até quando Drawback: fim da dispensa | Drawback: fim da dispensa prazo
+palavras-chave: drawback: fim da dispensa; prazo
+siglas: 
+categoria: prazos
+tema: Drawback: fim da dispensa
+resposta-curta: 30/06/2027. Drawback: fim da dispensa: Drawback suspensão: fim da dispensa de habilitação para a suspensão da CBS e do IBS.
+base-legal: Ato Conjunto RFB/CGIBS nº 17, de 15/12/2026, arts. 2º e 3º
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-47
+pergunta: Qual o prazo: CBS e IBS abr/2027: saldo a recolher?
+variacoes: Quando é CBS e IBS abr/2027: saldo a recolher? | prazo CBS e IBS abr/2027: saldo a recolher | data CBS e IBS abr/2027: saldo a recolher | até quando CBS e IBS abr/2027: saldo a recolher | CBS e IBS abr/2027: saldo a recolher prazo
+palavras-chave: cbs e ibs abr/2027: saldo a recolher; prazo
+siglas: 
+categoria: prazos
+tema: CBS e IBS abr/2027: saldo a recolher
+resposta-curta: 30/06/2027. CBS e IBS abr/2027: saldo a recolher: CBS e IBS de abril de 2027: vencimento do saldo a recolher.
+base-legal: Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, arts. 3º e 6º
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-48
+pergunta: Qual o prazo: CBS e IBS mai/2027: saldo estimado?
+variacoes: Quando é CBS e IBS mai/2027: saldo estimado? | prazo CBS e IBS mai/2027: saldo estimado | data CBS e IBS mai/2027: saldo estimado | até quando CBS e IBS mai/2027: saldo estimado | CBS e IBS mai/2027: saldo estimado prazo
+palavras-chave: cbs e ibs mai/2027: saldo estimado; prazo
+siglas: 
+categoria: prazos
+tema: CBS e IBS mai/2027: saldo estimado
+resposta-curta: 30/06/2027. CBS e IBS mai/2027: saldo estimado: CBS e IBS de maio de 2027: recolhimento do saldo estimado, ou do saldo integral com dispensa do estimado.
+base-legal: Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, arts. 4º e 6º
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-49
+pergunta: Qual o prazo: CBS e IBS mai/2027: saldo a recolher?
+variacoes: Quando é CBS e IBS mai/2027: saldo a recolher? | prazo CBS e IBS mai/2027: saldo a recolher | data CBS e IBS mai/2027: saldo a recolher | até quando CBS e IBS mai/2027: saldo a recolher | CBS e IBS mai/2027: saldo a recolher prazo
+palavras-chave: cbs e ibs mai/2027: saldo a recolher; prazo
+siglas: 
+categoria: prazos
+tema: CBS e IBS mai/2027: saldo a recolher
+resposta-curta: 30/07/2027. CBS e IBS mai/2027: saldo a recolher: CBS e IBS de maio de 2027: vencimento do saldo a recolher.
+base-legal: Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, arts. 3º e 6º
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-50
+pergunta: Qual o prazo: CBS e IBS jun/2027: saldo estimado?
+variacoes: Quando é CBS e IBS jun/2027: saldo estimado? | prazo CBS e IBS jun/2027: saldo estimado | data CBS e IBS jun/2027: saldo estimado | até quando CBS e IBS jun/2027: saldo estimado | CBS e IBS jun/2027: saldo estimado prazo
+palavras-chave: cbs e ibs jun/2027: saldo estimado; prazo
+siglas: 
+categoria: prazos
+tema: CBS e IBS jun/2027: saldo estimado
+resposta-curta: 30/07/2027. CBS e IBS jun/2027: saldo estimado: CBS e IBS de junho de 2027: recolhimento do saldo estimado, ou do saldo integral com dispensa do estimado.
+base-legal: Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, arts. 4º e 6º
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-51
+pergunta: Qual o prazo: CBS e IBS jun/2027: saldo?
+variacoes: Quando é CBS e IBS jun/2027: saldo? | prazo CBS e IBS jun/2027: saldo | data CBS e IBS jun/2027: saldo | até quando CBS e IBS jun/2027: saldo | CBS e IBS jun/2027: saldo prazo
+palavras-chave: cbs e ibs jun/2027: saldo; prazo
+siglas: 
+categoria: prazos
+tema: CBS e IBS jun/2027: saldo
+resposta-curta: 13/08/2027. CBS e IBS jun/2027: saldo: Apuração de junho de 2027: vencimento do saldo a recolher da CBS e do IBS.
+base-legal: Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, arts. 3º, II, e 6º
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-52
+pergunta: Qual o prazo: CBS e IBS jul/2027: saldo estimado?
+variacoes: Quando é CBS e IBS jul/2027: saldo estimado? | prazo CBS e IBS jul/2027: saldo estimado | data CBS e IBS jul/2027: saldo estimado | até quando CBS e IBS jul/2027: saldo estimado | CBS e IBS jul/2027: saldo estimado prazo
+palavras-chave: cbs e ibs jul/2027: saldo estimado; prazo
+siglas: 
+categoria: prazos
+tema: CBS e IBS jul/2027: saldo estimado
+resposta-curta: 31/08/2027. CBS e IBS jul/2027: saldo estimado: CBS e IBS de julho de 2027: recolhimento do saldo estimado, ou do saldo integral com dispensa do estimado.
+base-legal: Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, arts. 4º e 6º
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-53
+pergunta: Qual o prazo: CBS e IBS jul/2027: saldo a recolher?
+variacoes: Quando é CBS e IBS jul/2027: saldo a recolher? | prazo CBS e IBS jul/2027: saldo a recolher | data CBS e IBS jul/2027: saldo a recolher | até quando CBS e IBS jul/2027: saldo a recolher | CBS e IBS jul/2027: saldo a recolher prazo
+palavras-chave: cbs e ibs jul/2027: saldo a recolher; prazo
+siglas: 
+categoria: prazos
+tema: CBS e IBS jul/2027: saldo a recolher
+resposta-curta: 15/09/2027. CBS e IBS jul/2027: saldo a recolher: CBS e IBS de julho de 2027: vencimento do saldo a recolher.
+base-legal: Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, arts. 3º e 6º
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-54
+pergunta: Qual o prazo: CBS e IBS ago/2027: saldo estimado?
+variacoes: Quando é CBS e IBS ago/2027: saldo estimado? | prazo CBS e IBS ago/2027: saldo estimado | data CBS e IBS ago/2027: saldo estimado | até quando CBS e IBS ago/2027: saldo estimado | CBS e IBS ago/2027: saldo estimado prazo
+palavras-chave: cbs e ibs ago/2027: saldo estimado; prazo
+siglas: 
+categoria: prazos
+tema: CBS e IBS ago/2027: saldo estimado
+resposta-curta: 30/09/2027. CBS e IBS ago/2027: saldo estimado: CBS e IBS de agosto de 2027: recolhimento do saldo estimado, ou do saldo integral com dispensa do estimado.
+base-legal: Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, arts. 4º e 6º
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-55
+pergunta: Qual o prazo: CBS e IBS ago/2027: saldo a recolher?
+variacoes: Quando é CBS e IBS ago/2027: saldo a recolher? | prazo CBS e IBS ago/2027: saldo a recolher | data CBS e IBS ago/2027: saldo a recolher | até quando CBS e IBS ago/2027: saldo a recolher | CBS e IBS ago/2027: saldo a recolher prazo
+palavras-chave: cbs e ibs ago/2027: saldo a recolher; prazo
+siglas: 
+categoria: prazos
+tema: CBS e IBS ago/2027: saldo a recolher
+resposta-curta: 15/10/2027. CBS e IBS ago/2027: saldo a recolher: CBS e IBS de agosto de 2027: vencimento do saldo a recolher.
+base-legal: Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, arts. 3º e 6º
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-56
+pergunta: Qual o prazo: CBS e IBS set/2027: saldo estimado?
+variacoes: Quando é CBS e IBS set/2027: saldo estimado? | prazo CBS e IBS set/2027: saldo estimado | data CBS e IBS set/2027: saldo estimado | até quando CBS e IBS set/2027: saldo estimado | CBS e IBS set/2027: saldo estimado prazo
+palavras-chave: cbs e ibs set/2027: saldo estimado; prazo
+siglas: 
+categoria: prazos
+tema: CBS e IBS set/2027: saldo estimado
+resposta-curta: 29/10/2027. CBS e IBS set/2027: saldo estimado: CBS e IBS de setembro de 2027: recolhimento do saldo estimado, ou do saldo integral com dispensa do estimado.
+base-legal: Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, arts. 4º e 6º
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-57
+pergunta: Qual o prazo: CBS e IBS set/2027: saldo a recolher?
+variacoes: Quando é CBS e IBS set/2027: saldo a recolher? | prazo CBS e IBS set/2027: saldo a recolher | data CBS e IBS set/2027: saldo a recolher | até quando CBS e IBS set/2027: saldo a recolher | CBS e IBS set/2027: saldo a recolher prazo
+palavras-chave: cbs e ibs set/2027: saldo a recolher; prazo
+siglas: 
+categoria: prazos
+tema: CBS e IBS set/2027: saldo a recolher
+resposta-curta: 12/11/2027. CBS e IBS set/2027: saldo a recolher: CBS e IBS de setembro de 2027: vencimento do saldo a recolher.
+base-legal: Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, arts. 3º e 6º
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-58
+pergunta: Qual o prazo: CBS e IBS out/2027: saldo estimado?
+variacoes: Quando é CBS e IBS out/2027: saldo estimado? | prazo CBS e IBS out/2027: saldo estimado | data CBS e IBS out/2027: saldo estimado | até quando CBS e IBS out/2027: saldo estimado | CBS e IBS out/2027: saldo estimado prazo
+palavras-chave: cbs e ibs out/2027: saldo estimado; prazo
+siglas: 
+categoria: prazos
+tema: CBS e IBS out/2027: saldo estimado
+resposta-curta: 30/11/2027. CBS e IBS out/2027: saldo estimado: CBS e IBS de outubro de 2027: recolhimento do saldo estimado, ou do saldo integral com dispensa do estimado.
+base-legal: Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, arts. 4º e 6º
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-59
+pergunta: Qual o prazo: CBS e IBS out/2027: saldo a recolher?
+variacoes: Quando é CBS e IBS out/2027: saldo a recolher? | prazo CBS e IBS out/2027: saldo a recolher | data CBS e IBS out/2027: saldo a recolher | até quando CBS e IBS out/2027: saldo a recolher | CBS e IBS out/2027: saldo a recolher prazo
+palavras-chave: cbs e ibs out/2027: saldo a recolher; prazo
+siglas: 
+categoria: prazos
+tema: CBS e IBS out/2027: saldo a recolher
+resposta-curta: 15/12/2027. CBS e IBS out/2027: saldo a recolher: CBS e IBS de outubro de 2027: vencimento do saldo a recolher.
+base-legal: Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, arts. 3º e 6º
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-60
+pergunta: Qual o prazo: Automotivo: veículos elétricos?
+variacoes: Quando é Automotivo: veículos elétricos? | prazo Automotivo: veículos elétricos | data Automotivo: veículos elétricos | até quando Automotivo: veículos elétricos | Automotivo: veículos elétricos prazo
+palavras-chave: automotivo: veículos elétricos; prazo
+siglas: 
+categoria: prazos
+tema: Automotivo: veículos elétricos
+resposta-curta: 01/01/2028. Automotivo: veículos elétricos: Regime automotivo: início da produção de veículos elétricos ou das peças correspondentes.
+base-legal: Decreto nº 12.955/2026, art. 518, §§ 2º e 2º-A, com a redação do Decreto nº 13.194/2026; LC 214/2025, art. 309, § 2º
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-61
+pergunta: Qual o prazo: Fim da dispensa de CNPJ?
+variacoes: Quando é Fim da dispensa de CNPJ? | prazo Fim da dispensa de CNPJ | data Fim da dispensa de CNPJ | até quando Fim da dispensa de CNPJ | Fim da dispensa de CNPJ prazo
+palavras-chave: fim da dispensa de cnpj; prazo
+siglas: 
+categoria: prazos
+tema: Fim da dispensa de CNPJ
+resposta-curta: 31/12/2028. Fim da dispensa de CNPJ: Fim da dispensa temporária de inscrição no CNPJ para o produtor rural pessoa física e o transportador autônomo de carga não contribuintes do IBS e da CBS.
+base-legal: Ato Conjunto RFB/CGIBS nº 8, de 13/11/2026, art. 2º; Decreto nº 12.955/2026, art. 105, § 3º, VI, alíneas "c" e "d"
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-62
+pergunta: Qual o prazo: FCBF: habilitação?
+variacoes: Quando é FCBF: habilitação? | prazo FCBF: habilitação | data FCBF: habilitação | até quando FCBF: habilitação | FCBF: habilitação prazo
+palavras-chave: fcbf: habilitação; prazo
+siglas: 
+categoria: prazos
+tema: FCBF: habilitação
+resposta-curta: 31/12/2028. FCBF: habilitação: Último dia da janela para requerer habilitação à compensação de benefícios onerosos do ICMS.
+base-legal: LC 214/2025, art. 388, parágrafo único; Portaria RFB 635/2025
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-63
+pergunta: Qual o prazo: Redução do ICMS e do ISS?
+variacoes: Quando é Redução do ICMS e do ISS? | prazo Redução do ICMS e do ISS | data Redução do ICMS e do ISS | até quando Redução do ICMS e do ISS | Redução do ICMS e do ISS prazo
+palavras-chave: redução do icms e do iss; prazo
+siglas: 
+categoria: prazos
+tema: Redução do ICMS e do ISS
+resposta-curta: 01/01/2029. Redução do ICMS e do ISS: Primeira redução das alíquotas do ICMS e do ISS.
+base-legal: ADCT, arts. 128 a 130
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-64
+pergunta: Qual o prazo: ICMS do ativo permanente?
+variacoes: Quando é ICMS do ativo permanente? | prazo ICMS do ativo permanente | data ICMS do ativo permanente | até quando ICMS do ativo permanente | ICMS do ativo permanente prazo
+palavras-chave: icms do ativo permanente; prazo
+siglas: 
+categoria: prazos
+tema: ICMS do ativo permanente
+resposta-curta: 01/01/2029. ICMS do ativo permanente: Entradas de bens sujeitas à regra especial de homologação do saldo credor de ICMS.
+base-legal: LC 227/2026, arts. 134, § 1º, 136 e 137
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-65
+pergunta: Qual o prazo: Fim do ICMS?
+variacoes: Quando é Fim do ICMS? | prazo Fim do ICMS | data Fim do ICMS | até quando Fim do ICMS | Fim do ICMS prazo
+palavras-chave: fim do icms; prazo
+siglas: 
+categoria: prazos
+tema: Fim do ICMS
+resposta-curta: 01/01/2033. Fim do ICMS: Extinção total do ICMS, IBS absorve integralmente a competência estadual sobre o consumo.
+base-legal: EC 132/2023; ADCT art. 129; LC 214/2025
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: prz-66
+pergunta: Qual o prazo: Fim do ISS?
+variacoes: Quando é Fim do ISS? | prazo Fim do ISS | data Fim do ISS | até quando Fim do ISS | Fim do ISS prazo
+palavras-chave: fim do iss; prazo
+siglas: 
+categoria: prazos
+tema: Fim do ISS
+resposta-curta: 01/01/2033. Fim do ISS: Extinção total do ISS, IBS absorve integralmente a competência municipal sobre serviços.
+base-legal: EC 132/2023; ADCT art. 129; LC 214/2025
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
