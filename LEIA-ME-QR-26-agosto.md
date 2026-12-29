@@ -2,7 +2,7 @@
 
 ## Ajustes realizados
 
-1. Inserido o arquivo `/assets/qr-diegosecchin-instagram.png` no site.
+1. Inserido o arquivo `/assets/ (imagem de QR, removida depois)` no site.
 2. Incluído um slide/capa inicial com o QR Code e a frase `Acompanhe aqui a apresentação` em todas as apresentações hoje publicadas no site.
 3. Atualizadas as seguintes apresentações:
    - `/compras-governamentais-ibs-cbs-v1/`
@@ -10,7 +10,7 @@
    - `/educacional/apresentacoes/reforma-tributaria-loa-sao-jose-de-ribamar/`
    - `/educacional/apresentacoes/v2tz7eqrtp1pdpvqccaq43m0/`
    - `/educacional/apresentacoes/Estudo sobre o Comitê Gestor do IBS/CGIBS_tres_mapas_visuais.html`
-   - `/educacional/apresentacoes/Estudo sobre o Comitê Gestor do IBS/Apresentacao_Diego_Secchin_LC_227_arts_25-53_FINAL_2.html`
+   - `/educacional/apresentacoes/Estudo sobre o Comitê Gestor do IBS/Apresentacao_LC_227_arts_25-53_FINAL_2.html`
 4. Criada também uma rota sem espaços para a pasta do CGIBS:
    - `/educacional/apresentacoes/estudo-comite-gestor-ibs/`
 5. Criados links diretos sem espaços para as duas apresentações do CGIBS:

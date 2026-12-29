@@ -17,6 +17,6 @@ Observação: reconstrução emergencial a partir do resumo recuperado da aprese
 Criada a pasta `educacional/apresentacoes/Estudo sobre o Comitê Gestor do IBS/` com os dois HTMLs originais, sem alteração de conteúdo:
 
 - `CGIBS_tres_mapas_visuais.html`
-- `Apresentacao_Diego_Secchin_LC_227_arts_25-53_FINAL_2.html`
+- `Apresentacao_LC_227_arts_25-53_FINAL_2.html`
 
 A pasta temática foi exposta no hub `/educacional/` e os dois arquivos aparecem separadamente em `/educacional/apresentacoes/`, sob a seção **Estudo sobre o Comitê Gestor do IBS**.

@@ -1,4 +1,4 @@
-/* Professor Diego Secchin: lista de destinos aceitos pelo acesso Retomar estudo.
+/* Área do professor: lista de destinos aceitos pelo acesso Retomar estudo.
    Somente dados: sem lógica, sem armazenamento e sem rede. As páginas com o acesso carregam este arquivo antes de /assets/retomar-estudo.js.
    Cada material: [nome exibido, pasta dentro de /material-para-concursos-publicos/, tipo do ponto de estudo, quantidade].
    Tipos: capitulo (livretos com capítulos), conceito (RLM e Português) e verbete (leitores de conceitos por identificador).

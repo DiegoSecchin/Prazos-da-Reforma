@@ -81,7 +81,7 @@ A chave `comp` declara quantos itens tirar de cada matéria; a montagem resolve 
 
 Três passos. Primeiro, escolha um prefixo livre e produza os itens no schema de sete campos. Segundo, acrescente a fonte ao `normalizar.py` seguindo o padrão dos blocos existentes, ou entregue direto em JSON já normalizado. Terceiro, rode `normalizar.py`, `ingerir.py` e `gerar_rota.py` nessa ordem: a taxonomia de matérias, assuntos e níveis da tela inicial é derivada do banco, e nenhuma lista precisa ser editada à mão. Convém acrescentar a matéria à constante `ORDEM` do `ingerir.py`, que apenas define a ordem de exibição.
 
-## Decisões editoriais que Diego deve revisar
+## Decisões editoriais que o autor deve revisar
 
 **Reescrita dos enunciados de Raciocínio Lógico e Português.** O caderno de 67 itens chegou com enunciados e justificativas inflados por jargão pseudojurídico, a ponto de comprometer a leitura — há justificativa de quatrocentas palavras para explicar que 17 mais 6 é 23. Isso não corresponde ao padrão Cebraspe, que é conciso. Claude reescreveu os 67 itens preservando integralmente o conteúdo técnico, o gabarito e o nível declarado, mas enxugando a redação. Esta é a alteração mais significativa da entrega e é inteiramente reversível.
 
@@ -93,7 +93,7 @@ Três passos. Primeiro, escolha um prefixo livre e produza os itens no schema de
 
 **Direito Civil para Controle Externo ficou fora.** O documento traz 50 cards, 20 mapas mentais e 30 questões, mas as questões são de múltipla escolha com cinco alternativas, schema incompatível com o banco Certo ou Errado. Converter exigiria descartar alternativas e reescrever comandos, o que seria autoria nova disfarçada de conversão; incorporar exigiria um segundo tipo de item na plataforma, mudança de arquitetura não solicitada. As justificativas do documento também contêm marcadores de geração no formato `[cite: 3, 4]`. Direito Civil segue com os 69 itens já validados.
 
-**Direito Administrativo veio de OCR.** Os 69 itens foram extraídos por reconhecimento óptico dos cards em imagem, com a normalização aprovada por Diego: algarismos romanos corrompidos, "CFI88" para "CF/88" e "8" para "§". Conforme combinado, a conferência de fundamento legal fica para a revisão geral futura. É a matéria com maior risco residual de imprecisão em citação de artigo.
+**Direito Administrativo veio de OCR.** Os 69 itens foram extraídos por reconhecimento óptico dos cards em imagem, com a normalização aprovada pelo autor: algarismos romanos corrompidos, "CFI88" para "CF/88" e "8" para "§". Conforme combinado, a conferência de fundamento legal fica para a revisão geral futura. É a matéria com maior risco residual de imprecisão em citação de artigo.
 
 **Níveis não atribuídos.** Direito Administrativo, Previdenciário e Penal entram com `não classificado`, 129 itens ao todo, porque as fontes não declaram dificuldade. O filtro de nível simplesmente não oferece opções nessas matérias, sem quebrar.
 

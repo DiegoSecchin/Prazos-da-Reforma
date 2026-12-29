@@ -7,7 +7,7 @@ function esc(s){
 function pad(n){return n<10?'0'+n:String(n)}
 function fmtDate(d){return d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit',year:'numeric'})}
 /* ═══════════════════════════════════════════════════════════════════
-   REGRA ÚNICA DE CONTAGEM DOS PRAZOS (decisão B1 de Diego, 15/10/2026)
+   REGRA ÚNICA DE CONTAGEM DOS PRAZOS (decisão B1 do autor, 15/10/2026)
    - O prazo vence às 23h59min59s do dia indicado, no horário de Brasília
      (UTC-3; não há horário de verão em vigor). A conta não depende do
      fuso do aparelho de quem acessa.

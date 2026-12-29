@@ -73,7 +73,7 @@
 @media (max-width:420px){.topo .faixa-compacta{gap:8px;padding-left:12px;padding-right:12px}.topo-esquerda{gap:7px}.seta-voltar{width:28px;height:28px}.marca-reforma{font-size:14px}.titulo-topo{font-size:15px}}
 
 /* Experiência da calculadora: paleta provisória num lugar só.
-   Trocar estes valores quando Diego decidir a paleta do site. */
+   Trocar estes valores quando o autor decidir a paleta do site. */
 :root{--calc-papel:#f8f6f1;--calc-tinta:#1a2229;--calc-suave:#5c665f;--calc-linha:#ddd5c7;--calc-acao:#1e4e5f;--calc-realce:#efe7da}
 body{background:var(--calc-papel)}
 main{max-width:980px}

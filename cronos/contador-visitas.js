@@ -12,7 +12,7 @@
    * O endereco remoto continua com o nome antigo para nao perder a contagem.
    */
   /*
-   * Ajuste de 29/11/2026 (v38), por decisao de Diego: contador unico nos
+   * Ajuste de 29/11/2026 (v38), por decisao do autor: contador unico nos
    * sites do portal, seguindo do numero do Prazo para Aprovacao.
    * 4448 + 13 = 4461, a mesma parte fixa do Prazo para Aprovacao
    * (8760 - 4299). Mesma chave remota; o numero exibido e 4461 + n.

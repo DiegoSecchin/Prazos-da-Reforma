@@ -1,5 +1,5 @@
 {
-  "gerado_a_partir_de": "index.html (corpo compartilhado) + TCE/MA + plataforma de questões + Reforma News + Professor Diego Secchin (23/08/2026) + área educacional (livretos, cadernos interativos e páginas de Material para Concursos)",
+  "gerado_a_partir_de": "index.html (corpo compartilhado) + TCE/MA + plataforma de questões + Reforma News + Área do professor (23/08/2026) + área educacional (livretos, cadernos interativos e páginas de Material para Concursos)",
   "total": 1217,
   "itens": [
     {
@@ -8644,9 +8644,9 @@
     },
     {
       "id": "educacional-hub",
-      "titulo": "Professor Diego Secchin — versão beta",
+      "titulo": "Área do professor, versão beta",
       "conteudo": "Biblioteca educacional gratuita com apresentações, cards de estudo, mapas mentais e ambientes de questões.",
-      "secao": "Professor Diego Secchin",
+      "secao": "Área do professor",
       "rota": "/educacional",
       "ancora": "",
       "termos": [
@@ -8660,7 +8660,7 @@
       "id": "edu-mapas-tce",
       "titulo": "Mapas mentais — TCE/MA",
       "conteudo": "Mapas mentais para revisão do concurso do TCE Maranhão.",
-      "secao": "Professor Diego Secchin",
+      "secao": "Área do professor",
       "rota": "/educacional/concursos/tce-ma/4yr2cap4bxb736xbksx2hrb5/",
       "ancora": "",
       "termos": [
@@ -8672,7 +8672,7 @@
       "id": "edu-apres-hist-geo",
       "titulo": "História e Geografia do Maranhão — apresentação",
       "conteudo": "Apresentação navegável com História e Geografia do Maranhão.",
-      "secao": "Professor Diego Secchin",
+      "secao": "Área do professor",
       "rota": "/educacional/apresentacoes/v2tz7eqrtp1pdpvqccaq43m0/",
       "ancora": "",
       "termos": [
@@ -8684,7 +8684,7 @@
       "id": "edu-cards-adm",
       "titulo": "Cards — Direito Administrativo",
       "conteudo": "69 cards de estudo de Direito Administrativo.",
-      "secao": "Professor Diego Secchin",
+      "secao": "Área do professor",
       "rota": "/educacional/cards/kczo5lp92s9dfxne8iubpqyg/",
       "ancora": "",
       "termos": [
@@ -8696,7 +8696,7 @@
       "id": "edu-cards-digital",
       "titulo": "Cards — Competências Digitais",
       "conteudo": "60 cards de estudo de informática e competências digitais.",
-      "secao": "Professor Diego Secchin",
+      "secao": "Área do professor",
       "rota": "/educacional/cards/qyppmd6ip008dvicbj2baz5m/",
       "ancora": "",
       "termos": [
@@ -8709,7 +8709,7 @@
       "id": "edu-cards-portugues",
       "titulo": "Cards — Português",
       "conteudo": "38 cards de estudo de Português.",
-      "secao": "Professor Diego Secchin",
+      "secao": "Área do professor",
       "rota": "/educacional/cards/za1r0sjw0uxs0me1wvxd468c/",
       "ancora": "",
       "termos": [
@@ -8721,7 +8721,7 @@
       "id": "edu-cards-constitucional",
       "titulo": "50 Cards — Direito Constitucional",
       "conteudo": "Conjunto de 50 cards de Direito Constitucional.",
-      "secao": "Professor Diego Secchin",
+      "secao": "Área do professor",
       "rota": "/educacional/concursos/872y7xusg7qwnayhza5nz4qn/",
       "ancora": "",
       "termos": [
@@ -8733,7 +8733,7 @@
       "id": "edu-questoes-geral",
       "titulo": "Plataforma de questões — Preparatório Geral",
       "conteudo": "Ambiente educacional de questões para revisão e concursos.",
-      "secao": "Professor Diego Secchin",
+      "secao": "Área do professor",
       "rota": "/educacional/concursos/preparatorio-geral/questoes/",
       "ancora": "",
       "termos": [
@@ -8828,7 +8828,7 @@
     },
     {
       "id": "edu-home",
-      "titulo": "Professor Diego Secchin",
+      "titulo": "Área do professor",
       "conteudo": "Materiais gratuitos para concursos públicos, questões comentadas, glossários e Radar das Carreiras.",
       "termos": [],
       "secao": "Material para Concursos",
