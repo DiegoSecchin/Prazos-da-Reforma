@@ -1,0 +1,151 @@
+# Escrito a mao a partir das consultas do Search Console (16/06 a 27/12/2026).
+
+id: art-31
+pergunta: Art. 31 da LC 214/2025
+variacoes: art 31 lc 214 | artigo 31 da lei complementar 214 | recolhimento na liquidação financeira lei complementar 214 | o que diz o art. 31 da LC 214
+palavras-chave: artigo 31; lc 214
+siglas: 
+categoria: vigencia-e-cronograma
+tema: art. 31 da LC 214/2025
+resposta-curta: LC 214/2025, arts. 31 a 36: tratam do split payment, o recolhimento do IBS e da CBS na liquidação financeira do pagamento.
+base-legal: LC 214/2025, art. 31
+pagina: /glossario
+ancora: split-payment
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: art-57
+pergunta: Art. 57 da LC 214/2025
+variacoes: art 57 lc 214 | artigo 57 da lei complementar 214 | uso ou consumo pessoal lei complementar 214 | o que diz o art. 57 da LC 214
+palavras-chave: artigo 57; lc 214
+siglas: 
+categoria: vigencia-e-cronograma
+tema: art. 57 da LC 214/2025
+resposta-curta: LC 214/2025, art. 57: trata dos bens e serviços de uso ou consumo pessoal, que têm regra própria para o crédito de IBS e CBS.
+base-legal: LC 214/2025, art. 57
+pagina: /glossario
+ancora: bens-de-uso-e-consumo-pessoal
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: art-257
+pergunta: Art. 257 da LC 214/2025
+variacoes: art 257 lc 214 | artigo 257 da lei complementar 214 | redutor de ajuste lei complementar 214 | o que diz o art. 257 da LC 214
+palavras-chave: artigo 257; lc 214
+siglas: 
+categoria: vigencia-e-cronograma
+tema: art. 257 da LC 214/2025
+resposta-curta: LC 214/2025, arts. 257 e 258: redutor de ajuste nas operações com imóveis. A composição do valor está no art. 258, § 6º. O redutor social está nos arts. 259 e 260.
+base-legal: LC 214/2025, art. 257
+pagina: /glossario
+ancora: redutor-de-ajuste-e-redutor-social
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: art-343
+pergunta: Art. 343 da LC 214/2025
+variacoes: art 343 lc 214 | artigo 343 da lei complementar 214 | alíquota de 0,1% do IBS em 2026 | o que diz o art. 343 da LC 214
+palavras-chave: artigo 343; lc 214
+siglas: 
+categoria: vigencia-e-cronograma
+tema: art. 343 da LC 214/2025
+resposta-curta: LC 214/2025, art. 343: em 2026, ano de teste, o IBS tem alíquota de 0,1%.
+base-legal: LC 214/2025, art. 343
+pagina: /glossario
+ancora: periodo-de-transicao
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: art-346
+pergunta: Art. 346 da LC 214/2025
+variacoes: art 346 lc 214 | artigo 346 da lei complementar 214 | alíquota de 0,9% da CBS em 2026 | o que diz o art. 346 da LC 214
+palavras-chave: artigo 346; lc 214
+siglas: 
+categoria: vigencia-e-cronograma
+tema: art. 346 da LC 214/2025
+resposta-curta: LC 214/2025, art. 346: em 2026, ano de teste, a CBS tem alíquota de 0,9%.
+base-legal: LC 214/2025, art. 346
+pagina: /glossario
+ancora: periodo-de-transicao
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: art-348
+pergunta: Art. 348 da LC 214/2025
+variacoes: art 348 lc 214 | artigo 348 da lei complementar 214 | dispensa de recolhimento em 2026 | o que diz o art. 348 da LC 214
+palavras-chave: artigo 348; lc 214
+siglas: 
+categoria: vigencia-e-cronograma
+tema: art. 348 da LC 214/2025
+resposta-curta: LC 214/2025, art. 348: regras do ano de teste de 2026, com as condições para a dispensa de recolhimento do IBS e da CBS. O § 3º dá prazo de 60 dias para suprir a omissão.
+base-legal: LC 214/2025, art. 348
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: art-409
+pergunta: Art. 409 da LC 214/2025
+variacoes: art 409 lc 214 | artigo 409 da lei complementar 214 | incidência do imposto seletivo lei complementar 214 | o que diz o art. 409 da LC 214
+palavras-chave: artigo 409; lc 214
+siglas: 
+categoria: vigencia-e-cronograma
+tema: art. 409 da LC 214/2025
+resposta-curta: LC 214/2025, art. 409: institui a incidência do Imposto Seletivo sobre bens e serviços prejudiciais à saúde ou ao meio ambiente.
+base-legal: LC 214/2025, art. 409
+pagina: /glossario
+ancora: imposto-seletivo-is
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: qry-tabela-cclasstrib
+pergunta: Onde está a tabela cClassTrib do IBS e da CBS?
+variacoes: tabela cclasstrib | tabela de cclasstrib do ibs e da cbs | tabela de classificação tributária ibs e cbs | tabela classtrib | lista de cclasstrib
+palavras-chave: tabela; cclasstrib; classificação tributária
+siglas: 
+categoria: documentos-fiscais
+tema: tabela cClassTrib
+resposta-curta: Em Tabelas Fiscais há as tabelas de CST, cClassTrib e cCredPres do IBS e da CBS, com busca por código ou por descrição. Cada código cClassTrib também tem página própria.
+base-legal: Tabela de CST e cClassTrib, IT 2025.002
+pagina: /tabelas-fiscais
+ancora: tf-panel-cclass
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: qry-portal
+pergunta: Qual é o portal oficial da reforma tributária?
+variacoes: portal da reforma tributária | portal reforma tributária | portal da reforma | site oficial reforma tributária
+palavras-chave: portal; site oficial; reforma tributária
+siglas: 
+categoria: comite-gestor
+tema: portal oficial
+resposta-curta: Os portais oficiais são o da Receita Federal (gov.br/receitafederal, Reforma Tributária do Consumo), para a CBS, e o do Comitê Gestor do IBS (cgibs.gov.br). O Prazos da Reforma é um site independente, com prazos, guias e ferramentas.
+base-legal: LC 214/2025; LC 227/2026
+pagina: /glossario
+ancora: comite-de-harmonizacao-das-administracoes-tributarias
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31
+---
+id: qry-contador
+pergunta: O que é o Contador de Prazos?
+variacoes: contador | contador de prazos | abrir o contador de prazos | onde fica o contador de prazos
+palavras-chave: contador de prazos; prazos
+siglas: 
+categoria: prazos
+tema: Contador de Prazos
+resposta-curta: Ferramenta do site que mostra o próximo prazo da Reforma Tributária e a lista de obrigações, com filtros por tributo, ano e etapa da transição.
+base-legal: Calendário do site, com a fonte de cada prazo
+pagina: /contador-de-prazos
+ancora: sec-contador
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31

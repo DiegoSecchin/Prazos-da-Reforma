@@ -106,7 +106,33 @@
   var MEMO = null;
 
   /* Itens gerados de dados do site e o lote do Google. */
-  var GERADO = /^(glo|cct|cst|ccp|err|cof|prz|goo|red|ncm)-/;
+  var GERADO = /^(glo|cct|cst|ccp|err|cof|prz|goo|red|ncm|art|qry)-/;
+  /* Formatos de consulta vistos no Google: vão direto à resposta, sem pontuação. */
+  var CONVERSA = ('a as o os e de da do que isso isto esta este esse essa ta tá certo errado sim nao não c m voce você ai aí aqui onde como ele ela funciona vai ' +
+    'pratica na no pode detalhar detalhadamente explica descreva liste todos responder separados passo tambem também outra coisa quero link situacao atual total geral sim aprofunde faz simulacao quais sao as faixas qual').split(' ');
+  function encaminhar(q) {
+    var n = String(q).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+    var palavras = n.split(/[^a-z0-9]+/).filter(Boolean);
+    if (!palavras.length) return null;
+    if (/assinale|certo errado|marque "?certo|qual das alternativas/.test(n) || palavras.every(function (p) { return CONVERSA.indexOf(p) >= 0; })) return 'nenhuma';
+    var art = n.match(/\bart\.? ?(\d+)/);
+    if (art && /(lei complementar (n[o.]? )?214|\blc ?214)/.test(n)) return 'art-' + art[1];
+    if (/preencher.{0,20}informacoes( de)? ibs ?\/? ?cbs/.test(n)) return 'goo-nfse-preencher';
+    if (/leiaute 2\b/.test(n)) return 'goo-leiaute-2';
+    if (/gtribsn/.test(n)) return 'df-007';
+    if (/split ?(payment|playment|play)/.test(n) && !/teste/.test(n)) {
+      if (/manual|procedimento/.test(n)) return 'sp-005';
+      if (/cronograma|calendario|implanta|implementa|quando.{0,20}(comec|inici)|prorrog|adiad|em vigor/.test(n)) return 'sp-002';
+    }
+    if (/tabela.{0,20}(c?class ?trib|classificacao tributaria)/.test(n)) return 'qry-tabela-cclasstrib';
+    if (/^((site oficial|portal)( da| de)? reforma( tributaria)?)$/.test(n)) return 'qry-portal';
+    if (n === 'contador') return 'qry-contador';
+    if (/^(o )?(calendario|status|prorrogacao)( da)? reforma( tributaria)?$|^reforma tributaria (prorrogacao|order)$/.test(n)) return 'goo-prazo-geral';
+    var cod = n.match(/\b\d{6}\b/g);
+    if (cod && cod.length === 1 && palavras.length <= 10) return 'cct-' + cod[0];
+    return null;
+  }
+
   /* Respostas escritas à mão têm a preferência: os itens gerados só entram quando a pergunta é idêntica
      a uma pergunta deles ou quando as respostas à mão não respondem. */
   function criar(indice, opcoes) {
@@ -116,13 +142,17 @@
   function montar(indice, opcoes) {
     var tudo = criarMotor(indice, opcoes);
     var aMao = (indice.itens || []).filter(function (it) { return !GERADO.test(it.id); });
-    if (aMao.length === (indice.itens || []).length) return tudo;
+    var porCodigo = {}; (indice.itens || []).forEach(function (it) { porCodigo[it.id] = it; });
     var copia = {}; Object.keys(indice).forEach(function (k) { copia[k] = indice[k]; }); copia.itens = aMao;
     var base = criarMotor(copia, opcoes), motor = {};
     Object.keys(tudo).forEach(function (k) { motor[k] = tudo[k]; });
     motor.responder = function (q) {
-      var r = tudo.responder(q);
-      if (r.item && r.motivo === 'exata') return r;
+      var alvo = encaminhar(q);
+      if (alvo === 'nenhuma') return { item: null, motivo: 'sem-assunto', candidatos: [], sugestoes: [] };
+      var exata = tudo.responder(q);
+      if (exata.item && exata.motivo === 'exata') return exata;
+      if (alvo && porCodigo[alvo]) return { item: porCodigo[alvo], motivo: 'formato', candidatos: [{ id: alvo }] };
+      var r = exata;
       var b = base.responder(q);
       /* Quem pede um código (NCM, NBS, cClassTrib) não quer o cálculo do imposto do produto. */
       if (b.item && !(r.item && /^ncm-/.test(r.item.id) && /^calc-\d/.test(b.item.id) && /\b(ncm|nbs|cclasstrib)\b/i.test(q))) return b;

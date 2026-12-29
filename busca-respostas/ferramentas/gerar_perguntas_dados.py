@@ -138,15 +138,34 @@ def produtos():
             '/classificacao-tributaria/%s/' % cct, 'conteudo'))
     gravar('16-produtos.txt', out)
 
+def artigos():
+    # Caput literal, como aparece em "Texto do dispositivo" das paginas de classificacao.
+    achados = {}
+    for p in sorted(glob.glob(os.path.join(RAIZ, 'classificacao-tributaria/*/index.html'))):
+        s = plano(re.sub(r'(?s)<(script|style)\b.*?</\1>', '', open(p, encoding='utf-8').read()))
+        if not re.search(r' Dispositivo\s+LC 214', s):  # so dispositivos da LC 214
+            continue
+        for m in re.finditer(r'Art\. ?(\d+)(?:º|o)?\.? +(?=[A-ZÀ-Ú])', s):
+            fim = re.search(r' § | I - | I – |(?<=[.:]) Art\. | Crédito Adquirente| Vigência ', s[m.end():])
+            achados.setdefault(int(m.group(1)), (p.split(os.sep)[-2], s[m.end():m.end() + (fim.start() if fim else 450)]))
+    out = []
+    for n, (cct, texto) in sorted(achados.items()):
+        out.append(item('art-%d' % n, ['Art. %d da LC 214/2025' % n, 'art %d lc 214' % n, 'artigo %d da lei complementar 214' % n,
+            'o que diz o art. %d da LC 214' % n, 'art. %d lei complementar 214' % n],
+            ['artigo %d' % n, 'lc 214'], 'vigencia-e-cronograma', 'art. %d da LC 214/2025' % n,
+            'LC 214/2025, art. %d: %s' % (n, texto.strip()), 'LC 214/2025, art. %d' % n,
+            '/classificacao-tributaria/%s/' % cct, 'conteudo'))
+    gravar('17-artigos.txt', out)
+
 def main():
     for arq in glob.glob(os.path.join(FONTE, '*.txt')):
-        if os.path.basename(arq)[:2] in ('12', '13', '14', '16') or arq.endswith(('modelo.txt', 'sinonimos.txt')):
+        if os.path.basename(arq)[:2] in ('12', '13', '14', '16', '17') or arq.endswith(('modelo.txt', 'sinonimos.txt')):
             continue
         for linha in open(arq, encoding='utf-8'):
             chave, _, valor = linha.partition(':')
             if chave in ('pergunta', 'variacoes'):
                 feitas.update(norm(q) for q in valor.split('|'))
-    classificacao(); termos(); prazos(); produtos()
+    classificacao(); termos(); prazos(); produtos(); artigos()
 
 if __name__ == '__main__':
     main()
