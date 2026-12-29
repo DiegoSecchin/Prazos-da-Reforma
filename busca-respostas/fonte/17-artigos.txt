@@ -1,105 +1,15 @@
 # GERADO por ferramentas/gerar_perguntas_dados.py. Nao editar.
 
-id: art-4
-pergunta: Art. 4 da LC 214/2025
-variacoes: art 4 lc 214 | artigo 4 da lei complementar 214 | o que diz o art. 4 da LC 214 | art. 4 lei complementar 214
-palavras-chave: artigo 4; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 4 da LC 214/2025
-resposta-curta: LC 214/2025, art. 4: O IBS e a CBS incidem sobre operações onerosas com bens ou com serviços.
-base-legal: LC 214/2025, art. 4
-pagina: /classificacao-tributaria/410029/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-5
-pergunta: Art. 5 da LC 214/2025
-variacoes: art 5 lc 214 | artigo 5 da lei complementar 214 | o que diz o art. 5 da LC 214 | art. 5 lei complementar 214
-palavras-chave: artigo 5; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 5 da LC 214/2025
-resposta-curta: LC 214/2025, art. 5: O IBS e a CBS também incidem sobre as seguintes operações: II, fornecimento de brindes e bonificações;
-base-legal: LC 214/2025, art. 5
-pagina: /classificacao-tributaria/410001/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-6
-pergunta: Art. 6 da LC 214/2025
-variacoes: art 6 lc 214 | artigo 6 da lei complementar 214 | o que diz o art. 6 da LC 214 | art. 6 lei complementar 214
-palavras-chave: artigo 6; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 6 da LC 214/2025
-resposta-curta: LC 214/2025, art. 6: O IBS e a CBS não incidem sobre: II - transferência de bens entre estabelecimentos pertencentes ao mesmo contribuinte, observada a obrigatoriedade de emissão de documento fiscal eletrônico, nos termos do inciso II do
-base-legal: LC 214/2025, art. 6
-pagina: /classificacao-tributaria/410002/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-8
-pergunta: Art. 8 da LC 214/2025
-variacoes: art 8 lc 214 | artigo 8 da lei complementar 214 | o que diz o art. 8 da LC 214 | art. 8 lei complementar 214
-palavras-chave: artigo 8; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 8 da LC 214/2025
-resposta-curta: LC 214/2025, art. 8: São imunes ao IBS e à CBS as exportações de bens e de serviços, nos termos do Capítulo V deste Título.
-base-legal: LC 214/2025, art. 8
-pagina: /classificacao-tributaria/410004/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-9
-pergunta: Art. 9 da LC 214/2025
-variacoes: art 9 lc 214 | artigo 9 da lei complementar 214 | o que diz o art. 9 da LC 214 | art. 9 lei complementar 214
-palavras-chave: artigo 9; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 9 da LC 214/2025
-resposta-curta: LC 214/2025, art. 9: São imunes também ao IBS e à CBS os fornecimentos: I, realizados pela União, pelos Estados, pelo Distrito Federal e pelos Municípios;
-base-legal: LC 214/2025, art. 9
-pagina: /classificacao-tributaria/410005/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
 id: art-10
 pergunta: Art. 10 da LC 214/2025
-variacoes: art 10 lc 214 | artigo 10 da lei complementar 214 | o que diz o art. 10 da LC 214 | art. 10 lei complementar 214
+variacoes: art 10 lc 214 | artigo 10 da lei complementar 214 | o que diz o art. 10 da LC 214 | art. 10 lei complementar 214 | texto do art. 10 da LC 214
 palavras-chave: artigo 10; lc 214
 siglas: 
 categoria: vigencia-e-cronograma
 tema: art. 10 da LC 214/2025
 resposta-curta: LC 214/2025, art. 10: Considera-se ocorrido o fato gerador do IBS e da CBS no momento do fornecimento nas operações com bens ou com serviços, ainda que de execução continuada ou fracionada.
 base-legal: LC 214/2025, art. 10
-pagina: /classificacao-tributaria/820008/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-11
-pergunta: Art. 11 da LC 214/2025
-variacoes: art 11 lc 214 | artigo 11 da lei complementar 214 | o que diz o art. 11 da LC 214 | art. 11 lei complementar 214
-palavras-chave: artigo 11; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 11 da LC 214/2025
-resposta-curta: LC 214/2025, art. 11: Considera-se local da operação com: VIII - serviço de exploração de via, mediante cobrança de valor a qualquer título, incluindo tarifas, pedágios e quaisquer outras formas de cobrança, o território de cada Município e Estado, ou do Distrito Federal, proporcionalmente à correspondente extensão da via explorada;
-base-legal: LC 214/2025, art. 11
-pagina: /classificacao-tributaria/000002/
+pagina: /lc-214/art-10/
 ancora: conteudo
 estado: confirmado
 verificado-em: 2026-12-29
@@ -107,14 +17,14 @@ revisar-em: 2027-03-31
 ---
 id: art-12
 pergunta: Art. 12 da LC 214/2025
-variacoes: art 12 lc 214 | artigo 12 da lei complementar 214 | o que diz o art. 12 da LC 214 | art. 12 lei complementar 214
+variacoes: art 12 lc 214 | artigo 12 da lei complementar 214 | o que diz o art. 12 da LC 214 | art. 12 lei complementar 214 | texto do art. 12 da LC 214
 palavras-chave: artigo 12; lc 214
 siglas: 
 categoria: vigencia-e-cronograma
 tema: art. 12 da LC 214/2025
 resposta-curta: LC 214/2025, art. 12: A base de cálculo do IBS e da CBS é o valor da operação, salvo disposição em contrário prevista nesta Lei Complementar.
 base-legal: LC 214/2025, art. 12
-pagina: /classificacao-tributaria/410036/
+pagina: /lc-214/art-12/
 ancora: conteudo
 estado: confirmado
 verificado-em: 2026-12-29
@@ -122,29 +32,29 @@ revisar-em: 2027-03-31
 ---
 id: art-26
 pergunta: Art. 26 da LC 214/2025
-variacoes: art 26 lc 214 | artigo 26 da lei complementar 214 | o que diz o art. 26 da LC 214 | art. 26 lei complementar 214
+variacoes: art 26 lc 214 | artigo 26 da lei complementar 214 | o que diz o art. 26 da LC 214 | art. 26 lei complementar 214 | texto do art. 26 da LC 214
 palavras-chave: artigo 26; lc 214
 siglas: 
 categoria: vigencia-e-cronograma
 tema: art. 26 da LC 214/2025
-resposta-curta: LC 214/2025, art. 26: Não são contribuintes do IBS e da CBS, ressalvado o disposto no inciso II do
+resposta-curta: LC 214/2025, art. 26: Não são contribuintes do IBS e da CBS, ressalvado o disposto no inciso II do § 1º do art. 156-A da Constituição Federal:
 base-legal: LC 214/2025, art. 26
-pagina: /classificacao-tributaria/410012/
+pagina: /lc-214/art-26/
 ancora: conteudo
 estado: confirmado
 verificado-em: 2026-12-29
 revisar-em: 2027-03-31
 ---
-id: art-28
-pergunta: Art. 28 da LC 214/2025
-variacoes: art 28 lc 214 | artigo 28 da lei complementar 214 | o que diz o art. 28 da LC 214 | art. 28 lei complementar 214
-palavras-chave: artigo 28; lc 214
+id: art-31
+pergunta: Art. 31 da LC 214/2025
+variacoes: art 31 lc 214 | artigo 31 da lei complementar 214 | o que diz o art. 31 da LC 214 | art. 31 lei complementar 214 | texto do art. 31 da LC 214
+palavras-chave: artigo 31; lc 214
 siglas: 
 categoria: vigencia-e-cronograma
-tema: art. 28 da LC 214/2025
-resposta-curta: LC 214/2025, art. 28: Nas operações com energia elétrica ou com direitos a ela relacionados, o recolhimento do IBS e da CBS relativo a importação, geração, comercialização, distribuição e transmissão será realizado exclusivamente:
-base-legal: LC 214/2025, art. 28
-pagina: /classificacao-tributaria/510001/
+tema: art. 31 da LC 214/2025
+resposta-curta: LC 214/2025, art. 31: Nas transações de pagamento relativas a operações com bens ou com serviços, os prestadores de serviços de pagamento eletrônico e as instituições operadoras de sistemas de pagamentos deverão segregar e recolher ao Comitê Gestor do IBS e à RFB, no momento da liquidação financeira da transação (split payment), os valores do IBS e da CBS, de acordo com o disposto nesta Subseção.
+base-legal: LC 214/2025, art. 31
+pagina: /lc-214/art-31/
 ancora: conteudo
 estado: confirmado
 verificado-em: 2026-12-29
@@ -152,29 +62,14 @@ revisar-em: 2027-03-31
 ---
 id: art-41
 pergunta: Art. 41 da LC 214/2025
-variacoes: art 41 lc 214 | artigo 41 da lei complementar 214 | o que diz o art. 41 da LC 214 | art. 41 lei complementar 214
+variacoes: art 41 lc 214 | artigo 41 da lei complementar 214 | o que diz o art. 41 da LC 214 | art. 41 lei complementar 214 | texto do art. 41 da LC 214
 palavras-chave: artigo 41; lc 214
 siglas: 
 categoria: vigencia-e-cronograma
 tema: art. 41 da LC 214/2025
 resposta-curta: LC 214/2025, art. 41: O regime regular do IBS e da CBS compreende todas as regras de incidência e de apuração previstas nesta Lei Complementar, incluindo aquelas aplicáveis aos regimes diferenciados e aos regimes específicos.
 base-legal: LC 214/2025, art. 41
-pagina: /classificacao-tributaria/811003/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-45
-pergunta: Art. 45 da LC 214/2025
-variacoes: art 45 lc 214 | artigo 45 da lei complementar 214 | o que diz o art. 45 da LC 214 | art. 45 lei complementar 214
-palavras-chave: artigo 45; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 45 da LC 214/2025
-resposta-curta: LC 214/2025, art. 45: Para cada período de apuração, o contribuinte deverá apurar, separadamente, o saldo do IBS e da CBS, que corresponderá à diferença entre os valores:
-base-legal: LC 214/2025, art. 45
-pagina: /classificacao-tributaria/811002/
+pagina: /lc-214/art-41/
 ancora: conteudo
 estado: confirmado
 verificado-em: 2026-12-29
@@ -182,44 +77,29 @@ revisar-em: 2027-03-31
 ---
 id: art-47
 pergunta: Art. 47 da LC 214/2025
-variacoes: art 47 lc 214 | artigo 47 da lei complementar 214 | o que diz o art. 47 da LC 214 | art. 47 lei complementar 214
+variacoes: art 47 lc 214 | artigo 47 da lei complementar 214 | o que diz o art. 47 da LC 214 | art. 47 lei complementar 214 | texto do art. 47 da LC 214
 palavras-chave: artigo 47; lc 214
 siglas: 
 categoria: vigencia-e-cronograma
 tema: art. 47 da LC 214/2025
 resposta-curta: LC 214/2025, art. 47: O contribuinte sujeito ao regime regular poderá apropriar créditos do IBS e da CBS quando ocorrer a extinção por qualquer das modalidades previstas no art. 27 dos débitos relativos às operações em que seja adquirente, excetuadas exclusivamente aquelas consideradas de uso ou consumo pessoal, nos termos do art. 57 desta Lei Complementar, e as demais hipóteses previstas nesta Lei Complementar.
 base-legal: LC 214/2025, art. 47
-pagina: /classificacao-tributaria/410030/
+pagina: /lc-214/art-47/
 ancora: conteudo
 estado: confirmado
 verificado-em: 2026-12-29
 revisar-em: 2027-03-31
 ---
-id: art-51
-pergunta: Art. 51 da LC 214/2025
-variacoes: art 51 lc 214 | artigo 51 da lei complementar 214 | o que diz o art. 51 da LC 214 | art. 51 lei complementar 214
-palavras-chave: artigo 51; lc 214
+id: art-57
+pergunta: Art. 57 da LC 214/2025
+variacoes: art 57 lc 214 | artigo 57 da lei complementar 214 | o que diz o art. 57 da LC 214 | art. 57 lei complementar 214 | texto do art. 57 da LC 214
+palavras-chave: artigo 57; lc 214
 siglas: 
 categoria: vigencia-e-cronograma
-tema: art. 51 da LC 214/2025
-resposta-curta: LC 214/2025, art. 51: A imunidade e a isenção acarretarão a anulação dos créditos relativos às operações anteriores.
-base-legal: LC 214/2025, art. 51
-pagina: /classificacao-tributaria/811001/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-55
-pergunta: Art. 55 da LC 214/2025
-variacoes: art 55 lc 214 | artigo 55 da lei complementar 214 | o que diz o art. 55 da LC 214 | art. 55 lei complementar 214
-palavras-chave: artigo 55; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 55 da LC 214/2025
-resposta-curta: LC 214/2025, art. 55: É vedada a transferência, a qualquer título, para outra pessoa ou entidade sem personalidade jurídica, de créditos do IBS e da CBS. Parágrafo único. Na hipótese de fusão, cisão ou incorporação, os créditos apropriados e ainda não utilizados poderão ser transferidos para a pessoa jurídica sucessora, ficando preservada a data original da apropriação dos créditos para efeitos da contagem do prazo de que trata o art. 54 desta Lei Complementar.
-base-legal: LC 214/2025, art. 55
-pagina: /classificacao-tributaria/800001/
+tema: art. 57 da LC 214/2025
+resposta-curta: LC 214/2025, art. 57: Consideram-se de uso ou consumo pessoal:
+base-legal: LC 214/2025, art. 57
+pagina: /lc-214/art-57/
 ancora: conteudo
 estado: confirmado
 verificado-em: 2026-12-29
@@ -227,314 +107,29 @@ revisar-em: 2027-03-31
 ---
 id: art-60
 pergunta: Art. 60 da LC 214/2025
-variacoes: art 60 lc 214 | artigo 60 da lei complementar 214 | o que diz o art. 60 da LC 214 | art. 60 lei complementar 214
+variacoes: art 60 lc 214 | artigo 60 da lei complementar 214 | o que diz o art. 60 da LC 214 | art. 60 lei complementar 214 | texto do art. 60 da LC 214
 palavras-chave: artigo 60; lc 214
 siglas: 
 categoria: vigencia-e-cronograma
 tema: art. 60 da LC 214/2025
 resposta-curta: LC 214/2025, art. 60: O sujeito passivo do IBS e da CBS, ao realizar operações com bens ou com serviços, inclusive exportações, e importações, deverá emitir documento fiscal eletrônico.
 base-legal: LC 214/2025, art. 60
-pagina: /classificacao-tributaria/820009/
+pagina: /lc-214/art-60/
 ancora: conteudo
 estado: confirmado
 verificado-em: 2026-12-29
 revisar-em: 2027-03-31
 ---
-id: art-66
-pergunta: Art. 66 da LC 214/2025
-variacoes: art 66 lc 214 | artigo 66 da lei complementar 214 | o que diz o art. 66 da LC 214 | art. 66 lei complementar 214
-palavras-chave: artigo 66; lc 214
+id: art-62
+pergunta: Art. 62 da LC 214/2025
+variacoes: art 62 lc 214 | artigo 62 da lei complementar 214 | o que diz o art. 62 da LC 214 | art. 62 lei complementar 214 | texto do art. 62 da LC 214
+palavras-chave: artigo 62; lc 214
 siglas: 
 categoria: vigencia-e-cronograma
-tema: art. 66 da LC 214/2025
-resposta-curta: LC 214/2025, art. 66: Não constituem fatos geradores do IBS e da CBS sobre a importação os bens materiais:
-base-legal: LC 214/2025, art. 66
-pagina: /classificacao-tributaria/410037/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-80
-pergunta: Art. 80 da LC 214/2025
-variacoes: art 80 lc 214 | artigo 80 da lei complementar 214 | o que diz o art. 80 da LC 214 | art. 80 lei complementar 214
-palavras-chave: artigo 80; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 80 da LC 214/2025
-resposta-curta: LC 214/2025, art. 80: Para fins do disposto no art. 79 desta Lei Complementar, considera-se exportação de serviço ou de bem imaterial, inclusive direitos, o fornecimento para residente ou domiciliado no exterior e consumo no exterior.
-base-legal: LC 214/2025, art. 80
-pagina: /classificacao-tributaria/410027/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-82
-pergunta: Art. 82 da LC 214/2025
-variacoes: art 82 lc 214 | artigo 82 da lei complementar 214 | o que diz o art. 82 da LC 214 | art. 82 lei complementar 214
-palavras-chave: artigo 82; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 82 da LC 214/2025
-resposta-curta: LC 214/2025, art. 82: Poderá ser suspenso o pagamento do IBS e da CBS no fornecimento de bens materiais com o fim específico de exportação a empresa comercial exportadora que atenda cumulativamente aos seguintes requisitos:
-base-legal: LC 214/2025, art. 82
-pagina: /classificacao-tributaria/550001/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-84
-pergunta: Art. 84 da LC 214/2025
-variacoes: art 84 lc 214 | artigo 84 da lei complementar 214 | o que diz o art. 84 da LC 214 | art. 84 lei complementar 214
-palavras-chave: artigo 84; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 84 da LC 214/2025
-resposta-curta: LC 214/2025, art. 84: Fica suspenso o pagamento do IBS e da CBS incidentes na importação enquanto os bens materiais estiverem submetidos ao regime aduaneiro especial de trânsito aduaneiro, em qualquer de suas modalidades, observada a disciplina estabelecida na legislação aduaneira.
-base-legal: LC 214/2025, art. 84
-pagina: /classificacao-tributaria/550002/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-85
-pergunta: Art. 85 da LC 214/2025
-variacoes: art 85 lc 214 | artigo 85 da lei complementar 214 | o que diz o art. 85 da LC 214 | art. 85 lei complementar 214
-palavras-chave: artigo 85; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 85 da LC 214/2025
-resposta-curta: LC 214/2025, art. 85: Fica suspenso o pagamento do IBS e da CBS incidentes na importação enquanto os bens materiais estiverem submetidos a regime aduaneiro especial de depósito, observada a disciplina estabelecida na legislação aduaneira.
-base-legal: LC 214/2025, art. 85
-pagina: /classificacao-tributaria/550003/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-87
-pergunta: Art. 87 da LC 214/2025
-variacoes: art 87 lc 214 | artigo 87 da lei complementar 214 | o que diz o art. 87 da LC 214 | art. 87 lei complementar 214
-palavras-chave: artigo 87; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 87 da LC 214/2025
-resposta-curta: LC 214/2025, art. 87: Fica suspenso o pagamento do IBS e da CBS incidentes na importação e na aquisição no mercado interno de bens materiais submetidos a regime aduaneiro especial de lojas franca, observada a disciplina estabelecida na legislação aduaneira.
-base-legal: LC 214/2025, art. 87
-pagina: /classificacao-tributaria/550004/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-88
-pergunta: Art. 88 da LC 214/2025
-variacoes: art 88 lc 214 | artigo 88 da lei complementar 214 | o que diz o art. 88 da LC 214 | art. 88 lei complementar 214
-palavras-chave: artigo 88; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 88 da LC 214/2025
-resposta-curta: LC 214/2025, art. 88: Fica suspenso o pagamento do IBS e da CBS incidentes na importação enquanto os bens materiais estiverem submetidos a regime aduaneiro especial de permanência temporária no País ou de saída temporária do País, observada a disciplina estabelecida na legislação aduaneira.
-base-legal: LC 214/2025, art. 88
-pagina: /classificacao-tributaria/550006/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-90
-pergunta: Art. 90 da LC 214/2025
-variacoes: art 90 lc 214 | artigo 90 da lei complementar 214 | o que diz o art. 90 da LC 214 | art. 90 lei complementar 214
-palavras-chave: artigo 90; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 90 da LC 214/2025
-resposta-curta: LC 214/2025, art. 90: Fica suspenso o pagamento do IBS e da CBS incidentes na importação enquanto os bens materiais estiverem submetidos a regime aduaneiro especial de aperfeiçoamento, observada a disciplina estabelecida na legislação aduaneira.
-base-legal: LC 214/2025, art. 90
-pagina: /classificacao-tributaria/550007/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-93
-pergunta: Art. 93 da LC 214/2025
-variacoes: art 93 lc 214 | artigo 93 da lei complementar 214 | o que diz o art. 93 da LC 214 | art. 93 lei complementar 214
-palavras-chave: artigo 93; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 93 da LC 214/2025
-resposta-curta: LC 214/2025, art. 93: Observada a disciplina estabelecida na legislação aduaneira, fica suspenso o pagamento do IBS e da CBS nas seguintes operações:
-base-legal: LC 214/2025, art. 93
-pagina: /classificacao-tributaria/550008/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-94
-pergunta: Art. 94 da LC 214/2025
-variacoes: art 94 lc 214 | artigo 94 da lei complementar 214 | o que diz o art. 94 da LC 214 | art. 94 lei complementar 214
-palavras-chave: artigo 94; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 94 da LC 214/2025
-resposta-curta: LC 214/2025, art. 94: São isentas do pagamento do IBS e da CBS na importação de bens materiais:
-base-legal: LC 214/2025, art. 94
-pagina: /classificacao-tributaria/400003/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-98
-pergunta: Art. 98 da LC 214/2025
-variacoes: art 98 lc 214 | artigo 98 da lei complementar 214 | o que diz o art. 98 da LC 214 | art. 98 lei complementar 214
-palavras-chave: artigo 98; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 98 da LC 214/2025
-resposta-curta: LC 214/2025, art. 98: Considera-se exportação o fornecimento de combustível ou lubrificante para abastecimento de aeronaves em tráfego internacional e com destino ao exterior.
-base-legal: LC 214/2025, art. 98
-pagina: /classificacao-tributaria/410013/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-99
-pergunta: Art. 99 da LC 214/2025
-variacoes: art 99 lc 214 | artigo 99 da lei complementar 214 | o que diz o art. 99 da LC 214 | art. 99 lei complementar 214
-palavras-chave: artigo 99; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 99 da LC 214/2025
-resposta-curta: LC 214/2025, art. 99: As importações ou as aquisições no mercado interno de máquinas, de aparelhos, de instrumentos e de equipamentos realizadas por empresa autorizada a operar em zonas de processamento de exportação serão efetuadas com suspensão do pagamento do IBS e da CBS.
-base-legal: LC 214/2025, art. 99
-pagina: /classificacao-tributaria/550014/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-100
-pergunta: Art. 100 da LC 214/2025
-variacoes: art 100 lc 214 | artigo 100 da lei complementar 214 | o que diz o art. 100 da LC 214 | art. 100 lei complementar 214
-palavras-chave: artigo 100; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 100 da LC 214/2025
-resposta-curta: LC 214/2025, art. 100: As importações ou as aquisições no mercado interno de matérias-primas, de produtos intermediários e de materiais de embalagem realizadas por empresa autorizada a operar em zonas de processamento de exportação serão efetuadas com suspensão do pagamento do IBS e da CBS.
-base-legal: LC 214/2025, art. 100
-pagina: /classificacao-tributaria/550014/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-102
-pergunta: Art. 102 da LC 214/2025
-variacoes: art 102 lc 214 | artigo 102 da lei complementar 214 | o que diz o art. 102 da LC 214 | art. 102 lei complementar 214
-palavras-chave: artigo 102; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 102 da LC 214/2025
-resposta-curta: LC 214/2025, art. 102: Aplica-se o tratamento estabelecido nos arts. 99 e 100 desta Lei Complementar às aquisições de máquinas, de aparelhos, de instrumentos, de equipamentos, de matérias-primas, de produtos intermediários e de materiais de embalagem realizadas entre empresas autorizadas a operar em zonas de processamento de exportação.
-base-legal: LC 214/2025, art. 102
-pagina: /classificacao-tributaria/550029/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-103
-pergunta: Art. 103 da LC 214/2025
-variacoes: art 103 lc 214 | artigo 103 da lei complementar 214 | o que diz o art. 103 da LC 214 | art. 103 lei complementar 214
-palavras-chave: artigo 103; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 103 da LC 214/2025
-resposta-curta: LC 214/2025, art. 103: Ficam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre os serviços de transporte:
-base-legal: LC 214/2025, art. 103
-pagina: /classificacao-tributaria/200001/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-105
-pergunta: Art. 105 da LC 214/2025
-variacoes: art 105 lc 214 | artigo 105 da lei complementar 214 | o que diz o art. 105 da LC 214 | art. 105 lei complementar 214
-palavras-chave: artigo 105; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 105 da LC 214/2025
-resposta-curta: LC 214/2025, art. 105: Observada a disciplina estabelecida na legislação específica, serão efetuadas com suspensão do pagamento do IBS e da CBS as importações e as aquisições no mercado interno de máquinas, equipamentos...
-base-legal: LC 214/2025, art. 105
-pagina: /classificacao-tributaria/550015/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-106
-pergunta: Art. 106 da LC 214/2025
-variacoes: art 106 lc 214 | artigo 106 da lei complementar 214 | o que diz o art. 106 da LC 214 | art. 106 lei complementar 214
-palavras-chave: artigo 106; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 106 da LC 214/2025
-resposta-curta: LC 214/2025, art. 106: Observada a disciplina estabelecida na legislação específica, serão efetuadas com suspensão do pagamento do IBS e da CBS as importações e as aquisições no mercado interno de máquinas, aparelhos, instrumentos e equipamentos, novos, e de materiais de construção...
-base-legal: LC 214/2025, art. 106
-pagina: /classificacao-tributaria/550016/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-107
-pergunta: Art. 107 da LC 214/2025
-variacoes: art 107 lc 214 | artigo 107 da lei complementar 214 | o que diz o art. 107 da LC 214 | art. 107 lei complementar 214
-palavras-chave: artigo 107; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 107 da LC 214/2025
-resposta-curta: LC 214/2025, art. 107: O Regime Tributário para Incentivo à Atividade Econômica Naval, Renaval permite aos beneficiários previamente habilitados suspensão do pagamento de IBS e CBS:
-base-legal: LC 214/2025, art. 107
-pagina: /classificacao-tributaria/550017/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-109
-pergunta: Art. 109 da LC 214/2025
-variacoes: art 109 lc 214 | artigo 109 da lei complementar 214 | o que diz o art. 109 da LC 214 | art. 109 lei complementar 214
-palavras-chave: artigo 109; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 109 da LC 214/2025
-resposta-curta: LC 214/2025, art. 109: Ato conjunto do Poder Executivo da União e do Comitê Gestor do IBS poderá definir hipóteses em que importações e aquisições no mercado interno de bens de capital por contribuinte no regime regular serão realizadas com suspensão do pagamento do IBS e da CBS, não se aplicando o disposto no art. 108 desta Lei Complementar.
-base-legal: LC 214/2025, art. 109
-pagina: /classificacao-tributaria/550018/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-110
-pergunta: Art. 110 da LC 214/2025
-variacoes: art 110 lc 214 | artigo 110 da lei complementar 214 | o que diz o art. 110 da LC 214 | art. 110 lei complementar 214
-palavras-chave: artigo 110; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 110 da LC 214/2025
-resposta-curta: LC 214/2025, art. 110: Ficam reduzidas a zero as alíquotas do IBS e da CBS no fornecimento e na importação:
-base-legal: LC 214/2025, art. 110
-pagina: /classificacao-tributaria/200002/
+tema: art. 62 da LC 214/2025
+resposta-curta: LC 214/2025, art. 62: Ficam a União, os Estados, o Distrito Federal e os Municípios obrigados a:
+base-legal: LC 214/2025, art. 62
+pagina: /lc-214/art-62/
 ancora: conteudo
 estado: confirmado
 verificado-em: 2026-12-29
@@ -542,59 +137,29 @@ revisar-em: 2027-03-31
 ---
 id: art-125
 pergunta: Art. 125 da LC 214/2025
-variacoes: art 125 lc 214 | artigo 125 da lei complementar 214 | o que diz o art. 125 da LC 214 | art. 125 lei complementar 214
+variacoes: art 125 lc 214 | artigo 125 da lei complementar 214 | o que diz o art. 125 da LC 214 | art. 125 lei complementar 214 | texto do art. 125 da LC 214
 palavras-chave: artigo 125; lc 214
 siglas: 
 categoria: vigencia-e-cronograma
 tema: art. 125 da LC 214/2025
 resposta-curta: LC 214/2025, art. 125: Ficam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre as vendas de produtos destinados à alimentação humana relacionados no Anexo I desta Lei Complementar, com a especificação das respectivas classificações da NCM/SH, que compõem a Cesta Básica Nacional de Alimentos, criada nos termos do art. 8º da Emenda Constitucional nº 132, de 20 de dezembro de 2023.
 base-legal: LC 214/2025, art. 125
-pagina: /classificacao-tributaria/200003/
+pagina: /lc-214/art-125/
 ancora: conteudo
 estado: confirmado
 verificado-em: 2026-12-29
 revisar-em: 2027-03-31
 ---
-id: art-127
-pergunta: Art. 127 da LC 214/2025
-variacoes: art 127 lc 214 | artigo 127 da lei complementar 214 | o que diz o art. 127 da LC 214 | art. 127 lei complementar 214
-palavras-chave: artigo 127; lc 214
+id: art-126
+pergunta: Art. 126 da LC 214/2025
+variacoes: art 126 lc 214 | artigo 126 da lei complementar 214 | o que diz o art. 126 da LC 214 | art. 126 lei complementar 214 | texto do art. 126 da LC 214
+palavras-chave: artigo 126; lc 214
 siglas: 
 categoria: vigencia-e-cronograma
-tema: art. 127 da LC 214/2025
-resposta-curta: LC 214/2025, art. 127: Ficam reduzidas em 30% (trinta por cento) as alíquotas do IBS e da CBS incidentes sobre a prestação de serviços pelos seguintes profissionais, que exercerem atividades intelectuais de natureza científica, literária ou artística, submetidas à fiscalização por conselho profissional: I, administradores; II, advogados; III, arquitetos e urbanistas; IV, assistentes sociais; V, bibliotecários; VI, biólogos; VII, contabilistas; VIII...
-base-legal: LC 214/2025, art. 127
-pagina: /classificacao-tributaria/200052/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-128
-pergunta: Art. 128 da LC 214/2025
-variacoes: art 128 lc 214 | artigo 128 da lei complementar 214 | o que diz o art. 128 da LC 214 | art. 128 lei complementar 214
-palavras-chave: artigo 128; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 128 da LC 214/2025
-resposta-curta: LC 214/2025, art. 128: Desde que observadas as definições e demais disposições deste Capítulo, ficam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da CBS incidentes sobre operações com:
-base-legal: LC 214/2025, art. 128
-pagina: /classificacao-tributaria/200055/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-129
-pergunta: Art. 129 da LC 214/2025
-variacoes: art 129 lc 214 | artigo 129 da lei complementar 214 | o que diz o art. 129 da LC 214 | art. 129 lei complementar 214
-palavras-chave: artigo 129; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 129 da LC 214/2025
-resposta-curta: LC 214/2025, art. 129: Ficam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da CBS incidentes sobre o fornecimento dos serviços de educação relacionados no Anexo II desta Lei Complementar, com a especificação das respectivas classificações da Nomenclatura Brasileira de Serviços, Intangíveis e Outras Operações que Produzam Variações no Patrimônio (NBS).
-base-legal: LC 214/2025, art. 129
-pagina: /classificacao-tributaria/200028/
+tema: art. 126 da LC 214/2025
+resposta-curta: LC 214/2025, art. 126: Ficam instituídos regimes diferenciados do IBS e da CBS, de maneira uniforme em todo o território nacional, conforme estabelecido neste Título, com a aplicação de alíquotas reduzidas ou com a concessão de créditos presumidos, assegurados os respectivos ajustes nas alíquotas de referência do IBS e da CBS, com vistas a reequilibrar a arrecadação.
+base-legal: LC 214/2025, art. 126
+pagina: /lc-214/art-126/
 ancora: conteudo
 estado: confirmado
 verificado-em: 2026-12-29
@@ -602,359 +167,14 @@ revisar-em: 2027-03-31
 ---
 id: art-130
 pergunta: Art. 130 da LC 214/2025
-variacoes: art 130 lc 214 | artigo 130 da lei complementar 214 | o que diz o art. 130 da LC 214 | art. 130 lei complementar 214
+variacoes: art 130 lc 214 | artigo 130 da lei complementar 214 | o que diz o art. 130 da LC 214 | art. 130 lei complementar 214 | texto do art. 130 da LC 214
 palavras-chave: artigo 130; lc 214
 siglas: 
 categoria: vigencia-e-cronograma
 tema: art. 130 da LC 214/2025
 resposta-curta: LC 214/2025, art. 130: Ficam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da CBS incidentes sobre o fornecimento dos serviços de saúde relacionados no Anexo III desta Lei Complementar, com a especificação das respectivas classificações da NBS.
 base-legal: LC 214/2025, art. 130
-pagina: /classificacao-tributaria/200029/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-131
-pergunta: Art. 131 da LC 214/2025
-variacoes: art 131 lc 214 | artigo 131 da lei complementar 214 | o que diz o art. 131 da LC 214 | art. 131 lei complementar 214
-palavras-chave: artigo 131; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 131 da LC 214/2025
-resposta-curta: LC 214/2025, art. 131: Ficam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da CBS incidentes sobre o fornecimento dos dispositivos médicos relacionados no Anexo IV desta Lei Complementar, com a especificação das respectivas classificações da NCM/SH.
-base-legal: LC 214/2025, art. 131
-pagina: /classificacao-tributaria/200030/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-132
-pergunta: Art. 132 da LC 214/2025
-variacoes: art 132 lc 214 | artigo 132 da lei complementar 214 | o que diz o art. 132 da LC 214 | art. 132 lei complementar 214
-palavras-chave: artigo 132; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 132 da LC 214/2025
-resposta-curta: LC 214/2025, art. 132: Ficam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da CBS incidentes sobre o fornecimento dos dispositivos de acessibilidade próprios para pessoas com deficiência relacionados no Anexo V desta Lei Complementar, com a especificação das respectivas classificações da NCM/SH.
-base-legal: LC 214/2025, art. 132
-pagina: /classificacao-tributaria/200031/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-133
-pergunta: Art. 133 da LC 214/2025
-variacoes: art 133 lc 214 | artigo 133 da lei complementar 214 | o que diz o art. 133 da LC 214 | art. 133 lei complementar 214
-palavras-chave: artigo 133; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 133 da LC 214/2025
-resposta-curta: LC 214/2025, art. 133: Ficam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da CBS incidentes sobre o fornecimento dos medicamentos registrados na Anvisa ou produzidos por farmácias de manipulação, ressalvados os medicamentos sujeitos à alíquota zero de que trata o art. 146 desta Lei Complementar.
-base-legal: LC 214/2025, art. 133
-pagina: /classificacao-tributaria/200032/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-135
-pergunta: Art. 135 da LC 214/2025
-variacoes: art 135 lc 214 | artigo 135 da lei complementar 214 | o que diz o art. 135 da LC 214 | art. 135 lei complementar 214
-palavras-chave: artigo 135; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 135 da LC 214/2025
-resposta-curta: LC 214/2025, art. 135: Ficam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da CBS incidentes sobre o fornecimento dos alimentos destinados ao consumo humano relacionados no Anexo VII desta Lei Complementar, com a especificação das respectivas classificações da NCM/SH.
-base-legal: LC 214/2025, art. 135
-pagina: /classificacao-tributaria/200034/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-136
-pergunta: Art. 136 da LC 214/2025
-variacoes: art 136 lc 214 | artigo 136 da lei complementar 214 | o que diz o art. 136 da LC 214 | art. 136 lei complementar 214
-palavras-chave: artigo 136; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 136 da LC 214/2025
-resposta-curta: LC 214/2025, art. 136: Ficam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da CBS incidentes sobre o fornecimento dos produtos de higiene pessoal e limpeza relacionados no Anexo VIII desta Lei Complementar, com a especificação das respectivas classificações da NCM/SH.
-base-legal: LC 214/2025, art. 136
-pagina: /classificacao-tributaria/200035/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-137
-pergunta: Art. 137 da LC 214/2025
-variacoes: art 137 lc 214 | artigo 137 da lei complementar 214 | o que diz o art. 137 da LC 214 | art. 137 lei complementar 214
-palavras-chave: artigo 137; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 137 da LC 214/2025
-resposta-curta: LC 214/2025, art. 137: Ficam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da CBS incidentes sobre o fornecimento de produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura.
-base-legal: LC 214/2025, art. 137
-pagina: /classificacao-tributaria/200036/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-138
-pergunta: Art. 138 da LC 214/2025
-variacoes: art 138 lc 214 | artigo 138 da lei complementar 214 | o que diz o art. 138 da LC 214 | art. 138 lei complementar 214
-palavras-chave: artigo 138; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 138 da LC 214/2025
-resposta-curta: LC 214/2025, art. 138: Ficam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da CBS incidentes sobre o fornecimento dos insumos agropecuários e aquícolas relacionados no Anexo IX desta Lei Complementar, com a especificação das respectivas classificações da NCM/SH e da NBS.
-base-legal: LC 214/2025, art. 138
-pagina: /classificacao-tributaria/200038/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-139
-pergunta: Art. 139 da LC 214/2025
-variacoes: art 139 lc 214 | artigo 139 da lei complementar 214 | o que diz o art. 139 da LC 214 | art. 139 lei complementar 214
-palavras-chave: artigo 139; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 139 da LC 214/2025
-resposta-curta: LC 214/2025, art. 139: Ficam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da CBS incidentes sobre o fornecimento dos bens e serviços listados no Anexo X desta Lei Complementar, com a especificação das respectivas classificações da NCM/SH e NBS, nos casos relacionados com as seguintes produções nacionais artísticas, culturais, de eventos, jornalísticas e audiovisuais:
-base-legal: LC 214/2025, art. 139
-pagina: /classificacao-tributaria/200039/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-140
-pergunta: Art. 140 da LC 214/2025
-variacoes: art 140 lc 214 | artigo 140 da lei complementar 214 | o que diz o art. 140 da LC 214 | art. 140 lei complementar 214
-palavras-chave: artigo 140; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 140 da LC 214/2025
-resposta-curta: LC 214/2025, art. 140: Ficam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da CBS incidentes sobre o fornecimento dos seguintes serviços de comunicação institucional à administração pública direta, autarquias e fundações públicas:
-base-legal: LC 214/2025, art. 140
-pagina: /classificacao-tributaria/200040/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-141
-pergunta: Art. 141 da LC 214/2025
-variacoes: art 141 lc 214 | artigo 141 da lei complementar 214 | o que diz o art. 141 da LC 214 | art. 141 lei complementar 214
-palavras-chave: artigo 141; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 141 da LC 214/2025
-resposta-curta: LC 214/2025, art. 141: Ficam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da CBS incidentes sobre as seguintes operações relacionadas a atividades desportivas:
-base-legal: LC 214/2025, art. 141
-pagina: /classificacao-tributaria/200041/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-142
-pergunta: Art. 142 da LC 214/2025
-variacoes: art 142 lc 214 | artigo 142 da lei complementar 214 | o que diz o art. 142 da LC 214 | art. 142 lei complementar 214
-palavras-chave: artigo 142; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 142 da LC 214/2025
-resposta-curta: LC 214/2025, art. 142: Ficam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da CBS sobre:
-base-legal: LC 214/2025, art. 142
-pagina: /classificacao-tributaria/200043/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-144
-pergunta: Art. 144 da LC 214/2025
-variacoes: art 144 lc 214 | artigo 144 da lei complementar 214 | o que diz o art. 144 da LC 214 | art. 144 lei complementar 214
-palavras-chave: artigo 144; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 144 da LC 214/2025
-resposta-curta: LC 214/2025, art. 144: Ficam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre o fornecimento dos dispositivos médicos relacionados: no Anexo XII desta Lei Complementar, com a especificação das respectivas classificações da NCM/SH; e
-base-legal: LC 214/2025, art. 144
-pagina: /classificacao-tributaria/200004/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-145
-pergunta: Art. 145 da LC 214/2025
-variacoes: art 145 lc 214 | artigo 145 da lei complementar 214 | o que diz o art. 145 da LC 214 | art. 145 lei complementar 214
-palavras-chave: artigo 145; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 145 da LC 214/2025
-resposta-curta: LC 214/2025, art. 145: Ficam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre o fornecimento dos dispositivos de acessibilidade próprios para pessoas com deficiência relacionados:
-base-legal: LC 214/2025, art. 145
-pagina: /classificacao-tributaria/200007/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-146
-pergunta: Art. 146 da LC 214/2025
-variacoes: art 146 lc 214 | artigo 146 da lei complementar 214 | o que diz o art. 146 da LC 214 | art. 146 lei complementar 214
-palavras-chave: artigo 146; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 146 da LC 214/2025
-resposta-curta: LC 214/2025, art. 146: São reduzidas a zero as alíquotas do IBS e da CBS sobre o fornecimento dos medicamentos registrados na Anvisa, desde que destinados, de acordo com o registro sanitário, a: I, doenças raras; II, doenças negligenciadas; III, oncologia; IV, diabetes; V, HIV/aids e outras infecções sexualmente transmissíveis (IST); VI, doenças cardiovasculares; e VII, Programa Farmácia Popular do Brasil ou equivalente
-base-legal: LC 214/2025, art. 146
-pagina: /classificacao-tributaria/200009/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-147
-pergunta: Art. 147 da LC 214/2025
-variacoes: art 147 lc 214 | artigo 147 da lei complementar 214 | o que diz o art. 147 da LC 214 | art. 147 lei complementar 214
-palavras-chave: artigo 147; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 147 da LC 214/2025
-resposta-curta: LC 214/2025, art. 147: Ficam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre o fornecimento dos seguintes produtos de cuidados básicos à saúde menstrual:
-base-legal: LC 214/2025, art. 147
-pagina: /classificacao-tributaria/200013/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-148
-pergunta: Art. 148 da LC 214/2025
-variacoes: art 148 lc 214 | artigo 148 da lei complementar 214 | o que diz o art. 148 da LC 214 | art. 148 lei complementar 214
-palavras-chave: artigo 148; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 148 da LC 214/2025
-resposta-curta: LC 214/2025, art. 148: Ficam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre o fornecimento dos produtos hortícolas, frutas e ovos relacionados no Anexo XV desta Lei Complementar, com a especificação das respectivas classificações da NCM/SH.
-base-legal: LC 214/2025, art. 148
-pagina: /classificacao-tributaria/200014/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-149
-pergunta: Art. 149 da LC 214/2025
-variacoes: art 149 lc 214 | artigo 149 da lei complementar 214 | o que diz o art. 149 da LC 214 | art. 149 lei complementar 214
-palavras-chave: artigo 149; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 149 da LC 214/2025
-resposta-curta: LC 214/2025, art. 149: Ficam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre a venda de automóveis de passageiros de fabricação nacional de, no mínimo, 4 (quatro) portas, inclusive a de acesso ao bagageiro, quando adquiridos por:
-base-legal: LC 214/2025, art. 149
-pagina: /classificacao-tributaria/200015/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-156
-pergunta: Art. 156 da LC 214/2025
-variacoes: art 156 lc 214 | artigo 156 da lei complementar 214 | o que diz o art. 156 da LC 214 | art. 156 lei complementar 214
-palavras-chave: artigo 156; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 156 da LC 214/2025
-resposta-curta: LC 214/2025, art. 156: São reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre a prestação de serviços de pesquisa e desenvolvimento por Instituição Científica, Tecnológica e de Inovação (ICT) sem fins lucrativos, bem como por fundações de apoio credenciadas na forma da lei, para:
-base-legal: LC 214/2025, art. 156
-pagina: /classificacao-tributaria/200016/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-157
-pergunta: Art. 157 da LC 214/2025
-variacoes: art 157 lc 214 | artigo 157 da lei complementar 214 | o que diz o art. 157 da LC 214 | art. 157 lei complementar 214
-palavras-chave: artigo 157; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 157 da LC 214/2025
-resposta-curta: LC 214/2025, art. 157: Fica isento do IBS e da CBS o fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário de caráter urbano, semiurbano e metropolitano, sob regime de autorização, permissão ou concessão pública.
-base-legal: LC 214/2025, art. 157
-pagina: /classificacao-tributaria/400001/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-158
-pergunta: Art. 158 da LC 214/2025
-variacoes: art 158 lc 214 | artigo 158 da lei complementar 214 | o que diz o art. 158 da LC 214 | art. 158 lei complementar 214
-palavras-chave: artigo 158; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 158 da LC 214/2025
-resposta-curta: LC 214/2025, art. 158: Observado o disposto neste Capítulo, ficam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da CBS sobre operações relacionadas a projetos de reabilitação urbana de zonas históricas e de áreas críticas de recuperação e reconversão urbanística dos Municípios ou do Distrito Federal, a serem delimitadas por lei municipal ou distrital. Parágrafo único.
-base-legal: LC 214/2025, art. 158
-pagina: /classificacao-tributaria/200026/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-164
-pergunta: Art. 164 da LC 214/2025
-variacoes: art 164 lc 214 | artigo 164 da lei complementar 214 | o que diz o art. 164 da LC 214 | art. 164 lei complementar 214
-palavras-chave: artigo 164; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 164 da LC 214/2025
-resposta-curta: LC 214/2025, art. 164: O produtor rural pessoa física ou jurídica que auferir receita inferior a R$ 3.600.000,00 (três milhões e seiscentos mil reais) no ano-calendário e o produtor rural integrado não serão considerados contribuintes do IBS e da CBS.
-base-legal: LC 214/2025, art. 164
-pagina: /classificacao-tributaria/410014/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-169
-pergunta: Art. 169 da LC 214/2025
-variacoes: art 169 lc 214 | artigo 169 da lei complementar 214 | o que diz o art. 169 da LC 214 | art. 169 lei complementar 214
-palavras-chave: artigo 169; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 169 da LC 214/2025
-resposta-curta: LC 214/2025, art. 169: O contribuinte de IBS e de CBS sujeito ao regime regular poderá apropriar créditos presumidos dos referidos tributos relativos às aquisições de serviço de transporte de carga de transportador autônomo pessoa física que não seja contribuinte dos referidos tributos ou que seja inscrito como MEI.
-base-legal: LC 214/2025, art. 169
-pagina: /classificacao-tributaria/410015/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-170
-pergunta: Art. 170 da LC 214/2025
-variacoes: art 170 lc 214 | artigo 170 da lei complementar 214 | o que diz o art. 170 da LC 214 | art. 170 lei complementar 214
-palavras-chave: artigo 170; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 170 da LC 214/2025
-resposta-curta: LC 214/2025, art. 170: O contribuinte de IBS e de CBS sujeito ao regime regular poderá apropriar créditos presumidos dos referidos tributos relativos às aquisições de resíduos sólidos de coletores incentivados para utilização em processo de destinação final ambientalmente adequada.
-base-legal: LC 214/2025, art. 170
-pagina: /classificacao-tributaria/410016/
+pagina: /lc-214/art-130/
 ancora: conteudo
 estado: confirmado
 verificado-em: 2026-12-29
@@ -962,299 +182,14 @@ revisar-em: 2027-03-31
 ---
 id: art-171
 pergunta: Art. 171 da LC 214/2025
-variacoes: art 171 lc 214 | artigo 171 da lei complementar 214 | o que diz o art. 171 da LC 214 | art. 171 lei complementar 214
+variacoes: art 171 lc 214 | artigo 171 da lei complementar 214 | o que diz o art. 171 da LC 214 | art. 171 lei complementar 214 | texto do art. 171 da LC 214
 palavras-chave: artigo 171; lc 214
 siglas: 
 categoria: vigencia-e-cronograma
 tema: art. 171 da LC 214/2025
 resposta-curta: LC 214/2025, art. 171: O contribuinte de IBS e de CBS sujeito ao regime regular poderá apropriar créditos presumidos dos referidos tributos relativos às aquisições, para revenda, de bem móvel usado de pessoa física que não seja contribuinte dos referidos tributos ou que seja inscrita como MEI.
 base-legal: LC 214/2025, art. 171
-pagina: /classificacao-tributaria/410017/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-172
-pergunta: Art. 172 da LC 214/2025
-variacoes: art 172 lc 214 | artigo 172 da lei complementar 214 | o que diz o art. 172 da LC 214 | art. 172 lei complementar 214
-palavras-chave: artigo 172; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 172 da LC 214/2025
-resposta-curta: LC 214/2025, art. 172: O IBS e a CBS incidirão uma única vez sobre as operações, ainda que iniciadas no exterior, com os seguintes combustíveis, qualquer que seja a sua finalidade.
-base-legal: LC 214/2025, art. 172
-pagina: /classificacao-tributaria/620001/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-178
-pergunta: Art. 178 da LC 214/2025
-variacoes: art 178 lc 214 | artigo 178 da lei complementar 214 | o que diz o art. 178 da LC 214 | art. 178 lei complementar 214
-palavras-chave: artigo 178; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 178 da LC 214/2025
-resposta-curta: LC 214/2025, art. 178: Fica atribuída à refinaria de petróleo ou suas bases, à CPQ, ao formulador de combustíveis e ao importador, relativamente ao percentual de biocombustível utilizado na mistura, nas operações com gasolina A, a responsabilidade pela retenção e pelo recolhimento do IBS e da CBS incidentes nas importações de EAC ou sobre as saídas do estabelecimento produtor de EAC.
-base-legal: LC 214/2025, art. 178
-pagina: /classificacao-tributaria/620002/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-179
-pergunta: Art. 179 da LC 214/2025
-variacoes: art 179 lc 214 | artigo 179 da lei complementar 214 | o que diz o art. 179 da LC 214 | art. 179 lei complementar 214
-palavras-chave: artigo 179; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 179 da LC 214/2025
-resposta-curta: LC 214/2025, art. 179: Nas operações com EAC:
-base-legal: LC 214/2025, art. 179
-pagina: /classificacao-tributaria/000005/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-180
-pergunta: Art. 180 da LC 214/2025
-variacoes: art 180 lc 214 | artigo 180 da lei complementar 214 | o que diz o art. 180 da LC 214 | art. 180 lei complementar 214
-palavras-chave: artigo 180; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 180 da LC 214/2025
-resposta-curta: LC 214/2025, art. 180: É vedada a apropriação de créditos em relação às aquisições de combustíveis sujeitos à incidência única do IBS e da CBS, quando destinadas à distribuição, à comercialização ou à revenda.
-base-legal: LC 214/2025, art. 180
-pagina: /classificacao-tributaria/620006/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-181
-pergunta: Art. 181 da LC 214/2025
-variacoes: art 181 lc 214 | artigo 181 da lei complementar 214 | o que diz o art. 181 da LC 214 | art. 181 lei complementar 214
-palavras-chave: artigo 181; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 181 da LC 214/2025
-resposta-curta: LC 214/2025, art. 181: Os serviços financeiros ficam sujeitos a regime específico de incidência do IBS e da CBS, de acordo com o disposto neste Capítulo.
-base-legal: LC 214/2025, art. 181
-pagina: /classificacao-tributaria/820007/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-200
-pergunta: Art. 200 da LC 214/2025
-variacoes: art 200 lc 214 | artigo 200 da lei complementar 214 | o que diz o art. 200 da LC 214 | art. 200 lei complementar 214
-palavras-chave: artigo 200; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 200 da LC 214/2025
-resposta-curta: LC 214/2025, art. 200: Na alienação de bens móveis ou imóveis que tenham sido objeto de garantia constituída em favor de credor sujeito ao regime específico desta Seção, cuja propriedade tenha sido por ele consolidada ou a ele transmitida em pagamento da dívida, deverá ser observado o seguinte:
-base-legal: LC 214/2025, art. 200
-pagina: /classificacao-tributaria/410022/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-204
-pergunta: Art. 204 da LC 214/2025
-variacoes: art 204 lc 214 | artigo 204 da lei complementar 214 | o que diz o art. 204 da LC 214 | art. 204 lei complementar 214
-palavras-chave: artigo 204; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 204 da LC 214/2025
-resposta-curta: LC 214/2025, art. 204: Na administração de consórcio de que trata o inciso VII do caput do art. 182 desta Lei Complementar, para fins de determinação da base de cálculo, as receitas dos serviços compreendem todas as tarifas, comissões e taxas, bem como os respectivos encargos, multas e juros, decorrentes de contrato de participação em grupo de consórcio, efetivamente pagas, pelo regime de caixa.
-base-legal: LC 214/2025, art. 204
-pagina: /classificacao-tributaria/410024/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-212
-pergunta: Art. 212 da LC 214/2025
-variacoes: art 212 lc 214 | artigo 212 da lei complementar 214 | o que diz o art. 212 da LC 214 | art. 212 lei complementar 214
-palavras-chave: artigo 212; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 212 da LC 214/2025
-resposta-curta: LC 214/2025, art. 212: As operações relacionadas ao Fundo de Garantia do Tempo de Serviço (FGTS) são sujeitas à incidência do IBS e da CBS, por alíquotas nacionalmente uniformes, calculadas nos termos do inciso II do
-base-legal: LC 214/2025, art. 212
-pagina: /classificacao-tributaria/010001/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-213
-pergunta: Art. 213 da LC 214/2025
-variacoes: art 213 lc 214 | artigo 213 da lei complementar 214 | o que diz o art. 213 da LC 214 | art. 213 lei complementar 214
-palavras-chave: artigo 213; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 213 da LC 214/2025
-resposta-curta: LC 214/2025, art. 213: Não ficam sujeitas à incidência do IBS e da CBS as operações relacionadas aos demais fundos garantidores e executores de políticas públicas, inclusive de habitação e de desenvolvimento regional, previstos em lei.
-base-legal: LC 214/2025, art. 213
-pagina: /classificacao-tributaria/410018/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-223
-pergunta: Art. 223 da LC 214/2025
-variacoes: art 223 lc 214 | artigo 223 da lei complementar 214 | o que diz o art. 223 da LC 214 | art. 223 lei complementar 214
-palavras-chave: artigo 223; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 223 da LC 214/2025
-resposta-curta: LC 214/2025, art. 223: Para fins de determinação da base de cálculo, nas operações de seguros e resseguros de que tratam, respectivamente, os incisos XI e XII do caput do art. 182 desta Lei Complementar:
-base-legal: LC 214/2025, art. 223
-pagina: /classificacao-tributaria/200018/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-231
-pergunta: Art. 231 da LC 214/2025
-variacoes: art 231 lc 214 | artigo 231 da lei complementar 214 | o que diz o art. 231 da LC 214 | art. 231 lei complementar 214
-palavras-chave: artigo 231; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 231 da LC 214/2025
-resposta-curta: LC 214/2025, art. 231: Os serviços financeiros de que trata o art. 182 desta Lei Complementar, quando forem considerados importados, nos termos da Seção II do Capítulo IV do Título I deste Livro, ficam sujeitos à incidência do IBS e da CBS pela mesma alíquota aplicável aos respectivos serviços financeiros adquiridos de fornecedores domiciliados no País.
-base-legal: LC 214/2025, art. 231
-pagina: /classificacao-tributaria/200019/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-233
-pergunta: Art. 233 da LC 214/2025
-variacoes: art 233 lc 214 | artigo 233 da lei complementar 214 | o que diz o art. 233 da LC 214 | art. 233 lei complementar 214
-palavras-chave: artigo 233; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 233 da LC 214/2025
-resposta-curta: LC 214/2025, art. 233: De 2027 a 2033, a soma das alíquotas do IBS e da CBS incidentes sobre os serviços financeiros de que trata o art. 189 desta Lei Complementar, calculada nos termos do inciso II do
-base-legal: LC 214/2025, art. 233
-pagina: /classificacao-tributaria/010002/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-234
-pergunta: Art. 234 da LC 214/2025
-variacoes: art 234 lc 214 | artigo 234 da lei complementar 214 | o que diz o art. 234 da LC 214 | art. 234 lei complementar 214
-palavras-chave: artigo 234; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 234 da LC 214/2025
-resposta-curta: LC 214/2025, art. 234: Os planos de assistência à saúde ficam sujeitos a regime específico de incidência do IBS e da CBS, de acordo com o disposto neste Capítulo, nos casos em que esses serviços sejam prestados por:
-base-legal: LC 214/2025, art. 234
-pagina: /classificacao-tributaria/820001/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-236
-pergunta: Art. 236 da LC 214/2025
-variacoes: art 236 lc 214 | artigo 236 da lei complementar 214 | o que diz o art. 236 da LC 214 | art. 236 lei complementar 214
-palavras-chave: artigo 236; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 236 da LC 214/2025
-resposta-curta: LC 214/2025, art. 236: Os planos de assistência funerária ficam sujeitos ao disposto nos arts. 234 a 242 desta Lei Complementar.
-base-legal: LC 214/2025, art. 236
-pagina: /classificacao-tributaria/011001/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-237
-pergunta: Art. 237 da LC 214/2025
-variacoes: art 237 lc 214 | artigo 237 da lei complementar 214 | o que diz o art. 237 da LC 214 | art. 237 lei complementar 214
-palavras-chave: artigo 237; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 237 da LC 214/2025
-resposta-curta: LC 214/2025, art. 237: As alíquotas de IBS e de CBS no regime específico de planos de assistência à saúde são nacionalmente uniformes e correspondem às alíquotas de referência de cada esfera federativa, reduzidas em 60% (sessenta por cento).
-base-legal: LC 214/2025, art. 237
-pagina: /classificacao-tributaria/011002/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-240
-pergunta: Art. 240 da LC 214/2025
-variacoes: art 240 lc 214 | artigo 240 da lei complementar 214 | o que diz o art. 240 da LC 214 | art. 240 lei complementar 214
-palavras-chave: artigo 240; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 240 da LC 214/2025
-resposta-curta: LC 214/2025, art. 240: Os serviços de intermediação de planos de assistência à saúde ficam sujeitos à incidência do IBS e da CBS sobre o valor da operação pela mesma alíquota aplicável ao plano de assistência à saúde.
-base-legal: LC 214/2025, art. 240
-pagina: /classificacao-tributaria/011003/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-243
-pergunta: Art. 243 da LC 214/2025
-variacoes: art 243 lc 214 | artigo 243 da lei complementar 214 | o que diz o art. 243 da LC 214 | art. 243 lei complementar 214
-palavras-chave: artigo 243; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 243 da LC 214/2025
-resposta-curta: LC 214/2025, art. 243: Os planos de assistência à saúde de animais domésticos ficam sujeitos ao disposto nos arts. 234 a 242 desta Lei Complementar, com exceção das alíquotas aplicáveis, que serão nacionalmente uniformes e corresponderão à soma das alíquotas de referência de cada esfera federativa, reduzidas em 30% (trinta por cento), vedado o crédito ao adquirente.
-base-legal: LC 214/2025, art. 243
-pagina: /classificacao-tributaria/011005/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-246
-pergunta: Art. 246 da LC 214/2025
-variacoes: art 246 lc 214 | artigo 246 da lei complementar 214 | o que diz o art. 246 da LC 214 | art. 246 lei complementar 214
-palavras-chave: artigo 246; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 246 da LC 214/2025
-resposta-curta: LC 214/2025, art. 246: As alíquotas do IBS e da CBS sobre concursos de prognósticos são nacionalmente uniformes e correspondem à soma das alíquotas de referência das esferas federativas.
-base-legal: LC 214/2025, art. 246
-pagina: /classificacao-tributaria/011004/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-248
-pergunta: Art. 248 da LC 214/2025
-variacoes: art 248 lc 214 | artigo 248 da lei complementar 214 | o que diz o art. 248 da LC 214 | art. 248 lei complementar 214
-palavras-chave: artigo 248; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 248 da LC 214/2025
-resposta-curta: LC 214/2025, art. 248: A empresa que opera concursos de prognósticos deverá apresentar obrigação acessória, na forma do regulamento, contendo, no mínimo, informações sobre o local onde a aposta é efetuada e os valores das apostas e das premiações pagas.
-base-legal: LC 214/2025, art. 248
-pagina: /classificacao-tributaria/820004/
+pagina: /lc-214/art-171/
 ancora: conteudo
 estado: confirmado
 verificado-em: 2026-12-29
@@ -1262,44 +197,29 @@ revisar-em: 2027-03-31
 ---
 id: art-251
 pergunta: Art. 251 da LC 214/2025
-variacoes: art 251 lc 214 | artigo 251 da lei complementar 214 | o que diz o art. 251 da LC 214 | art. 251 lei complementar 214
+variacoes: art 251 lc 214 | artigo 251 da lei complementar 214 | o que diz o art. 251 da LC 214 | art. 251 lei complementar 214 | texto do art. 251 da LC 214
 palavras-chave: artigo 251; lc 214
 siglas: 
 categoria: vigencia-e-cronograma
 tema: art. 251 da LC 214/2025
 resposta-curta: LC 214/2025, art. 251: As operações com bens imóveis realizadas por contribuintes que apurarem o IBS e a CBS no regime regular ficam sujeitas ao regime específico previsto neste Capítulo.
 base-legal: LC 214/2025, art. 251
-pagina: /classificacao-tributaria/410028/
+pagina: /lc-214/art-251/
 ancora: conteudo
 estado: confirmado
 verificado-em: 2026-12-29
 revisar-em: 2027-03-31
 ---
-id: art-254
-pergunta: Art. 254 da LC 214/2025
-variacoes: art 254 lc 214 | artigo 254 da lei complementar 214 | o que diz o art. 254 da LC 214 | art. 254 lei complementar 214
-palavras-chave: artigo 254; lc 214
+id: art-257
+pergunta: Art. 257 da LC 214/2025
+variacoes: art 257 lc 214 | artigo 257 da lei complementar 214 | o que diz o art. 257 da LC 214 | art. 257 lei complementar 214 | texto do art. 257 da LC 214
+palavras-chave: artigo 257; lc 214
 siglas: 
 categoria: vigencia-e-cronograma
-tema: art. 254 da LC 214/2025
-resposta-curta: LC 214/2025, art. 254: Considera-se ocorrido o fato gerador do IBS e da CBS:
-base-legal: LC 214/2025, art. 254
-pagina: /classificacao-tributaria/820005/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-261
-pergunta: Art. 261 da LC 214/2025
-variacoes: art 261 lc 214 | artigo 261 da lei complementar 214 | o que diz o art. 261 da LC 214 | art. 261 lei complementar 214
-palavras-chave: artigo 261; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 261 da LC 214/2025
-resposta-curta: LC 214/2025, art. 261: Parágrafo único. As alíquotas do IBS e da CBS relativas às operações de locação, cessão onerosa e arrendamento de bens imóveis ficam reduzidas em 70% (setenta por cento).
-base-legal: LC 214/2025, art. 261
-pagina: /classificacao-tributaria/200027/
+tema: art. 257 da LC 214/2025
+resposta-curta: LC 214/2025, art. 257: A partir de 1º de janeiro de 2027, será vinculado a cada imóvel de propriedade de contribuinte sujeito ao regime regular do IBS e da CBS valor correspondente ao respectivo redutor de ajuste, nos termos do regulamento.
+base-legal: LC 214/2025, art. 257
+pagina: /lc-214/art-257/
 ancora: conteudo
 estado: confirmado
 verificado-em: 2026-12-29
@@ -1307,329 +227,74 @@ revisar-em: 2027-03-31
 ---
 id: art-271
 pergunta: Art. 271 da LC 214/2025
-variacoes: art 271 lc 214 | artigo 271 da lei complementar 214 | o que diz o art. 271 da LC 214 | art. 271 lei complementar 214
+variacoes: art 271 lc 214 | artigo 271 da lei complementar 214 | o que diz o art. 271 da LC 214 | art. 271 lei complementar 214 | texto do art. 271 da LC 214
 palavras-chave: artigo 271; lc 214
 siglas: 
 categoria: vigencia-e-cronograma
 tema: art. 271 da LC 214/2025
 resposta-curta: LC 214/2025, art. 271: As sociedades cooperativas poderão optar por regime específico do IBS e da CBS no qual ficam reduzidas a zero as alíquotas do IBS e da CBS incidentes na operação em que:
 base-legal: LC 214/2025, art. 271
-pagina: /classificacao-tributaria/200020/
+pagina: /lc-214/art-271/
 ancora: conteudo
 estado: confirmado
 verificado-em: 2026-12-29
 revisar-em: 2027-03-31
 ---
-id: art-272
-pergunta: Art. 272 da LC 214/2025
-variacoes: art 272 lc 214 | artigo 272 da lei complementar 214 | o que diz o art. 272 da LC 214 | art. 272 lei complementar 214
-palavras-chave: artigo 272; lc 214
+id: art-343
+pergunta: Art. 343 da LC 214/2025
+variacoes: art 343 lc 214 | artigo 343 da lei complementar 214 | o que diz o art. 343 da LC 214 | art. 343 lei complementar 214 | texto do art. 343 da LC 214
+palavras-chave: artigo 343; lc 214
 siglas: 
 categoria: vigencia-e-cronograma
-tema: art. 272 da LC 214/2025
-resposta-curta: LC 214/2025, art. 272: O associado sujeito ao regime regular do IBS e da CBS, inclusive as cooperativas singulares, que realizar operações com a redução de alíquota de que trata o inciso I do caput do art. 271 poderá transferir os créditos das operações antecedentes às operações em que fornece bens e serviços e os créditos presumidos à cooperativa de que participa, não se aplicando o disposto no art. 55 desta Lei Complementar.
-base-legal: LC 214/2025, art. 272
-pagina: /classificacao-tributaria/800002/
+tema: art. 343 da LC 214/2025
+resposta-curta: LC 214/2025, art. 343: Em relação aos fatos geradores ocorridos de 1º de janeiro a 31 de dezembro de 2026, o IBS será cobrado mediante aplicação da alíquota estadual de 0,1% (um décimo por cento).
+base-legal: LC 214/2025, art. 343
+pagina: /lc-214/art-343/
 ancora: conteudo
 estado: confirmado
 verificado-em: 2026-12-29
 revisar-em: 2027-03-31
 ---
-id: art-274
-pergunta: Art. 274 da LC 214/2025
-variacoes: art 274 lc 214 | artigo 274 da lei complementar 214 | o que diz o art. 274 da LC 214 | art. 274 lei complementar 214
-palavras-chave: artigo 274; lc 214
+id: art-346
+pergunta: Art. 346 da LC 214/2025
+variacoes: art 346 lc 214 | artigo 346 da lei complementar 214 | o que diz o art. 346 da LC 214 | art. 346 lei complementar 214 | texto do art. 346 da LC 214
+palavras-chave: artigo 346; lc 214
 siglas: 
 categoria: vigencia-e-cronograma
-tema: art. 274 da LC 214/2025
-resposta-curta: LC 214/2025, art. 274: A base de cálculo do IBS e da CBS é o valor da operação de fornecimento de alimentação e das bebidas de que trata o
-base-legal: LC 214/2025, art. 274
-pagina: /classificacao-tributaria/410019/
+tema: art. 346 da LC 214/2025
+resposta-curta: LC 214/2025, art. 346: Em relação aos fatos geradores ocorridos de 1º de janeiro a 31 de dezembro de 2026, a CBS será cobrada mediante aplicação da alíquota de 0,9% (nove décimos por cento).
+base-legal: LC 214/2025, art. 346
+pagina: /lc-214/art-346/
 ancora: conteudo
 estado: confirmado
 verificado-em: 2026-12-29
 revisar-em: 2027-03-31
 ---
-id: art-275
-pergunta: Art. 275 da LC 214/2025
-variacoes: art 275 lc 214 | artigo 275 da lei complementar 214 | o que diz o art. 275 da LC 214 | art. 275 lei complementar 214
-palavras-chave: artigo 275; lc 214
+id: art-348
+pergunta: Art. 348 da LC 214/2025
+variacoes: art 348 lc 214 | artigo 348 da lei complementar 214 | o que diz o art. 348 da LC 214 | art. 348 lei complementar 214 | texto do art. 348 da LC 214
+palavras-chave: artigo 348; lc 214
 siglas: 
 categoria: vigencia-e-cronograma
-tema: art. 275 da LC 214/2025
-resposta-curta: LC 214/2025, art. 275: As alíquotas do IBS e da CBS relativas às operações de que trata este Capítulo ficam reduzidas em 40% (quarenta por cento).
-base-legal: LC 214/2025, art. 275
-pagina: /classificacao-tributaria/200047/
+tema: art. 348 da LC 214/2025
+resposta-curta: LC 214/2025, art. 348: Em relação aos fatos geradores ocorridos de 1º de janeiro a 31 de dezembro de 2026:
+base-legal: LC 214/2025, art. 348
+pagina: /lc-214/art-348/
 ancora: conteudo
 estado: confirmado
 verificado-em: 2026-12-29
 revisar-em: 2027-03-31
 ---
-id: art-281
-pergunta: Art. 281 da LC 214/2025
-variacoes: art 281 lc 214 | artigo 281 da lei complementar 214 | o que diz o art. 281 da LC 214 | art. 281 lei complementar 214
-palavras-chave: artigo 281; lc 214
+id: art-409
+pergunta: Art. 409 da LC 214/2025
+variacoes: art 409 lc 214 | artigo 409 da lei complementar 214 | o que diz o art. 409 da LC 214 | art. 409 lei complementar 214 | texto do art. 409 da LC 214
+palavras-chave: artigo 409; lc 214
 siglas: 
 categoria: vigencia-e-cronograma
-tema: art. 281 da LC 214/2025
-resposta-curta: LC 214/2025, art. 281: As alíquotas do IBS e da CBS relativas às operações de que trata este Capítulo ficam reduzidas em 40% (quarenta por cento).
-base-legal: LC 214/2025, art. 281
-pagina: /classificacao-tributaria/200048/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-285
-pergunta: Art. 285 da LC 214/2025
-variacoes: art 285 lc 214 | artigo 285 da lei complementar 214 | o que diz o art. 285 da LC 214 | art. 285 lei complementar 214
-palavras-chave: artigo 285; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 285 da LC 214/2025
-resposta-curta: LC 214/2025, art. 285: Em relação aos serviços de transporte público coletivo de passageiros ferroviário e hidroviário de caráter urbano, semiurbano e metropolitano:
-base-legal: LC 214/2025, art. 285
-pagina: /classificacao-tributaria/200021/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-286
-pergunta: Art. 286 da LC 214/2025
-variacoes: art 286 lc 214 | artigo 286 da lei complementar 214 | o que diz o art. 286 da LC 214 | art. 286 lei complementar 214
-palavras-chave: artigo 286; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 286 da LC 214/2025
-resposta-curta: LC 214/2025, art. 286: Em relação aos serviços de transporte coletivo de passageiros rodoviário, ferroviário e hidroviário intermunicipais e interestaduais, as alíquotas do IBS e da CBS do regime específico de que trata essa Seção ficam reduzidas em 40% (quarenta por cento).
-base-legal: LC 214/2025, art. 286
-pagina: /classificacao-tributaria/200049/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-287
-pergunta: Art. 287 da LC 214/2025
-variacoes: art 287 lc 214 | artigo 287 da lei complementar 214 | o que diz o art. 287 da LC 214 | art. 287 lei complementar 214
-palavras-chave: artigo 287; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 287 da LC 214/2025
-resposta-curta: LC 214/2025, art. 287: Ficam reduzidas em 40% (quarenta por cento) as alíquotas do IBS e da CBS incidentes sobre o fornecimento do serviço de transporte aéreo regional coletivo de passageiros ou de carga.
-base-legal: LC 214/2025, art. 287
-pagina: /classificacao-tributaria/200050/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-289
-pergunta: Art. 289 da LC 214/2025
-variacoes: art 289 lc 214 | artigo 289 da lei complementar 214 | o que diz o art. 289 da LC 214 | art. 289 lei complementar 214
-palavras-chave: artigo 289; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 289 da LC 214/2025
-resposta-curta: LC 214/2025, art. 289: Nos demais serviços de intermediação prestados por agências de turismo: II - a alíquota é a mesma aplicável aos serviços de hotelaria, parques de diversão e parques temáticos;
-base-legal: LC 214/2025, art. 289
-pagina: /classificacao-tributaria/200051/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-308
-pergunta: Art. 308 da LC 214/2025
-variacoes: art 308 lc 214 | artigo 308 da lei complementar 214 | o que diz o art. 308 da LC 214 | art. 308 lei complementar 214
-palavras-chave: artigo 308; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 308 da LC 214/2025
-resposta-curta: LC 214/2025, art. 308: Fica reduzida a zero a alíquota da CBS incidente sobre o fornecimento de serviços de educação de ensino superior por instituição privada de ensino, com ou sem fins lucrativos, durante o período de adesão e vinculação ao Programa Universidade para Todos - Prouni, instituído pela Lei nº 11.096, de 13 de janeiro de 2005.
-base-legal: LC 214/2025, art. 308
-pagina: /classificacao-tributaria/200025/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-311
-pergunta: Art. 311 da LC 214/2025
-variacoes: art 311 lc 214 | artigo 311 da lei complementar 214 | o que diz o art. 311 da LC 214 | art. 311 lei complementar 214
-palavras-chave: artigo 311; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 311 da LC 214/2025
-resposta-curta: LC 214/2025, art. 311: Em relação aos projetos habilitados à fruição dos benefícios estabelecidos pelo art. 11-C da Lei nº 9.440, de 14 de março de 1997, o crédito presumido de que trata o art. 309 desta Lei Complementar será calculado mediante a aplicação dos seguintes percentuais sobre o valor das vendas no mercado interno, em cada mês, dos produtos constantes nos projetos de que trata o art. 309, fabricados ou montados nos estabelecimentos incentivados:
-base-legal: LC 214/2025, art. 311
-pagina: /classificacao-tributaria/000003/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-312
-pergunta: Art. 312 da LC 214/2025
-variacoes: art 312 lc 214 | artigo 312 da lei complementar 214 | o que diz o art. 312 da LC 214 | art. 312 lei complementar 214
-palavras-chave: artigo 312; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 312 da LC 214/2025
-resposta-curta: LC 214/2025, art. 312: Em relação aos projetos habilitados à fruição dos benefícios estabelecidos pelos arts. 1º a 4º da Lei nº 9.826, de 23 de agosto de 1999, o crédito presumido de que trata o art. 309 desta Lei Complementar corresponderá ao produto da multiplicação dos seguintes fatores:
-base-legal: LC 214/2025, art. 312
-pagina: /classificacao-tributaria/000004/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-443
-pergunta: Art. 443 da LC 214/2025
-variacoes: art 443 lc 214 | artigo 443 da lei complementar 214 | o que diz o art. 443 da LC 214 | art. 443 lei complementar 214
-palavras-chave: artigo 443; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 443 da LC 214/2025
-resposta-curta: LC 214/2025, art. 443: Fica suspensa a incidência do IBS e da CBS na importação de bem material realizada por indústria incentivada para utilização na Zona Franca de Manaus.
-base-legal: LC 214/2025, art. 443
-pagina: /classificacao-tributaria/550019/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-445
-pergunta: Art. 445 da LC 214/2025
-variacoes: art 445 lc 214 | artigo 445 da lei complementar 214 | o que diz o art. 445 da LC 214 | art. 445 lei complementar 214
-palavras-chave: artigo 445; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 445 da LC 214/2025
-resposta-curta: LC 214/2025, art. 445: Ficam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre operação originada fora da Zona Franca de Manaus que destine bem material industrializado de origem nacional a contribuinte estabelecido na Zona Franca de Manaus que seja:
-base-legal: LC 214/2025, art. 445
-pagina: /classificacao-tributaria/200022/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-448
-pergunta: Art. 448 da LC 214/2025
-variacoes: art 448 lc 214 | artigo 448 da lei complementar 214 | o que diz o art. 448 da LC 214 | art. 448 lei complementar 214
-palavras-chave: artigo 448; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 448 da LC 214/2025
-resposta-curta: LC 214/2025, art. 448: Ficam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre operação realizada por indústria incentivada que destine bem material intermediário para outra indústria incentivada na Zona Franca de Manaus, desde que a entrega ou disponibilização dos bens ocorra dentro da referida área.
-base-legal: LC 214/2025, art. 448
-pagina: /classificacao-tributaria/200023/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-450
-pergunta: Art. 450 da LC 214/2025
-variacoes: art 450 lc 214 | artigo 450 da lei complementar 214 | o que diz o art. 450 da LC 214 | art. 450 lei complementar 214
-palavras-chave: artigo 450; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 450 da LC 214/2025
-resposta-curta: LC 214/2025, art. 450: São concedidos à indústria incentivada na Zona Franca de Manaus créditos presumidos de IBS e de CBS relativos à operação que destine ao território nacional, inclusive para a própria Zona Franca de Manaus, bem material produzido pela própria indústria incentivada na referida área nos termos do projeto econômico aprovado, exceto em relação às operações previstas no art. 448 desta Lei Complementar.
-base-legal: LC 214/2025, art. 450
-pagina: /classificacao-tributaria/810001/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-461
-pergunta: Art. 461 da LC 214/2025
-variacoes: art 461 lc 214 | artigo 461 da lei complementar 214 | o que diz o art. 461 da LC 214 | art. 461 lei complementar 214
-palavras-chave: artigo 461; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 461 da LC 214/2025
-resposta-curta: LC 214/2025, art. 461: Fica suspensa a incidência do IBS e da CBS na importação de bem material realizada por indústria habilitada na forma do inciso II do caput do art. 460 desta Lei Complementar e sujeita ao regime regular do IBS e da CBS para incorporação em seu processo produtivo.
-base-legal: LC 214/2025, art. 461
-pagina: /classificacao-tributaria/550020/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-463
-pergunta: Art. 463 da LC 214/2025
-variacoes: art 463 lc 214 | artigo 463 da lei complementar 214 | o que diz o art. 463 da LC 214 | art. 463 lei complementar 214
-palavras-chave: artigo 463; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 463 da LC 214/2025
-resposta-curta: LC 214/2025, art. 463: Ficam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre operação originada fora da área de livre comércio que destine bem material industrializado de origem nacional a contribuinte estabelecido na área de livre comércio que seja:
-base-legal: LC 214/2025, art. 463
-pagina: /classificacao-tributaria/200024/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-485
-pergunta: Art. 485 da LC 214/2025
-variacoes: art 485 lc 214 | artigo 485 da lei complementar 214 | o que diz o art. 485 da LC 214 | art. 485 lei complementar 214
-palavras-chave: artigo 485; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 485 da LC 214/2025
-resposta-curta: LC 214/2025, art. 485: O contribuinte que realizar incorporação imobiliária submetida ao patrimônio de afetação, nos termos dos artigos 31-A a 31-E da Lei nº 4.591, de 16 de dezembro de 1964, que tenha realizado o pedido de opção pelo regime específico instituído pelo art. 1º e tenha o pedido efetivado nos termos do art. 2º, ambos da Lei Federal nº 10.931 de 2004, antes de 1º de janeiro de 2029, pode optar pelo recolhimento de CBS, da seguinte forma:
-base-legal: LC 214/2025, art. 485
-pagina: /classificacao-tributaria/220001/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-486
-pergunta: Art. 486 da LC 214/2025
-variacoes: art 486 lc 214 | artigo 486 da lei complementar 214 | o que diz o art. 486 da LC 214 | art. 486 lei complementar 214
-palavras-chave: artigo 486; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 486 da LC 214/2025
-resposta-curta: LC 214/2025, art. 486: O contribuinte que realizar alienação de imóvel decorrente de parcelamento do solo, que tenha o pedido de registro do parcelamento, nos termos da Lei Federal nº 6.766, de 19 de dezembro de 1979, efetivado antes de 1º de janeiro de 2029, pode optar pelo recolhimento de CBS com base na receita bruta recebida.
-base-legal: LC 214/2025, art. 486
-pagina: /classificacao-tributaria/220003/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-487
-pergunta: Art. 487 da LC 214/2025
-variacoes: art 487 lc 214 | artigo 487 da lei complementar 214 | o que diz o art. 487 da LC 214 | art. 487 lei complementar 214
-palavras-chave: artigo 487; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 487 da LC 214/2025
-resposta-curta: LC 214/2025, art. 487: O contribuinte que realizar locação, cessão onerosa ou arrendamento de bem imóvel decorrente de contratos firmados por prazo determinado poderá optar pelo recolhimento de IBS e CBS com base na receita bruta recebida.
-base-legal: LC 214/2025, art. 487
-pagina: /classificacao-tributaria/221001/
-ancora: conteudo
-estado: confirmado
-verificado-em: 2026-12-29
-revisar-em: 2027-03-31
----
-id: art-544
-pergunta: Art. 544 da LC 214/2025
-variacoes: art 544 lc 214 | artigo 544 da lei complementar 214 | o que diz o art. 544 da LC 214 | art. 544 lei complementar 214
-palavras-chave: artigo 544; lc 214
-siglas: 
-categoria: vigencia-e-cronograma
-tema: art. 544 da LC 214/2025
-resposta-curta: LC 214/2025, art. 544: Esta Lei Complementar entra em vigor na data de sua publicação, produzindo efeitos: VI - a partir de 1º de janeiro de 2026, em relação aos demais dispositivos.
-base-legal: LC 214/2025, art. 544
-pagina: /classificacao-tributaria/410031/
+tema: art. 409 da LC 214/2025
+resposta-curta: LC 214/2025, art. 409: Fica instituído o Imposto Seletivo, de que trata o inciso VIII do art. 153 da Constituição Federal, incidente sobre a produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente.
+base-legal: LC 214/2025, art. 409
+pagina: /lc-214/art-409/
 ancora: conteudo
 estado: confirmado
 verificado-em: 2026-12-29

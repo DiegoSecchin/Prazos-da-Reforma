@@ -1,0 +1,505 @@
+{
+ "fonte": "https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html",
+ "consultado": "2026-12-29",
+ "artigos": {
+  "10": {
+   "p": [
+    "Art. 10. Considera-se ocorrido o fato gerador do IBS e da CBS no momento do fornecimento nas operações com bens ou com serviços, ainda que de execução continuada ou fracionada.",
+    "§ 1º Para fins do disposto no caput deste artigo, considera-se ocorrido o fornecimento no momento:",
+    "I - do início do transporte, na prestação de serviço de transporte iniciado no País;",
+    "II - do término do transporte, na prestação de serviço de transporte de carga quando iniciado no exterior;",
+    "III - do término do fornecimento, no caso dos demais serviços;",
+    "IV - em que o bem for encontrado desacobertado de documentação fiscal idônea; e",
+    "V - da aquisição do bem nas hipóteses de:",
+    "a) licitação promovida pelo poder público de bem apreendido ou abandonado; ou",
+    "b) leilão judicial.",
+    "§ 2º Nas aquisições de bens e serviços pela administração pública direta, por autarquias e por fundações públicas, que estejam sujeitas ao disposto no art. 473 desta Lei Complementar, considera-se ocorrido o fato gerador no momento em que se realiza o pagamento.",
+    "§ 3º Nas operações de execução continuada ou fracionada, considera-se ocorrido o fato gerador na primeira entre as seguintes ocorrências: (Parágrafo com redação dada pela Lei Complementar nº 227, de 13/1/2026)",
+    "I - quando se torna exigível a parte da contraprestação correspondente a cada pagamento; ou (Inciso acrescido pela Lei Complementar nº 227, de 13/1/2026)",
+    "II - pagamento da obrigação decorrente do fornecimento. (Inciso acrescido pela Lei Complementar nº 227, de 13/1/2026)",
+    "§ 4º Para fins do disposto no caput deste artigo, caso ocorra pagamento, integral ou parcial, antes do fornecimento:",
+    "I - na data de pagamento de cada parcela:",
+    "a) serão exigidas antecipações dos tributos, calculadas da seguinte forma:",
+    "1. a base de cálculo corresponderá ao valor de cada parcela paga;",
+    "2. as alíquotas serão aquelas vigentes e aplicáveis à operação na data da emissão do documento fiscal eletrônico que corresponda ao pagamento ou na data do pagamento, o que ocorrer primeiro; (Item com redação dada pela Lei Complementar nº 227, de 13/1/2026)",
+    "b) as antecipações de que trata a alínea \"a\" deste inciso constarão como débitos na apuração;",
+    "II - na data do fornecimento:",
+    "a) os valores definitivos dos tributos serão calculados da seguinte forma:",
+    "1. a base de cálculo será o valor total da operação, incluindo as parcelas pagas antecipadamente;",
+    "2. as alíquotas serão aquelas vigentes na data do fornecimento;",
+    "b) caso os valores das antecipações sejam inferiores aos definitivos, as diferenças constarão como débitos na apuração; e",
+    "c) caso os valores das antecipações sejam superiores aos definitivos, observar-se-ão as regras aplicáveis ao pagamento indevido ou a maior. (Alínea com redação dada pela Lei Complementar nº 227, de 13/1/2026)",
+    "§ 5º Na hipótese do § 4º deste artigo, caso não ocorra o fornecimento a que se refere o pagamento, inclusive em decorrência de distrato, observar-se-ão as regras aplicáveis ao cancelamento. (Parágrafo com redação dada pela Lei Complementar nº 227, de 13/1/2026)",
+    "§ 6º A extinção dos débitos de que trata o § 4º permitirá ao adquirente a apropriação de crédito nos termos dos arts. 47 a 57 desta Lei Complementar. (Parágrafo acrescido pela Lei Complementar nº 227, de 13/1/2026)",
+    "§ 7º O regulamento estabelecerá hipóteses em que, observado o prazo máximo de 5 (cinco) dias entre o pagamento antecipado e a data do fornecimento, as antecipações de que trata a alínea \"a\" do inciso I do § 4º deste artigo poderão constar como débitos no período de apuração do fornecimento. (Parágrafo acrescido pela Lei Complementar nº 227, de 13/1/2026)"
+   ],
+   "ctx": [
+    "LIVRO I · DO IMPOSTO SOBRE BENS E SERVIÇOS (IBS) E DA CONTRIBUIÇÃO SOCIAL SOBRE BENS E SERVIÇOS (CBS)",
+    "TÍTULO I · DAS NORMAS GERAIS DO IBS E DA CBS",
+    "CAPÍTULO II · DO IBS E DA CBS SOBRE OPERAÇÕES com bens e serviços",
+    "Seção III · Do Momento de Ocorrência do Fato Gerador"
+   ]
+  },
+  "12": {
+   "p": [
+    "Art. 12. A base de cálculo do IBS e da CBS é o valor da operação, salvo disposição em contrário prevista nesta Lei Complementar.",
+    "§ 1º O valor da operação compreende o valor integral cobrado pelo fornecedor a qualquer título, inclusive os valores correspondentes a:",
+    "I - acréscimos decorrentes de ajuste do valor da operação;",
+    "II - juros, multas, acréscimos e encargos;",
+    "III - descontos concedidos sob condição;",
+    "IV - valor do transporte cobrado como parte do valor da operação, no transporte efetuado pelo próprio fornecedor ou no transporte por sua conta e ordem;",
+    "V - tributos e preços públicos, inclusive tarifas, incidentes sobre a operação ou suportados pelo fornecedor, exceto aqueles previstos no § 2º deste artigo; e",
+    "VI - demais importâncias cobradas ou recebidas como parte do valor da operação, inclusive seguros e taxas.",
+    "§ 2º Não integram a base de cálculo do IBS e da CBS:",
+    "I - o montante do IBS e da CBS incidentes sobre a operação;",
+    "II - o montante do Imposto sobre Produtos Industrializados (IPI);",
+    "III - os descontos incondicionais;",
+    "IV - os reembolsos ou ressarcimentos recebidos por valores pagos relativos a operações por conta e ordem ou em nome de terceiros, desde que a documentação fiscal relativa a essas operações seja emitida em nome do terceiro; e",
+    "V - o montante incidente na operação dos tributos a que se referem o inciso II do caput do art. 155, o inciso III do caput do art. 156 e a alínea \"b\" do inciso I e o inciso IV do caput do art. 195 da Constituição Federal, e da Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (Contribuição para o PIS/Pasep) a que se refere o art. 239 da Constituição Federal, de 1º de janeiro de 2026 a 31 de dezembro de 2032;",
+    "VI - a contribuição de que trata o art. 149-A da Constituição Federal.",
+    "§ 3º Para efeitos do disposto no inciso III do § 2º deste artigo, considera-se desconto incondicional a parcela redutora do preço da operação que conste do respectivo documento fiscal e não dependa de evento posterior, inclusive se realizado por meio de programa de fidelidade concedido de forma não onerosa pelo próprio fornecedor.",
+    "§ 4º A base de cálculo corresponderá ao valor de mercado dos bens ou serviços, entendido como o valor praticado em operações comparáveis entre partes não relacionadas, nas seguintes hipóteses:",
+    "I - falta do valor da operação;",
+    "II - operação sem valor determinado;",
+    "III - valor da operação não representado em dinheiro; e",
+    "IV - operação entre partes relacionadas, nos termos do inciso IV do caput do art. 5º, observado o disposto nos seus §§ 2º a 7º.",
+    "§ 5º Caso o valor da operação esteja expresso em moeda estrangeira, será feita sua conversão em moeda nacional por taxa de câmbio apurada pelo Banco Central do Brasil, de acordo com o disposto no regulamento.",
+    "§ 6º Caso o contribuinte contrate instrumentos financeiros derivativos fora de condições de mercado e que ocultem, parcial ou integralmente, o valor da operação, o ganho no derivativo comporá a base de cálculo do IBS e da CBS.",
+    "§ 7º A base de cálculo relativa à devolução ou ao cancelamento será a mesma utilizada na operação original.",
+    "§ 8º No transporte internacional de passageiros, caso os trechos de ida e volta sejam vendidos em conjunto, a base de cálculo será a metade do valor cobrado. (Vide Lei Complementar nº 242, de 18/12/2026)",
+    "§ 9º Nas aquisições de energia elétrica realizadas de forma multilateral, a base de cálculo é o valor da liquidação financeira apurada pela Câmara de Comercialização de Energia Elétrica, observada a participação proporcional dos estabelecimentos do agente ou de seus representados. (Parágrafo acrescido pela Lei Complementar nº 227, de 13/1/2026)"
+   ],
+   "ctx": [
+    "LIVRO I · DO IMPOSTO SOBRE BENS E SERVIÇOS (IBS) E DA CONTRIBUIÇÃO SOCIAL SOBRE BENS E SERVIÇOS (CBS)",
+    "TÍTULO I · DAS NORMAS GERAIS DO IBS E DA CBS",
+    "CAPÍTULO II · DO IBS E DA CBS SOBRE OPERAÇÕES com bens e serviços",
+    "Seção V · Da Base de Cálculo"
+   ]
+  },
+  "26": {
+   "p": [
+    "Art. 26. Não são contribuintes do IBS e da CBS, ressalvado o disposto no inciso II do § 1º do art. 156-A da Constituição Federal:",
+    "I - condomínio edilício;",
+    "II - consórcio de que trata o art. 278 da Lei nº 6.404, de 15 de dezembro de 1976;",
+    "III - sociedade em conta de participação;",
+    "IV - nanoempreendedor, assim entendido a pessoa física que tenha auferido receita bruta inferior a 50% (cinquenta por cento) do limite estabelecido para adesão ao regime do MEI previsto no § 1º do art. 18-A observado ainda o disposto nos §§ 4º e 4º- B do referido artigo da Lei Complementar nº 123, de 14 de dezembro de 2006, e não tenha aderido a esse regime; e",
+    "V - fundos de investimento, observado o disposto nos §§ 5º-A a 8º-A deste artigo; (Inciso vetado pelo Presidente da República, mantido pelo Congresso Nacional e publicado no DOU de 2/7/2025, com redação dada pela Lei Complementar nº 227, de 13/1/2026)",
+    "VI - produtor rural de que trata o art. 164 desta Lei Complementar;",
+    "VII - transportador autônomo de carga de que trata o art. 169 desta Lei Complementar;",
+    "VIII - entidade ou unidade de natureza econômico-contábil, sem fins lucrativos que presta serviços de planos de assistência à saúde sob a modalidade de autogestão;",
+    "IX - entidades de previdência complementar fechada, constituídas de acordo com a Lei Complementar nº 109, de 29 de maio de 2001; e",
+    "X - fundos patrimoniais instituídos nos termos da Lei nº 13.800, de 4 de janeiro de 2019. (Inciso vetado pelo Presidente da República, mantido pelo Congresso Nacional e publicado no DOU de 2/7/2025)",
+    "§ 1º Poderão optar pelo regime regular do IBS e da CBS, observado o disposto no § 6º do art. 41 desta Lei Complementar:",
+    "I - as entidades sem personalidade jurídica de que tratam os incisos I a III do caput deste artigo;",
+    "II - a pessoa física de que trata o inciso IV do caput deste artigo; e",
+    "III - (VETADO);",
+    "IV - o produtor rural de que trata o inciso VI do caput deste artigo, na forma do art. 165 desta Lei Complementar; e",
+    "V - o transportador autônomo de carga de que trata o inciso VII do caput deste artigo.",
+    "§ 2º Em relação ao condomínio edilício de que trata o inciso I do caput deste artigo:",
+    "I - caso exerça a opção pelo regime regular, nos termos do § 1º deste artigo, o IBS e a CBS incidirão sobre todas as taxas e demais valores cobrados pelo condomínio dos seus condôminos e de terceiros; e (Inciso com redação dada pela Lei Complementar nº 227, de 13/1/2026)",
+    "II - caso não exerça a opção pelo regime regular e desde que as taxas e demais valores condominiais cobrados de seus condôminos representem menos de 80% (oitenta por cento) da receita total do condomínio:",
+    "a) ficará sujeito à incidência do IBS e da CBS sobre as operações com bens e com serviços que realizar de acordo com o disposto no inciso I do caput do art. 21 desta Lei Complementar; e",
+    "b) apropriará créditos na proporção da receita decorrente das operações tributadas na forma da alínea \"a\" deste inciso, em relação à receita total do condomínio.",
+    "§ 3º Caso o consórcio de que trata o inciso II do caput não exerça a opção pelo regime regular de que trata o § 1º deste artigo, os consorciados ficarão obrigados ao pagamento do IBS e da CBS quanto às operações realizadas pelo consórcio, proporcionalmente às suas participações.",
+    "§ 4º Caso a sociedade em conta de participação de que trata o inciso III do caput não exerça a opção pelo regime regular de que trata o § 1º deste artigo, o sócio ostensivo ficará obrigado ao pagamento do IBS e da CBS quanto às operações realizadas pela sociedade, vedada a exclusão de valores devidos a sócios participantes.",
+    "§ 5º (VETADO).",
+    "§ 5º-A. Para fins do disposto no inciso V do caput deste artigo, não são contribuintes do IBS e da CBS:",
+    "I - os Fundos de Investimento Imobiliário (FII) e os Fundos de Investimento nas Cadeias Produtivas do Agronegócio (Fiagro), de que trata a Lei nº 8.668, de 25 de junho de 1993, que realizem operações com bens imóveis, inclusive operações com direitos reais sobre bens imóveis, e que, cumulativamente:",
+    "a) tenham suas cotas admitidas à negociação exclusivamente em bolsas de valores ou mercado de balcão organizado e possuam, no mínimo, 100 (cem) cotistas;",
+    "b) não possuam:",
+    "1. cotista pessoa física titular de cotas que representem 20% (vinte por cento) ou mais da totalidade das cotas emitidas pelos FII ou pelos Fiagro, ou ainda cujas cotas lhe derem direito ao recebimento de rendimento superior a 20% (vinte por cento) do total de rendimentos;",
+    "2. conjunto de cotistas pessoas físicas ligadas, assim entendidos os parentes até segundo grau, titulares de cotas que representem 40% (quarenta por cento) ou mais da totalidade das cotas emitidas pelos FII ou pelos Fiagro, ou ainda cujas cotas lhes deem direito ao recebimento de rendimento superior a 40% (quarenta por cento) do total de rendimentos auferidos pelo fundo;",
+    "3. cotistas pessoas jurídicas que, isoladamente ou em conjunto com cotistas que sejam seu sócio controlador ou suas controladas e coligadas, detenham mais de 50% (cinquenta por cento) das cotas do fundo, exceto quando o cotista for entidade fechada de previdência;",
+    "II - os FII e os Fiagro que realizem operações com bens imóveis, inclusive operações com direitos reais sobre bens imóveis, e que não atendam às condições estabelecidas no inciso I deste parágrafo, cujas cotas sejam detidas, direta ou indiretamente, em mais de 95% (noventa e cinco por cento), por:",
+    "a) FII ou Fiagro que atenda ao disposto no inciso I deste parágrafo;",
+    "b) fundo de investimento constituído no País exclusivamente para acolher recursos de planos de benefícios de previdência complementar e de planos de seguros de pessoas, regulados e fiscalizados pelos órgãos governamentais competentes;",
+    "c) entidades de previdência e fundos de pensão no País, regulados e fiscalizados pelos órgãos governamentais competentes; ou",
+    "d) fundo de investimento que, embora não constituído como FII ou Fiagro, atenda aos requisitos previstos nas alíneas \"a\" e \"b\" do inciso I deste parágrafo; e",
+    "III - os demais fundos de investimento cujo patrimônio seja constituído exclusivamente por aplicações em participações societárias, certificados, direitos, títulos, valores mobiliários e demais ativos financeiros permitidos pela Comissão de Valores Mobiliários, observado o disposto no § 6º-A e no § 8º-A deste artigo. (Parágrafo acrescido pela Lei Complementar nº 227, de 13/1/2026)",
+    "§ 5º-B. Não descaracteriza o cumprimento das exigências de que tratam os incisos do § 5º-A deste artigo a posse temporária pelo fundo de investimento de bens obtidos em decorrência de procedimentos judiciais ou extrajudiciais relativos à recuperação de ativos integrantes de sua carteira. (Parágrafo acrescido pela Lei Complementar nº 227, de 13/1/2026)",
+    "§ 6º (VETADO).",
+    "§ 6º-A. São contribuintes do IBS e da CBS no regime regular:",
+    "I - os FII e os Fiagro que realizem operações com bens imóveis, inclusive operações com direitos reais sobre bens imóveis, que:",
+    "a) não atendam às condições estabelecidas no inciso I ou no inciso II do § 5º-A deste artigo; ou",
+    "b) estejam sujeitos à tributação aplicável às pessoas jurídicas, nos termos da legislação vigente; e",
+    "II - os Fundos de Investimento em Direitos Creditórios (FIDC) e os demais fundos de investimentos que liquidem antecipadamente recebíveis, não caracterizados como entidade de investimento, nos termos previstos no art. 193, § 5º, ou no art. 219, § 6º, ambos desta Lei Complementar. (Parágrafo acrescido pela Lei Complementar nº 227, de 13/1/2026)",
+    "§ 7º (Revogado pela Lei Complementar nº 227, de 13/1/2026)",
+    "§ 7º-A. Os FII e os Fiagro de que tratam os incisos I e II do § 5º-A deste artigo poderão optar a qualquer momento, de forma irretratável, pelo regime regular do IBS e da CBS. (Parágrafo acrescido pela Lei Complementar nº 227, de 13/1/2026)",
+    "§ 8º (VETADO).",
+    "§ 8º-A. Caso, após a data da publicação desta Lei Complementar, venha a ser permitida, conforme regulamentação a ser expedida pelos órgãos governamentais que compõem o Sistema Financeiro Nacional, a realização de novas operações com bens ou com serviços sujeitas à incidência do IBS e da CBS por fundo de investimento, esse fundo será considerado contribuinte no regime regular. (Parágrafo acrescido pela Lei Complementar nº 227, de 13/1/2026)",
+    "§ 9º As entidades e as unidades de natureza econômico-contábil referidas nos incisos VIII e IX do caput deste artigo serão contribuintes do IBS e da CBS caso descumpram os requisitos previstos no art. 14 do Código Tributário Nacional.",
+    "§ 9º-A. Na hipótese em que os fundos de investimento sejam contribuintes do IBS e da CBS no regime regular, quando o cotista estiver sujeito à tributação pelo regime específico de serviços financeiros, nos termos do Capítulo II do Título V deste Livro, a parcela dos rendimentos percebidos pelo cotista correspondente às operações tributadas no fundo não integrará a base de cálculo do regime específico de serviços financeiros. (Parágrafo acrescido pela Lei Complementar nº 227, de 13/1/2026)",
+    "§ 10. Para fins de enquadramento como nanoempreendedor nos termos do inciso IV do caput deste artigo, será considerada como receita bruta da pessoa física prestadora de serviço de transporte privado individual de passageiros ou de entrega de bens, inclusive na hipótese em que houver intermediação por plataformas digitais, 25% (vinte e cinco por cento) do valor bruto mensal recebido. (Parágrafo com redação dada pela Lei Complementar nº 227, de 13/1/2026)",
+    "§ 11. O regulamento poderá estabelecer obrigações acessórias simplificadas para as pessoas e entes sem personalidade jurídica e as unidades de natureza econômico-contábil de que trata este artigo."
+   ],
+   "ctx": [
+    "LIVRO I · DO IMPOSTO SOBRE BENS E SERVIÇOS (IBS) E DA CONTRIBUIÇÃO SOCIAL SOBRE BENS E SERVIÇOS (CBS)",
+    "TÍTULO I · DAS NORMAS GERAIS DO IBS E DA CBS",
+    "CAPÍTULO II · DO IBS E DA CBS SOBRE OPERAÇÕES com bens e serviços",
+    "Seção VII · Da Sujeição Passiva"
+   ]
+  },
+  "31": {
+   "p": [
+    "Art. 31. Nas transações de pagamento relativas a operações com bens ou com serviços, os prestadores de serviços de pagamento eletrônico e as instituições operadoras de sistemas de pagamentos deverão segregar e recolher ao Comitê Gestor do IBS e à RFB, no momento da liquidação financeira da transação (split payment), os valores do IBS e da CBS, de acordo com o disposto nesta Subseção.",
+    "§ 1º Os procedimentos do split payment previstos nesta Subseção compreendem: (Parágrafo com redação dada pela Lei Complementar nº 227, de 13/1/2026)",
+    "I - o procedimento padrão, de que trata o art. 32 desta Lei Complementar; e (Inciso com redação dada pela Lei Complementar nº 227, de 13/1/2026)",
+    "II - o procedimento simplificado, de que trata o art. 33 desta Lei Complementar. (Inciso com redação dada pela Lei Complementar nº 227, de 13/1/2026)",
+    "§ 1º-A. Para fins do disposto nesta Subseção, entende-se por:",
+    "I - originador da transação de pagamento aquele que iniciar a transação junto ao arranjo de pagamento, podendo ser o pagador ou o recebedor dos recursos;",
+    "II - transações de pagamento iniciadas pelo recebedor aquelas originadas por meio de instrução ou instrumento emitido pelo recebedor dos recursos, que define o valor do pagamento, cabendo ao pagador apenas efetivar o pagamento, ainda que parcial; e",
+    "III - transações de pagamento iniciadas pelo pagador aquelas originadas pelo pagador, que define o valor do pagamento, sem intervenção prévia do recebedor dos recursos junto ao arranjo de pagamento. (Parágrafo acrescido pela Lei Complementar nº 227, de 13/1/2026)",
+    "§ 2º Atos conjuntos do Comitê Gestor do IBS e da RFB disciplinarão o disposto nesta Subseção, inclusive no que se refere às atribuições dos prestadores de serviços de pagamento eletrônico e das instituições operadoras de sistemas de pagamento, considerando as características de cada arranjo de pagamento e das operações com bens e serviços.",
+    "§ 3º O disposto nesta Subseção aplica-se a todos os prestadores de serviços de pagamento eletrônico de que trata o caput deste artigo, participantes de arranjos de pagamento, abertos e fechados, públicos e privados, inclusive os participantes e arranjos que não estão sujeitos à regulação do Banco Central do Brasil."
+   ],
+   "ctx": [
+    "LIVRO I · DO IMPOSTO SOBRE BENS E SERVIÇOS (IBS) E DA CONTRIBUIÇÃO SOCIAL SOBRE BENS E SERVIÇOS (CBS)",
+    "TÍTULO I · DAS NORMAS GERAIS DO IBS E DA CBS",
+    "CAPÍTULO II · DO IBS E DA CBS SOBRE OPERAÇÕES com bens e serviços",
+    "Seção VIII · Das Modalidades de Extinção dos Débitos",
+    "Subseção III · Do Recolhimento na Liquidação Financeira (Split payment)"
+   ]
+  },
+  "41": {
+   "p": [
+    "Art. 41. O regime regular do IBS e da CBS compreende todas as regras de incidência e de apuração previstas nesta Lei Complementar, incluindo aquelas aplicáveis aos regimes diferenciados e aos regimes específicos.",
+    "§ 1º Fica sujeito ao regime regular do IBS e da CBS de que trata esta Lei Complementar o contribuinte que não realizar a opção pelo Simples Nacional ou pelo MEI, de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006.",
+    "§ 2º Os contribuintes optantes pelo Simples Nacional ou pelo MEI ficam sujeitos às regras desses regimes.",
+    "§ 3º Os optantes pelo Simples Nacional poderão exercer a opção de apurar e recolher o IBS e a CBS pelo regime regular, hipótese na qual o IBS e a CBS serão apurados e recolhidos conforme o disposto nesta Lei Complementar.",
+    "§ 4º A opção a que se refere o § 3º será exercida nos termos da Lei Complementar nº 123, de 14 de dezembro de 2006.",
+    "§ 5º É vedado ao contribuinte do Simples Nacional ou ao contribuinte que venha a fazer a opção por esse regime retirar-se do regime regular do IBS e da CBS caso tenha recebido ressarcimento de créditos desses tributos no ano-calendário corrente ou anterior, nos termos do art. 39 desta Lei Complementar.",
+    "§ 6º Aplica-se o disposto no § 5º deste artigo, em relação às demais hipóteses em que a pessoa física, pessoa jurídica ou entidade sem personalidade jurídica exerça a opção facultativa pela condição de contribuinte sujeito ao regime regular, nos casos previstos nesta Lei Complementar."
+   ],
+   "ctx": [
+    "LIVRO I · DO IMPOSTO SOBRE BENS E SERVIÇOS (IBS) E DA CONTRIBUIÇÃO SOCIAL SOBRE BENS E SERVIÇOS (CBS)",
+    "TÍTULO I · DAS NORMAS GERAIS DO IBS E DA CBS",
+    "CAPÍTULO II · DO IBS E DA CBS SOBRE OPERAÇÕES com bens e serviços",
+    "Seção XI · Dos Regimes de Apuração"
+   ]
+  },
+  "47": {
+   "p": [
+    "Art. 47. O contribuinte sujeito ao regime regular poderá apropriar créditos do IBS e da CBS quando ocorrer a extinção por qualquer das modalidades previstas no art. 27 dos débitos relativos às operações em que seja adquirente, excetuadas exclusivamente aquelas consideradas de uso ou consumo pessoal, nos termos do art. 57 desta Lei Complementar, e as demais hipóteses previstas nesta Lei Complementar.",
+    "§ 1º A apropriação dos créditos de que trata o caput deste artigo:",
+    "I - será realizada de forma segregada para o IBS e para a CBS, vedadas, em qualquer hipótese, a compensação de créditos de IBS com valores devidos de CBS e a compensação de créditos de CBS com valores devidos de IBS; e",
+    "II - está condicionada à comprovação da operação por meio de documento fiscal eletrônico idôneo.",
+    "§ 2º Os valores dos créditos do IBS e da CBS apropriados corresponderão:",
+    "I - aos valores dos débitos, respectivamente, do IBS e da CBS que tenham sido destacados no documento fiscal de aquisição e extintos por qualquer das modalidades previstas no art. 27; ou",
+    "II - aos valores de crédito presumido, nas hipóteses previstas nesta Lei Complementar.",
+    "§ 3º O disposto neste artigo aplica-se, inclusive, nas aquisições de bem ou serviço fornecido por optante pelo Simples Nacional.",
+    "§ 4º Nas operações em que o contribuinte seja adquirente de combustíveis tributados no regime específico de que trata o Capítulo I do Título V deste Livro, fica dispensada a comprovação de extinção dos débitos do IBS e da CBS para apropriação dos créditos.",
+    "§ 5º Na hipótese de que trata o § 4º, os créditos serão equivalentes aos valores do IBS e da CBS registrados em documento fiscal eletrônico idôneo.",
+    "§ 6º O adquirente deverá estornar o crédito apropriado caso o bem adquirido venha a perecer, deteriorar-se ou ser objeto de roubo, furto ou extravio.",
+    "§ 7º No caso de roubo ou furto de bem do ativo imobilizado, o estorno de crédito de que trata o § 6º deste artigo será feito proporcionalmente ao prazo de vida útil e às taxas de depreciação definidos em regulamento.",
+    "§ 8º Na devolução e no cancelamento de operações em que o adquirente não seja contribuinte no regime regular, o fornecedor sujeito ao regime regular poderá apropriar créditos ou estornar débitos com base nos valores dos débitos incidentes na operação devolvida ou cancelada. (Parágrafo com redação dada pela Lei Complementar nº 227, de 13/1/2026)",
+    "§ 9º Na hipótese de o pagamento do IBS e da CBS ser realizado por meio do Simples Nacional, quando não for exercida a opção pelo regime regular de que trata o § 3º do art. 41 desta Lei Complementar:",
+    "I - não será permitida a apropriação de créditos do IBS e da CBS pelo optante pelo Simples Nacional; e",
+    "II - será permitida ao contribuinte sujeito ao regime regular do IBS e da CBS a apropriação de créditos do IBS e da CBS correspondentes aos valores desses tributos pagos na aquisição de bens e de serviços de optante pelo Simples Nacional, em montante equivalente ao devido por meio desse regime.",
+    "§ 10. A realização de operações sujeitas a alíquota reduzida não acarretará o estorno, parcial ou integral, dos créditos apropriados pelo contribuinte em suas aquisições, salvo quando expressamente previsto nesta Lei Complementar.",
+    "§ 11. O contribuinte do IBS e da CBS no regime regular poderá creditar-se dos valores dos débitos extintos relativos a fornecimentos de bens e serviços não pagos por adquirente que tenha a falência decretada, nos termos da Lei nº 11.101, de 9 de fevereiro de 2005, desde que:",
+    "I - a aquisição do bem ou serviço não tenha permitido a apropriação de créditos pelo adquirente;",
+    "II - a operação tenha sido registrada na contabilidade do contribuinte desde o período de apuração em que ocorreu o fato gerador do IBS e da CBS; e",
+    "III - o pagamento dos credores do adquirente falido tenha sido encerrado de forma definitiva.",
+    "§ 12. Nas hipóteses de devolução e no cancelamento de operações em que o adquirente seja contribuinte do regime regular, o regulamento disciplinará os procedimentos e requisitos a serem observados, que poderão consistir em:",
+    "I - para o adquirente, constituição de débito ou estorno de crédito; e",
+    "II - para o fornecedor, apropriação de crédito ou estorno de débito. (Parágrafo acrescido pela Lei Complementar nº 227, de 13/1/2026)",
+    "§ 13. Na devolução e no cancelamento de operações cujo débito do IBS e da CBS tenha sido extinto, no todo ou em parte, em razão de recolhimento na liquidação financeira realizado na forma dos arts. 31 a 34 desta Lei Complementar (split payment), o regulamento poderá prever a transferência total ou parcial ao fornecedor do valor recolhido, observado o seguinte:",
+    "I - a transferência deverá ser realizada no prazo de até 3 (três) dias úteis contado da data do estorno do débito ou da data em que seria permitida a apropriação de crédito pelo fornecedor; e",
+    "II - o valor transferido não poderá ser apropriado como crédito pelo fornecedor. (Parágrafo acrescido pela Lei Complementar nº 227, de 13/1/2026)"
+   ],
+   "ctx": [
+    "LIVRO I · DO IMPOSTO SOBRE BENS E SERVIÇOS (IBS) E DA CONTRIBUIÇÃO SOCIAL SOBRE BENS E SERVIÇOS (CBS)",
+    "TÍTULO I · DAS NORMAS GERAIS DO IBS E DA CBS",
+    "CAPÍTULO II · DO IBS E DA CBS SOBRE OPERAÇÕES com bens e serviços",
+    "Seção XII · Da Não Cumulatividade"
+   ]
+  },
+  "57": {
+   "p": [
+    "Art. 57. Consideram-se de uso ou consumo pessoal:",
+    "I - os seguintes bens e serviços:",
+    "a) joias, pedras e metais preciosos;",
+    "b) obras de arte e antiguidades de valor histórico ou arqueológico;",
+    "c) bebidas alcoólicas;",
+    "d) derivados do tabaco;",
+    "e) armas e munições;",
+    "f) bens e serviços recreativos, esportivos e estéticos;",
+    "g) bens e serviços relacionados à aquisição ou à manutenção dos bens de que trata este inciso; (Alínea acrescida pela Lei Complementar nº 227, de 13/1/2026)",
+    "II - os bens e serviços adquiridos pelo contribuinte e fornecidos de forma não onerosa ou a valor inferior ao de mercado para: (Inciso com redação dada pela Lei Complementar nº 227, de 13/1/2026)",
+    "a) o próprio contribuinte, quando este for pessoa física;",
+    "b) as pessoas físicas que sejam sócios, acionistas, administradores e membros de conselhos de administração e fiscal e comitês de assessoramento do conselho de administração do contribuinte previstos em lei;",
+    "c) os empregados do contribuinte; e (Alínea com redação dada pela Lei Complementar nº 227, de 13/1/2026)",
+    "d) os cônjuges, companheiros ou parentes, consanguíneos ou afins, até o terceiro grau, das pessoas físicas referidas nas alíneas \"a\", \"b\" e \"c\" deste inciso.",
+    "§ 1º Para fins do inciso II do caput deste artigo, consideram-se bens e serviços de uso ou consumo pessoal, entre outros:",
+    "I - bem imóvel residencial e os demais bens e serviços relacionados à sua aquisição e manutenção; e",
+    "II - veículo e os demais bens e serviços relacionados à sua aquisição e manutenção, inclusive seguro e combustível.",
+    "§ 2º No caso de sociedade que tenha como atividade principal a gestão de bens das pessoas físicas referidas no inciso II do caput deste artigo e dos ativos financeiros dessas pessoas físicas (family office), os bens e serviços relacionados à gestão serão considerados de uso e consumo pessoal.",
+    "§ 3º Não se consideram bens e serviços de uso ou consumo pessoal aqueles utilizados preponderantemente na atividade econômica do contribuinte, de acordo com os seguintes critérios:",
+    "I - os bens previstos nas alíneas \"a\" a \"d\" do inciso I do caput deste artigo que sejam comercializados ou utilizados para a fabricação de bens a serem comercializados;",
+    "II - os bens previstos na alínea \"e\" do inciso I do caput deste artigo que cumpram o disposto no inciso I deste parágrafo ou sejam utilizados por empresas de segurança;",
+    "III - os bens previstos na alínea \"f\" do inciso I do caput deste artigo que cumpram o disposto no inciso I deste parágrafo ou sejam utilizados exclusivamente em estabelecimento físico pelos seus clientes;",
+    "IV - os bens e serviços previstos no inciso II do caput deste artigo que consistam em:",
+    "a) uniformes e fardamentos;",
+    "b) equipamentos de proteção individual;",
+    "c) alimentação e bebida não alcoólica disponibilizada no estabelecimento do contribuinte para seus empregados e administradores durante a jornada de trabalho;",
+    "d) serviços de saúde disponibilizados no estabelecimento do contribuinte para seus empregados e administradores durante a jornada de trabalho;",
+    "e) serviços de creche disponibilizados no estabelecimento do contribuinte para seus empregados e administradores durante a jornada de trabalho;",
+    "f) serviços de planos de assistência à saúde destinados a empregados e seus dependentes em decorrência de acordo ou convenção coletiva de trabalho, sendo os créditos na aquisição desses serviços equivalentes aos respectivos débitos do fornecedor apurados e extintos de acordo com o disposto no regime específico de planos de assistência à saúde; (Alínea com redação dada pela Lei Complementar nº 227, de 13/1/2026)",
+    "g) benefícios educacionais a seus empregados e dependentes em decorrência de acordo ou convenção coletiva de trabalho, inclusive mediante concessão de bolsas de estudo ou de descontos na contraprestação, desde que esses benefícios sejam oferecidos a todos os empregados, autorizada a diferenciação em favor dos empregados de menor renda ou com maior núcleo familiar; e",
+    "h) fornecimento de vale-transporte, vale-refeição e vale-alimentação, sendo os créditos na aquisição desses serviços equivalentes aos respectivos débitos do fornecedor apurados e extintos de acordo com o disposto no regime específico de serviços financeiros, observada a disciplina aplicável aos arranjos de pagamento; (Alínea acrescida pela Lei Complementar nº 227, de 13/1/2026)",
+    "V - outros bens e serviços que obedeçam a critérios estabelecidos no regulamento.",
+    "§ 4º (Revogado pela Lei Complementar nº 227, de 13/1/2026)",
+    "§ 5º Em relação aos bens e serviços de uso ou consumo pessoal de que trata este artigo, fica vedada a apropriação de créditos.",
+    "§ 6º (Revogado pela Lei Complementar nº 227, de 13/1/2026)",
+    "§ 7º (Revogado pela Lei Complementar nº 227, de 13/1/2026)",
+    "§ 8º O regulamento disporá sobre a forma de identificação da pessoa física destinatária dos bens e serviços de que trata este artigo.",
+    "§ 9º Na hipótese de alienação de bem que não tenha permitido a apropriação de crédito quando de sua aquisição, nos termos do § 5º deste artigo, o contribuinte poderá excluir da base de cálculo o valor de aquisição do bem, até o limite do valor da alienação, desde que seja possível a identificação inequívoca do bem. (Parágrafo acrescido pela Lei Complementar nº 227, de 13/1/2026)"
+   ],
+   "ctx": [
+    "LIVRO I · DO IMPOSTO SOBRE BENS E SERVIÇOS (IBS) E DA CONTRIBUIÇÃO SOCIAL SOBRE BENS E SERVIÇOS (CBS)",
+    "TÍTULO I · DAS NORMAS GERAIS DO IBS E DA CBS",
+    "CAPÍTULO II · DO IBS E DA CBS SOBRE OPERAÇÕES com bens e serviços",
+    "Seção XIII · Dos Bens e Serviços de Uso ou Consumo Pessoal"
+   ]
+  },
+  "60": {
+   "p": [
+    "Art. 60. O sujeito passivo do IBS e da CBS, ao realizar operações com bens ou com serviços, inclusive exportações, e importações, deverá emitir documento fiscal eletrônico.",
+    "§ 1º As informações prestadas pelo sujeito passivo nos termos deste artigo possuem caráter declaratório e constituem confissão do valor devido de IBS e de CBS consignados no documento fiscal.",
+    "§ 2º A obrigação de emissão de documentos fiscais eletrônicos aplica-se inclusive:",
+    "I - a operações imunes, isentas ou contempladas com alíquota zero ou suspensão;",
+    "II - à transferência de bens entre estabelecimentos pertencentes ao mesmo contribuinte; e",
+    "III - a outras hipóteses previstas no regulamento.",
+    "§ 3º Para fins de apuração do IBS e da CBS, o Comitê Gestor do IBS e as administrações tributárias responsáveis pela autorização ou recepção de documentos fiscais eletrônicos observarão a forma, o conteúdo e os prazos previstos em ato conjunto do Comitê Gestor do IBS e da RFB.",
+    "§ 4º Os documentos fiscais eletrônicos relativos às operações com bens ou com serviços deverão ser compartilhados com todos os entes federativos no momento da autorização ou da recepção, com utilização de padrões técnicos uniformes.",
+    "§ 5º O regulamento poderá exigir do sujeito passivo a apresentação de informações complementares necessárias à apuração do IBS e da CBS.",
+    "§ 6º Considera-se documento fiscal idôneo o registro de informações que atenda às exigências estabelecidas no regulamento, observado o disposto nesta Lei Complementar.",
+    "§ 7º Para fins de simplificação, o ato conjunto de que trata o § 3º deste artigo deverá permitir a emissão de documentos fiscais consolidados. (Parágrafo acrescido pela Lei Complementar nº 227, de 13/1/2026)"
+   ],
+   "ctx": [
+    "LIVRO I · DO IMPOSTO SOBRE BENS E SERVIÇOS (IBS) E DA CONTRIBUIÇÃO SOCIAL SOBRE BENS E SERVIÇOS (CBS)",
+    "TÍTULO I · DAS NORMAS GERAIS DO IBS E DA CBS",
+    "CAPÍTULO III · DA OPERACIONALIZAÇÃO DO IBS E DA CBS",
+    "Seção III · Do Documento Fiscal Eletrônico"
+   ]
+  },
+  "62": {
+   "p": [
+    "Art. 62. Ficam a União, os Estados, o Distrito Federal e os Municípios obrigados a:",
+    "I - adaptar os sistemas autorizadores e aplicativos de emissão simplificada de documentos fiscais eletrônicos vigentes para utilização de leiaute padronizado, que permita aos contribuintes informar os dados relativos ao IBS e à CBS, necessários à apuração desses tributos; e",
+    "II - compartilhar os documentos fiscais eletrônicos, após a recepção, validação e autorização, com o ambiente nacional de uso comum do Comitê Gestor do IBS e das administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios.",
+    "§ 1º Para fins do disposto no caput deste artigo, os Municípios e o Distrito Federal ficam obrigados, a partir de 1º de janeiro de 2026, a:",
+    "I - autorizar seus contribuintes a emitir a Nota Fiscal de Serviços Eletrônica de padrão nacional (NFS-e) no ambiente nacional ou, na hipótese de possuir emissor próprio, compartilhar os documentos fiscais eletrônicos gerados, conforme leiaute padronizado, para o ambiente de dados nacional da NFS-e; e",
+    "II - compartilhar o conteúdo de outras modalidades de declaração eletrônica, conforme leiaute padronizado definido no regulamento, para o ambiente de dados nacional da NFS-e.",
+    "§ 2º O disposto no § 1º deste artigo aplica-se até 31 de dezembro de 2032.",
+    "§ 3º Os dados do ambiente centralizador nacional da NFS-e deverão ser imediatamente compartilhados em ambiente nacional nos termos do inciso II do § 1º deste artigo.",
+    "§ 4º O padrão e o leiaute a que se referem os incisos I e II do § 1º deste artigo são aqueles definidos em convênio firmado entre a administração tributária da União, do Distrito Federal e dos Municípios que tiver instituído a NFS-e, desenvolvidos e geridos pelo Comitê Gestor da Nota Fiscal de Serviços Eletrônica de padrão nacional (CGNFS- e).",
+    "§ 5º O ambiente de dados nacional da NFS-e é o repositório que assegura a integridade e a disponibilidade das informações constantes dos documentos fiscais compartilhados.",
+    "§ 6º O Comitê Gestor do IBS e a RFB poderão definir soluções alternativas à plataforma NFS-e, respeitada a adoção do leiaute do padrão nacional da NFS-e para fins de compartilhamento em ambiente nacional.",
+    "§ 7º O não atendimento ao disposto no caput deste artigo implicará a suspensão temporária das transferências voluntárias."
+   ],
+   "ctx": [
+    "LIVRO I · DO IMPOSTO SOBRE BENS E SERVIÇOS (IBS) E DA CONTRIBUIÇÃO SOCIAL SOBRE BENS E SERVIÇOS (CBS)",
+    "TÍTULO I · DAS NORMAS GERAIS DO IBS E DA CBS",
+    "CAPÍTULO III · DA OPERACIONALIZAÇÃO DO IBS E DA CBS",
+    "Seção V · Disposições Transitórias"
+   ]
+  },
+  "125": {
+   "p": [
+    "Art. 125. Ficam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre as vendas de produtos destinados à alimentação humana relacionados no Anexo I desta Lei Complementar, com a especificação das respectivas classificações da NCM/SH, que compõem a Cesta Básica Nacional de Alimentos, criada nos termos do art. 8º da Emenda Constitucional nº 132, de 20 de dezembro de 2023.",
+    "Parágrafo único. Aplica-se o disposto nos §§ 1º e 2º do art. 126 desta Lei Complementar às reduções de alíquotas de que trata o caput deste artigo."
+   ],
+   "ctx": [
+    "LIVRO I · DO IMPOSTO SOBRE BENS E SERVIÇOS (IBS) E DA CONTRIBUIÇÃO SOCIAL SOBRE BENS E SERVIÇOS (CBS)",
+    "TÍTULO III · DA DEVOLUÇÃO PERSONALIZADA DO IBS E DA CBS (CASHBACK) E DA CESTA BÁSICA NACIONAL DE ALIMENTOS",
+    "CAPÍTULO II · DA CESTA BÁSICA NACIONAL DE ALIMENTOS"
+   ]
+  },
+  "126": {
+   "p": [
+    "Art. 126. Ficam instituídos regimes diferenciados do IBS e da CBS, de maneira uniforme em todo o território nacional, conforme estabelecido neste Título, com a aplicação de alíquotas reduzidas ou com a concessão de créditos presumidos, assegurados os respectivos ajustes nas alíquotas de referência do IBS e da CBS, com vistas a reequilibrar a arrecadação.",
+    "§ 1º Atendidos os requisitos próprios, os regimes diferenciados de que trata este Capítulo aplicam-se, no que couber, à importação dos bens e serviços nele previstos.",
+    "§ 2º A alteração das operações com bens ou com serviços beneficiadas pelos regimes diferenciados de que trata este Capítulo, mediante acréscimo, exclusão ou substituição, somente entrará em vigor após o cumprimento do disposto nos §§ 9º e 11 do art. 156-A da Constituição Federal.",
+    "§ 3º O disposto no § 2º deste artigo não se aplica às hipóteses de que tratam o § 2º do art. 131, o § 2º do art. 132, o art. 134, o § 10 do art. 138, o § 2º do art. 144, o § 2º do art. 145 e o § 3º do art. 146 desta Lei Complementar desde que seus efeitos, considerados conjuntamente a cada período de revisão, não resultem em elevação superior a 0,02 (dois centésimos) ponto percentual da alíquota de referência da CBS, da alíquota de referência estadual do IBS ou da alíquota de referência municipal do IBS.",
+    "§ 4º As reduções de alíquotas de que trata este Título serão aplicadas sobre as alíquotas-padrão do IBS e da CBS de cada ente federativo, fixadas na forma do art. 14 desta Lei Complementar.",
+    "§ 5º A apropriação dos créditos presumidos previstos neste Título fica condicionada:",
+    "I - à emissão de documento fiscal eletrônico relativo à operação pelo adquirente, com identificação do respectivo fornecedor; e",
+    "II - ao efetivo pagamento ao fornecedor.",
+    "§ 6º O disposto no § 1º deste artigo não se aplica às remessas internacionais sujeitas ao Regime de Tributação Simplificada (RTS), exceto na hipótese de produtos acabados pertencentes a classes de medicamentos importados por pessoa física para uso próprio ou individual. (Parágrafo acrescido pela Lei Complementar nº 227, de 13/1/2026)"
+   ],
+   "ctx": [
+    "LIVRO I · DO IMPOSTO SOBRE BENS E SERVIÇOS (IBS) E DA CONTRIBUIÇÃO SOCIAL SOBRE BENS E SERVIÇOS (CBS)",
+    "TÍTULO IV · DOS REGIMES DIFERENCIADOS DO IBS E DA CBS",
+    "CAPÍTULO I · DISPOSIÇÕES GERAIS"
+   ]
+  },
+  "130": {
+   "p": [
+    "Art. 130. Ficam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da CBS incidentes sobre o fornecimento dos serviços de saúde relacionados no Anexo III desta Lei Complementar, com a especificação das respectivas classificações da NBS.",
+    "Parágrafo único. Não integram a base de cálculo do IBS e da CBS dos serviços de saúde de que trata o caput deste artigo os valores glosados pela auditoria médica dos planos de assistência à saúde e não pagos."
+   ],
+   "ctx": [
+    "LIVRO I · DO IMPOSTO SOBRE BENS E SERVIÇOS (IBS) E DA CONTRIBUIÇÃO SOCIAL SOBRE BENS E SERVIÇOS (CBS)",
+    "TÍTULO IV · DOS REGIMES DIFERENCIADOS DO IBS E DA CBS",
+    "CAPÍTULO III · DA REDUÇÃO EM SESSENTA POR CENTO DAS ALÍQUOTAS DO IBS E DA CBS",
+    "Seção III · Dos Serviços de Saúde"
+   ]
+  },
+  "171": {
+   "p": [
+    "Art. 171. O contribuinte de IBS e de CBS sujeito ao regime regular poderá apropriar créditos presumidos dos referidos tributos relativos às aquisições, para revenda, de bem móvel usado de pessoa física que não seja contribuinte dos referidos tributos ou que seja inscrita como MEI.",
+    "§ 1º Os créditos presumidos de que trata o caput deste artigo serão calculados mediante aplicação dos seguintes percentuais sobre o valor da aquisição registrado em documento admitido pela administração tributária na forma do regulamento:",
+    "I - para o crédito presumido de IBS, o percentual equivalente à soma das alíquotas de IBS aplicáveis às operações com bem móvel de que trata o caput deste artigo, fixadas pelo Município e pelo Estado onde estiver localizado o estabelecimento em que tiver sido efetuada a aquisição vigentes:",
+    "a) na data da revenda, para aquisições realizadas até 31 de dezembro de 2032;",
+    "b) na data da aquisição, para aquisições realizadas a partir de 1º de janeiro de 2033;",
+    "II - para o crédito presumido de CBS, a alíquota da CBS aplicável às operações com o bem móvel de que trata o caput deste artigo, fixada pela União e vigente:",
+    "a) na data da revenda, para aquisições realizadas até 31 de dezembro de 2026;",
+    "b) na data da aquisição, para aquisições realizadas a partir de 1º de janeiro de 2027.",
+    "§ 2º Os créditos presumidos de que trata o caput deste artigo somente poderão ser utilizados para deduzir, respectivamente, o IBS e a CBS devidos pelo contribuinte, por ocasião da revenda do bem usado sobre o qual tenham sido calculados os respectivos créditos.",
+    "§ 3º O regulamento disporá sobre a forma de apropriação dos créditos presumidos na hipótese de não ser possível a vinculação desses créditos com o bem usado revendido.",
+    "§ 4º Para fins do disposto neste artigo, considera-se bem móvel usado aquele que tenha sido objeto de fornecimento para consumo final de pessoa física e tenha voltado à comercialização."
+   ],
+   "ctx": [
+    "LIVRO I · DO IMPOSTO SOBRE BENS E SERVIÇOS (IBS) E DA CONTRIBUIÇÃO SOCIAL SOBRE BENS E SERVIÇOS (CBS)",
+    "TÍTULO IV · DOS REGIMES DIFERENCIADOS DO IBS E DA CBS",
+    "CAPÍTULO X · DOS BENS MÓVEIS USADOS ADQUIRIDOS DE PESSOA FÍSICA NÃO CONTRIBUINTE PARA REVENDA"
+   ]
+  },
+  "251": {
+   "p": [
+    "Art. 251. As operações com bens imóveis realizadas por contribuintes que apurarem o IBS e a CBS no regime regular ficam sujeitas ao regime específico previsto neste Capítulo.",
+    "§ 1º As pessoas físicas que realizarem operações com bens imóveis serão consideradas contribuintes do regime regular do IBS e da CBS e sujeitas ao regime de que trata este Capítulo, nos casos de:",
+    "I - locação, cessão onerosa e arrendamento de bem imóvel, desde que, no ano-calendário anterior:",
+    "a) a receita total com essas operações exceda R$ 240.000 (duzentos e quarenta mil reais); e",
+    "b) tenham por objeto mais de 3 (três) bens imóveis distintos;",
+    "II - alienação ou cessão de direitos de bem imóvel, desde que tenham por objeto mais de 3 (três) imóveis distintos no ano-calendário anterior;",
+    "III - alienação ou cessão de direitos, no ano-calendário anterior, de mais de 1 (um) bem imóvel construído pelo próprio alienante nos 5 (cinco) anos anteriores à data da alienação.",
+    "§ 2º Também será considerada contribuinte do regime regular do IBS e da CBS no próprio ano calendário, a pessoa física de que trata o caput do § 1º deste artigo, em relação às seguintes operações:",
+    "I - a alienação ou cessão de direitos de imóveis que exceda os limites previsto nos incisos II e III do § 1º deste artigo; e",
+    "II - a locação, cessão onerosa ou arrendamento de bem imóvel em valor que exceda em 20% (vinte por cento) o limite previsto na alínea \"a\" do inciso I do § 1º deste artigo.",
+    "§ 3º Para fins do disposto no inciso II do § 1º deste artigo os imóveis relativos às operações devem estar no patrimônio do contribuinte há menos de 5 (cinco) anos contados da data de sua aquisição.",
+    "§ 4º No caso de bem imóvel recebido por meação, doação ou herança, o prazo de que trata o § 3º deste artigo será contado desde a aquisição pelo cônjuge meeiro, de cujus ou pelo doador.",
+    "§ 5º O valor previsto na alínea \"a\" do inciso I do § 1º será atualizado mensalmente a partir da data de publicação desta Lei Complementar pelo IPCA ou por outro índice que vier a substituí-lo.",
+    "§ 6º O regulamento definirá o que são bens imóveis distintos, para fins no disposto nos incisos I e II do § 1º do caput.",
+    "§ 7º Aplica-se, no que couber, as disposições do Título I deste Livro quanto às demais regras não previstas neste Capítulo."
+   ],
+   "ctx": [
+    "LIVRO I · DO IMPOSTO SOBRE BENS E SERVIÇOS (IBS) E DA CONTRIBUIÇÃO SOCIAL SOBRE BENS E SERVIÇOS (CBS)",
+    "TÍTULO V · DOS REGIMES ESPECÍFICOS DO IBS E DA CBS",
+    "CAPÍTULO V · DOS BENS IMÓVEIS",
+    "Seção I · Disposições Gerais"
+   ]
+  },
+  "257": {
+   "p": [
+    "Art. 257. A partir de 1º de janeiro de 2027, será vinculado a cada imóvel de propriedade de contribuinte sujeito ao regime regular do IBS e da CBS valor correspondente ao respectivo redutor de ajuste, nos termos do regulamento.",
+    "§ 1º O redutor de ajuste de que trata este artigo será utilizado exclusivamente para reduzir a base de cálculo das operações de alienação do bem imóvel realizadas por contribuinte do regime regular do IBS e da CBS.",
+    "§ 2º O valor do redutor de ajuste é composto:",
+    "I - por seu valor inicial, nos termos do caput do art. 258; e",
+    "II - pelos valores dispostos no § 6º do art. 258.",
+    "§ 3º Os valores de que tratam os incisos I e II do § 2º deste artigo serão corrigidos pelo IPCA ou por outro índice que vier a substituí-lo da data de sua constituição até a data em que são devidos o IBS e a CBS incidentes na alienação do bem imóvel.",
+    "§ 4º Na alienação do bem imóvel, o redutor de ajuste:",
+    "I - será mantido com o mesmo valor e o mesmo critério de correção, no caso de o imóvel ser adquirido por contribuinte sujeito ao regime regular do IBS e da CBS;",
+    "II - será extinto nos demais casos.",
+    "§ 5º Na fusão, remembramento ou unificação de bens imóveis, o valor do redutor de ajuste do imóvel resultante da fusão, remembramento ou unificação corresponderá à soma do valor do redutor de ajuste dos imóveis fundidos ou unificados.",
+    "§ 6º Na divisão de bens imóveis, inclusive mediante subdivisão, desmembramento e parcelamento, o valor do redutor de ajuste dos imóveis resultantes da divisão deverá ser igual ao valor do redutor de ajuste do imóvel dividido, observados os seguintes critérios:",
+    "I - o valor do redutor de ajuste será alocado a cada imóvel resultante da divisão na proporção de seu valor de mercado; ou",
+    "II - caso não seja possível a identificação do valor de mercado de cada imóvel resultante da divisão, ou em outras hipóteses previstas em regulamento, o valor do redutor de ajuste será alocado a cada imóvel resultante da divisão na proporção de sua área.",
+    "§ 7º Na atividade de loteamento realizada por meio de contrato de parceria, o redutor de ajuste será aplicado proporcionalmente à operação de cada parceiro, tomando-se por base os percentuais definidos no contrato de parceria.",
+    "§ 8º A ausência de regulamentação da forma de utilização do redutor de ajuste de que trata este artigo não impede sua utilização nos termos desta Lei Complementar."
+   ],
+   "ctx": [
+    "LIVRO I · DO IMPOSTO SOBRE BENS E SERVIÇOS (IBS) E DA CONTRIBUIÇÃO SOCIAL SOBRE BENS E SERVIÇOS (CBS)",
+    "TÍTULO V · DOS REGIMES ESPECÍFICOS DO IBS E DA CBS",
+    "CAPÍTULO V · DOS BENS IMÓVEIS",
+    "Seção III · Da Base de Cálculo",
+    "Subseção II · Do Redutor de Ajuste"
+   ]
+  },
+  "271": {
+   "p": [
+    "Art. 271. As sociedades cooperativas poderão optar por regime específico do IBS e da CBS no qual ficam reduzidas a zero as alíquotas do IBS e da CBS incidentes na operação em que:",
+    "I - o associado fornece bem ou serviço à cooperativa de que participa; e",
+    "II - a cooperativa fornece bem ou serviço a associado sujeito ao regime regular do IBS e da CBS.",
+    "§ 1º O disposto no caput deste artigo aplica-se também:",
+    "I - às operações realizadas entre cooperativas singulares, centrais, federações, confederações e às originárias dos seus respectivos bancos cooperativos de que as cooperativas participam; e",
+    "II - à operação de fornecimento de bem material pela cooperativa de produção agropecuária a associado não sujeito ao regime regular do IBS e da CBS, desde que anulados os créditos por ela apropriados referentes ao bem fornecido.",
+    "§ 2º O disposto no inciso II do caput deste artigo aplica-se também ao fornecimento, pelas cooperativas, de serviços financeiros a seus associados, inclusive cobrados mediante tarifas e comissões.",
+    "§ 3º A opção de que trata o caput deste artigo será exercida pela cooperativa no ano-calendário anterior ao de início de produção de efeitos ou no início de suas operações, nos termos do regulamento.",
+    "§ 4º O disposto no inciso II do § 1º não se aplica às operações com insumos agropecuários e aquícolas contempladas pelo diferimento estabelecido pelo § 3º do art. 138."
+   ],
+   "ctx": [
+    "LIVRO I · DO IMPOSTO SOBRE BENS E SERVIÇOS (IBS) E DA CONTRIBUIÇÃO SOCIAL SOBRE BENS E SERVIÇOS (CBS)",
+    "TÍTULO V · DOS REGIMES ESPECÍFICOS DO IBS E DA CBS",
+    "CAPÍTULO VI · DAS SOCIEDADES COOPERATIVAS"
+   ]
+  },
+  "343": {
+   "p": [
+    "Art. 343. Em relação aos fatos geradores ocorridos de 1º de janeiro a 31 de dezembro de 2026, o IBS será cobrado mediante aplicação da alíquota estadual de 0,1% (um décimo por cento).",
+    "Parágrafo único. Durante o período indicado no caput deste artigo a arrecadação do IBS não observará as vinculações, repartições e destinações previstas na Constituição Federal, devendo ser aplicada, integral e sucessivamente, para:",
+    "I - o financiamento do Comitê Gestor do IBS, nos termos do art. 156-B, § 2º, III, da Constituição Federal; e",
+    "II - compor o Fundo de Compensação de Benefícios Fiscais ou Financeiro- Fiscais do ICMS."
+   ],
+   "ctx": [
+    "LIVRO I · DO IMPOSTO SOBRE BENS E SERVIÇOS (IBS) E DA CONTRIBUIÇÃO SOCIAL SOBRE BENS E SERVIÇOS (CBS)",
+    "TÍTULO VIII · DA TRANSIÇÃO PARA O IBS E PARA A CBS",
+    "CAPÍTULO I · DA FIXAÇÃO DAS ALÍQUOTAS DURANTE A TRANSIÇÃO",
+    "Seção I · Da Fixação das Alíquotas do IBS durante a Transição"
+   ]
+  },
+  "346": {
+   "p": [
+    "Art. 346. Em relação aos fatos geradores ocorridos de 1º de janeiro a 31 de dezembro de 2026, a CBS será cobrada mediante aplicação da alíquota de 0,9% (nove décimos por cento)."
+   ],
+   "ctx": [
+    "LIVRO I · DO IMPOSTO SOBRE BENS E SERVIÇOS (IBS) E DA CONTRIBUIÇÃO SOCIAL SOBRE BENS E SERVIÇOS (CBS)",
+    "TÍTULO VIII · DA TRANSIÇÃO PARA O IBS E PARA A CBS",
+    "CAPÍTULO I · DA FIXAÇÃO DAS ALÍQUOTAS DURANTE A TRANSIÇÃO",
+    "Seção II · Da Fixação das Alíquotas da CBS durante a Transição"
+   ]
+  },
+  "348": {
+   "p": [
+    "Art. 348. Em relação aos fatos geradores ocorridos de 1º de janeiro a 31 de dezembro de 2026:",
+    "I - o montante recolhido do IBS e da CBS será compensado com o valor devido, no mesmo período de apuração, das contribuições previstas no art. 195, inciso I, alínea \"b\", e inciso IV, e da contribuição para o PIS a que se refere o art. 239, ambos da Constituição Federal;",
+    "II - caso o contribuinte não possua débitos suficientes para efetuar a compensação de que trata o inciso I, o valor recolhido poderá ser:",
+    "a) compensado com qualquer outro tributo federal, nos termos da legislação; ou",
+    "b) ressarcido em até 60 (sessenta) dias, mediante requerimento;",
+    "III - as alíquotas do IBS e da CBS previstas nos arts. 343 e 346 desta Lei Complementar:",
+    "a) serão aplicadas com a respectiva redução no caso das operações sujeitas a alíquota reduzida, no âmbito de regimes diferenciados de tributação;",
+    "b) serão aplicadas em relação aos regimes específicos de que trata esta Lei Complementar, observadas as respectivas bases de cálculo, exceto em relação aos combustíveis e biocombustíveis de que tratam os arts. 172 a 180;",
+    "c) não serão aplicadas em relação às operações dos contribuintes optantes pelo Simples Nacional.",
+    "§ 1º Fica dispensado o recolhimento do IBS e da CBS relativo aos fatos geradores ocorridos no período indicado no caput em relação aos sujeitos passivos que cumprirem as obrigações acessórias previstas na legislação.",
+    "§ 2º O sujeito passivo dispensado do recolhimento na forma do § 1º permanece obrigado ao pagamento integral das Contribuições previstas no art. 195, inciso I, alínea \"b\", e inciso IV, e da contribuição para o Programa de Integração Social a que se refere o art. 239, ambos da Constituição Federal.",
+    "§ 3º Durante o período a que se refere o caput deste artigo, caso seja lavrado auto de infração por descumprimento das obrigações acessórias relativas ao IBS e à CBS previstas no art. 341-G desta Lei Complementar, o sujeito passivo será intimado para, no prazo de 60 (sessenta) dias contado da intimação, suprir a omissão apontada pela fiscalização. (Parágrafo acrescido pela Lei Complementar nº 227, de 13/1/2026)",
+    "§ 4º O atendimento à intimação a que se refere o § 3º deste artigo importa extinção da penalidade imposta ao sujeito passivo. (Parágrafo acrescido pela Lei Complementar nº 227, de 13/1/2026)"
+   ],
+   "ctx": [
+    "LIVRO I · DO IMPOSTO SOBRE BENS E SERVIÇOS (IBS) E DA CONTRIBUIÇÃO SOCIAL SOBRE BENS E SERVIÇOS (CBS)",
+    "TÍTULO VIII · DA TRANSIÇÃO PARA O IBS E PARA A CBS",
+    "CAPÍTULO I · DA FIXAÇÃO DAS ALÍQUOTAS DURANTE A TRANSIÇÃO",
+    "Seção III · Disposições Comuns ao IBS e à CBS em 2026"
+   ]
+  },
+  "409": {
+   "p": [
+    "Art. 409. Fica instituído o Imposto Seletivo, de que trata o inciso VIII do art. 153 da Constituição Federal, incidente sobre a produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente.",
+    "§ 1º Para fins de incidência do Imposto Seletivo, consideram-se prejudiciais à saúde ou ao meio ambiente os bens classificados nos códigos da NCM/SH e o carvão mineral, e os serviços listados no Anexo XVII, referentes a:",
+    "I - veículos;",
+    "II - embarcações e aeronaves;",
+    "III - produtos fumígenos;",
+    "IV - bebidas alcoólicas;",
+    "V - bebidas açucaradas;",
+    "VI - bens minerais;",
+    "VII - concursos de prognósticos e fantasy sport.",
+    "§ 2º Os bens a que se referem os incisos III e IV do § 1º estão sujeitos ao Imposto Seletivo quando acondicionados em embalagem primária, assim entendida aquela em contato direto com o produto e destinada ao consumidor final."
+   ],
+   "ctx": [
+    "LIVRO II · DO IMPOSTO SELETIVO",
+    "TÍTULO I · DISPOSIÇÕES PRELIMINARES"
+   ]
+  }
+ }
+}
