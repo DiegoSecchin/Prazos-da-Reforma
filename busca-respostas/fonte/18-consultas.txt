@@ -44,3 +44,19 @@ ancora: sec-contador
 estado: confirmado
 verificado-em: 2026-12-29
 revisar-em: 2027-03-31
+
+---
+id: qry-tira-duvidas
+pergunta: O que é o Tira-Dúvidas LC 214?
+variacoes: tira dúvidas lc 214 | tira-dúvidas da lei complementar 214 | consultar a lc 214 | lc 214 por artigo | texto da lc 214 por artigo
+palavras-chave: tira-dúvidas; lc 214; artigos
+siglas: 
+categoria: vigencia-e-cronograma
+tema: Tira-Dúvidas LC 214
+resposta-curta: Consulta por número de artigo ou assunto, com o texto atualizado da Lei Complementar nº 214/2025 e o próximo passo para cada tema.
+base-legal: LC 214/2025
+pagina: /lc-214/
+ancora: conteudo
+estado: confirmado
+verificado-em: 2026-12-29
+revisar-em: 2027-03-31

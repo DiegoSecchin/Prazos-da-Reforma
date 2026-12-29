@@ -1,0 +1,252 @@
+{
+ "4": {
+  "tema": "o que o IBS e a CBS tributam",
+  "passo": "calc",
+  "pergunta": "Emprestei um bem de graça. Tem IBS e CBS?"
+ },
+ "6": {
+  "tema": "o que fica fora do IBS e da CBS",
+  "passo": "calc",
+  "pergunta": "Salário de empregado paga IBS e CBS?"
+ },
+ "8": {
+  "tema": "imunidade das exportações",
+  "passo": "calc",
+  "pergunta": "Vendo para fora do Brasil. Pago IBS e CBS?"
+ },
+ "10": {
+  "tema": "quando ocorre o fato gerador",
+  "passo": "calc",
+  "pergunta": "Fechei o contrato em um mês e entrego em outro. Quando nasce o imposto?"
+ },
+ "11": {
+  "tema": "local da operação",
+  "passo": "calc",
+  "pergunta": "Vendo de um estado para outro. Para onde vai o imposto?"
+ },
+ "12": {
+  "tema": "base de cálculo",
+  "passo": "calc",
+  "pergunta": "O IBS e a CBS são calculados sobre o quê?"
+ },
+ "15": {
+  "tema": "como se forma a alíquota do IBS",
+  "passo": "calc",
+  "pergunta": "Por que a alíquota pode mudar de uma cidade para outra?"
+ },
+ "21": {
+  "tema": "quem é contribuinte",
+  "passo": "cnpj",
+  "pergunta": "Faço bicos com frequência. Virei contribuinte?"
+ },
+ "26": {
+  "tema": "quem não é contribuinte e o nanoempreendedor",
+  "passo": "cnpj",
+  "pergunta": "Ganho pouco por conta própria. Preciso pagar IBS e CBS?"
+ },
+ "27": {
+  "tema": "formas de pagar o débito",
+  "passo": "split",
+  "pergunta": "Como o débito de IBS e CBS é quitado?"
+ },
+ "31": {
+  "tema": "split payment",
+  "passo": "split",
+  "pergunta": "Vendi no cartão. O imposto sai na hora?"
+ },
+ "41": {
+  "tema": "regime regular e Simples Nacional",
+  "passo": "simples",
+  "pergunta": "Sou do Simples. Preciso mudar de regime?"
+ },
+ "47": {
+  "tema": "crédito de IBS e CBS",
+  "passo": "doc",
+  "pergunta": "Comprei para a empresa. Posso abater o imposto?"
+ },
+ "57": {
+  "tema": "uso ou consumo pessoal",
+  "passo": "doc",
+  "pergunta": "Comprei pela empresa algo de uso pessoal. Dá crédito?"
+ },
+ "59": {
+  "tema": "cadastro com identificação única",
+  "passo": "cnpj",
+  "pergunta": "Preciso fazer algum cadastro?"
+ },
+ "60": {
+  "tema": "documento fiscal eletrônico",
+  "passo": "doc",
+  "pergunta": "Preciso emitir nota em toda operação?"
+ },
+ "62": {
+  "tema": "adaptação dos sistemas e NFS-e",
+  "passo": "doc",
+  "pergunta": "Minha prefeitura ainda usa sistema próprio de nota. E agora?"
+ },
+ "79": {
+  "tema": "exportação de bens e serviços",
+  "passo": "calc",
+  "pergunta": "Exportei um serviço. Perco o crédito das compras?"
+ },
+ "112": {
+  "tema": "cashback, a devolução ao consumidor",
+  "passo": "calc",
+  "pergunta": "O que é o cashback?"
+ },
+ "113": {
+  "tema": "quem recebe o cashback",
+  "passo": "calc",
+  "pergunta": "Quem da família recebe o dinheiro?"
+ },
+ "118": {
+  "tema": "percentuais do cashback",
+  "passo": "calc",
+  "pergunta": "Quanto volta na conta de luz?"
+ },
+ "125": {
+  "tema": "cesta básica com alíquota zero",
+  "passo": "calc",
+  "pergunta": "Arroz e feijão vão pagar imposto?"
+ },
+ "126": {
+  "tema": "regimes diferenciados",
+  "passo": "tab",
+  "pergunta": "Por que alguns produtos pagam menos?"
+ },
+ "127": {
+  "tema": "redução de 30% para profissões regulamentadas",
+  "passo": "calc",
+  "pergunta": "Advogado, contador e administrador pagam menos?"
+ },
+ "128": {
+  "tema": "redução de 60%",
+  "passo": "tab",
+  "pergunta": "O que tem 60% de desconto?"
+ },
+ "130": {
+  "tema": "serviços de saúde",
+  "passo": "tab",
+  "pergunta": "Consulta médica paga a alíquota cheia?"
+ },
+ "133": {
+  "tema": "medicamentos com redução de 60%",
+  "passo": "tab",
+  "pergunta": "Todo remédio paga imposto cheio?"
+ },
+ "137": {
+  "tema": "produtos in natura",
+  "passo": "calc",
+  "pergunta": "Vendo produto do campo sem processar. Quanto pago?"
+ },
+ "146": {
+  "tema": "medicamentos com alíquota zero",
+  "passo": "tab",
+  "pergunta": "Quais remédios têm imposto zero?"
+ },
+ "148": {
+  "tema": "frutas, hortaliças e ovos",
+  "passo": "calc",
+  "pergunta": "Fruta e verdura pagam IBS e CBS?"
+ },
+ "164": {
+  "tema": "produtor rural não contribuinte",
+  "passo": "calc",
+  "pergunta": "Sou produtor rural. Sou contribuinte?"
+ },
+ "168": {
+  "tema": "crédito ao comprar de produtor rural",
+  "passo": "doc",
+  "pergunta": "Compro de produtor que não é contribuinte. Tenho crédito?"
+ },
+ "169": {
+  "tema": "crédito no frete de autônomo",
+  "passo": "doc",
+  "pergunta": "Contratei um caminhoneiro autônomo. Há crédito?"
+ },
+ "171": {
+  "tema": "bens usados comprados de pessoa física",
+  "passo": "doc",
+  "pergunta": "Minha loja compra usados para revender. Há crédito?"
+ },
+ "251": {
+  "tema": "locação e venda de imóveis por pessoa física",
+  "passo": "imv",
+  "pergunta": "Tenho imóveis alugados. Vou pagar IBS e CBS?"
+ },
+ "252": {
+  "tema": "operações com imóveis alcançadas",
+  "passo": "imv",
+  "pergunta": "O que paga IBS e CBS no mercado imobiliário?"
+ },
+ "255": {
+  "tema": "base de cálculo nos imóveis",
+  "passo": "imv",
+  "pergunta": "Sobre que valor se calcula no imóvel?"
+ },
+ "257": {
+  "tema": "redutor de ajuste",
+  "passo": "imv",
+  "pergunta": "O imóvel que já tenho será tributado pelo valor cheio na venda?"
+ },
+ "259": {
+  "tema": "redutor social na venda",
+  "passo": "imv",
+  "pergunta": "Há desconto na venda de casa nova?"
+ },
+ "260": {
+  "tema": "redutor social no aluguel",
+  "passo": "imv",
+  "pergunta": "Há desconto no aluguel residencial?"
+ },
+ "261": {
+  "tema": "alíquotas reduzidas nos imóveis",
+  "passo": "imv",
+  "pergunta": "Imóvel paga a alíquota cheia?"
+ },
+ "271": {
+  "tema": "cooperativas",
+  "passo": "doc",
+  "pergunta": "Cooperativa paga IBS e CBS?"
+ },
+ "273": {
+  "tema": "bares e restaurantes",
+  "passo": "calc",
+  "pergunta": "Restaurante segue a regra geral?"
+ },
+ "343": {
+  "tema": "IBS de 0,1% em 2026",
+  "passo": "ctr",
+  "pergunta": "O IBS de 2026 é cobrado mesmo?"
+ },
+ "344": {
+  "tema": "IBS em 2027 e 2028",
+  "passo": "ctr",
+  "pergunta": "Qual o IBS em 2027?"
+ },
+ "346": {
+  "tema": "CBS de 0,9% em 2026",
+  "passo": "ctr",
+  "pergunta": "Por que a nota de 2026 mostra 0,9% de CBS?"
+ },
+ "348": {
+  "tema": "dispensa de recolhimento em 2026",
+  "passo": "ctr",
+  "pergunta": "Preciso pagar IBS e CBS de 2026?"
+ },
+ "381": {
+  "tema": "crédito sobre o estoque em 2027",
+  "passo": "doc",
+  "pergunta": "Tenho mercadoria em estoque na virada. Há crédito?"
+ },
+ "409": {
+  "tema": "Imposto Seletivo",
+  "passo": "calc",
+  "pergunta": "O que é o Imposto Seletivo?"
+ },
+ "410": {
+  "tema": "Imposto Seletivo incide uma vez",
+  "passo": "calc",
+  "pergunta": "O Seletivo é cobrado em cada etapa?"
+ }
+}
