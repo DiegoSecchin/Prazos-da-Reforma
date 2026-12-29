@@ -2,7 +2,7 @@
 """Gera fonte/12-classificacao.txt, 13-termos-da-calculadora.txt e 14-prazos.txt a partir de
 dados que o site ja publica. O texto e a base legal sao os da pagina; nada e acrescentado.
 Precisa de openpyxl para ler a planilha do calendario."""
-import glob, html, json, os, re, datetime
+import glob, html, json, os, re, datetime, subprocess
 import openpyxl
 from gerar_perguntas_glossario import RAIZ, FONTE, HOJE, REVISAR, norm, limpo, resumo
 
@@ -98,15 +98,55 @@ def prazos():
             base, '/contador-de-prazos', 'sec-contador'))
     gravar('14-prazos.txt', out)
 
+def produtos():
+    # RESPOSTAS da calculadora: [expressao, nome, ncm|nbs, codigo, cClassTrib, explicacao]
+    js = ('const fs=require("fs");const j=fs.readFileSync(process.argv[1],"utf8");const i=j.indexOf("var RESPOSTAS=["),'
+          'f=j.indexOf("\\n];",i);console.log(JSON.stringify(eval(j.slice(i+14,f+2)).map(r=>[r[0].source,r[1],r[2],r[3],r[4],r[5]||""])))')
+    R = json.loads(subprocess.check_output(['node', '-e', js, os.path.join(RAIZ, 'calculadora-ibs-cbs/calculadora.js')]))
+    out, nomes = [], set()
+    for fonte_re, nome, tipo, codigo, cct, exp in R:
+        p = 'classificacao-tributaria/%s/index.html' % cct
+        if nome in nomes or not os.path.exists(os.path.join(RAIZ, p)):
+            continue
+        nomes.add(nome)
+        s = plano(re.sub(r'(?s)<(script|style)\b.*?</\1>', '', ler(p)))
+        def entre(a, b):
+            m = re.search(a + r'\s+(.*?)\s+' + b, s); return m.group(1).rstrip('.') if m else ''
+        cst = entre(' CST', 'Tipo de al'); red = entre(' Redução', '(?:Alíquotas|Dispositivo)')
+        disp = entre(' Dispositivo', '(?:Ler o texto|Crédito)') or 'Tabela oficial de cClassTrib'
+        n = nome if sum(c.isupper() for c in nome.split()[0]) > 1 else nome[0].lower() + nome[1:]
+        termos = [t for t in (x.replace('\\b', '').strip(' ()') for x in fonte_re.split('|'))
+                  if re.match(r'^[a-z][a-z ]{3,}$', t) and norm(t) != norm(nome)][:2]
+        chaves = [norm(nome)] + termos
+        sig = tipo.upper() + ' ' + codigo if codigo else ''
+        rotulo = 'Exemplo usado pela calculadora' + (', ' + sig if sig else '') + ': cClassTrib %s.' % cct
+        out.append(item('red-%s-%d' % (cct, len(nomes)),
+            ['%s tem redução de imposto?' % nome, '%s tem alíquota zero?' % nome, 'Qual a redução de IBS e CBS para %s?' % n,
+             '%s é isento de IBS e CBS?' % nome, '%s redução' % n, '%s paga alíquota cheia?' % nome]
+            + ['%s tem redução de imposto?' % t for t in termos],
+            chaves + ['redução'], 'calculadora-e-produtos', nome,
+            'Redução: %s. CST %s. %s' % (red or 'sem informação', cst, rotulo), disp,
+            '/classificacao-tributaria/%s/' % cct, 'conteudo'))
+        out.append(item('ncm-%s-%d' % (cct, len(nomes)),
+            ['Qual o cClassTrib de %s?' % n, 'cClassTrib %s' % n, 'Qual o %s de %s?' % (tipo.upper(), n),
+             '%s de %s' % (tipo.upper(), n), 'código de %s na reforma tributária' % n,
+             'classificação tributária de %s' % n, 'CST de %s' % n]
+            + ['cClassTrib %s' % t for t in termos],
+            chaves + ['cclasstrib', tipo], 'documentos-fiscais', nome,
+            '%s: cClassTrib %s, CST %s.%s %s Confira se o seu produto ou serviço é o mesmo do exemplo.' % (
+                nome, cct, cst, ' %s.' % sig if sig else '', exp), disp,
+            '/classificacao-tributaria/%s/' % cct, 'conteudo'))
+    gravar('16-produtos.txt', out)
+
 def main():
     for arq in glob.glob(os.path.join(FONTE, '*.txt')):
-        if os.path.basename(arq)[:2] in ('12', '13', '14') or arq.endswith(('modelo.txt', 'sinonimos.txt')):
+        if os.path.basename(arq)[:2] in ('12', '13', '14', '16') or arq.endswith(('modelo.txt', 'sinonimos.txt')):
             continue
         for linha in open(arq, encoding='utf-8'):
             chave, _, valor = linha.partition(':')
             if chave in ('pergunta', 'variacoes'):
                 feitas.update(norm(q) for q in valor.split('|'))
-    classificacao(); termos(); prazos()
+    classificacao(); termos(); prazos(); produtos()
 
 if __name__ == '__main__':
     main()

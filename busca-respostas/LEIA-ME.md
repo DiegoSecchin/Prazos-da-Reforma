@@ -5,7 +5,7 @@ Esta pasta guarda as perguntas e respostas prontas da busca do site principal. N
 ## O que cada pasta tem
 
 - `fonte/`: os arquivos de perguntas, um por categoria (`01-vigencia-e-cronograma.txt`, `02-ibs.txt` e assim por diante). É aqui que se trabalha. `modelo.txt` mostra um item em branco e `sinonimos.txt` guarda sinônimos e siglas. `10-perguntas-do-dia-a-dia.txt` reúne as perguntas em linguagem comum, mantidas à mão. O `09-calculadora-e-produtos.txt` é gerado por `ferramentas/gerar_perguntas_calculadora.js`: o que for escrito direto nele se perde na próxima geração, e os temas que já têm resposta à mão ficam na lista `MANUAIS` do gerador.
-- `12` a `14` são gerados por `ferramentas/gerar_perguntas_dados.py` (códigos, termos da calculadora e prazos da planilha; precisa de `openpyxl`). `15-google.txt` é mantido à mão, a partir dos termos do Search Console. O motor dá preferência às respostas escritas à mão.
+- `12` a `14` são gerados por `ferramentas/gerar_perguntas_dados.py` e `16-produtos.txt` (códigos, termos da calculadora, prazos da planilha e produtos da calculadora; precisa de `openpyxl` e `node`). `15-google.txt` é mantido à mão, a partir dos termos do Search Console. O motor dá preferência às respostas escritas à mão.
 - `11-glossario.txt` é gerado por `ferramentas/gerar_perguntas_glossario.py` a partir dos verbetes do glossário. Rode o gerador sempre que o glossário mudar.
 - `ferramentas/`: `validar.py` confere os arquivos e `gerar_indice.py` cria o `indice.json`. Precisam de Python 3, sem instalar nada.
 - `motor.js`: o motor de busca que roda no navegador. Normalmente não se mexe nele.

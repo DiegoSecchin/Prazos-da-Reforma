@@ -106,7 +106,7 @@
   var MEMO = null;
 
   /* Itens gerados de dados do site e o lote do Google. */
-  var GERADO = /^(glo|cct|cst|ccp|err|cof|prz|goo)-/;
+  var GERADO = /^(glo|cct|cst|ccp|err|cof|prz|goo|red|ncm)-/;
   /* Respostas escritas à mão têm a preferência: os itens gerados só entram quando a pergunta é idêntica
      a uma pergunta deles ou quando as respostas à mão não respondem. */
   function criar(indice, opcoes) {
@@ -124,7 +124,10 @@
       var r = tudo.responder(q);
       if (r.item && r.motivo === 'exata') return r;
       var b = base.responder(q);
-      return b.item ? b : r;
+      if (b.item) return b;
+      /* Sem resposta direta, as sugestões também preferem as respostas escritas à mão. */
+      if (!r.item && b.sugestoes && b.sugestoes.length) r.sugestoes = b.sugestoes;
+      return r;
     };
     return motor;
   }
