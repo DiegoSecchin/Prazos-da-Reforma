@@ -124,7 +124,9 @@
       var r = tudo.responder(q);
       if (r.item && r.motivo === 'exata') return r;
       var b = base.responder(q);
-      if (b.item) return b;
+      /* Quem pede um código (NCM, NBS, cClassTrib) não quer o cálculo do imposto do produto. */
+      if (b.item && !(r.item && /^ncm-/.test(r.item.id) && /^calc-\d/.test(b.item.id) && /\b(ncm|nbs|cclasstrib)\b/i.test(q))) return b;
+      if (b.item) return r;
       /* Sem resposta direta, as sugestões também preferem as respostas escritas à mão. */
       if (!r.item && b.sugestoes && b.sugestoes.length) r.sugestoes = b.sugestoes;
       return r;
