@@ -48,7 +48,7 @@
 .lc-ico--pendente{color:var(--lc-pendente)}
 
 /* Filtros */
-.lc-filtros{display:grid;grid-template-columns:1fr;gap:.5rem;margin:0 0 .5rem}
+.lc-filtros{display:grid;grid-template-columns:1fr;gap:.5rem;margin:0 0 .9rem}
 .lc-campo{display:flex;flex-direction:column;gap:.2rem;min-width:0}
 .lc-rotulo{font-size:.8rem;font-weight:700;letter-spacing:.02em;color:var(--lc-suave)}
 .lc .lc-input{width:100%;min-height:44px;margin:0;padding:.45rem .7rem;border:1px solid var(--lc-campo);border-radius:10px;background:var(--pr-fundo,#fff);color:var(--lc-texto);font:inherit;font-size:1rem}
@@ -101,7 +101,7 @@
 
 @media (min-width:600px){
   .lc{padding:1.25rem 1.25rem 1.5rem}
-  .lc-filtros{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+  .lc-filtros{grid-template-columns:minmax(0,1fr)}
   .lc .lc-placar-btn{flex-direction:row;align-items:center;gap:.6rem;min-height:60px}
   .lc-placar-rot{font-size:.92rem}
   .lc-curto{display:none}

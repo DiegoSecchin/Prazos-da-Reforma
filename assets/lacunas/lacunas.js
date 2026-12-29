@@ -18,13 +18,10 @@
   var el={
     placar:raiz.querySelector('.lc-placar'),
     busca:document.getElementById('lc-busca'),
-    norma:document.getElementById('lc-norma'),
-    contagem:document.getElementById('lc-contagem'),
-    limpar:document.getElementById('lc-limpar'),
     lista:document.getElementById('lc-lista'),
     criterios:document.getElementById('lc-criterios-lista')
   };
-  var dados=null,estado={situacao:'',norma:'',texto:''},pedido=false,cartoes=[];
+  var dados=null,estado={situacao:'',texto:''},pedido=false,cartoes=[];
 
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
   function norm(s){return String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();}
@@ -57,11 +54,9 @@
     dados.itens.forEach(function(it){
       it._busca=norm([it.titulo,it.dispositivo,it.descricao,it.proximo_passo||''].join(' '));
     });
-    montarPlacar(); montarNormas(); montarCriterios(); montarLista();
+    montarPlacar(); montarCriterios(); montarLista();
     lerUrl(); aplicar();
     el.busca.addEventListener('input',function(){clearTimeout(el._t);el._t=setTimeout(function(){estado.texto=el.busca.value;aplicar();},120);});
-    el.norma.addEventListener('change',function(){estado.norma=el.norma.value;aplicar();});
-    el.limpar.addEventListener('click',function(){limparFiltros();el.busca.focus();});
     el.lista.addEventListener('click',function(e){
       var b=e.target.closest('.lc-abrir');if(!b)return;
       var art=b.closest('.lc-cartao'),aberto=b.getAttribute('aria-expanded')==='true';
@@ -91,7 +86,7 @@
   }
 
   function limparFiltros(){
-    estado={situacao:'',norma:'',texto:''};el.busca.value='';el.norma.value='';aplicar();
+    estado={situacao:'',texto:''};el.busca.value='';aplicar();
   }
 
   function contar(id){return dados.itens.filter(function(it){return it.situacao===id;}).length;}
@@ -108,14 +103,6 @@
       var s=b.getAttribute('data-situacao');
       estado.situacao=(estado.situacao===s)?'':s;
       aplicar();
-    });
-  }
-
-  function montarNormas(){
-    dados.normas.forEach(function(n){
-      var q=dados.itens.filter(function(it){return it.normas.indexOf(n.id)!==-1;}).length;
-      if(!q) return;
-      var o=document.createElement('option');o.value=n.id;o.textContent=n.rotulo+' ('+q+')';el.norma.appendChild(o);
     });
   }
 
@@ -158,7 +145,6 @@
     dados.itens.forEach(function(it,i){
       var ok=true;
       if(estado.situacao&&it.situacao!==estado.situacao) ok=false;
-      if(ok&&estado.norma&&it.normas.indexOf(estado.norma)===-1) ok=false;
       for(var k=0;ok&&k<termos.length;k++){if(it._busca.indexOf(termos[k])===-1)ok=false;}
       cartoes[i].hidden=!ok;
       if(ok)n++;
@@ -167,25 +153,20 @@
     Array.prototype.forEach.call(el.placar.querySelectorAll('.lc-placar-btn'),function(b){
       b.setAttribute('aria-pressed',b.getAttribute('data-situacao')===estado.situacao?'true':'false');
     });
-    var total=dados.itens.length;
-    el.contagem.textContent=(n===total)?total+' lacunas':n+' de '+total+' lacunas';
-    el.limpar.hidden=!(estado.situacao||estado.norma||estado.texto);
     gravarUrl();
   }
 
-  /* Filtros no endereço só na rota da seção (?situacao=parcial&norma=lc-214);
+  /* Filtros no endereço só na rota da seção (?situacao=parcial);
      os demais parâmetros e o trecho depois de # ficam como estão. */
   function lerUrl(){
     if(!naRota()||!window.URLSearchParams) return;
-    var p=new URLSearchParams(location.search),s=p.get('situacao'),n=p.get('norma');
+    var p=new URLSearchParams(location.search),s=p.get('situacao');
     if(s&&sit(s)) estado.situacao=s;
-    if(n&&dados.normas.some(function(x){return x.id===n;})){estado.norma=n;el.norma.value=n;}
   }
   function gravarUrl(){
     if(!naRota()||!window.URLSearchParams||!history.replaceState) return;
     var p=new URLSearchParams(location.search);
     if(estado.situacao)p.set('situacao',estado.situacao);else p.delete('situacao');
-    if(estado.norma)p.set('norma',estado.norma);else p.delete('norma');
     var q=p.toString(),novo=location.pathname+(q?'?'+q:'')+location.hash;
     if(novo!==location.pathname+location.search+location.hash){
       try{history.replaceState(history.state,'',novo);}catch(_){}
