@@ -9,7 +9,8 @@
    dos dados que as cópias mostram;
 4. título repetido entre páginas do sitemap, canonical diferente de og:url ou endereço do
    sitemap sem arquivo;
-5. página do sitemap com HTML acima de 1,8 MB.
+5. página do sitemap com HTML acima de 1,8 MB;
+6. prazo sem a página "O que fazer", ou página diferente de contador-de-prazos/o-que-fazer.json.
 
 Uso, na pasta do site:  python3 ferramentas/conferir_site.py  (no Windows, python)
 Python 3, sem instalar nada. Só lê os arquivos. Também roda sozinho no GitHub, em cada pull
@@ -25,6 +26,7 @@ if hasattr(sys.stdout, 'reconfigure'):
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 import escrever_prazos as lista_prazos
+import gerar_o_que_fazer as o_que_fazer
 
 RAIZ = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.dirname(AQUI)
 SITE = 'https://prazosdareforma.com.br'
@@ -219,6 +221,9 @@ def conferir_paginas_proprias(inicial, guias):
         erro('contador-de-prazos/prazos.js', 'prazos diferentes do vetor M da página inicial. Mude nos dois lugares')
     if RAIZ == os.path.dirname(AQUI) and not lista_prazos.conferir():
         erro(p, 'a lista escrita na página não é a de prazos.js. Rode: python3 ferramentas/escrever_prazos.py')
+    if RAIZ == os.path.dirname(AQUI):
+        for ruim in o_que_fazer.conferir():
+            erro('contador-de-prazos/o-que-fazer', '%s. Rode: python3 ferramentas/gerar_o_que_fazer.py' % ruim)
     p = 'guias-praticos/obrigacoes-acessorias/index.html'
     pagina = visivel(ler(p))
     g = next(g for g in guias if g['num'] == 18)

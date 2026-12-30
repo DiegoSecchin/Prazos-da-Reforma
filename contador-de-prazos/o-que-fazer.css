@@ -1,0 +1,23 @@
+/* Páginas "O que fazer" do Contador de Prazos. Carregar depois de /assets/pagina-leve.css.
+   Nenhuma cor própria: só as variáveis de /assets/cores.css. */
+.topo .faixa-compacta{justify-content:flex-start}
+.oqf-data{display:flex;align-items:stretch;gap:16px;margin:0 0 20px}
+.oqf-dia{flex:0 0 auto;width:92px;margin:0!important;padding:12px 0 11px;border-radius:18px;background:var(--pr-cab);color:var(--pr-cab-texto);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.oqf-dia span:first-child{font-family:var(--serif);font-size:42px;line-height:1;font-weight:700}
+.oqf-dia span:last-child{margin-top:5px;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.oqf-quando{margin:0!important;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;font-size:15px;color:var(--pr-suave)}
+.oqf-quando strong{font-size:23px;line-height:1.2;color:var(--pr-titulo)}
+.oqf-quando strong.oqf-passou{color:var(--pr-suave)}
+.oqf-tipo{padding:3px 11px;border-radius:999px;border:1px solid var(--pr-borda-forte);font-size:13px;font-weight:700;color:var(--pr-titulo)}
+.oqf-tipo.oqf-agir{border-color:var(--pr-destaque);background:var(--pr-destaque);color:var(--pr-destaque-texto)}
+.oqf .oqf-sub{margin:18px 0 6px;font-weight:700;color:var(--pr-titulo)}
+.oqf h2+.oqf-sub{margin-top:0}
+.oqf ol,.oqf ul{margin:0 0 12px;padding-left:1.35em}
+.oqf li{margin:0 0 8px;padding-left:.2em}
+.oqf li::marker{color:var(--pr-destaque);font-weight:700}
+.oqf-nav{display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;margin-top:34px;padding-top:18px;border-top:1px solid var(--pr-borda)}
+.oqf-nav a{display:flex;align-items:center;min-height:44px}
+.oqf-nav a[href*="#cdn-"]{grid-column:1/-1;grid-row:1;font-weight:700}
+.oqf-nav a:last-child:not([href*="#cdn-"]){grid-column:2;justify-content:flex-end;text-align:right}
+@media (max-width:560px){.oqf-nav{grid-template-columns:1fr}.oqf-nav a:last-child:not([href*="#cdn-"]){grid-column:1;justify-content:flex-start;text-align:left}}
+@media print{.oqf-nav,.rodape,.seta-voltar{display:none}}

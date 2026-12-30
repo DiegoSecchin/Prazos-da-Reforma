@@ -361,6 +361,160 @@
         29
       ],
       "tipo": "transição"
+    },
+    {
+      "id": "simples-regime-caixa",
+      "nome": "Valores ainda não recebidos entram na base de cálculo de dezembro de 2026",
+      "data": "2026-12-31",
+      "base": "Res. CGSN nº 140/2018, art. 144-C, incluído pela Res. CGSN nº 196/2026, art. 1º",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154694",
+      "contador": [
+        2139
+      ],
+      "tipo": "prazo"
+    },
+    {
+      "id": "ambiente-beta",
+      "nome": "Reabertura do ambiente beta da CBS para consulta e testes por todos os contribuintes",
+      "data": "2027-01-04",
+      "base": "Comunicado conjunto RFB/CGIBS de 23/12/2026, perguntas e respostas, parte C",
+      "fonte": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+      "contador": [
+        2129
+      ],
+      "tipo": "prazo"
+    },
+    {
+      "id": "simples-receitas-anteriores",
+      "nome": "Prazo para informar a receita bruta e a folha de salários de dezembro de 2026",
+      "data": "2027-01-20",
+      "base": "Res. CGSN nº 140/2018, arts. 144-D e 144-E, incluídos pela Res. CGSN nº 190/2026",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152832",
+      "contador": [
+        2130
+      ],
+      "tipo": "prazo"
+    },
+    {
+      "id": "simei-opcao",
+      "nome": "Último dia para o empreendedor já inscrito no CNPJ optar pelo Simei em 2027",
+      "data": "2027-01-29",
+      "base": "Res. CGSN nº 140/2018, art. 102, II e § 1º, com a redação da Res. CGSN nº 190/2026; Roteiro da opção para 2027, do Comitê Gestor do Simples Nacional",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152832",
+      "contador": [
+        2131
+      ],
+      "tipo": "prazo"
+    },
+    {
+      "id": "exportadora-habilitacao",
+      "nome": "Data indicada para a empresa comercial exportadora estar habilitada à suspensão da CBS e do IBS",
+      "data": "2027-02-28",
+      "base": "Ato Conjunto RFB/CGIBS nº 24/2026, arts. 2º a 6º e 8º; comunicado conjunto RFB/CGIBS de 23/12/2026",
+      "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/23212108-cgibs-24-2212-assinado-261223-211848.pdf",
+      "contador": [
+        2132
+      ],
+      "tipo": "prazo"
+    },
+    {
+      "id": "cnpj-pf-regularizacao",
+      "nome": "Fim do período indicado para regularizar o CNPJ e evitar penalidades",
+      "data": "2027-02-28",
+      "base": "Comunicado conjunto RFB/CGIBS de 23/12/2026, item 3.2 e perguntas e respostas, parte B",
+      "fonte": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+      "contador": [
+        2133
+      ],
+      "tipo": "prazo"
+    },
+    {
+      "id": "cbs-combustiveis",
+      "nome": "Alíquotas da CBS sobre combustíveis passam a ser aplicadas",
+      "data": "2027-03-01",
+      "base": "Portaria MF nº 3.543/2026, arts. 1º e 2º e Anexo; Portaria Conjunta MF/CGIBS nº 14/2026, arts. 1º, 3º e 17; LC 214/2025, arts. 172 e 174",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154804",
+      "contador": [
+        9002
+      ],
+      "tipo": "prazo"
+    },
+    {
+      "id": "defis-2026",
+      "nome": "Entrega da Declaração de Informações Socioeconômicas e Fiscais referente a 2026",
+      "data": "2027-03-31",
+      "base": "Res. CGSN nº 140/2018, art. 144-F, incluído pela Res. CGSN nº 196/2026, art. 1º",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154694",
+      "contador": [
+        2134
+      ],
+      "tipo": "prazo"
+    },
+    {
+      "id": "exportadora-oea",
+      "nome": "Fim da habilitação provisória da comercial exportadora certificada no Programa OEA",
+      "data": "2027-03-31",
+      "base": "Ato Conjunto RFB/CGIBS nº 24/2026, art. 8º",
+      "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/23212108-cgibs-24-2212-assinado-261223-211848.pdf",
+      "contador": [
+        2135
+      ],
+      "tipo": "prazo"
+    },
+    {
+      "id": "simples-gov-br",
+      "nome": "Acesso com conta gov.br de nível prata ou ouro passa a ser exigido",
+      "data": "2027-04-05",
+      "base": "Res. CGSN nº 140/2018, arts. 2º, VI, e 144-J, com a redação das Res. CGSN nº 196/2026 e nº 199/2026",
+      "fonte": "https://www.stj.jus.br/internet_docs/biblioteca/clippinglegislacao/Res_199_2026_CGSN.pdf",
+      "contador": [
+        2136
+      ],
+      "tipo": "prazo"
+    },
+    {
+      "id": "modulo-ajuste",
+      "nome": "Abertura do módulo definitivo de ajuste da apuração de março de 2027",
+      "data": "2027-04-16",
+      "base": "Comunicado conjunto RFB/CGIBS de 23/12/2026, perguntas e respostas, parte C",
+      "fonte": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+      "contador": [
+        2137
+      ],
+      "tipo": "prazo"
+    },
+    {
+      "id": "estoque-credito",
+      "nome": "Prazo para apurar e apropriar o crédito presumido da CBS sobre o estoque de abertura",
+      "data": "2027-06-30",
+      "base": "LC 214/2025, art. 381, §§ 1º a 4º",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm",
+      "contador": [
+        2138
+      ],
+      "tipo": "prazo"
+    },
+    {
+      "id": "simples-cancelamento-2sem",
+      "nome": "Fim da janela para cancelar a opção pelo regime regular de IBS/CBS, ou a renúncia a ele, no segundo semestre de 2027",
+      "data": "2027-05-31",
+      "base": "Res. CGSN nº 140/2018, art. 40-D, § 2º, II, com a redação da Res. CGSN nº 196/2026",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154694",
+      "contador": [
+        1703
+      ],
+      "tipo": "prazo"
+    },
+    {
+      "id": "estoque-inventario",
+      "nome": "Estoque de abertura: inventário em 31/12/2026 para o crédito presumido da CBS",
+      "data": "2026-12-31",
+      "base": "Decreto nº 12.955/2026, art. 606, caput e §§ 1º a 4º, com a redação do Decreto nº 13.194/2026 nos §§ 3º e 4º",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm",
+      "contador": [
+        2004
+      ],
+      "tipo": "prazo"
     }
   ],
   "paginas-vigiadas": {

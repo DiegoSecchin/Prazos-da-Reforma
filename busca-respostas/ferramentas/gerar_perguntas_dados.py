@@ -89,13 +89,14 @@ def prazos():
     out, n = [], 0
     for r in list(ws.iter_rows(values_only=True))[1:]:
         data, assunto, ident, desc, base = r[0], r[6], r[7], r[8], r[9]
+        pagina = re.search(r'/contador-de-prazos/o-que-fazer/\d+/', str(r[14] if len(r) > 14 else ''))
         if not (isinstance(data, datetime.datetime) and assunto and desc and base):
             continue
         n += 1; a = limpo(assunto); d = data.strftime('%d/%m/%Y')
         out.append(item('prz-%02d' % n, ['Qual o prazo: %s?' % a, 'Quando é %s?' % a, 'prazo %s' % a,
             'data %s' % a, 'até quando %s' % a, '%s prazo' % a],
             [a.lower(), 'prazo'], 'prazos', a, '%s. %s: %s' % (d, a, limpo(desc).rstrip('.') + '.'),
-            base, '/contador-de-prazos', 'sec-contador'))
+            base, pagina.group(0) if pagina else '/contador-de-prazos', 'conteudo' if pagina else 'sec-contador'))
     gravar('14-prazos.txt', out)
 
 def produtos():

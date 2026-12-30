@@ -4,13 +4,15 @@
 Rode depois de mudar um prazo:  python3 ferramentas/escrever_prazos.py
 Só confere, sem gravar:         python3 ferramentas/escrever_prazos.py --conferir
 
-A lista escrita serve a quem abre a página sem JavaScript e aos buscadores. Com JavaScript,
-contador.js a troca pela versão com contagem de dias e filtros. Python 3, sem instalar nada."""
+A lista escrita fica em "Todos os prazos em lista", abaixo dos cards, e serve também aos buscadores
+e a quem abre a página sem JavaScript. O título de cada prazo vem de o-que-fazer.json.
+Python 3, sem instalar nada."""
 import datetime, html, json, os, re, sys
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DADOS = os.path.join(RAIZ, 'contador-de-prazos', 'prazos.js')
 PAGINA = os.path.join(RAIZ, 'contador-de-prazos', 'index.html')
+TITULOS = os.path.join(RAIZ, 'contador-de-prazos', 'o-que-fazer.json')
 INICIO, FIM = '<!-- lista de prazos -->', '<!-- fim da lista de prazos -->'
 MESES = 'Janeiro Fevereiro Março Abril Maio Junho Julho Agosto Setembro Outubro Novembro Dezembro'.split()
 
@@ -69,33 +71,28 @@ def base_legal(base):
     return (e(txt) + ' · ' if txt else '') + '<a class="v17-fonte" href="%s" target="_blank" rel="noopener noreferrer">Fonte oficial</a>' % html.escape(url)
 
 
-def cartao(p, cats):
-    rotulo, cor = cats[p['cat']]
-    selos = '<span class="v17-cat"><span aria-hidden="true" class="v17-dot" style="background:%s"></span>%s</span>' % (cor, e(rotulo))
+def cartao(p, cats, titulos):
+    selos = [e(cats[p['cat']][0])]
     if p.get('pending'):
-        selos += '<span class="card-pend">Regulamentação pendente</span>'
+        selos.append('Regulamentação pendente')
     if p.get('recurring'):
-        selos += '<span class="card-rec">↻ recorrente</span>'
+        selos.append('Recorrente')
     leia = p.get('leia')
     ano, mes, dia = p['date'].split('-')
-    return ('<div class="card"><div style="display:flex"><div class="card-bar" style="background:%s"></div><div class="card-inner">'
-            '<div class="card-l"><div class="card-top">%s</div><div class="card-id">%s</div><div class="card-em">%s</div>'
-            '<div class="card-base">%s%s</div><div class="card-obs"><span class="card-obs-lbl">obs. técnica</span>%s</div></div>'
-            '<div class="card-r"><div class="cd-mini2 cd-far"><span id="cdn-%d" class="cd-mini2-n"></span>'
-            '<time class="cd-mini2-dt" datetime="%s">%s/%s/%s</time></div></div></div></div></div>') % (
-        cor, selos, e(p['ident']), e(p['ementa']), base_legal(p['base']),
-        ' · <a class="v17-fonte" href="%s">%s</a>' % (html.escape(leia['url']), e(leia['texto'])) if leia else '',
-        e(p['obs']), p['id'], p['date'], dia, mes, ano)
+    return ('<article class="ct-item" id="cdn-%d"><p class="ct-meta"><time datetime="%s">%s/%s/%s</time> · %s</p><h4>%s</h4><p>%s</p>'
+            '<p class="ct-obs">%s</p><p class="ct-base">%s%s</p><a href="/contador-de-prazos/o-que-fazer/%d/">O que fazer?</a></article>') % (
+        p['id'], p['date'], dia, mes, ano, ' · '.join(selos), e(titulos.get(p['id'], p['ident'])), e(p['ementa']), e(p['obs']), base_legal(p['base']),
+        ' · <a class="v17-fonte" href="%s">%s</a>' % (html.escape(leia['url']), e(leia['texto'])) if leia else '', p['id'])
 
 
-def lista(itens, cats):
+def lista(itens, cats, titulos):
     saida, anterior = [], None
     for p in itens:
         ano, mes, _ = p['date'].split('-')
         if (ano, mes) != anterior:
-            saida.append('<h3 class="v17-mes">%s de %s</h3>' % (MESES[int(mes) - 1], ano))
+            saida.append('<h3>%s de %s</h3>' % (MESES[int(mes) - 1], ano))
             anterior = (ano, mes)
-        saida.append(cartao(p, cats))
+        saida.append(cartao(p, cats, titulos))
     return '\n'.join(saida)
 
 
@@ -103,9 +100,11 @@ def trecho(texto_js, corte):
     todos, cats = prazos(texto_js), categorias(texto_js)
     futuros = [p for p in todos if p['date'] >= corte]
     passados = [p for p in todos if p['date'] < corte]
-    return ('%s\n<div class="list" id="list" data-corte="%s">\n%s\n</div>\n<div class="list" id="list-passados">\n'
-            '<h2 class="v17-mes">Datas anteriores a %s</h2>\n%s\n</div>\n%s') % (
-        INICIO, corte, lista(futuros, cats), "/".join(reversed(corte.split("-"))), lista(passados, cats), FIM)
+    with open(TITULOS, encoding='utf-8') as f:
+        titulos = {r['id']: r['titulo'] for r in json.load(f)}
+    return ('%s\n<div id="list" data-corte="%s">\n%s\n</div>\n<div id="list-passados">\n'
+            '<h2>Datas anteriores a %s</h2>\n%s\n</div>\n%s') % (
+        INICIO, corte, lista(futuros, cats, titulos), "/".join(reversed(corte.split("-"))), lista(passados, cats, titulos), FIM)
 
 
 def atual(pagina):
